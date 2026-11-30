@@ -24,6 +24,12 @@ function nonnegative(value) {
   return Number.isSafeInteger(parsed) && parsed >= 0 ? parsed : null;
 }
 
+// Un precio ausente o mal tipado nunca equivale a una entrega gratuita.
+function exactCopper(value) {
+  return typeof value === "number" && Number.isSafeInteger(value) && value >= 0
+    ? value : null;
+}
+
 function positive(value) {
   const parsed = Number(value);
   return Number.isSafeInteger(parsed) && parsed > 0 ? parsed : null;
@@ -78,7 +84,7 @@ export function normalizeCommerce(raw = {}) {
       minTier: [1, 2, 3, 4].includes(Number(row.minTier)) ? Number(row.minTier) : 4,
       availabilityStatus: typeof row.availabilityStatus === "string" && row.availabilityStatus.trim()
         ? row.availabilityStatus.trim().toLowerCase() : "unspecified",
-      priceCopper: nonnegative(row.priceCopper),
+      priceCopper: exactCopper(row.priceCopper),
       priceQuantity: positive(row.priceQuantity) ?? 1,
       priceStatus: row.priceStatus === "exact" ? "exact" : "unset"
     }))
@@ -98,7 +104,7 @@ export function createCommerceOffer(item, specialty = "general") {
     specialty: allowedSpecialty.has(specialty) ? specialty : "general",
     stock: 1, minTier: offerAvailabilityTier(item),
     availabilityStatus: offerAvailabilityStatus(item),
-    priceCopper: price.priceStatus === "exact" ? nonnegative(price.priceCopper) : null, // precio fijado al agregar la oferta
+    priceCopper: price.priceStatus === "exact" ? exactCopper(price.priceCopper) : null, // precio fijado al agregar la oferta
     priceQuantity: positive(price.priceQuantity) ?? 1,
     priceStatus: price.priceStatus === "exact" ? "exact" : "unset"
   };
@@ -129,8 +135,8 @@ export function quoteCommerce(config, offer, item, quantity = 1) {
   if (config.mode === "chest") return { ok: true, quantity: count, cost: 0 };
   const source = item.system?.physical ?? item.system ?? {};
   const price = offer.priceCopper === null
-    ? (source.priceStatus === "exact" ? nonnegative(source.priceCopper) : null)
-    : nonnegative(offer.priceCopper);
+    ? (source.priceStatus === "exact" ? exactCopper(source.priceCopper) : null)
+    : exactCopper(offer.priceCopper);
   const baseQuantity = offer.priceCopper === null
     ? positive(source.priceQuantity)
     : positive(offer.priceQuantity);
