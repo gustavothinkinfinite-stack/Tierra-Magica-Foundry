@@ -1,0 +1,38 @@
+name: Manual de revisión del autor (DOCX)
+on:
+  pull_request:
+    paths:
+      - 'docs/Tierra_Magica_Manual_Maestro.md'
+      - 'docs/editorial/seleccion_revision_autor.json'
+      - 'tools/editorial/generar_revision_autor.py'
+      - '.github/workflows/manual-revision-autor.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Pandoc
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+      - name: Generar documento editable
+        run: python3 tools/editorial/generar_revision_autor.py
+      - name: Comprobar archivos y huellas
+        run: |
+          python3 - <<'PY'
+          import hashlib,json, pathlib
+          d=pathlib.Path('dist/revision_autor')
+          m=json.loads((d/'manifest.json').read_text())
+          for ext,key in [('md','markdown_sha256'),('docx','docx_sha256')]:
+              p=d/('Tierra_Magica_Revision_Autor_BORRADOR.'+ext)
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==m[key]
+          assert m['tables']>0 and m['paragraphs']>0
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tierra-magica-revision-autor-borrador
+          path: dist/revision_autor/
+          if-no-files-found: error
+          retention-days: 30
