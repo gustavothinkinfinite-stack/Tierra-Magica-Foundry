@@ -1,0 +1,41 @@
+{
+  "source_blob": "00f6bf608dbb45ff3a6d5a27347eab9b19d6fd4f",
+  "scope": "proyección editorial; no cambiar Maestro",
+  "changes": [
+    {
+      "line": 467,
+      "old": "Estas decisiones fueron aprobadas editorialmente; su implementación Foundry y su equilibrio empírico son verificaciones técnicas independientes, no efectos automáticos de esta redacción.",
+      "new": "Estas decisiones fueron aprobadas editorialmente; su equilibrio empírico requiere una verificación independiente."
+    },
+    {
+      "line": 471,
+      "old": "Para que la creación del Manual y la ficha de Foundry utilicen el mismo lenguaje, todo PJ de nivel 1 registra",
+      "new": "Todo PJ de nivel 1 registra"
+    },
+    {
+      "line": 834,
+      "old": "Foundry calcula automáticamente ese rango a partir de las cuatro Habilidades de armas. Estar",
+      "new": "Ese rango se calcula a partir de las cuatro Habilidades de armas. Estar"
+    },
+    {
+      "line": 2983,
+      "old": "Foundry puede registrar tipos personalizados para una campaña. Esa capacidad es una extensión operativa:",
+      "new": "Una campaña puede utilizar tipos personalizados, sin alterar el canon:"
+    },
+    {
+      "line": 3420,
+      "old": "de la tabla anterior, el catálogo oficial de Foundry contiene",
+      "new": "de la tabla anterior, el catálogo oficial contiene"
+    },
+    {
+      "line": 4434,
+      "old": "permanece canónico sin rango mínimo cuantificado; Foundry no inventa uno.",
+      "new": "permanece canónico sin rango mínimo cuantificado."
+    },
+    {
+      "line": 10332,
+      "old": " En Foundry la fuente autoritativa se almacena como un entero de cobres.",
+      "new": ""
+    }
+  ]
+}
