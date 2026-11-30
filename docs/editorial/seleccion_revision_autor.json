@@ -1,0 +1,63 @@
+{
+  "source_blob": "00f6bf608dbb45ff3a6d5a27347eab9b19d6fd4f",
+  "source_lines": 14167,
+  "ranges": [
+    [
+      85,
+      10316
+    ],
+    [
+      10318,
+      10355
+    ],
+    [
+      10372,
+      10433
+    ],
+    [
+      10435,
+      10701
+    ],
+    [
+      10721,
+      13408
+    ],
+    [
+      13475,
+      14167
+    ]
+  ],
+  "excluded": [
+    [
+      1,
+      84
+    ],
+    [
+      10317,
+      10317
+    ],
+    [
+      10356,
+      10371
+    ],
+    [
+      10434,
+      10434
+    ],
+    [
+      10702,
+      10720
+    ],
+    [
+      13409,
+      13474
+    ]
+  ],
+  "insertions": {
+    "10372": "### Disponibilidad y acceso al mercado\n\nNo existe una equivalencia universal ratificada entre las cinco categorías de Disponibilidad y los niveles de mercado. La ausencia de clasificación no convierte un bien en Común. Las armas repetidoras indicadas como Raras conservan esa clasificación; no se extiende a otras armas por semejanza. Los bienes Restringidos requieren autorización de acceso; disponer de existencias y dinero no sustituye esa autorización. No se atribuirán disponibilidades canónicas a los 25 objetos de EQP-01 ni a otras entradas por inferencia.\n",
+    "10721": "### Uso de los perfiles de referencia\n\nLos once perfiles conservan sus cifras y campos abiertos: Civil sin ataque cuantificado; Soldado con Daño 7–8; Canalizador hostil con Maná 15, Canalización +6 y Protección posible 0–1, sin hechizos predeterminados; Centinela de Bronce sin Defensa Corporal numérica inventada; Troll dominante sin activar capacidades o Reacciones opcionales por su nombre. Los ejemplos de encuentros 10 y 11 no modifican automáticamente los perfiles base.\n"
+  },
+  "selected_chars": 846920,
+  "chapter_count": 52,
+  "status": "provisional; auditoría de duplicaciones, otras referencias técnicas y conversión pendiente"
+}
