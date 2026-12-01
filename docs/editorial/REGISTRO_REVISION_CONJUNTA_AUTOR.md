@@ -2895,3 +2895,72 @@ Respiración y locomoción no eliminan peligros de profundidad, presión, contam
 - Aplicación y verificación: reemplazo exclusivo de Coralios en §3, bloque mecánico original íntegro; historia general, cosmología, anexo y otras Ascendencias conservadas. Lectura posterior idéntica. Sustitución inversa reproduce versión anterior. Blob anterior 0c3ae4cf7d20e54797c8339fe420dd162f7ca71c; commit a995c4d6a33ae6194112f4bb91ddf51db23d59e6; blob nuevo b5cfc88c6f52cead5cfc07db6f3f54f0dec9a2dc.
 - Estado: primera pasada 12/12 Ascendencias revisadas e incorporadas (100%). Segunda pasada de profundidad narrativa 1/12 (Coralios, nuevo estándar aplicado en RJ-018; comprobación transversal pendiente), 11 fichas por volver a evaluar y ampliar. Capítulo I.3 y apartado Ascendencias permanecen abiertos. Próxima unidad: Humanos, auditoría de profundidad narrativa RJ-L01, desde su encabezado p. 9 hasta Enanos; verificar límites del PDF. No regenerado PDF/DOCX; Foundry sin cambios.
 
+## RJ-L01 — Humanos: segunda pasada de profundidad narrativa (páginas 8–9)
+
+- Fecha: 2026-12-01. Aprobación automática por delegación del autor, bajo la nueva prioridad de lore.
+- Alcance de la ficha verificado REV-A012: encabezado «Humanos» p. 8 hasta antes de «Enanos» p. 9. Se rectifica la referencia provisional p. 9 del registro RJ-018. Además se agrega desarrollo histórico en §2 Historia de Tierra Mágica, después de «La recomposición tras la Fractura» y antes de «La Guerra de las Cadenas».
+- Interrogador Metódico: la historia previa explicaba el origen y los ideales, pero faltaban acontecimientos, continuidad histórica, experiencias regionales, relaciones interraciales y costumbres concretas.
+- Investigador Resolutivo: contraste con §29 Aster y Primera Elección, §2/§3 Historia, tabla de Orígenes, geografía y religiones; se conservan las fechas de la Fractura, Guerra de las Coronas Rotas, Concordia, Línea del Espinazo y Segunda Forja. No se asigna a los Humanos exclusividad sobre los Fundadores ni civilización ni se cierra compatibilidad reproductiva interascendencias.
+- Creador: las Cartas de Hogar son desarrollo canónico nuevo autorizado, tradición regional y multiétnica de registro y acogida durante la recomposición aproximada -900 a -700 C.; no tratado, ley universal ni fecha puntual. Se añaden perspectivas culturales según Orígenes vigentes, tradiciones de mayoría de edad y memoria familiar como ejemplos, y dilemas de libertad frente a compromisos heredados.
+- Auditor Adversarial: evitar homogeneizar una ascendencia multicultural, conceder derechos o beneficios por las Cartas, o confundir libertad con superioridad humana. La disputa de las dos familias es un relato tradicional con variantes, no precedente jurídico del continente. Se comprueba que el contenido previo de ficha se preserva en su orden y el bloque mecánico, incluido Don sin Forma, continúa literalmente idéntico.
+- Estratega: incrementar la historia y vida cotidiana en ficha, referenciar la historia general en lugar de duplicar todo, dejar la extensión para fase de maquetación. Objeción: añadir demasiados acontecimientos globales puede diluir coherencia y eclipsar otras ascendencias; se utiliza una tradición local con efecto cultural y no una nueva guerra o civilización dominante.
+- Resultados cuantitativos: 794 → 1637 palabras aproximadas de introducción/lore de Humanos (+843, +106%); adicionalmente sección histórica nueva. La cifra es indicadora, no sustituye comprobación de calidad.
+
+### Adiciones a la ficha
+
+###### Los primeros asentamientos y la memoria de los caminos
+
+Las antiguas sociedades humanas se formaron en territorios diferentes. Durante la Edad de los Pactos, algunas familias se establecieron cerca de tierras cultivables, otras siguieron rutas comerciales y otras participaron de ciudades compartidas con pueblos que ya habitaban Edria. No existe evidencia de que los Fundadores constituyeran una civilización exclusivamente humana.
+
+Tras la Fractura del Cielo, hacia -900 C., numerosos asentamientos y caminos dejaron de ser habitables. Para algunas familias, sobrevivir significó abandonar un oficio heredado, aceptar la ayuda de comunidades desconocidas o buscar hogar lejos de las tierras de sus antepasados.
+
+Durante aquella recomposición surgió, entre ciertos grupos de desplazados, la tradición conocida como **las Cartas de Hogar**. Familias humanas y sus vecinos de otros pueblos comenzaron a conservar testimonios de procedencia, compromisos de acogida y memorias familiares para ayudar a quienes habían perdido sus hogares. Una carta no garantizaba una propiedad ni creaba ciudadanía universal: era el comienzo de una relación que debía ser reconocida por quienes la recibían.
+
+Las crónicas recuerdan discusiones entre quienes defendían regresar a las antiguas tierras y quienes sostenían que sobrevivir permitía elegir un hogar nuevo. De aquellos conflictos proviene, en diversas tradiciones humanas, una pregunta que todavía se repite: ¿heredamos un lugar, o construimos aquello que llamamos hogar? Véase «Las Cartas de Hogar» en Historia de Tierra Mágica.
+
+###### De las coronas a las ciudades de la Concordia
+
+La Guerra de las Coronas Rotas, entre 0 y 11 C., dejó familias divididas por deudas, reclutamientos, pérdidas y desplazamientos. Personas humanas participaron en los bandos enfrentados y también en las redes de asistencia que dieron origen al Círculo de Sanadores de la Lámpara Blanca. La Concordia de Auraval de 12 C. estableció acuerdos entre potencias, pero no eliminó todas las rivalidades.
+
+Durante los siglos siguientes, la expansión de escuelas, talleres, gremios y redes comerciales modificó las oportunidades de numerosas comunidades. La apertura de la Línea del Espinazo en 447 C. permitió mantener relaciones entre lugares antes separados por viajes prolongados. La Segunda Forja multiplicó los oficios y posibilidades de aprendizaje, pero también creó nuevas dependencias: abandonar una fábrica, una deuda o una concesión podía resultar mucho más difícil que abandonar un camino.
+
+En 612 C., una persona de una aldea puede conocer los grandes avances de Edria principalmente por cartas, mercancías y relatos de viajeros; otra puede crecer entre estaciones y laboratorios. Comparten una Ascendencia, no una experiencia histórica idéntica.
+
+###### Una vida entre culturas
+
+Las tradiciones humanas adquieren matices según la sociedad en que se desarrollan. No son subrazas: un Enano, una Elfa o un Goblin criados en estos mismos entornos pueden compartir muchas de ellas.
+
+- En **Valdoria**, los fueros, el servicio cívico y la vida regional pueden dar importancia a las obligaciones hacia una localidad. Una familia puede sentirse orgullosa de generaciones de servicio, mientras un joven desea cuestionar ese legado.
+- En la **Liga de Bronce**, los talleres, gremios y mercados ofrecen oportunidades de aprendizaje y ascenso, así como conflictos entre trabajadores, compañías y propietarios de patentes.
+- En **Lysendra**, el entorno académico puede convertir un cuaderno de anotaciones o una pregunta difícil en el comienzo de una nueva vida. No todos sus habitantes estudian magia.
+- En **Erelia**, los ríos, bosques y acuerdos locales influyen en las decisiones sobre el territorio. La expansión de una ruta comercial puede suscitar desacuerdos entre vecinos.
+- En **Solenar**, las caravanas, santuarios y tradiciones de hospitalidad pueden reunir comunidades de procedencias diferentes. Recibir a un viajero no exige compartir su fe.
+- En **Kharum** y **Nacariel**, los Humanos conviven con tradiciones de continuidad de las obras, genealogías, comercio marítimo y acuerdos de responsabilidad. La formación se adquiere por participación, no por sangre.
+
+La convivencia con pueblos de ritmos vitales diferentes también influye en las relaciones. Una maestra longeva puede enseñar a varias generaciones de una familia humana; un artesano Humano puede transmitir un taller a aprendices de otra Ascendencia. Estas relaciones no presuponen compatibilidad reproductiva entre pueblos. Las amistades, adopciones, comunidades elegidas y aprendizajes compartidos tienen importancia por sí mismos.
+
+###### Costumbres de elección y continuidad
+
+En ciertas familias vinculadas a las Cinco Sendas, el inicio de una etapa adulta se celebra con una pregunta: qué desea aprender, preservar o cambiar quien empieza a tomar sus propias decisiones. En algunos hogares se conserva una herramienta de un antepasado junto con los nombres de quienes la utilizaron después. Otras comunidades consideran más importante dejar una obra que transmitir un oficio.
+
+Estas costumbres expresan maneras distintas de entender la urgencia y el legado. Para algunas personas, la brevedad de la vida favorece la curiosidad y la ambición; para otras, hace más valioso el descanso, la amistad y la estabilidad. Ninguna reacción es obligatoria por nacimiento.
+
+La libertad también puede dividir a una comunidad. Hay quienes consideran que cada generación debe revisar los acuerdos recibidos y quienes creen que una promesa pierde su valor si puede abandonarse ante cualquier dificultad. Cuando se enfrentan, ambas posiciones pueden apelar a Aster. Las decisiones individuales, no la Ascendencia, determinan cómo responden.
+
+### Desarrollo histórico incorporado
+
+### Las Cartas de Hogar
+
+Durante la recomposición posterior a la Fractura del Cielo, aproximadamente entre -900 y -700 C., poblaciones desplazadas de distintas ascendencias intentaron reconstruir vínculos familiares, medios de vida y relaciones de acogida. En algunas comunidades con presencia humana, la pérdida de registros y el desplazamiento de habitantes plantearon un problema: ¿cómo reconocer compromisos hacia personas cuya localidad de procedencia ya no existía o no podía alcanzarse?
+
+Diversas familias, testigos y responsables locales comenzaron a conservar documentos de procedencia, voluntades, compromisos de alojamiento y testimonios de parentesco o convivencia. Estos registros, de formas y materiales distintos, llegaron a conocerse en tradiciones posteriores como las Cartas de Hogar.
+
+No se trató de un único tratado. Algunos grupos se apoyaron en archivos de antiguos asentamientos y otros en testimonios de viajeros, vecinos y familias de acogida. La falta de pruebas, la escasez y las disputas por propiedades abandonadas produjeron desacuerdos. Para algunos, reconocer una carta significaba respetar un derecho anterior; para otros, exigía negociar nuevas obligaciones.
+
+Una tradición recuerda la discusión entre dos familias que reclamaban una vivienda: una había vivido allí antes de la Fractura; la otra la había reconstruido sin saber si sus antiguos habitantes sobrevivían. Las versiones del relato ofrecen soluciones diferentes. Se convirtió en un ejemplo de la tensión entre preservar compromisos heredados y reconocer las vidas construidas después de una pérdida.
+
+Las Cartas no crearon ciudadanía, títulos universales ni una autoridad continental. Su importancia fue cultural: mostraron cómo decisiones de acogida, registro y cooperación podían permitir que una comunidad se formara sin borrar su pasado. Participaron personas de distintas ascendencias. Diversas tradiciones humanas incorporaron su memoria a las enseñanzas de Aster sobre Elección y Legado; otras comunidades las interpretaron mediante sus propias creencias. Su continuidad actual varía por región y no otorga derechos, recursos o competencias automáticamente a personajes.
+
+- Aplicación y verificación: dos inserciones narrativas en ficha Humanos y una en historia; texto precedente íntegro, ninguna modificación mecánica, resto del Maestro intacto. Sustitución inversa reproduce blob anterior. Lectura posterior idéntica. Blob anterior b5cfc88c6f52cead5cfc07db6f3f54f0dec9a2dc; commit 56612d5a2b0169aebc60bc47f104537afec2c1bf; blob nuevo da7412fa11177fdcc5f176e983d27e6f3a439519.
+- Estado: primera pasada 12/12; segunda pasada de profundidad narrativa 2/12 (Humanos y Coralios; 16,67%), 10 pendientes y auditoría transversal. Siguiente unidad RJ-L02: Enanos, desde encabezado en p. 9 REV-A012 hasta Élficos; verificar límites exactos. Capítulo I.3 permanece abierto; PDF/DOCX y Foundry sin cambios.
+
