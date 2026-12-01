@@ -1477,9 +1477,56 @@ La naturaleza vegetal no concede inmunidad general a toxinas, enfermedad, exposi
 
 ##### Micelios
 
-**Trasfondo.** Los Micelios surgieron de grandes redes de hongos y micelio extendidas por distintos ecosistemas. No son plantas ni animales. Algunas comunidades desarrollaron formas de compartir información química, sensorial o incluso mágica mediante redes subterráneas extensas, pero eso no convierte a todos los Micelios en una mente colectiva: individuo, comunidad y red siguen siendo conceptos distintos.
+*Pueblos de la red y la elección*
 
-Los Micelios son organismos fúngicos conscientes; no son plantas ni animales.
+Una exploradora Micelio apoya su mano sobre una red de filamentos vivos. A poca distancia, un compañero conectado recibe una advertencia sencilla: el camino se ha derrumbado. Cuando ambos se separan de la red, cada uno conserva sus propios pensamientos, recuerdos y decisiones. Compartir una conexión no significa compartir una sola conciencia.
+
+###### Origen e historia
+
+La Primera Semilla de Eïra alcanzó formas de vida muy distintas de las plantas y los animales. Entre antiguas redes de hongos extendidas por diversos ecosistemas surgieron los Micelios, pueblos fúngicos conscientes capaces de desarrollar identidades propias. Pertenecen a las familias naturales posteriores a los Tres Primeros Pueblos y no son Verdantes, Dríades ni Terios.
+
+Con el paso de las generaciones, algunas comunidades desarrollaron maneras de compartir información química, sensorial o, mediante infraestructuras especializadas, mágica. En ciertos asentamientos la continuidad de las redes vivas adquirió importancia para las relaciones sociales, mientras que otros Micelios establecieron sus hogares lejos de las colonias originales, en ciudades, puertos y regiones de naturaleza muy diferente.
+
+La comunicación a través de redes nunca implicó la desaparición universal de la individualidad. Una persona Micelio que deja su comunidad no pierde automáticamente su conciencia, voluntad ni recuerdos. La naturaleza exacta de las primeras comunidades y sus procesos de organización permanece abierta.
+
+En la era arcano-industrial, la expansión de las infraestructuras, la intervención del subsuelo y la contaminación pueden afectar a las redes compartidas. Algunas comunidades buscan protegerlas; otras prefieren vivir independientemente de ellas. La relación con una red es una posibilidad cultural y corporal, no destino obligatorio.
+
+###### Fisiología y diversidad
+
+Los Micelios pueden presentar fibras densas, filamentos, superficies aterciopeladas, colores terrosos y estructuras de fructificación. No existe una única forma corporal ni una sola cultura micelial.
+
+Sus necesidades de humedad y nutrientes orgánicos compatibles influyen en sus viviendas, provisiones y desplazamientos. Una anatomía fúngica no concede inmunidad a venenos, enfermedades o heridas, ni transforma cualquier materia en alimento instantáneo. Las diferencias corporales tampoco determinan inteligencia, carácter, moral o profesión.
+
+###### Individuo, comunidad y red
+
+Para comprender a los Micelios conviene distinguir tres realidades:
+
+- **Individuo:** una persona con voluntad, decisiones y experiencias propias.
+- **Comunidad:** un conjunto de personas que comparten vínculos, tradiciones, recursos o instituciones.
+- **Red micelial:** un sustrato vivo que, cuando reúne las condiciones apropiadas, permite determinadas formas de comunicación.
+
+No todo Micelio pertenece a una comunidad organizada alrededor de una red. Una red tampoco constituye automáticamente una conciencia independiente ni un archivo de pensamientos.
+
+###### Comunidades y tradiciones
+
+En algunos asentamientos pueden encontrarse instituciones como las siguientes:
+
+- **Casas del Sustrato:** administran reservas de agua y materia orgánica.
+- **Custodios de la Red Viva:** trabajan para conservar y mantener redes compartidas.
+- **Archivos de Esporas:** conservan testimonios mediante documentos, relatos y soportes físicos; no almacenan recuerdos automáticamente por medios sobrenaturales.
+- **Círculos de Desprendimiento:** defienden la libertad de desconectarse, conservar la intimidad y establecerse lejos de la comunidad natal.
+
+Son ejemplos culturales locales que pueden incluir personas de cualquier Ascendencia. No constituyen autoridades universales ni conceden Habilidades, recursos o contactos gratuitos.
+
+Numerosas tradiciones relacionadas con Eïra celebran el nacimiento, la descomposición y la renovación. Un rito de despedida puede recordar el retorno de los nutrientes al suelo, pero no concede Vínculo Divino ni permite comunicarse automáticamente con los muertos. Un Micelio puede venerar otras divinidades o ninguna.
+
+###### Tu personaje en Tierra Mágica
+
+¿Creciste cerca de una red compartida o lejos de ella? ¿Qué valor tiene la intimidad en tu comunidad? ¿Qué provisiones necesitás para un viaje? ¿Cuál es tu oficio, tu propósito o el recuerdo que te impulsa a explorar?
+
+Podés ser guía, investigadora, comerciante, artesano, músico, navegante o cualquier otra persona cuya formación permita esas actividades. La conexión con otros Micelios no determina tu profesión ni tus lealtades.
+
+###### Características raciales
 
 - **Escala:** Mediana.
 - **Movimiento:** 6.
@@ -1487,6 +1534,36 @@ Los Micelios son organismos fúngicos conscientes; no son plantas ni animales.
 - **Quimiosensibilidad:** +1 PER únicamente para detectar señales químicas cercanas relacionadas con crecimiento fúngico, esporas, descomposición orgánica, contaminación biológica o alteración importante de una colonia. No es +1 PER general ni sustituye Naturaleza, Medicina o Investigación.
 - **Enlace Micelial:** Acción para conectarse mediante contacto directo con una red micelial viva, compatible y continua. Mientras mantenga contacto puede comunicarse silenciosamente con otro Micelio voluntario conectado a la misma red dentro de 12 espacios mediante mensajes simples, conceptos o impresiones sensoriales básicas. Termina al romper contacto, interrumpirse la red o por decisión del usuario. No es telepatía, radar, archivo de recuerdos, mapa de la red, línea de efecto ni canal gratuito para Maná o hechizos.
 - Redes comunitarias extensas capaces de transmitir información compleja o mágica son infraestructura, no una capacidad gratuita de todo Micelio.
+
+###### Sustento y Quimiosensibilidad
+
+Sustento Fúngico exige humedad y nutrientes orgánicos compatibles. Podés obtenerlos en condiciones apropiadas o llevar provisiones. La disponibilidad de materia orgánica no garantiza que puedas consumirla de inmediato ni que sea compatible con tu cuerpo. El Enlace Micelial no produce alimento, recupera Vida o elimina Fatiga. Aplicá las reglas generales de exposición, sustento y Descanso Completo según las condiciones reales (B5-I09), sin inventar plazos raciales fijos de daño.
+
+Quimiosensibilidad concede +1 PER sólo en las circunstancias expresadas en el rasgo. Debe existir una señal química pertinente que pueda percibirse; respetá las barreras, el medio y el acceso aplicables (B5-I03). No uses automáticamente 12 espacios como alcance de Quimiosensibilidad: ese número pertenece al Enlace Micelial. Advertir una señal no establece su causa, identidad, peligro exacto ni tratamiento.
+
+###### Cómo utilizar Enlace Micelial
+
+1. Verificá que el emisor y el receptor voluntario estén en contacto directo con la misma red viva, compatible y continua.
+2. Comprobá que la distancia real entre ambos no supere 12 espacios conforme a la métrica del tablero, incluida la diferencia de altura que esté representada. El alcance no se mide siguiendo la longitud del filamento.
+3. Gastá una Acción para conectarte. El receptor también debe estar conectado a la red.
+4. Mientras se mantengan las condiciones, podés comunicar mensajes simples, conceptos o impresiones sensoriales básicas. No obtenés los demás sentidos, recuerdos o conocimientos del receptor.
+5. Si cualquiera pierde contacto, se interrumpe la continuidad o retira su consentimiento, el intercambio termina antes del siguiente mensaje. Restablecer las condiciones no reinicia el Enlace: hace falta una nueva Acción de conexión.
+
+Aplicá el cierre normativo B5-I04. No existe un relé gratuito mediante otros Micelios, telepatía a distancia, nueva línea de efecto ni transferencia de Maná, Fuentes o hechizos. Las redes capaces de transmitir información compleja o mágica requieren infraestructuras y procedimientos desarrollados mediante sus reglas. No obtenés Acciones o Reacciones adicionales por pertenecer a una red.
+
+###### Ejemplos de utilización
+
+- **Una advertencia:** dos Micelios voluntarios en contacto con una misma red continua, a ocho espacios de distancia, pueden intercambiar un mensaje sencillo tras establecer la conexión con la Acción correspondiente.
+- **El filamento cortado:** un derrumbe interrumpe la continuidad de la red. El intercambio termina antes del siguiente mensaje; si reparan la conexión física, deben conectarse con una nueva Acción.
+- **El receptor distante:** dos Micelios separados por trece espacios no pueden usar Enlace entre sí aunque compartan una red continua. Introducir un intermediario no amplía gratuitamente el alcance racial.
+- **La señal química:** una Micelio percibe una señal cercana de descomposición orgánica. Si corresponde una prueba para detectarla, aplica +1 PER. No descubre automáticamente qué produjo la descomposición; debe investigar.
+- **La pérdida de conciencia:** al alcanzar 0 Vida, un Micelio queda Incapacitado y no puede emitir nuevos mensajes voluntarios por Enlace (B5-I04 y B5-I10).
+
+###### Límites y restricciones
+
+La naturaleza fúngica no concede inmunidad a daño, Sangrado, enfermedad, toxinas, Fatiga, Trauma o Incapacitación. No otorga automáticamente producción de esporas ofensivas, armas naturales, Protección, Habilidades, Maná, Fuente, equipo ni conocimientos profesionales. La red tampoco sustituye alimento, descanso, investigación o tratamiento. Las reglas generales de supervivencia, Vida y recuperación siguen aplicándose.
+
+**Para crear tu personaje:** registrá Micelio como tu Ascendencia y describí su anatomía. Elegí Origen y Trasfondo según tu experiencia individual. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales, Habilidades y facultades mágicas requieren sus costes y condiciones habituales.
 
 ##### Coralios
 
