@@ -445,6 +445,29 @@ Detectar una presencia sobrenatural, por ejemplo, no significa conocer automáti
 
 Las siguientes doce familias reúnen las opciones de Ascendencia disponibles para crear personajes. Algunas contienen variantes mecánicas con sus propios paquetes. Las variantes culturales, regionales o de linaje no modifican las reglas de una Ascendencia salvo que su entrada lo indique expresamente. Recordá elegir y registrar un único paquete racial o variante mecánica, según las reglas de creación.
 
+##### Cómo elegir tu Ascendencia y leer este apartado
+
+Si es tu primera partida, no necesitás memorizar las historias de los doce pueblos para crear tu personaje. Podés comenzar por la tabla de orientación, elegir la familia que más te interese y leer su presentación. Luego buscá **Características raciales** dentro de esa entrada y anotá la opción exacta indicada en tu ficha. Consultá las reglas transversales y el cierre normativo cuando una capacidad remita a ellos. Después continuá con Origen y Trasfondo.
+
+Si preferís conocer el mundo antes de decidir, leé las historias, culturas y tradiciones a tu ritmo. Cada entrada reúne ejemplos de cómo viven sus integrantes, preguntas para construir tu personaje y referencias al capítulo **Historia de Tierra Mágica**. Esas costumbres pueden inspirar tu historia, pero no te obligan a repetirla.
+
+| Familia | Qué podés descubrir | Qué registrás como Ascendencia |
+|---|---|---|
+| Humanos | Elección, diversidad de culturas y legados de Aster. | Humano |
+| Enanos | El Primer Golpe, la vida entre Holdas y la responsabilidad por las obras. | Enano |
+| Élficos | La Savia de Eïra, la separación del pueblo primordial y sus tradiciones. | Elfo |
+| Orcos | El Colmillo de Varkor, los juramentos y la lucha contra el sometimiento. | Orco |
+| Goblinoides | Tres formas de comprender una oportunidad y la historia de sus caminos. | Goblin, Hobgoblin o Bugbear |
+| Terios / Anihombres | Una enorme diversidad de cuerpos, hogares y linajes animales. | Terio/Anihombre; anotá también Linaje, Variedad y Adaptaciones |
+| Feéricos | Cuatro formas de habitar el mundo y una familia de orígenes naturales y sobrenaturales. | Hada, Sátiro, Dríade o Silfo |
+| Ankar | El Umbral, la memoria, los vínculos y el derecho a dejar partir. | Ankar |
+| Cristálidos | Materia consciente, diversidad corporal, arte y relación con la energía arcana. | Cristálido de Matriz Mixta |
+| Verdantes | Vida vegetal consciente, distintos biomas y libertad de elegir dónde vivir. | Verdante; anotá una Adaptación de Bioma |
+| Micelios | Vida fúngica, redes vivas, cooperación y conciencia individual. | Micelio |
+| Coralios | Arrecifes, culturas de costa y tierra adentro, y los misterios del mar. | Coralio |
+
+Las doce familias no equivalen a doce países ni a doce paquetes mecánicos: algunas ofrecen varias opciones registrables. Las características y sus límites se encuentran en las respectivas entradas, no en esta tabla.
+
 ##### Humanos
 
 **Hijos del Camino**
@@ -1288,7 +1311,7 @@ Los Goblinoides no reciben gratuitamente rangos de Habilidad, Maná, Visión en 
 
 ##### Terios / Anihombres
 
-*Hijos de la Sangre de Eïra*
+**Hijos de la Sangre de Eïra**
 
 Imaginá una navegante con rasgos de nutria, un artesano de manos felinas o una viajera alada que recorre senderos de montaña. Todos pueden ser Terios, también llamados Anihombres: pueblos conscientes que nacen con anatomías de ascendencia animal. Su cuerpo forma parte de su identidad, pero no escribe su destino.
 
@@ -1321,6 +1344,8 @@ Los relatos recuerdan enfrentamientos entre guardias, trabajadores y habitantes 
 En algunos lugares se establecieron responsabilidades de mantenimiento compartidas, turnos de apertura y procedimientos para escuchar a quienes vivían tanto aguas arriba como aguas abajo. En otros, las autoridades conservaron sus privilegios y limitaron el acceso. No hubo un acuerdo insular único. La historia de estas decisiones sigue siendo motivo de discusión entre quienes defienden la autoridad hereditaria y quienes sostienen que el agua no debería depender de la voluntad exclusiva de una casa.
 
 Distintas comunidades del Territorio Oriental transmiten episodios de la Contienda de las Compuertas por medio de relatos familiares, representaciones y enseñanzas de oficios. Un personaje puede haber aprendido que la autoridad se justifica por el cuidado de aquello que administra, o haber crecido convencido de que sólo una casa fuerte puede garantizar que sobrevivan sus dependientes. Incluso puede desconfiar de ambas versiones.
+
+Véase «La Contienda de las Compuertas» en Historia de Tierra Mágica.
 
 ###### El Territorio Oriental y las comunidades de Edria
 
@@ -1387,7 +1412,7 @@ Los Anihombres pueden experimentar prejuicios por su apariencia, tanto entre otr
 
 Todos estos orígenes son recursos para la interpretación. Ninguno modifica las adaptaciones raciales ni concede recursos, conocimientos o posiciones sociales gratuitas.
 
-###### Tu personaje en Tierra Mágica
+###### Interpretar a un Terio
 
 ¿Qué aspecto tiene tu cuerpo? ¿Qué ambientes conocés? ¿Aprendiste a vivir en una comunidad de tu linaje o creciste entre otros pueblos? ¿Tu anatomía te ayuda en ciertos oficios o te obliga a adaptar tu equipo? Estas preguntas sirven para construir tu historia, no para asignarte automáticamente Habilidades.
 
@@ -1439,7 +1464,7 @@ La anatomía no elimina las necesidades de sustento, descanso, hidratación ni l
 
 ##### Feéricos
 
-*Hijos de la Hoja de Eïra*
+**Hijos de la Hoja de Eïra**
 
 Una mensajera alada que conoce cada balcón de una ciudad, un músico de cuernos curvos que atraviesa las montañas, una Dríade que reclama la protección de un árbol y un Silfo que trabaja en un puerto pueden pertenecer a una misma gran familia: los Feéricos.
 
@@ -1480,6 +1505,8 @@ Los relatos posteriores no coinciden en todos sus detalles. Sí recuerdan la int
 Con el paso del tiempo, el episodio inspiró celebraciones de memoria y distintas formas locales de acompañar proyectos que alteraban lugares significativos. En algunos casos, la lectura de testimonios dio lugar a registros de vínculos y usos de la tierra; en otros, las vigilias se convirtieron en actos de protesta. No surgió de allí una ley universal ni una organización que hable en nombre de todos los Feéricos.
 
 Para algunos habitantes de la era actual, la Vigilia demuestra que la transformación del mundo puede negociarse sin negar lo que se pierde. Para otros, recuerda un compromiso insuficiente. Un personaje puede admirar a una ingeniera que modificó aquellos planos, recordar a una familia que perdió su arboleda o cuestionar que la memoria de una protesta haya terminado convertida en una celebración.
+
+Véase «La Vigilia de las Ramas Marcadas» en Historia de Tierra Mágica.
 
 ###### La vida en los márgenes y en las ciudades
 
@@ -1556,8 +1583,10 @@ Estas celebraciones también admiten desacuerdos. Un artesano puede defender que
 - Una Dríade encuentra afectados los árboles de una arboleda vinculada próxima a una instalación industrial. Averiguar las causas y defender una solución requiere investigación, cooperación y decisiones difíciles.
 - Un Silfo forma parte de una expedición encargada de revisar la seguridad de una ruta. Sus colegas discuten si deben confiar en sus observaciones, en los instrumentos disponibles o en nuevos testimonios.
 - Una comunidad necesita conservar un espacio que varias personas consideran importante por razones incompatibles. Los personajes pueden ayudar a reconstruir su historia antes de tomar partido.
+- Una ruta de vuelo urbano pierde sus apoyos seguros tras una modificación de los edificios; sus usuarios deben revisar el recorrido y decidir cómo negociar su reparación.
+- Un puerto responsabiliza a un Silfo por una tormenta que nadie ha logrado explicar. El grupo puede reconstruir los acontecimientos y distinguir responsabilidad de prejuicio.
 
-###### Tu personaje en Tierra Mágica
+###### Interpretar a un Feérico
 
 ¿Tu relación con el entorno influyó en tu oficio? ¿Creciste en una ciudad o en una comunidad aislada? ¿Qué lugar, persona o tradición te resulta importante? ¿Cómo te relacionás con los cambios que trae la industria y la magia?
 
@@ -1621,7 +1650,7 @@ Los rasgos raciales no conceden inmunidad general a la exposición, el hambre, F
 
 ##### Ankar
 
-*Guardianes del Umbral*
+**Guardianes del Umbral**
 
 Una viajera Ankar llega a un pueblo donde nadie recuerda el nombre de quienes murieron durante una antigua guerra. Puede ayudar a recuperar sus historias, pero no necesita invocar a sus almas para hacerlo. Para muchas tradiciones de su pueblo, recordar a alguien y permitirle partir son dos formas de respetar su existencia.
 
@@ -1664,6 +1693,8 @@ El cierre de la instalación no resolvió todas las preguntas. Personal preparad
 Entre algunos Guardianes del Umbral el caso adquirió importancia porque mostraba que la defensa de un alma no consiste sólo en destruir aquello que la amenaza. También puede exigir demostrar un abuso, obtener la colaboración de otras personas y reconocer los límites de lo que se sabe. Los custodios que colaboraron con la investigación no representaban a todos los Ankar ni actuaron por una autoridad racial común.
 
 En la era de la Concordia, la memoria del expediente continúa presente en ciertas discusiones religiosas, históricas y profesionales sobre la explotación espiritual. Hay quienes lo utilizan para argumentar que cualquier intento de hablar con un muerto es peligroso; otros consideran que lo esencial es distinguir comunicación, coerción y engaño. La disputa permanece abierta. La historia no estableció una prohibición continental de todo contacto espiritual ni convirtió el Sentido del Umbral en prueba concluyente de identidad o culpabilidad.
+
+Véase «El expediente de las Voces Cautivas» en Historia de Tierra Mágica.
 
 ###### Las Tres Obligaciones
 
@@ -1738,10 +1769,13 @@ Entre quienes estudian tecnologías relacionadas con fenómenos espirituales hay
 - Un trabajador ferroviario advierte un fenómeno espiritual en una instalación, pero desconoce su naturaleza. Sus compañeros necesitan ayuda para investigar si representa un peligro.
 - Una persona cercana pide ayuda para conservar una relación que ya ha terminado. El personaje debe decidir cómo acompañarla sin prometer aquello que no depende de él.
 - Un Ankar que creció lejos de las tradiciones de Vaelun encuentra en sus viajes una comunidad que espera que actúe como custodio. Puede aceptar el desafío, buscar a alguien preparado o cuestionar la obligación que le atribuyen.
+- Un convoy transporta restos aún sin identificar y sus registros se contradicen. El personaje puede ayudar a reconstruir el itinerario y esclarecer las identidades.
+- Una familia reclama una última carta sellada cuyo contenido nadie ha podido comprobar; la voluntad de quien la escribió es objeto de disputa.
+- Un laboratorio ha aislado un fenómeno espiritual de origen incierto. El personaje puede colaborar en su investigación sin asumir que toda aparición contiene un alma o dice la verdad.
 
 Ninguna de estas historias presupone que el personaje conozca rituales, pertenezca a una autoridad religiosa o disponga de la facultad de liberar almas. Son formas de construir una trayectoria personal desde la cual elegir su formación y sus propias decisiones.
 
-###### Tu personaje en Tierra Mágica
+###### Interpretar a un Ankar
 
 ¿Compartís las Tres Obligaciones o las interpretás de otra manera? ¿Creciste entre personas que custodian cementerios, entre comerciantes, en un taller o lejos de toda tradición funeraria? ¿Qué harías ante un espíritu que afirma querer permanecer en el mundo?
 
@@ -1776,7 +1810,7 @@ La herencia Ankar no concede Fuente, Maná, hechizos, Vínculo Divino, conocimie
 
 ##### Cristálidos
 
-*Hijos de la Materia Resonante*
+**Hijos de la Materia Resonante**
 
 Una viajera pasa los dedos sobre la carcasa de una antigua máquina. Las facetas minerales de sus manos le permiten reconocer que todavía contiene energía mágica, aunque no sabe qué la alimenta ni para qué fue construida. Esa viajera es una Cristálida: su cuerpo puede relacionarse con determinadas corrientes arcanas, pero comprenderlas exige conocimiento y experiencia.
 
@@ -1815,6 +1849,8 @@ La exposición fue discutida por sus contemporáneos. Algunos estudiosos defendi
 En tradiciones posteriores, aquel encuentro recibió el nombre de Exposición de las Formas Vivas. Su recuerdo no depende de que todas las piezas originales hayan sobrevivido. Algunos pueblos conservan versiones de aquellos retratos; otras comunidades han desarrollado exposiciones propias donde se presentan obras de personas de diversas ascendencias. El episodio contribuyó a que, en determinados ambientes artísticos, una faceta llegara a entenderse como parte de una biografía y no como el equivalente de una etiqueta de material.
 
 La Exposición no fundó una autoridad científica ni estableció leyes generales sobre investigación. Tampoco puso fin a los prejuicios acerca de los Cristálidos. Para algunos artistas actuales representa una apertura de posibilidades estéticas; para ciertas familias, la memoria de quienes se negaron a ser descritos únicamente por su posible utilidad económica. Otros Cristálidos apenas conocen esa historia y encuentran su identidad en tradiciones completamente diferentes.
+
+Véase «La Exposición de las Formas Vivas» en Historia de Tierra Mágica.
 
 ###### Fisiología y variantes
 
@@ -1882,10 +1918,11 @@ La interacción de su cuerpo con energía mágica no sustituye una Fuente, una r
 - Un Cristálido acepta participar en una expedición para estudiar una máquina antigua. Allí descubre que sus compañeros confunden su capacidad para reconocer determinados estados energéticos con conocimiento sobre el dispositivo.
 - Un miembro de una Casa de Faceta recibe el encargo de localizar a una persona retratada en antiguos documentos. El camino pasa por comunidades de matrices y costumbres distintas.
 - Un inventor de otra Ascendencia necesita colaborar con un conductor vivo para un proyecto compatible. Quienes participan deben resolver no sólo los desafíos de ingeniería, sino también las condiciones de trabajo, las responsabilidades y sus propios objetivos.
+- Una faceta perdida aparece entre los materiales de un depósito; distintas familias reclaman su procedencia. Resolver el caso exige documentos y testimonios, no una lectura sobrenatural del cristal.
 
 Estas posibilidades permiten crear Cristálidos con opiniones, deseos, profesiones y trayectorias diferentes, sin transformar un elemento de su historia en una ventaja racial gratuita.
 
-###### Tu personaje en Tierra Mágica
+###### Interpretar a un Cristálido
 
 ¿Qué forma tienen tus facetas? ¿Cómo se cuidan en tu comunidad? ¿Te interesa la investigación arcana o preferís una actividad completamente distinta? ¿Aceptarías participar en un dispositivo que requiere un conductor vivo, y bajo qué condiciones?
 
@@ -1933,7 +1970,7 @@ Matriz Mixta no concede Protección natural, inmunidad a toxinas, resistencia a 
 
 ##### Verdantes
 
-*Pueblos de raíz y camino*
+**Pueblos de raíz y camino**
 
 Una caminante Verdante se detiene al borde de un camino polvoriento, revisa sus provisiones de agua y busca un sitio luminoso donde descansar. Sus hojas y raíces forman parte de su cuerpo, pero su vida no termina en la tierra donde nació. Al igual que otros habitantes de Tierra Mágica, puede viajar, aprender, elegir un oficio y construir su propio futuro.
 
@@ -1974,6 +2011,8 @@ El lugar llegó a conocerse en relatos posteriores como el Jardín de los Cuatro
 La historia del jardín incluye problemas de mantenimiento, discusiones por el coste del agua y decisiones sobre quién podía utilizar cada espacio. Hubo familias que prefirieron otras formas de residencia y personas que criticaron que se concentrara la atención en un único recinto. Sin embargo, el proyecto ofreció un ejemplo concreto de cómo un lugar compartido podía incorporar necesidades diferentes sin exigir a todos sus habitantes que vivieran de la misma manera.
 
 En épocas posteriores, determinadas comunidades verdantes recordaron aquella experiencia mediante encuentros de artesanos, jardines comunitarios, patios de descanso y relatos sobre la acogida a viajeros. Otras desarrollaron soluciones parecidas con independencia de esa historia. El Jardín de los Cuatro Suelos no fundó una red continental ni proporcionó una técnica capaz de reproducir cualquier bioma sin recursos; su legado fue principalmente cultural y arquitectónico.
+
+Véase «El Jardín de los Cuatro Suelos» en Historia de Tierra Mágica.
 
 ###### Linajes y adaptaciones
 
@@ -2073,8 +2112,9 @@ Para un Verdante que viaja en la era de la Concordia, conocer sus necesidades y 
 - Una trabajadora participa en la construcción de un espacio común para habitantes de diferentes ascendencias, pero varias propuestas de diseño resultan incompatibles con sus necesidades.
 - Un Archivo de Anillos conserva dos versiones contradictorias sobre una antigua migración. El personaje puede investigar su pasado, descubrir amistades olvidadas y cuestionar las tradiciones familiares.
 - Una Verdante que creció en una ciudad regresa a conocer el paisaje del que proceden las historias de sus mayores y encuentra una comunidad muy diferente de la que imaginaba.
+- Una expedición subterránea debe asegurar luz, agua y nutrientes compatibles para trabajadores de anatomías distintas; diseñar una solución viable puede resultar tan importante como alcanzar su objetivo.
 
-###### Tu personaje en Tierra Mágica
+###### Interpretar a un Verdante
 
 ¿Qué aspecto tiene tu cuerpo? ¿Qué ambiente influyó en tu anatomía? ¿Qué provisiones necesitás para viajar? ¿Creciste entre cultivadores, comerciantes, ingenieros, viajeros o personas de otros pueblos?
 
@@ -2118,7 +2158,7 @@ La naturaleza vegetal no concede inmunidad general a toxinas, enfermedad, exposi
 
 ##### Micelios
 
-*Pueblos de la red y la elección*
+**Pueblos de la red y la elección**
 
 Una exploradora Micelio apoya su mano sobre una red de filamentos vivos. A poca distancia, un compañero conectado recibe una advertencia sencilla: el camino se ha derrumbado. Cuando ambos se separan de la red, cada uno conserva sus propios pensamientos, recuerdos y decisiones. Compartir una conexión no significa compartir una sola conciencia.
 
@@ -2157,6 +2197,8 @@ El reencuentro se produjo progresivamente mediante viajeros, correspondencia, te
 La restauración de redes locales fue importante para quienes deseaban utilizar nuevamente esa forma de comunicación. Sin embargo, varias personas prefirieron permanecer en sus nuevos asentamientos o participar de los encuentros sin conectarse. La decisión suscitó discusiones sobre la pertenencia a una comunidad, la autoridad de quienes administraban sus recursos y la posibilidad de mantener vínculos a pesar de elegir formas de vida diferentes.
 
 El conjunto de esas experiencias llegó a recordarse como el Reencuentro de los Filamentos. Algunas tradiciones miceliales lo utilizan para enseñar que un camino interrumpido no borra la existencia de quienes se encuentran al otro lado. Otras recuerdan la importancia de conservar medios de comunicación diversos y no confiar el futuro de una comunidad a un único recurso. No constituyó el nacimiento de una nación común ni el origen exclusivo de todos los Círculos de Desprendimiento.
+
+Véase «El Reencuentro de los Filamentos» en Historia de Tierra Mágica.
 
 ###### Fisiología y diversidad
 
@@ -2257,7 +2299,7 @@ Algunos extranjeros todavía imaginan a los Micelios como miembros de una sola c
 
 Estas historias ayudan a definir las inquietudes, las relaciones y las decisiones de un personaje. No conceden conocimientos, posiciones de autoridad, conexiones a distancia ni recursos adicionales.
 
-###### Tu personaje en Tierra Mágica
+###### Interpretar a un Micelio
 
 ¿Creciste cerca de una red compartida o lejos de ella? ¿Qué valor tiene la intimidad en tu comunidad? ¿Qué provisiones necesitás para un viaje? ¿Cuál es tu oficio, tu propósito o el recuerdo que te impulsa a explorar?
 
@@ -2304,7 +2346,7 @@ La naturaleza fúngica no concede inmunidad a daño, Sangrado, enfermedad, toxin
 
 ##### Coralios
 
-*Pueblos de los Arrecifes Vivos*
+**Pueblos de los Arrecifes Vivos**
 
 *«El mar recuerda caminos que la tierra todavía no conoce.»* — Dicho de navegantes coralios de tradición costera.
 
@@ -2370,6 +2412,12 @@ Pueden incluir participantes de cualquier Ascendencia. No son autoridades univer
 Muchas tradiciones coralinas relacionan a Eïra con la vida de los arrecifes, la renovación y las transformaciones del entorno. Hay navegantes que veneran a Vael, el Navegante, por los riesgos del viaje, y comerciantes o custodios de acuerdos que honran a Oria, la Balanza. Otras personas siguen divinidades distintas o ninguna.
 
 Los Coralios no poseen un vínculo automático con la magia oceánica. Algunas tradiciones y especialistas han estudiado la relación de ciertos miembros de su pueblo con corrientes arcanas del mar, pero conocer esas historias no equivale a dominar una Fuente, Disciplina o Hechizo.
+
+###### Historias para comenzar una aventura
+
+- Una esclusa que protege un barrio construido junto a un arrecife comienza a fallar. Sus habitantes necesitan diagnosticar el problema, reunir materiales y decidir cómo mantener segura la zona durante las reparaciones.
+- Un cargamento desaparece entre puertos rivales. Los testimonios de quienes lo vieron contradicen los registros comerciales.
+- Una familia busca documentos de las expediciones desaparecidas durante la Crisis de Nacre. El personaje puede reconstruir los últimos itinerarios sin que su origen le revele automáticamente el destino de los viajeros.
 
 ###### Interpretar a un Coralio
 
@@ -15299,6 +15347,26 @@ Se ratifican visualmente en el mapa único las formas y la distribución general
 | 598 C. | Crisis de Nacre: desaparición de tres expediciones; su causa permanece abierta. |
 | 612 C. | Presente canónico. |
 
+### Cronología complementaria de las Ascendencias
+
+Los siguientes episodios permiten localizar la historia de los pueblos sin convertir cada tradición local en un hecho de alcance continental. Las fechas aproximadas indican períodos conocidos de la historia general; no establecen años, lugares o instituciones que todavía permanecen abiertos.
+
+| Período | Acontecimiento o tradición | Relación principal |
+|---|---|---|
+| Edad de los Pactos, tras el Cisma y antes de la Fractura (fecha imprecisa) | Mesas de las Raíces Separadas: recuperación de testimonios y vínculos entre comunidades desplazadas. | Élficos |
+| Edad de los Pactos, después de la Travesía y antes de la Fractura (fecha imprecisa) | Marcas del Camino Cambiante: registro de rutas y cambios comprobados. | Goblinoides |
+| Recomposición posterior a la Fractura (c. -900 a -700 C.) | Cartas de Hogar: procedencia, acogida y reconstrucción de vínculos. | Humanos |
+| Recomposición posterior a la Fractura (c. -900 a -700 C.) | Contienda de las Compuertas: conflictos locales por obras hidráulicas en el Territorio Oriental. | Terios |
+| Recomposición posterior a la Fractura (c. -900 a -700 C.) | Reencuentro de los Filamentos: separación y reencuentro de comunidades independientes de sus redes. | Micelios |
+| Después de la Apertura de los Pasos (fecha imprecisa) | Jornada del Eslabón Abierto: conmemoraciones de la resistencia y sus consecuencias. | Orcos |
+| Últimos años de la Guerra de las Coronas Rotas y primeros tiempos de la Concordia | Expediente de las Voces Cautivas: investigación de la retención espiritual y sus testimonios. | Ankar |
+| Primera Concordia (12 a c. 150 C.) | Jardín de los Cuatro Suelos: espacios adaptados para convivencia entre necesidades distintas. | Verdantes |
+| Siglos de estandarización (c. 150 a 447 C.) | Acuerdos de la Segunda Llave: continuidad, mantenimiento y acceso a infraestructuras. | Enanos |
+| Siglos de estandarización (c. 150 a 447 C.) | Exposición de las Formas Vivas: representación del cuerpo y de la identidad personal. | Cristálidos |
+| Segunda Forja (c. 460 a 612 C.) | Vigilia de las Ramas Marcadas: conflicto y negociación por una obra próxima a una arboleda significativa. | Feéricos |
+
+La cronología esencial precedente recoge el Cisma de la Savia, la Travesía de los Siete Pasos, la Guerra de las Cadenas y la Crisis de Nacre (598 C.), esta última de interés especial para numerosas historias de los Coralios. No se conoce el orden preciso de los episodios que pertenecen a un mismo intervalo. Sus desarrollos completos se encuentran en las secciones de Historia de Tierra Mágica y su contexto narrativo en las entradas de Ascendencias.
+
 ## 4. Las seis potencias de Edria
 Reino de Valdoria
 Valdoria ocupa las tierras fértiles del centro occidental. Es una monarquía de tradición feudal
@@ -15833,7 +15901,9 @@ La migración desde fichas anteriores es conservadora: cuando una procedencia, c
 
 # ANEXO CANÓNICO — DOCE ASCENDENCIAS DEL MANUAL BÁSICO (18-11-2026)
 
-**Contenido editorial aprobado e incorporado al Manual Maestro Único.** Estas dobles páginas amplían historia, sociedad, narración y ejemplos de los paquetes de creación de §3; las reglas cuantificadas y sus excepciones prevalecen según el texto de §3 y el cierre B5 integrado. Las instituciones y ritos locales son ejemplos posibles, no mandatos universales ni una segunda fuente de bonificaciones. Ningún Linaje, Variedad, Origen, culto o profesión concede por sí solo una segunda Ascendencia o capacidades gratuitas.
+**Referencia editorial conservada — versión de dobles páginas del 18-11-2026.** El texto histórico de este anexo permanece en el Manual Maestro como antecedente de producción y repertorio de ejemplos. La lectura principal actual se encuentra en §3, «Ascendencias jugables», con el lore, las reglas y las referencias ampliadas; los desarrollos históricos completos están en Historia de Tierra Mágica. Las reglas cuantificadas y sus excepciones se consultan en §3 y en el cierre B5 integrado, no en versiones abreviadas de este anexo.
+
+**Criterio de maquetación:** no publicar estas doce dobles páginas como un capítulo adicional que repita las fichas principales. Conservar su contenido en el Maestro para trazabilidad; aprovechar sólo ejemplos, ideas de ilustración o referencias que aporten algo no repetido a la edición final. Las instituciones y ritos locales son ejemplos posibles, no mandatos universales ni una segunda fuente de bonificaciones. Ningún Linaje, Variedad, Origen, culto o profesión concede por sí solo una segunda Ascendencia o capacidades gratuitas.
 
 ### HUMANOS — HIJOS DEL CAMINO
 
@@ -16020,7 +16090,7 @@ En Edria conviven Orcos dedicados al comercio, ingeniería, agricultura, derecho
 
 **Complexión Orca.** Obtenés **+1 FUE efectiva** exclusivamente para **Carga, levantar, arrastrar o aplicar fuerza bruta contra objetos inertes**. No modifica Ataque, daño, Agarrar, Empujar, Derribar, Defensa ni Vida. Una puerta trabada puede requerir fuerza; un enemigo que se resiste no se convierte en objeto inerte por ser sujetado.
 
-**Voluntad del Colmillo.** **Una vez por Escena**, antes de una prueba con **Desventaja exclusivamente por dolor, miedo o agotamiento físico**, podés ignorar esa fuente de Desventaja para **esa prueba**. No otorga Ventaja, no elimina la condición y no recupera Movimiento perdido por Fatiga. Si también hay Desventaja por oscuridad, terreno u otra causa ajena, no se cumplen los requisitos de «exclusivamente». Se declara antes de tirar, nunca después de conocer el resultado.
+**Voluntad del Colmillo.** **Una vez por Escena**, antes de tirar, podés ignorar **una sola fuente** de Desventaja de una prueba si **todas las fuentes de Desventaja presentes** proceden exclusivamente de dolor, miedo o agotamiento físico. Si permanece otra fuente elegible, se consume el uso y la Desventaja restante se resuelve normalmente. Si también hay Desventaja por oscuridad, terreno u otra causa ajena, no se puede activar. No otorga Ventaja, no elimina la condición ni recupera Movimiento perdido por Fatiga. Véase B5-I07 y la ficha de Orcos en §3.
 
 ##### Tres situaciones de juego
 **La compuerta:** una ingeniera intenta levantar una pieza metálica inmóvil mientras sus compañeros colocan un soporte. Puede emplear +1 FUE efectiva; eso no repara automáticamente la máquina ni reemplaza Ingeniería.
@@ -16459,7 +16529,7 @@ La numeración de página y los hipervínculos de PDF se incorporarán únicamen
 | **Adaptación racial** | Elección incluida en un paquete de Ascendencia; no equivale a una compra de Rasgo general. | §3 |
 | **Alcance** | Distancia máxima indicada por un efecto; percibir a distancia no crea línea de efecto. | §3, §11 |
 | **Anfibio** | Rasgo Innato de 1 PR para respirar aire y agua ordinarios; no otorga nado ni hidratación. | §5, B5-I05 |
-| **Ascendencia** | Elección de pueblo jugable durante la creación; cuando una ascendencia ofrece variantes, se selecciona un único paquete de esa ascendencia, sin acumular variantes. | §3, Anexo de Doce Ascendencias |
+| **Ascendencia** | Elección de pueblo jugable durante la creación; cuando una ascendencia ofrece variantes, se selecciona un único paquete de esa ascendencia, sin acumular variantes. | §3, Ascendencias jugables |
 | **Atributo** | Valor intrínseco usado con una Habilidad en las pruebas; su mejora sigue las reglas de creación y progresión. | §3–4 |
 | **Ayuda** | Aporte pertinente de otro personaje que normalmente concede Ventaja cuando realmente puede colaborar. | §2 |
 | **Caudal** | Límite de suministro o transferencia de Energía según dispositivo e interfaz; no es fuente de energía gratuita. | Ingeniería |
@@ -16520,6 +16590,6 @@ La numeración de página y los hipervínculos de PDF se incorporarán únicamen
 - **Magia**: Maná, Fuentes, Disciplinas, Canalización, Ritualismo, Método Directo/Ritual, Sostenimiento y Grimorio — **capítulos de magia y hechizos**.
 - **Fabricación e ingeniería**: proyectos, lotes de materiales, energía, Caudal, dispositivos, alquimia, permisos y equipo — **capítulos de fabricación/comercio**.
 - **Mundo y religión**: Edria, historia, atlas, Panteón Central, Primordiales y Luminarias — **apartados de ambientación y cosmología**.
-- **Doce razas**: paquetes mecánicos en **capítulo 3**, normativa transversal **B5**, relatos y ejemplos en el **Anexo Canónico de Doce Ascendencias**.
+- **Doce familias de Ascendencias**: lore, culturas, opciones de creación y paquetes mecánicos en **capítulo 3, Ascendencias jugables**; normativa transversal **B5**; acontecimientos y cronología complementaria en **Historia de Tierra Mágica**.
 
 **Criterio de imprenta:** este índice es **temático y estable por capítulo**. El índice de **números de página** se genera sólo a partir del PDF maquetado definitivo para evitar referencias incorrectas.
