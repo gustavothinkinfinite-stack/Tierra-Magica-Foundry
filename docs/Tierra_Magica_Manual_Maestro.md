@@ -4789,63 +4789,79 @@ Al cerrar cada compra, registrá el nuevo rango o Atributo, los PD consumidos, l
 
 ### Lista de comprobación de subida de nivel
 
-Antes de cerrar la progresión:
+Antes de cerrar la progresión, revisá las compras realizadas y los valores que dependen de ellas. No hace falta volver a ejecutar la creación del personaje.
 
-- el nivel está entre 1 y 20;
-- el total de PD corresponde a la fórmula del nivel;
-- los PD gastados no superan ese total;
-- cada mejora de Habilidad pagó sólo la diferencia correcta;
-- ningún rango supera la puerta de nivel;
-- Gran Maestro cumple Especialización cuando corresponde;
-- Especializaciones poseen Habilidad madre Entrenada;
-- Técnicas cumplen requisitos;
-- Disciplinas cuestan 2 PD y exigen Canalización Entrenada;
-- Hechizos cumplen Disciplina, coste y competencia operativa;
-- Atributos pagaron todos los pasos post-creación;
-- no se generaron PR, PEI, dinero o equipo gratuitos;
-- máximos y Defensas fueron recalculados;
-- Vida/Maná actuales no aumentaron sólo por aumentar su máximo.
+#### 1. Presupuesto y nivel
+
+- [ ] El nivel está entre 1 y 20 y el total acumulado de PD corresponde a 25 + 4 × (nivel − 1).
+- [ ] Los PD gastados no superan ese total. Los disponibles son la diferencia entre el total acumulado y lo gastado; pueden conservarse para compras futuras.
+- [ ] Los aumentos de Atributos posteriores a creación pagaron todos los pasos necesarios, sin repetir los seis aumentos gratuitos iniciales.
+
+#### 2. Compras y requisitos
+
+- [ ] Cada mejora de Habilidad pagó sólo la diferencia entre los costes acumulados de los rangos.
+- [ ] Ningún rango supera la puerta correspondiente: Maestro desde nivel 9; Gran Maestro desde nivel 15. Gran Maestro exige una Especialización cuando la Habilidad posee catálogo de Especializaciones.
+- [ ] Las Especializaciones adquiridas tienen su Habilidad madre como mínimo Entrenada, son coherentes con su catálogo y no están duplicadas.
+- [ ] Las Técnicas cumplen sus requisitos de aprendizaje; sus requisitos de ejecución se comprueban cuando se utilizan.
+- [ ] Cada Disciplina adquirida cuesta 2 PD y exige Canalización Entrenada. Los Hechizos cumplen Disciplina, coste y requisitos propios, y su ejecución respeta la competencia del Método utilizado.
+- [ ] Los Rasgos adquiridos después de creación poseen una regla expresa de acceso y coste; no se asignó una equivalencia universal entre PR y PD.
+
+#### 3. Recursos y ficha
+
+- [ ] No se regeneraron PR, PEI, Reserva inicial, dinero ni equipo por el mero cambio de nivel.
+- [ ] Se actualizaron los derivados, requisitos y modificadores afectados realmente por las compras.
+- [ ] Los valores actuales de Vida y Maná no aumentaron sólo porque aumentó su máximo; si el máximo disminuyó, se ajustaron cuando correspondía.
+
+Si una verificación falla, identificá la compra o el cálculo que originó el error y corregí sus dependencias antes de cerrar la ficha. Tener suficientes PD no subsana un requisito incumplido. Conservar PD sin gastar tampoco es un error.
 
 ### Ejemplo de subida de nivel: nivel 1 → nivel 2
 
-Iria terminó nivel 1 con **25 PD gastados de 25**.
+Iria terminó nivel 1 con **25 PD gastados de 25**. Al alcanzar nivel 2, el total acumulado es 29 y puede gastar 4 PD.
 
-Al alcanzar nivel 2:
+| Operación | PD de la compra | PD gastados totales | PD disponibles |
+|---|---:|---:|---:|
+| Alcanzar nivel 2 | 0 | 25 | 4 |
+| Investigación: Aprendiz → Entrenado | 3 − 1 = 2 | 27 | 2 |
+| Aprender Onda de Choque | 2 | 29 | 0 |
 
-1. su total de desarrollo pasa a **29 PD**;
-2. tiene **4 PD disponibles**;
-3. decide mejorar Investigación de Aprendiz a Entrenado;
-4. Investigación costaba 1 PD acumulado y Entrenado cuesta 3, por lo que paga **2 PD**;
-5. conserva 2 PD;
-6. aprende **Onda de Choque**, un hechizo Básico de Evocación, por **2 PD**;
-7. ya posee Evocación y Canalización Entrenada, por lo que cumple el marco operativo del hechizo;
-8. termina con **29 PD gastados de 29**.
+Iria ya conoce Evocación y posee Canalización Entrenada, por lo que puede aprender y cumplir la competencia operativa de **Onda de Choque**, un hechizo Básico. Los 2 PD corresponden al aprendizaje; al lanzarlo debe pagar los 4 Maná indicados en el Grimorio y comprobar las demás condiciones de ejecución. El rango Entrenado de Investigación concede su bono de competencia correspondiente, no una Especialización gratuita.
 
-No recibe automáticamente Vida, Maná, PR, dinero ni equipo por haber alcanzado nivel 2.
+Termina con 29 PD gastados de 29. Los máximos ordinarios de Vida (14) y Maná (12) no cambian por estas compras. No recibe curación, Maná, PR, dinero ni equipo automáticamente. Es una opción de desarrollo, no una secuencia exigida al alcanzar nivel 2.
 
 ### Ejemplo de ahorro para un Atributo
 
-Supón que, después de otras compras, Iria decide ahorrar para elevar AGI de 3 a 4.
+Continuemos el ejemplo de Iria desde el final de nivel 2, con 29 PD gastados. Decide reservar todos los PD nuevos para elevar AGI de 3 a 4, un paso que cuesta **13 PD**.
 
-Ese paso cuesta **13 PD**.
+| Nivel | PD totales | PD gastados antes de la compra | PD disponibles antes de la compra |
+|---|---:|---:|---:|
+| 2 | 29 | 29 | 0 |
+| 3 | 33 | 29 | 4 |
+| 4 | 37 | 29 | 8 |
+| 5 | 41 | 29 | 12 |
+| 6 | 45 | 29 | 16 |
 
-Puede conservar PD no gastados durante varios niveles. El sistema no obliga a consumir los 4 PD recibidos en el mismo nivel.
+En nivel 5 aún le falta 1 PD. En nivel 6 paga los 13 de una sola vez: AGI sube a 4, quedan **42 PD gastados de 45 y 3 disponibles**.
 
-Cuando finalmente tenga al menos 13 PD disponibles:
+Con su mismo equipo y Bono Defensivo ordinario de +1, Defensa y Defensa de Maniobra pasan de 15 a 16. El bono de ataque de su espada corta pasa de +5 a +6; su daño ordinario permanece en 5 porque utiliza FUE para el daño. Vida máxima y Maná máximo no varían por AGI; tampoco sus valores actuales. Si cambia el equipo o interviene un modificador situacional, se comprueba por separado.
 
-1. paga 13 PD;
-2. AGI pasa de 3 a 4;
-3. recalcula Defensa y Defensa de Maniobra;
-4. no recibe Vida o Maná porque AGI no modifica esos máximos;
-5. conserva cualquier PD restante.
+Puede gastar los 3 PD restantes en compras legales o seguir ahorrando. No se requiere agotar el presupuesto en cada nivel.
 
 ### Ejemplo de puerta de rango
 
-Una Habilidad Experta cuesta 7 PD acumulados.
+Considerá otro personaje que ya posee Supervivencia Experta (7 PD acumulados) y la Especialización Bosque (1 PD independiente). Supongamos que reserva suficientes PD para seguir mejorando.
 
-Aunque un personaje tenga PD suficientes para pagar Maestro antes, **no puede alcanzar Maestro hasta nivel 9**. En nivel 9, pasar de Experto a Maestro cuesta 6 PD adicionales.
+| Nivel | Rango pretendido | PD adicionales desde el rango anterior | ¿Puede adquirirlo? |
+|---|---|---:|---|
+| 8 | Maestro | 13 − 7 = 6 | No: la puerta todavía no se cumple. |
+| 9 | Maestro | 13 − 7 = 6 | Sí, si dispone de 6 PD. |
+| 14 | Gran Maestro | 21 − 13 = 8 | No: la puerta todavía no se cumple. |
+| 15 | Gran Maestro | 21 − 13 = 8 | Sí, si dispone de 8 PD y cumple la Especialización exigida. |
 
-Del mismo modo, Gran Maestro sólo puede alcanzarse desde nivel 15 y cuesta 8 PD adicionales desde Maestro, además de exigir una Especialización cuando la Habilidad tenga catálogo de Especializaciones.
+El coste acumulado al alcanzar Gran Maestro es 21 PD por Supervivencia, más el PD independiente de Bosque: 22 PD invertidos en ambas compras. No paga de nuevo los rangos anteriores ni adquiere otra Especialización obligatoriamente. Si careciera de una Especialización coherente, también tendría que adquirirla y pagar su coste de 1 PD antes de cerrar la mejora.
+
+El bono base de Supervivencia pasa de +4 a +6 y luego +8. Bosque no agrega por sí solo otro bono numérico. Canalización y Ritualismo, que no tienen catálogo de Especializaciones, respetan las mismas puertas de nivel pero no inventan una Especialización para acceder a Gran Maestro.
+
+Estos ejemplos cierran el procedimiento de progresión: las compras dependen simultáneamente del presupuesto, los requisitos y los efectos establecidos. El capítulo 5 desarrolla los Rasgos y su presupuesto específico.
 
 ## 5. Rasgos y Puntos de Rasgo
 
