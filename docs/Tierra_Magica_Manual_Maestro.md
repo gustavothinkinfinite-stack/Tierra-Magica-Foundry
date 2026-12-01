@@ -5933,6 +5933,37 @@ Escala:
 
 Si un obstáculo sólido impide completar el desplazamiento, el objetivo se detiene; no recibe daño adicional automáticamente. Si el desplazamiento lo lleva fuera de una superficie válida, comienza una caída y se aplican las reglas de Caídas.
 
+#### Calcular el desplazamiento
+
+Primero comprobá que la maniobra sea físicamente viable, que el objetivo esté al alcance del método utilizado y que exista una dirección coherente que lo aleje del punto de fuerza. Consumí la Acción, resolvé la prueba contra Defensa de Maniobra y calculá el margen sólo si tiene éxito. Luego aplicá la diferencia de Escala y las limitaciones reales del trayecto.
+
+| Margen de éxito | Objetivo de Escala igual o menor | Objetivo una categoría mayor |
+|---|---:|---:|
+| Ajustado (0–4) | 1 espacio | 1 espacio |
+| Claro (5–9) | 2 espacios | 1 espacio |
+| Dominante (10+) | 3 espacios | 2 espacios |
+
+Las distancias presuponen una trayectoria físicamente válida y sin obstáculos. Un objetivo dos o más categorías mayor no se vuelve desplazable por fuerza corporal ordinaria debido a un margen elevado. Si existe palanca, Potencia Sobrenatural o una capacidad apropiada, evaluá sus reglas y el método antes de resolver el intento.
+
+**Ejemplo de márgenes.** Un combatiente Mediano de FUE 3 y Atletismo Experto (+4) intenta Empujar a un rival de Defensa de Maniobra 14. Los siguientes son resultados alternativos de una sola prueba, sin otros modificadores:
+
+| Dados | Total de ataque | Margen | Desplazamiento contra un objetivo Mediano |
+|---|---:|---:|---:|
+| 4 y 3 | 14 | 0 | 1 espacio |
+| 7 y 5 | 19 | 5 | 2 espacios |
+| 9 y 8 | 24 | 10 | 3 espacios |
+| 3 y 3 | 13 | −1 | Ninguno |
+
+Contra un objetivo Grande con la misma Defensa de Maniobra hipotética, los tres éxitos desplazarían respectivamente 1, 1 y 2 espacios. No se modifica la Defensa por la diferencia de Escala por sí sola.
+
+#### Escala efectiva, obstáculos y caídas
+
+Un atacante Pequeño consigue un éxito Claro al Empujar a un Enano. Cuerpo de Piedra permite al Enano resistir como Mediano: la distancia de 2 espacios se reduce a 1 si el trayecto lo permite. Su Escala real continúa siendo Pequeña. No recibe el +1 circunstancial de Defensa de Maniobra propio de Derribar, conforme a B5-I02. Enraizar también altera la Escala efectiva contra Empujar sólo cuando se cumplen sus condiciones específicas; no crea inmunidad general ni concede el +1 de Derribar en esta maniobra.
+
+Si un objetivo Mediano debería desplazarse 3 espacios y un muro infranqueable detiene su trayectoria después del primero, se detiene en la posición válida alcanzada. El muro no le causa automáticamente daño por los dos espacios que faltaron ni permite convertirlos en desplazamiento hacia otra dirección.
+
+Si un Empujar válido lleva al objetivo fuera de una plataforma y existe una caída efectiva de 3 espacios de altura, el daño ordinario de caída antes de mitigaciones es 2 × (3 − 1) = **4**. La altura de caída no se deduce de la distancia horizontal del Empujar. Consultá el capítulo 10 para Caída controlada, superficie y Protección. El desplazamiento impuesto no es una retirada voluntaria ni provoca un Ataque de Oportunidad universal.
+
 ### Agarrar
 
 Agarrar usa normalmente **FUE + Atletismo contra Defensa de Maniobra**.
@@ -5963,6 +5994,45 @@ Mientras mantiene la Presa:
 Una criatura de la misma Escala o menor puede ser desplazada por quien la agarra aproximadamente a **la mitad del Movimiento** del atacante cuando anatomía, fuerza y posición lo permiten. Contra una criatura mayor se aplican los límites de Escala.
 
 Escapar requiere una Acción y una prueba apropiada, normalmente **FUE + Atletismo** o **AGI + Acrobacia**, contra la DF de Presa.
+
+#### Establecer y anotar una Presa
+
+Agarrar tiene dos valores distintos. La prueba inicial normalmente utiliza el bono completo de Atletismo del atacante contra la Defensa de Maniobra del objetivo. Una vez que la maniobra tiene éxito, se calcula la DF de Presa con el bono reducido. La DF de Presa no es el total obtenido en la tirada inicial.
+
+| Rango base de Atletismo | Bono a la prueba de Atletismo | Bono reducido para DF de Presa |
+|---|---:|---:|
+| Sin Entrenar | +0 | +0 |
+| Aprendiz | +1 | +0 |
+| Entrenado | +2 | +1 |
+| Experto | +4 | +2 |
+| Maestro | +6 | +3 |
+| Gran Maestro | +8 | +4 |
+
+Presa Entrenada añade +1 a la DF conforme a la regla original sólo cuando una capacidad la concede expresamente. No se obtiene por tener Atletismo Entrenado ni por gastar PD en una opción cuyo acceso no esté definido.
+
+**Ejemplo de agarre inicial.** Un personaje Mediano de FUE 3 y Atletismo Entrenado (+2) intenta sujetar a un rival Mediano de Defensa de Maniobra 15. Tiene una extremidad apropiada y posición válida. Gasta su Acción y los dados suman 10: total 10 + 3 + 2 = **15**. El rival queda Agarrado y se registra una DF de Presa 11 + 3 + 1 = **15**.
+
+Si ese mismo atacante tuviera Atletismo Experto, su bono a la prueba inicial sería +4 y su DF de Presa, 11 + 3 + 2 = 16. Si una capacidad expresa le concediera además Presa Entrenada, esa DF de Presa sería 17. Son ejemplos alternativos; no representan mejoras gratuitas de un agarre. El contexto y la Escala deben permitir físicamente sujetar al objetivo.
+
+#### Mantener, desplazar y soltar
+
+El atacante no necesita volver a gastar su Acción cada turno para conservar una Presa válida. Puede realizar otras actividades que su posición y extremidades libres permitan, empleando sus recursos normales; mantener el agarre no proporciona ataques, daño, Acciones o Reacciones adicionales.
+
+El objetivo Agarrado tiene Movimiento 0 para alejarse de ese agarre, pero no queda automáticamente Incapacitado. Si puede usar un objeto o realizar una acción con libertad corporal suficiente, aplica los requisitos y costes normales. Si la actividad depende de movimientos físicamente restringidos, puede sufrir Desventaja o ser imposible. Se evalúa el método, no se impone una prohibición universal de actuar.
+
+**Ejemplo de desplazar una Presa.** Un atacante de Movimiento 6 sujeta a un rival de Escala igual. En condiciones ordinarias y si fuerza, anatomía y posición lo permiten, puede desplazarlo aproximadamente 3 espacios utilizando su Movimiento conforme a la regla de la mitad. No dispone de una segunda reserva completa por llevarlo consigo. Si un obstáculo o una diferencia de Escala impiden el desplazamiento, no se ignoran esas limitaciones por haber conseguido el agarre inicial.
+
+Una Presa termina si el atacante la suelta voluntariamente, queda Incapacitado, pierde alcance o ya no puede mantenerla. Soltarla voluntariamente no consume Acción. Si un efecto externo separa a ambos hasta romper el alcance, no se conserva el agarre a distancia. El motivo de la terminación debe corresponder a las condiciones reales del vínculo físico.
+
+#### Escapar de una Presa
+
+El personaje Agarrado consume su Acción y declara un método de escape viable. Tira contra la DF de Presa registrada, no contra Defensa general ni Defensa de Maniobra del atacante.
+
+En el ejemplo anterior la DF de Presa es 15. Si el rival intenta deslizarse fuera del agarre mediante AGI 3 y Acrobacia Entrenada (+2), unos dados que sumen 10 producen 15: éxito, termina la Presa. Unos dados que sumen 9 producirían 14: fallo, continúa Agarrado mientras persistan las condiciones del agarre. Un método por fuerza directa puede utilizar FUE + Atletismo en lugar de AGI + Acrobacia cuando corresponda, no ambos simultáneamente.
+
+Escapar utiliza la Acción; no consume por sí mismo todo el Movimiento que todavía esté disponible. Una vez liberado, el personaje puede desplazarse con los recursos que resten y las restricciones de posición o retirada aplicables. En caso de fallo, la Acción ya se gastó y no obtiene otro intento gratuito mediante una Habilidad distinta.
+
+**Comprobación de una Presa:** verificá posibilidad física, Escala, alcance y extremidad ocupada; consumí la Acción inicial y compará con Defensa de Maniobra; anotá la DF de Presa; registrá quién está Agarrado, qué acciones son posibles y cuándo termina. No confundas la restricción de movilidad con daño periódico, incapacitación o economía adicional.
 
 ### Desarmar
 
