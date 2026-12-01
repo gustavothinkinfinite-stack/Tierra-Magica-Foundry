@@ -3710,3 +3710,135 @@ Su legado no es exclusivamente cristálido: algunas tradiciones de retrato y rep
 - Aplicación y verificación: sustitución inversa reproduce exactamente el Maestro previo; bloque desde «Características raciales» idéntico, resto intacto. Lectura íntegra posterior y SHA de main coincidentes. Blob previo 667286cd346411029c0b070aca94b7e50dde0015; commit f71df90ae7c3dcaec7d60fcf536574786274b059; blob nuevo c01bfbef1d06eabfe3f4c6931922a7bce9c05c6e.
 - Estado: primera pasada 12/12; segunda pasada narrativa 10/12 (Humanos, Enanos, Élficos, Orcos, Goblinoides, Coralios, Terios, Feéricos, Ankar y Cristálidos; 83,3%), pendientes Verdantes y Micelios más auditoría transversal. Próxima unidad RJ-L10: Verdantes, desde p. 13 REV-A012 hasta antes de Micelios (verificar página final). Capítulo I.3 abierto. PDF/DOCX y Foundry sin cambios.
 
+## RJ-L10 — Ampliación narrativa de Verdantes
+
+- Unidad de lectura: REV-A012, p. 13, desde «Verdantes» hasta la aclaración de Sangrado y Medicina, antes de «Micelios» en la misma página. Límites cotejados con RJ-016, RJ-017 y PDF. Ubicación en Maestro: I.3, ficha Verdantes e historia general después de «La Primera Concordia».
+- Interrogador: respetar origen en formas posteriores a la Primera Semilla, diferencias respecto de Dríades, Trents y Micelios; no determinar detalles biológicos, países, reproducción, subespecies o migraciones antiguas aún abiertos.
+- Investigador: cotejo con cosmología de Eïra, Fractura, cronología de Primera Concordia (12 a c. 150 C.) y reglas B5-I02/I09/I10. Biomas ilustrativos no son paquetes de linaje.
+- Creador: primeros pueblos, dispersión, Jardín de los Cuatro Suelos, cuatro ambientes y tradiciones diversas, identidad corporal, arte, hogares, afectos, instituciones, convivencia en la era industrial y motivos de aventura.
+- Estratega: utilizar un acontecimiento cultural de cooperación y arquitectura para enriquecer el mundo sin repetir sólo conflictos territoriales; preservar legibilidad y separar cultura de reglas.
+- Auditor adversarial: no conferir inmunidad, nutrición automática, curación, recuperación de Maná, nuevas adaptaciones, armas, armadura, ritos mágicos, telepatía ni afinidades profesionales por descripción. Contraargumento: reducir culturas a biomas produciría estereotipos; biología, educación y carácter se distinguen.
+- Decisión del Consejo: aprobación automática por autorización del autor. La extensión narrativa de ficha pasó de 619 a 3191 palabras (conteo aproximado antes de «Características raciales»). El Jardín de los Cuatro Suelos es una nueva decisión creativa de alcance cultural local, con fecha y lugar precisos abiertos.
+- Texto añadido antes de «Linajes y adaptaciones»:
+
+###### Los pueblos que aprendieron a caminar
+
+En algunas tradiciones verdantes se cuenta que los primeros antepasados contemplaron por primera vez un paisaje distinto del que los había sostenido. La imagen no explica cómo ocurrió el despertar de aquellos pueblos, pero transmite una idea importante: una criatura vinculada a la tierra también puede elegir hacia dónde dirigir sus pasos.
+
+Las primeras comunidades no tuvieron necesariamente el mismo origen geográfico ni desarrollaron cuerpos idénticos. Allí donde las condiciones favorecían una vida vegetal abundante, distintos grupos aprendieron a organizar sus días alrededor de la luz, el agua y los recursos que necesitaban. También surgieron tradiciones en ambientes donde esos recursos escaseaban, cambiaban con las estaciones o requerían una administración cuidadosa. Muchos de sus relatos antiguos recuerdan tanto períodos de prosperidad como años de dificultades.
+
+Para quienes crecían en un lugar conocido, las posibilidades de desplazarse eran una forma de libertad, pero también una fuente de preguntas. ¿Dónde conseguir sustento en el camino? ¿Cómo cuidar a quienes poseían necesidades diferentes? ¿Qué ocurría cuando una familia se establecía en un ambiente distinto del que había conocido? Con el tiempo, ciertas comunidades acumularon conocimientos de viaje y conservación de provisiones, mientras otras construyeron hogares pensados para permanecer durante generaciones.
+
+Los primeros contactos con otros pueblos ampliaron esas posibilidades. Una caravana podía ofrecer ayuda para transportar agua; un taller, fabricar recipientes adecuados; una comunidad cercana, compartir conocimientos de cultivo o construcción. El intercambio no siempre fue pacífico. Valorar un terreno exclusivamente por lo que podía producir, o confundir a una persona Verdante con una planta cultivable, originó desacuerdos. También hubo hogares que prosperaron gracias a la amistad entre pueblos con necesidades complementarias.
+
+Durante la Fractura del Cielo, el cambio de corrientes mágicas y la alteración de numerosos territorios obligaron a replantear algunas formas tradicionales de subsistencia. En determinadas regiones se perdieron terrenos fértiles, caminos y fuentes de agua; en otras, la reconstrucción permitió establecer nuevos acuerdos de convivencia. No todos los Verdantes pudieron adaptarse de la misma manera. Las antiguas diferencias corporales adquirieron en algunos lugares una importancia especial, al tiempo que las relaciones entre familias de distinta procedencia permitían compartir conocimientos y buscar soluciones.
+
+Esos acontecimientos alimentaron dos interpretaciones culturales que siguen presentes en ciertas comunidades. Una sostiene que conservar la vida exige conocer y cuidar primero aquello que la sostiene. La otra recuerda que ninguna raíz debe convertirse en una cadena que impida elegir un futuro. Es posible compartir ambas ideas, discutirlas o no darles ningún significado espiritual.
+
+###### El Jardín de los Cuatro Suelos
+
+Durante los primeros tiempos de la Concordia (12 a c. 150 C.), la recuperación de rutas comerciales acercó a personas que antes encontraban pocas ocasiones para convivir durante períodos prolongados. En una de las poblaciones de Edria, familias verdantes de diferentes procedencias encontraron dificultades al instalarse en viviendas y espacios de trabajo preparados para necesidades muy distintas de las suyas.
+
+Entre los recién llegados había personas acostumbradas a suelos húmedos, a ambientes de vegetación densa, a regiones frías y a territorios áridos. Un patio de reunión construido a partir de un único modelo resultaba cómodo para algunos y poco adecuado para otros. Incluso quienes compartían una apariencia vegetal podían necesitar cuidados distintos. La experiencia demostró que llamar jardín a un espacio no bastaba para satisfacer las necesidades de todos sus habitantes.
+
+Algunas familias propusieron transformar un terreno de uso común. Colaboraron con albañiles, cuidadores de plantas, artesanos y vecinos de diversas ascendencias. En vez de intentar reproducir ecosistemas enteros dentro de la población, prepararon sectores con diferentes condiciones de luz, humedad, sustrato y abrigo, junto con lugares de reunión accesibles. Las soluciones dependían de obras, provisiones y mantenimiento. La colaboración de quienes vivían allí ayudó a ajustar el proyecto cuando las primeras decisiones resultaron insuficientes.
+
+El lugar llegó a conocerse en relatos posteriores como el Jardín de los Cuatro Suelos. Sus cuatro suelos recordaban las distintas procedencias de quienes habían impulsado el proyecto; no representaban cuatro especies cerradas de Verdantes ni una clasificación de toda la vida vegetal consciente. Uno de los espacios más recordados, según las historias, era una mesa situada en una zona de tránsito, donde los vecinos compartían información, intercambiaban objetos y discutían cuestiones de la comunidad.
+
+La historia del jardín incluye problemas de mantenimiento, discusiones por el coste del agua y decisiones sobre quién podía utilizar cada espacio. Hubo familias que prefirieron otras formas de residencia y personas que criticaron que se concentrara la atención en un único recinto. Sin embargo, el proyecto ofreció un ejemplo concreto de cómo un lugar compartido podía incorporar necesidades diferentes sin exigir a todos sus habitantes que vivieran de la misma manera.
+
+En épocas posteriores, determinadas comunidades verdantes recordaron aquella experiencia mediante encuentros de artesanos, jardines comunitarios, patios de descanso y relatos sobre la acogida a viajeros. Otras desarrollaron soluciones parecidas con independencia de esa historia. El Jardín de los Cuatro Suelos no fundó una red continental ni proporcionó una técnica capaz de reproducir cualquier bioma sin recursos; su legado fue principalmente cultural y arquitectónico.
+
+- Texto añadido antes de «Tu personaje en Tierra Mágica»:
+
+###### Cuatro paisajes, muchas formas de vida
+
+Las siguientes descripciones presentan ejemplos de comunidades y tradiciones que pueden encontrarse entre los Verdantes. El ambiente que influyó en la forma de un personaje no tiene por qué coincidir con el lugar donde fue educado. Una persona de anatomía adaptada a regiones frías puede haber crecido en una ciudad templada; otra puede haber conocido varios paisajes antes de elegir dónde establecerse.
+
+**Verdantes de jungla — La vida entre alturas y espacios compartidos**
+
+En regiones de vegetación abundante, ciertas comunidades han aprendido a construir viviendas y lugares de trabajo respetando la distribución de la luz, los pasos transitables y la presencia de otras criaturas. Los lugares de reunión pueden combinar espacios protegidos con claros donde realizar actividades colectivas. En algunas poblaciones se utilizan fibras vegetales adquiridas y preparadas mediante oficios especializados para elaborar cuerdas, tejidos, mobiliario y objetos de uso cotidiano.
+
+Los relatos familiares recuerdan épocas en las que resultaba más importante reconocer cuándo y dónde podía atravesarse un territorio que abrir un camino permanente. Algunas celebraciones evocan el descubrimiento de nuevos senderos mediante juegos, relatos de viaje y obras artísticas. Otros hogares conservan tradiciones urbanas en las que esos paisajes tienen un significado lejano o puramente histórico.
+
+Una persona de hojas amplias puede disfrutar de la vida en un espacio luminoso, preferir un taller ordenado o contar los días hasta emprender un viaje marítimo. La familiaridad con la jungla no le proporciona por nacimiento conocimientos sobre plantas, venenos, animales o rutas.
+
+**Verdantes de pantano — La convivencia con las aguas cambiantes**
+
+En zonas húmedas, los movimientos del agua pueden influir en dónde se construyen viviendas, cómo se protegen los objetos y qué lugares se utilizan para el trabajo comunitario. Ciertas familias han desarrollado tradiciones de construcción elevadas, cuidado de pasos y registro de inundaciones. Las fiestas locales pueden recordar el regreso de las aguas, la reparación de un camino o la llegada de viajeros que sólo pueden alcanzar el lugar durante determinadas temporadas.
+
+En algunas comunidades se elaboran relatos a partir de los cambios que experimentan las márgenes de un curso de agua. Una misma historia puede transmitirse mediante dibujos de cómo era el lugar antes y después de una crecida. Personas de otras ascendencias participan en esas costumbres, aportando conocimientos de navegación, construcción, medicina o comercio según su formación.
+
+No todos los Verdantes de pantano disfrutan de la humedad ni desean permanecer cerca del agua durante toda su vida. Adaptarse a una causa particular de terreno difícil no equivale a respirar bajo el agua, saber nadar o estar protegido contra cualquier enfermedad o contaminante de ese ambiente.
+
+**Verdantes de tundra — Los hogares que esperan la luz**
+
+En regiones frías, algunas comunidades organizan sus trabajos y celebraciones tomando en cuenta la disponibilidad de luz y los cambios estacionales. La preparación de refugios y provisiones, el cuidado de los espacios comunes y la transmisión de experiencias sobre viajes difíciles pueden adquirir especial importancia. Los relatos de determinados hogares recuerdan tiempos en los que sobrevivir a una estación exigía confiar en vecinos que poseían recursos y conocimientos diferentes.
+
+En ciertas familias se celebra la llegada de una época más favorable con tejidos claros, músicas, dibujos o pequeñas obras que se prepararon durante los días de menor actividad exterior. El encuentro ofrece una ocasión para renovar vínculos, conocer los planes de quienes parten y compartir las historias de quienes regresan.
+
+Un Verdante de tundra puede amar las fiestas, sentir curiosidad por paisajes cálidos, dedicarse al estudio de máquinas o preferir una vida tranquila. Su adaptación no elimina la necesidad de sustento ni lo protege automáticamente de todas las consecuencias del frío o de una tormenta.
+
+**Verdantes de desierto — La dignidad de lo necesario**
+
+En determinados paisajes áridos, las comunidades dan especial valor al conocimiento de los lugares de abastecimiento y a la preparación de los viajes. Recipientes resistentes, espacios protegidos y métodos para conservar provisiones pueden formar parte de su artesanía. Estos conocimientos se aprenden y evolucionan con la experiencia; no nacen incorporados a la forma de una hoja o raíz.
+
+Ofrecer agua a un viajero puede poseer un significado especial en hogares que recuerdan períodos de escasez. En algunos lugares se considera importante que una persona recién llegada pueda expresar sus necesidades sin ser avergonzada por ellas. En otros, el acceso al agua está sometido a acuerdos estrictos y a obligaciones de mantenimiento. Un mismo valor puede favorecer la cooperación o alimentar conflictos cuando los recursos disponibles no alcanzan.
+
+Entre las tradiciones artísticas de ciertas comunidades se encuentran obras que representan las sombras cambiantes, la belleza de formas vegetales discretas y la memoria de caminos recorridos. También hay familias que se dedican a oficios ajenos al desierto y se identifican con culturas marítimas o urbanas. Elegir una adaptación contra calor o deshidratación no concede la otra ni elimina la necesidad de agua.
+
+###### La expresión del cuerpo y la identidad
+
+Los Verdantes pueden presentar hojas, cortezas, fibras, estructuras florales y raíces de formas muy variadas. En algunas personas esas características ocupan una parte visible de su cuerpo; en otras predominan en la silueta general. Los estilos de vestimenta y ornamentación evolucionan con la anatomía, el clima, la cultura y los gustos personales.
+
+Algunas comunidades han desarrollado formas de arte que representan la textura de las cortezas, los cambios visibles de una hoja o las siluetas de raíces. Un retrato puede conservar la imagen de una persona en un momento importante de su vida, igual que un objeto heredado recuerda un oficio o una amistad. Las marcas de una herida, la forma de las hojas o una flor pueden tener un significado personal sin constituir símbolos obligatorios ni revelar el carácter de quien los posee.
+
+Aunque un Verdante tenga aspecto vegetal, no todos los cambios de su apariencia responden a un mismo ciclo. El color, el crecimiento y la presencia de estructuras florales no determinan su edad exacta, fertilidad, estado emocional, parentesco o aptitudes sobrenaturales. Los mecanismos precisos de desarrollo y reproducción de sus diferentes linajes permanecen abiertos.
+
+Como ocurre con cualquier pueblo, existen Verdantes alegres, reservados, ambiciosos, pacientes, contradictorios, afectuosos o indiferentes. Quienes esperan de ellos una tranquilidad semejante a la de un árbol inmóvil pueden sorprenderse al conocer a un comerciante decidido, una aventurera impulsiva o una artista que disfruta provocando a su público. La experiencia, la familia y las decisiones de una persona importan tanto como el ambiente en que creció.
+
+###### Hogares, celebraciones y caminos de germinación
+
+En ciertas familias, las celebraciones del primer brote recuerdan la llegada de una nueva persona a la comunidad, el comienzo de un aprendizaje o la apertura de un hogar. La festividad puede incluir relatos de quienes ayudaron a construirlo, canciones, obras de artesanía o regalos escogidos por su significado. No presupone una forma concreta de nacimiento ni que todos los Verdantes desarrollen flores o semillas.
+
+Los Archivos de Anillos conservan testimonios, imágenes y documentos sobre acontecimientos que distintas generaciones consideran importantes. Sus nombres evocan el crecimiento y la continuidad, pero las historias no están almacenadas mágicamente en el cuerpo de sus habitantes. En algunos hogares se recuerda una etapa de la vida mediante un anillo dibujado o una pieza de madera trabajada. Otras comunidades prefieren registros escritos, relatos orales o recuerdos compartidos en reuniones.
+
+Las Casas del Riego pueden desempeñar un papel importante donde distintas familias dependen de recursos comunes. Allí, las personas discuten cómo cuidar una fuente, reparar una obra, abastecer viviendas o responder cuando las condiciones cambian. Las decisiones pueden ser discutidas por vecinos con experiencias muy diferentes y no siempre son justas. Compartir una ascendencia no garantiza compartir intereses.
+
+Los Caminos de Germinación recuerdan una tradición de acogida a viajeros. En ciertos itinerarios, una familia o establecimiento puede informar acerca de lugares adecuados para descansar y de los recursos que conviene conseguir antes de continuar. Los viajeros experimentados también transmiten consejos sobre zonas en las que determinadas provisiones son difíciles de hallar. No forman una red universal, ni aseguran alojamiento, sustento o acceso gratuito por el solo hecho de ser Verdante.
+
+###### Los Verdantes frente al mundo arcano-industrial
+
+La expansión de las ciudades y las redes de transporte permite a muchos Verdantes vivir, trabajar y viajar en ambientes muy distintos de los de sus ancestros. Una vivienda con iluminación apropiada, recursos suficientes y espacios adaptados puede hacer posible una vida urbana satisfactoria. Conocimientos de construcción, irrigación y fabricación pueden ayudar a resolver necesidades que antes limitaban algunos desplazamientos.
+
+El desarrollo industrial también presenta conflictos. Una actividad que ofrece trabajo puede contaminar un terreno o alterar el abastecimiento. Un proyecto agrícola puede beneficiar a determinados hogares mientras perjudica a otros. Una persona Verdante puede defender una nueva tecnología, dedicarse a desarrollarla, oponerse a su uso en un lugar concreto o considerar que hay problemas más urgentes. Las opiniones no se dividen de manera automática entre pueblos vegetales e industriales.
+
+En comunidades compartidas con Dríades, Élficos, Terios, Micelios y otros pueblos, los intereses relacionados con el entorno ofrecen oportunidades de cooperación, pero no establecen una identidad común ni una alianza permanente. Un Verdante posee su propia fisiología; una Dríade mantiene un vínculo arbóreo distinto; un Micelio pertenece a una forma de vida fúngica. Cada uno puede comprender el mismo paisaje de manera diferente.
+
+Para un Verdante que viaja en la era de la Concordia, conocer sus necesidades y preparar sus provisiones forma parte de la libertad de elegir. Su cuerpo puede ofrecerle una relación singular con ciertos ambientes, pero viajar, negociar, fabricar, combatir y practicar magia continúan dependiendo de sus decisiones, formación y recursos.
+
+###### Historias para comenzar una aventura
+
+- Una artista Verdante busca antiguos retratos del Jardín de los Cuatro Suelos para descubrir cómo representaban sus antepasados la diversidad de cuerpos.
+- Un viajero de anatomía desértica ha decidido recorrer puertos y rutas marítimas. Necesita aprender qué provisiones y alojamientos le convienen, además de las habilidades necesarias para su nuevo oficio.
+- Una trabajadora participa en la construcción de un espacio común para habitantes de diferentes ascendencias, pero varias propuestas de diseño resultan incompatibles con sus necesidades.
+- Un Archivo de Anillos conserva dos versiones contradictorias sobre una antigua migración. El personaje puede investigar su pasado, descubrir amistades olvidadas y cuestionar las tradiciones familiares.
+- Una Verdante que creció en una ciudad regresa a conocer el paisaje del que proceden las historias de sus mayores y encuentra una comunidad muy diferente de la que imaginaba.
+
+- Texto añadido en historia general:
+
+### El Jardín de los Cuatro Suelos
+
+Durante la Primera Concordia (12 a c. 150 C.), la recuperación de rutas y los intercambios entre regiones de Edria favorecieron encuentros prolongados entre familias de procedencias distintas. En una población no identificada definitivamente, personas verdantes acostumbradas a condiciones ambientales diversas encontraron dificultades de convivencia en espacios domésticos y comunitarios preparados para un solo conjunto de necesidades.
+
+El proyecto conocido posteriormente como Jardín de los Cuatro Suelos propuso acondicionar un terreno común mediante sectores con condiciones distintas de luz, humedad, sustrato y abrigo. Participaron familias verdantes, trabajadores de diferentes oficios y vecinos de otras ascendencias. Su preparación exigió aprender de quienes utilizarían los espacios, adaptar diseños, administrar recursos y revisar decisiones cuando los primeros resultados no eran adecuados.
+
+Las cuatro denominaciones recordaban las procedencias ambientales de algunas familias y no constituían una clasificación universal de linajes. Los resultados tuvieron límites: el mantenimiento, el acceso a agua y la distribución de responsabilidades generaron desacuerdos; el recinto no podía reproducir cualquier bioma ni garantizar el sustento de todos sus visitantes. Algunos habitantes optaron por soluciones distintas.
+
+Su memoria se conservó en tradiciones locales vinculadas con arquitectura, acogida y cooperación, y sirvió de inspiración para ciertos patios, jardines de reunión y espacios de asistencia a viajeros. Experiencias semejantes pudieron surgir de forma independiente en otros lugares. El episodio destacó la importancia de reconocer diferencias fisiológicas y necesidades concretas al preparar un espacio común sin convertirlas en barreras culturales.
+
+No se establece fecha exacta, ciudad, soberanía ni organización continental. El Jardín no ofrece adaptaciones adicionales, curación, abastecimiento automático, producción de Maná, condiciones de descanso especiales ni una técnica universal de recreación de biomas. Su legado es histórico y cultural.
+
+- Aplicación y verificación: sustitución inversa reproduce exactamente el Maestro previo; bloque desde «Características raciales» idéntico, resto intacto. Lectura íntegra posterior y SHA de main coincidentes. Blob previo c01bfbef1d06eabfe3f4c6931922a7bce9c05c6e; commit 17ca699937d42b197033b35ea196f7e580fcc354; blob nuevo 2adb16507d081455fddc3369054812cdcd3a2462.
+- Estado: primera pasada 12/12; segunda pasada narrativa 11/12 (Humanos, Enanos, Élficos, Orcos, Goblinoides, Coralios, Terios, Feéricos, Ankar, Cristálidos y Verdantes; 91,7%). Micelios pendiente y auditoría transversal. Próxima unidad RJ-L11: Micelios, p. 13 REV-A012, hasta antes de Coralios en p. 14, verificar límites con PDF y preservar individualidad, consentimiento y reglas de Enlace Micelial. Capítulo I.3 abierto. PDF/DOCX y Foundry sin cambios.
+
