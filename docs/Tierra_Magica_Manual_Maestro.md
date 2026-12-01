@@ -668,13 +668,132 @@ La ascendencia no concede Visión en la Oscuridad ni rangos gratuitos de Habilid
 
 ##### Élficos
 
-**Trasfondo.** Los Élficos son los **Hijos de la Savia** de Eïra. El canon describe un único Pueblo Élfico Primordial del que, tras milenios de migraciones, guerras, filosofías, culturas y exposición a distintas formas de magia, surgieron Altos Elfos, Elfos Silvanos, Elfos Oscuros y numerosas poblaciones comunes o mixtas. Los Altos Elfos desarrollaron tradiciones de estudio y transformación deliberada; los Silvanos integraron sus asentamientos con ecosistemas vivos sin rechazar necesariamente la tecnología; los Oscuros descienden de poblaciones adaptadas a las profundidades y su oscuridad no determina moralidad. La identidad élfica no impone profesión, religión ni conducta.
+**Hijos de la Savia**
 
-- **Escala:** Mediana.
-- **Movimiento:** 6.
-- **Sentidos Élficos:** +1 PER únicamente para distinguir detalles naturales sutiles por vista u oído cuando esas señales sean determinantes. No es +1 PER general, no mejora iniciativa ni ataques.
-- **Resonancia de la Savia:** advierte una alteración mágica significativa que esté afectando directamente seres vivos, procesos vitales o un ecosistema, siempre que pueda percibir razonablemente el área afectada. Detecta que existe una alteración; no revela automáticamente hechizo, Fuente, responsable, posición exacta ni solución.
-- Alto, Silvano, Oscuro o Común describen tradiciones, poblaciones e historias; no conceden INT, AGI, Naturaleza, Sigilo, magia ni moral automática.
+*«Toda vida cambia para continuar viviendo.»* — Máxima de los cultos de Eïra.
+
+Los Élficos son herederos de una de las primeras expresiones conscientes de la vida. Sus historias hablan de pueblos que atravesaron milenios de transformaciones, migraciones, guerras y descubrimientos. Algunos encontraron su hogar entre los bosques; otros, en ciudades dedicadas al conocimiento o en las profundidades del mundo.
+
+Su herencia común no reside en permanecer iguales, sino en la posibilidad de cambiar sin perder la memoria de aquello que fueron.
+
+###### La Primera Semilla
+
+Eïra, Madre de la Primera Semilla, encarna la Vida. Las antiguas tradiciones describen el despertar de una fuente primordial cuyas raíces alcanzaron la tierra, las aguas y las profundidades.
+
+De aquel acontecimiento, conocido como la Primera Semilla, surgieron tres grandes imágenes de la vida consciente: la Hoja, origen de los Feéricos; la Savia, origen de los Élficos; y la Sangre, origen de los Terios.
+
+Los Élficos descienden de un único Pueblo Élfico Primordial, vinculado a la Savia de Eïra. Una semilla no conserva su forma para seguir viva: germina, crece y se transforma. Para muchas tradiciones élficas, esa imagen explica el significado de su origen.
+
+La Primera Semilla también dio origen a otros pueblos naturales, entre ellos los Micelios, Verdantes y Coralios. Los Élficos no poseen un derecho exclusivo sobre la naturaleza ni son los únicos capaces de comprenderla.
+
+La Primera Semilla pertenece a la cosmología de Tierra Mágica. Sus imágenes y detalles admiten interpretaciones literales, religiosas y simbólicas.
+
+###### Un pueblo, innumerables caminos
+
+Con el transcurso de milenios, el Pueblo Élfico Primordial se diversificó. Las migraciones, los conflictos, el aislamiento, las filosofías, la adaptación a diferentes ambientes y el contacto con distintas formas de magia dieron lugar a numerosas poblaciones.
+
+De ese largo proceso surgieron los Altos Elfos, los Elfos Silvanos, los Elfos Oscuros y otras comunidades élficas que no necesariamente se identifican con esas denominaciones.
+
+No son pueblos creados por divinidades diferentes ni existe entre ellos una jerarquía de pureza. Sus identidades proceden de experiencias históricas y culturales distintas.
+
+###### El Cisma de la Savia
+
+Durante la antigua Edad de los Pactos, mucho antes de la Fractura del Cielo, una anomalía mágica de origen desconocido provocó un deterioro de los ecosistemas de una extensa región élfica. Las crónicas recuerdan este periodo como la Marchitez.
+
+Distintas comunidades intentaron responder a la crisis mediante el estudio y la transformación de la vida, la restauración y adaptación a los ecosistemas o la búsqueda de refugios en las profundidades. El fracaso de los acuerdos, las consecuencias de un experimento en una región afectada y las disputas por los recursos desencadenaron una guerra civil conocida como la Guerra de las Raíces.
+
+Los desplazamientos forzados y las migraciones posteriores contribuyeron a consolidar tradiciones diferentes. De algunas comunidades dedicadas a la reconstrucción y el conocimiento proceden los Altos Elfos; de otras, vinculadas a ecosistemas conservados o recuperados, los Silvanos; y de parte de las poblaciones que hicieron de las profundidades su hogar, los Oscuros.
+
+Este proceso, llamado el Cisma de la Savia, no transformó a los Élficos en tres especies distintas. Tampoco fue la única causa de su diversidad. La posterior Fractura del Cielo y siglos de nuevas migraciones, intercambios y adaptaciones continuaron dando forma a sus sociedades.
+
+En el presente, algunas comunidades élficas cooperan y otras conservan disputas históricas. Ninguna tradición posee un derecho exclusivo sobre la herencia de Eïra.
+
+###### Apariencia y naturaleza
+
+Los Élficos son humanoides de Escala Mediana. Sus poblaciones presentan diversidad física, fruto de su historia, sus ambientes y su adaptación.
+
+Su ascendencia les proporciona una sensibilidad particular ante ciertos detalles naturales perceptibles por la vista o el oído. También pueden advertir alteraciones mágicas significativas que afectan directamente a la vida. Estas capacidades no implican que sus sentidos sean superiores en cualquier circunstancia ni que todos los Élficos dominen la magia.
+
+Necesitan alimento, agua, aire, descanso y cuidados. Como los demás pueblos, pueden sufrir enfermedades, heridas y agotamiento.
+
+###### Las tradiciones élficas
+
+**Altos Elfos.** Muchas de sus tradiciones están vinculadas al estudio, la investigación y la transformación deliberada. En sus comunidades pueden coexistir escuelas, laboratorios y talleres que debaten cuánto debería intervenirse en los procesos de la vida. El conocimiento puede contribuir a sanar, conservar o transformar, pero también puede emplearse de manera irresponsable.
+
+**Elfos Silvanos.** Sus comunidades han desarrollado maneras de integrar viviendas, cultivos y vías de comunicación con los ecosistemas vivos. No rechazan por naturaleza las ciudades, las máquinas ni la metalurgia. Entre sus preocupaciones pueden encontrarse la conservación de los recursos, su aprovechamiento y la convivencia entre el crecimiento de los asentamientos y los ciclos naturales.
+
+**Elfos Oscuros.** Descienden de poblaciones que se adaptaron a regiones profundas. Sus antepasados desarrollaron formas de vida vinculadas a galerías, asentamientos y rutas subterráneas. Las causas concretas de esas migraciones y adaptaciones no están establecidas de manera única. Sus comunidades conservan memorias diferentes de su pasado. La oscuridad de su entorno no determina su moralidad ni su relación con otras poblaciones.
+
+**Elfos Comunes y comunidades mixtas.** Numerosas poblaciones reúnen varias tradiciones o no se identifican con ninguna. Un Élfico puede criarse en una ciudad cosmopolita, entre pueblos diferentes, y construir una identidad propia sin adscribirse a una de las ramas anteriores.
+
+Estas denominaciones no constituyen variantes mecánicas distintas. El término «mixtas» describe comunidades y pertenencias culturales; no establece por sí solo la existencia de descendencia entre ascendencias diferentes.
+
+###### Eïra y los ciclos de la vida
+
+Eïra no representa únicamente el crecimiento, la fertilidad o la belleza de la naturaleza. Su principio comprende el nacimiento y la muerte, la adaptación y la descomposición, la protección y la depredación.
+
+Sus cultos sostienen que la vida debe poder continuar sus ciclos. Proteger un ecosistema no significa impedir toda muerte, sino preservar las condiciones que permiten su renovación.
+
+Entre sus tradiciones sacerdotales se distinguen tres grandes familias: los Custodios de la Hoja, vinculados a los ecosistemas y lugares naturales; los Guardianes de la Savia, dedicados al conocimiento, la sanación y la continuidad; y los Hermanos de la Sangre, relacionados con la fauna, la adaptación y el equilibrio entre especies.
+
+Eïra no posee una iglesia universal. Sus seguidores pueden organizarse en santuarios, círculos y órdenes regionales con interpretaciones diferentes de sus enseñanzas.
+
+Tres celebraciones aparecen en numerosas tradiciones de Eïra:
+
+- **Primer Brote:** dedicado a los nacimientos, las siembras y los nuevos comienzos.
+- **Plenitud:** dedicado a la madurez, la abundancia y la responsabilidad sobre aquello que ha prosperado.
+- **Retorno a la Tierra:** dedicado a la cosecha final, la muerte, la descomposición y la renovación.
+
+Sus fechas y costumbres varían según las regiones y los ciclos naturales. No todos los Élficos veneran a Eïra y ninguna de estas tradiciones concede magia o capacidades religiosas por nacimiento.
+
+###### Sociedad, cultura y presencia en Tierra Mágica
+
+Los Élficos no forman una única civilización. En Erelia pueden encontrarse comunidades vinculadas a ríos y bosques, mientras que en Lysendra conviven estudiantes, investigadores y especialistas de numerosas ascendencias.
+
+En una época de expansión arcano-industrial, la convivencia entre el desarrollo tecnológico y los ecosistemas despierta debates entre diferentes sociedades. En Erelia, por ejemplo, la industrialización de los bosques y las nuevas líneas ferroviarias plantean decisiones sobre el aprovechamiento de los recursos y la conservación del territorio.
+
+Un Élfico puede dedicarse a la ingeniería, el comercio, la medicina, la navegación, la investigación o cualquier otra profesión. Ninguna región, idioma, oficio o forma de gobierno le pertenece en exclusiva.
+
+Como ejemplo de una posible costumbre local, algunas comunidades mantienen Archivos de Estaciones donde registran cambios ambientales y errores de generaciones anteriores. Es una institución posible, no universal, que no concede gratuitamente Historia, Naturaleza ni magia.
+
+###### Interpretar a un Élfico
+
+Tu personaje puede ser una investigadora que busca comprender una transformación inexplicable, un defensor de los bosques que negocia con una compañía ferroviaria, una mensajera de las profundidades o un ingeniero convencido de que la tecnología y la naturaleza pueden coexistir.
+
+También puede cuestionar las costumbres de su comunidad, dedicarse al arte, buscar riqueza o emprender un viaje por motivos que no guarden relación con Eïra.
+
+Su ascendencia describe de qué pueblo procede, pero su Origen y Trasfondo explican dónde creció y qué experiencias lo formaron.
+
+**Semilla de aventura:** un Archivo de Estaciones registra un deterioro imposible de explicar. Tu Resonancia de la Savia advierte una alteración, pero las pruebas disponibles apuntan a causas contradictorias. Investigar exige cooperación, no una respuesta heredada de la sangre.
+
+###### Características raciales
+
+| Característica | Valor |
+|---|---|
+| Escala | Mediana |
+| Movimiento | 6 |
+
+###### Capacidades especiales
+
+**Sentidos Élficos.** Obtenés +1 a las pruebas de Percepción (PER) únicamente cuando distinguir detalles naturales sutiles mediante vista u oído sea determinante para la resolución.
+
+**Resonancia de la Savia.** Podés advertir una alteración mágica significativa que afecte directamente a seres vivos, procesos vitales o un ecosistema, siempre que el área afectada sea razonablemente perceptible.
+
+###### Ejemplos de utilización
+
+- Una exploradora élfica observa marcas naturales sutiles sobre la corteza de un árbol. Si distinguirlas es determinante para su prueba, aplica +1 PER. Si la dificultad consiste en descifrar una escritura arcana, no recibe ese beneficio.
+- Un Elfo observa vegetación afectada por una alteración mágica significativa. Si el área es perceptible, Resonancia de la Savia puede advertirle que existe una anomalía. Identificar su causa requiere los conocimientos, la investigación o la magia apropiados.
+- Una mensajera élfica de las profundidades atraviesa una galería sin iluminación. Su ascendencia no concede Visión en la Oscuridad: necesita luz, equipamiento adecuado o una capacidad adquirida conforme a las reglas.
+
+###### Límites y restricciones
+
+Sentidos Élficos no es un aumento permanente de PER y no mejora Iniciativa, ataques ni Defensa. Tampoco permite percibir estímulos que una barrera impide detectar.
+
+Resonancia de la Savia no revela automáticamente el hechizo, la Fuente, el responsable, la posición exacta ni la solución. No equivale a Detectar Magia, curar, diagnosticar una enfermedad ni comunicarse con las plantas. No concede Maná, Acciones, Reacciones adicionales ni efectos sostenidos gratuitos.
+
+Ser Alto, Silvano, Oscuro o Común no concede INT, AGI, rangos de Naturaleza, Arcana o Sigilo, magia ni moral automática. Las reglas generales de sustento, descanso, Vida, Incapacitación, Trauma y equipo siguen aplicándose.
+
+**Para crear tu personaje:** elegí una Ascendencia, un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Los conocimientos, las Habilidades, la magia, las profesiones y cualquier Rasgo adicional se adquieren conforme a sus reglas y requisitos.
 
 ##### Orcos
 
@@ -11191,7 +11310,7 @@ La obra de Eïra se expresa mediante tres imágenes: **Hoja, Savia y Sangre**, t
 
 **La Hoja** dio origen a los Feéricos. Feérico es una gran familia de pueblos y no una anatomía única. Entre sus formas conocidas se encuentran Hadas, Sátiros, Dríades, Trents, Náyades, Nereidas, Silfos, Duendes del bosque, linajes Centáuricos, Espíritus florales y Feéricos estacionales. No todo espíritu natural es un Feérico y no todo Feérico es un espíritu.
 
-**La Savia** dio origen a los Élficos. Las tradiciones reconocen Altos Elfos, Elfos Silvanos, Elfos Oscuros y numerosas poblaciones no adscritas necesariamente a esas ramas. Sus diferencias proceden de historia, cultura, migración, adaptación y exposición a distintos ambientes o formas de magia; ninguna rama élfica posee una moral determinada por nacimiento. La causa concreta de la adaptación de los Elfos Oscuros a las profundidades permanece abierta.
+**La Savia** dio origen a los Élficos. Las tradiciones reconocen Altos Elfos, Elfos Silvanos, Elfos Oscuros y numerosas poblaciones no adscritas necesariamente a esas ramas. Sus diferencias proceden de historia, cultura, migración, adaptación y exposición a distintos ambientes o formas de magia; ninguna rama élfica posee una moral determinada por nacimiento. El Cisma de la Savia contribuyó a la separación histórica de las comunidades élficas y a las migraciones hacia las profundidades; las causas particulares de todas esas adaptaciones no se han establecido. Véase «El Cisma de la Savia» en Historia de Tierra Mágica.
 
 **La Sangre** dio origen a los Terios, llamados Anihombres en muchas culturas. Un Terio pertenece a un pueblo de ascendencia animal y no es un humano transformado. Un Terio lupino, por ejemplo, no es un hombre lobo; la licantropía, si existe, constituye un fenómeno diferente. Los Terios se describen mediante **Linaje** y **Variedad**, y sus rasgos anatómicos deben ser funcionales y coherentes con el cuerpo que los posee. Las listas de linajes son abiertas y no convierten cada animal posible en una especie mecánica independiente.
 
@@ -13093,6 +13212,84 @@ dificultad para estabilizar la resonancia propia durante el desarrollo; no repre
 Maná que crece por encima de su máximo. En humanos se vigila especialmente durante la infancia y
 antes de los quince años; otros pueblos siguen ritmos acordes con su propia madurez biológica y
 mágica.
+### El Cisma de la Savia
+
+#### Antes de la separación
+
+Durante las antiguas edades del mundo, los Élficos todavía se reconocían como un único pueblo descendiente de la Savia de Eïra. No constituían necesariamente un reino unificado: sus ciudades, santuarios y comunidades conservaban autoridades y tradiciones propias, aunque compartían relatos de origen, vínculos de parentesco y caminos de intercambio.
+
+En tiempos de la Edad de los Pactos, antes de la Fractura del Cielo, una extensa región habitada por estas comunidades comenzó a experimentar un deterioro que alteró su historia. Los registros no permiten establecer una fecha exacta ni delimitar con certeza todos los territorios afectados.
+
+#### La Marchitez
+
+Los primeros testimonios describen cosechas que germinaban sin llegar a madurar, árboles que florecían fuera de estación y fuentes de agua rodeadas de vegetación incapaz de regenerarse. Allí donde los observadores esperaban encontrar un ritmo natural, descubrieron alteraciones persistentes en las corrientes mágicas vinculadas a la vida.
+
+El fenómeno recibió, en muchas crónicas élficas posteriores, el nombre de la Marchitez. No fue una enfermedad ordinaria ni una señal inequívoca de que Eïra hubiera abandonado a sus hijos. Su verdadera causa sigue siendo desconocida. Las explicaciones que la atribuyen a experimentos antiguos, estructuras de los Fundadores, intervenciones divinas o fenómenos naturales de la magia son hipótesis, no hechos confirmados.
+
+La pérdida de alimento y de tierras habitables provocó desplazamientos de población. Las comunidades que antes intercambiaban recursos comenzaron a competir por refugios, rutas y lugares donde las corrientes todavía podían sostener cultivos.
+
+#### El Consejo de la Savia
+
+Representantes de distintas comunidades intentaron acordar una respuesta común en una asamblea que la tradición recuerda como el Consejo de la Savia. No todos los pueblos élficos estuvieron representados, ni todos sus integrantes compartían las mismas creencias.
+
+De sus debates surgieron tres grandes líneas de actuación.
+
+La Senda de la Transformación defendía la investigación y la intervención deliberada en los procesos vitales. Sus partidarios sostenían que el conocimiento debía emplearse para restaurar aquello que la Marchitez estaba destruyendo.
+
+La Senda del Equilibrio proponía proteger las regiones todavía saludables, restaurar los ciclos naturales y abandonar temporalmente los territorios incapaces de mantener a sus habitantes. Consideraba peligrosa toda intervención cuyos efectos sobre la vida no pudieran comprenderse.
+
+La Senda de la Supervivencia centraba sus esfuerzos en establecer rutas de evacuación y refugios bajo tierra, donde ciertas corrientes se mantenían relativamente estables. Sus partidarios no renunciaban necesariamente a recuperar la superficie, pero consideraban que preservar a las personas debía preceder a cualquier disputa sobre el futuro.
+
+Estas corrientes eran alianzas de opinión y de intereses, no ramas biológicas. Una familia podía dividirse entre ellas y una comunidad podía combinar sus propuestas.
+
+#### La Ruptura del Acuerdo
+
+Los intentos de cooperación no lograron contener la crisis. En una región ya afectada, un proyecto experimental destinado a recuperar la fertilidad y estabilizar las corrientes produjo efectos inesperados sobre zonas habitadas. Hubo nuevas pérdidas y desplazamientos.
+
+El desastre agravó la Marchitez en el territorio intervenido, pero no demuestra que quienes realizaron el experimento hubieran causado la anomalía original. Las crónicas discrepan sobre las advertencias que se conocían, la necesidad de actuar y las responsabilidades de quienes autorizaron el proyecto.
+
+Algunas autoridades exigieron detener las intervenciones y entregar los centros de investigación a una administración común. Otras se negaron, convencidas de que perder acceso a sus conocimientos condenaría a las poblaciones que dependían de ellos.
+
+La escasez terminó de quebrar los acuerdos. Rutas, depósitos y tierras fértiles se convirtieron en objetivos estratégicos. Las primeras agresiones provocaron represalias y estas dieron paso a una guerra civil entre facciones élficas. Comunidades que habían permanecido neutrales fueron obligadas a tomar partido, defenderse o abandonar sus hogares.
+
+#### La Guerra de las Raíces
+
+Las crónicas recuerdan el conflicto armado como la Guerra de las Raíces. No fue una contienda simple entre tres ejércitos perfectamente organizados. Hubo coaliciones cambiantes, autoridades enfrentadas, comunidades neutrales, desertores y pactos locales que protegieron a personas de distintas tendencias.
+
+Los combatientes disputaron corredores de evacuación, depósitos de alimentos, fuentes de agua y centros de conocimiento. Hubo lugares cuyos dirigentes admitieron refugiados de sus enemigos y otros que cerraron sus fronteras para reservar los recursos a sus propias poblaciones.
+
+El episodio conocido como la Noche de las Puertas Cerradas representa uno de los recuerdos más dolorosos de la guerra. En un paso que comunicaba la superficie con una red de refugios subterráneos, las autoridades cerraron los accesos mientras todavía llegaban familias desplazadas. Las crónicas no coinciden en si la decisión respondió a un ataque inminente, al riesgo de derrumbe o al temor a no poder sostener a quienes buscaban refugio. Sí coinciden en que la separación dejó familias a ambos lados.
+
+No todas las comunidades de las profundidades participaron de aquella decisión, ni todos los habitantes de la superficie rechazaron a los refugiados. La tragedia pertenece a la historia de lugares y responsables concretos, no a una culpa hereditaria de sus descendientes.
+
+La guerra terminó de manera desigual. El agotamiento, la pérdida de territorios y los desplazamientos redujeron la posibilidad de restablecer los antiguos acuerdos. Algunas comunidades alcanzaron treguas; otras conservaron resentimientos que sobrevivieron mucho después de los combatientes originales.
+
+#### Las grandes migraciones
+
+En las generaciones posteriores, numerosas comunidades se reorganizaron alrededor de centros de estudio y reconstrucción. De algunas de ellas proceden las tradiciones que hoy se asocian a los Altos Elfos.
+
+Otras comunidades conservaron o buscaron territorios en los que era posible recuperar ecosistemas y adaptar sus asentamientos a los ciclos naturales. De parte de esas poblaciones proceden las tradiciones silvanas.
+
+En las profundidades, los refugiados y exploradores establecieron hogares duraderos. Aprendieron a conservar agua, asegurar la circulación del aire, cultivar en condiciones particulares y mantener rutas de intercambio con otros asentamientos. De algunas de estas comunidades descienden los actuales Elfos Oscuros.
+
+No todos los antepasados de los Oscuros llegaron bajo tierra durante el Cisma, ni todos lo hicieron por la misma razón. Tampoco todos los Altos o Silvanos descienden exclusivamente de quienes apoyaban una senda determinada. Durante siglos continuaron los contactos, las migraciones, las uniones entre poblaciones élficas y la formación de comunidades nuevas.
+
+El Cisma de la Savia designa el proceso histórico de crisis, ruptura, guerra y migraciones que contribuyó a consolidar esas diferencias; no un instante en el que un pueblo se transformó en tres especies.
+
+#### La Fractura del Cielo
+
+Mucho tiempo después, hacia el año -900 C., la Fractura del Cielo redistribuyó las corrientes mágicas y alteró territorios y rutas de todo el mundo conocido. Su impacto afectó también a las comunidades élficas, intensificando ciertos aislamientos y favoreciendo nuevos contactos y migraciones.
+
+No existe una relación causal demostrada entre la Marchitez y la Fractura del Cielo. La primera no explica por sí sola la segunda, ni la segunda constituye el origen único de las ramas élficas.
+
+#### La memoria del Cisma
+
+En el año 612 C., las sociedades élficas no mantienen una relación uniforme entre sí. Algunas conservan alianzas académicas, comerciales o familiares; otras disputan documentos, territorios o bienes que consideran parte de su herencia. Hay comunidades cosmopolitas donde las distinciones entre Altos, Silvanos y Oscuros apenas tienen importancia, y otras donde la memoria del Cisma constituye una parte central de la identidad colectiva.
+
+Los relatos de la guerra conservan versiones contradictorias de las responsabilidades y las pérdidas. Las antiguas ruinas, los registros recuperados y las rutas clausuradas pueden revelar información capaz de alterar interpretaciones aceptadas durante generaciones.
+
+Ninguna rama posee en exclusiva la herencia del Pueblo Élfico Primordial. El estudio de su historia no exige decidir qué pueblo merece existir, sino comprender cómo distintas comunidades sobrevivieron a una tragedia común y qué hicieron después con esa memoria.
+
 La Fractura del Cielo
 Hace aproximadamente mil quinientos años ocurrió la Fractura del Cielo, el acontecimiento más
 importante de la historia conocida. Durante tres noches se observaron auroras a plena luz del día,
@@ -13319,6 +13516,7 @@ Se ratifican visualmente en el mapa único las formas y la distribución general
 
 | Fecha | Hecho |
 |---|---|
+| Edad de los Pactos, antes de la Fractura del Cielo (fecha imprecisa) | Cisma de la Savia: Marchitez de origen desconocido, Guerra de las Raíces, desplazamientos y consolidación de tradiciones élficas. |
 | c. -900 C. | Fractura del Cielo; redistribución de corrientes mágicas, aparición de zonas de alta saturación, islas flotantes, nuevos depósitos de cristal y exposición o activación de ruinas antiguas. |
 | c. -900 a -700 C. | Recomposición posterior a la Fractura; desplazamientos de población, recuperación de pasos seguros y reconocimiento progresivo de nuevos recursos arcanos. |
 | c. -700 C. | Primeros acumuladores ambientales estables. |
