@@ -4577,8 +4577,22 @@ Cuando dos Habilidades parecen posibles, se elige la que corresponda al **objeti
 | Ejecutar un Ritual mágico | Ritualismo |
 | Conducir un carro | Manejo |
 | Pilotar un dirigible | Pilotaje |
+| Escalar mediante fuerza y apoyo | Atletismo |
+| Mantener equilibrio en una cornisa | Acrobacia |
+| Evitar ser detectado en una zona vigilada | Sigilo |
+| Contextualizar una ruina por sus antecedentes | Historia |
+| Interpretar un símbolo doctrinal conocido | Religión |
+| Atacar con arma de perfil ligero, marcial, pesado o a distancia | Habilidad indicada por el perfil del arma |
 
 Si cambiar de Habilidad no cambia de verdad el método, la información, las herramientas o el riesgo, no permite repetir gratuitamente una prueba fallida.
+
+#### Una situación, varias tareas
+
+En una ruina, Iria descubre indicios de que una puerta fue manipulada. Investigación puede localizar las marcas; Latrocinio puede operar el mecanismo si es accesible y se cumplen sus requisitos; Historia puede proporcionar contexto sobre la construcción; Arcana puede analizar una manifestación sobrenatural que realmente sea perceptible. No es obligatorio utilizar todas estas Habilidades: cada una resuelve una pregunta diferente cuando resulte pertinente.
+
+Si el objetivo inmediato es abrir la puerta mediante su mecanismo, no se suman todos los bonos mencionados a Latrocinio. Tampoco se permite sustituir una prueba fallida por Historia únicamente porque el personaje tenga mejor rango en ella. Un colaborador competente puede aportar Ayuda cuando su intervención sea significativa, conforme al capítulo 2.
+
+Antes de resolver, formulá la pregunta concreta: **¿qué intenta conseguir el personaje y mediante qué método?** Si no se puede distinguir el resultado de dos supuestas tareas, probablemente se trata de una misma resolución.
 
 ### Gastar PD en Especializaciones
 
@@ -4592,6 +4606,14 @@ El máximo de 2 Especializaciones por Habilidad madre es un límite de **creaci�
 
 Una Especialización no concede por sí misma un bono numérico universal.
 
+#### Ampliar competencias durante la campaña
+
+Consultá las Especializaciones de la Habilidad madre en la guía anterior y verificá su rango base. Por ejemplo, Darek empezó con Atletismo Entrenada y Escalada. Puede adquirir Natación por 1 PD y, después de comenzar la progresión, también Carrera y resistencia por otro PD, porque el límite de dos por madre corresponde sólo a la creación inicial. No puede comprar Escalada de nuevo. Su bono de Atletismo sigue siendo +2 mientras mantenga Entrenado, con independencia del número de sus Especializaciones.
+
+Una Habilidad Aprendiz cuesta 1 PD acumulado. Si querés adquirir una Especialización que exige Entrenado, primero pagá 2 PD para mejorarla (coste acumulado 3 menos 1 ya pagado) y luego 1 PD por la Especialización. Es una inversión adicional total de 3 PD. Un modificador de equipo equivalente a un bono alto no reemplaza el rango base.
+
+Canalización y Ritualismo no poseen Especializaciones básicas. Para Gran Maestro seguí sus puertas y costes generales sin inventar una Especialización que el catálogo no contempla.
+
 ### Gastar PD en Técnicas
 
 Costes normales:
@@ -4602,6 +4624,17 @@ Costes normales:
 - Legendaria: 8+ PD.
 
 El coste no reemplaza los requisitos. Si una Técnica exige otra Técnica, un rango de Habilidad, Familiar Mágico, Vínculo u otra condición, debe cumplirse al adquirirla y utilizarla según corresponda.
+
+#### Planificar una compra de Técnica
+
+1. Elegí una Técnica del catálogo del capítulo 13 y verificá sus requisitos de adquisición.
+2. Si falta una capacidad previa, adquirila primero cuando sea posible y computá su coste separado.
+3. Pagá los PD de la Técnica y registrala junto con su activación, disparador y efecto.
+4. Durante el juego, comprobá las condiciones de uso: poseer una Técnica no permite activarla sin la Acción, Reacción, arma, objetivo o situación que corresponda.
+
+Como alternativa de progresión, Darek llega a nivel 2 con 29 PD totales y 25 gastados. Ya posee Parada, por lo que puede adquirir **Contraataque**, Avanzada, por 3 PD y reservar 1 PD. Si usa ese punto para Especialización Natación, termina con 29 PD gastados. Contraataque sólo permite el ataque inmediato cuando Parada convierte un impacto en fallo, dentro de la misma Reacción; no concede una nueva Reacción ni una cadena reactiva. Si no tuviera Parada, sus 3 PD no bastarían para saltarse el requisito.
+
+El grado y el coste de una Técnica no equivalen por sí solos al rango de una Habilidad. Consultá siempre sus requisitos concretos.
 
 ### Gastar PD en Magia
 
@@ -4629,6 +4662,19 @@ Además, poder lanzar un hechizo sigue sujeto a competencia operativa:
 usando Canalización para Método Directo y Ritualismo para Método Ritual.
 
 Por tanto, comprar un hechizo de grado alto no permite ignorar el rango operativo que exige.
+
+#### Desarrollar el repertorio mágico
+
+Al ampliar la magia del personaje, distinguí cuatro aspectos:
+
+- **Fuente:** debe ser válida y cumplir sus condiciones; un Rasgo o pacto requerido no se obtiene por adquirir una Disciplina.
+- **Disciplina:** cuesta 2 PD y abre la posibilidad de aprender sus hechizos, sin otorgarlos de forma automática.
+- **Hechizo:** se adquiere individualmente con su coste de aprendizaje y requisitos.
+- **Competencia operativa:** el rango base del Método Directo o Ritual permite ejecutarlo; no reemplaza los requisitos de aprendizaje, objetivos, componentes, Tiempo o Maná del hechizo.
+
+Considerá una progresión alternativa de Iria: si llega a nivel 3 conservando los 25 PD gastados de creación, tiene 33 − 25 = 8 PD disponibles. Puede mejorar Canalización de Entrenada a Experta por 7 − 3 = 4 PD y adquirir **Aguja Gélida**, Avanzada de Evocación, por 3 PD, cumpliendo sus requisitos. Le queda 1 PD y termina con 32 gastados de 33. El hechizo requiere 5 Maná al lanzarse, no 3; estos 3 PD sólo representan el conocimiento adquirido. Su Maná máximo permanece 12 si no cambió VOL ni otra capacidad que lo modifique.
+
+Una cuarta Disciplina puede adquirirse después de la creación si se satisfacen sus requisitos: su coste 2 PD no incluye hechizos. Un personaje que ya conoce magia Directa y desea realizar un hechizo de Método Ritual debe verificar Ritualismo por separado. El capítulo 11 regula la ejecución mágica, el 12 define las entradas del Grimorio y el 15 desarrolla los Rituales. Las compras deben respetar los costes y requisitos específicos de esos capítulos.
 
 ### Gastar PD en Atributos después de creación
 
