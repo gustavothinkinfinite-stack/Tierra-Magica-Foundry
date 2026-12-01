@@ -3851,6 +3851,10 @@ Atletismo no:
 - sustituye Acrobacia para equilibrio o aterrizajes;
 - convierte una carga físicamente imposible en posible.
 
+**Aplicación en juego.** Una exploradora puede trepar una pared rocosa accesible con FUE + Atletismo; si el paso ya ofrece peldaños firmes y no existe presión ni riesgo relevante, quizá no necesita tirar. Darek, con FUE 3 y Atletismo Entrenado (+2), obtiene 5 y 6 en los dados: total 16. Contra DF 14 hipotética supera una trepa exigente con margen 2 (Ajustado). La Especialización Escalada no suma un bono adicional.
+
+**Frontera con otras competencias.** Escalar por fuerza y apoyo es Atletismo; conservar el equilibrio en una cornisa estrecha suele ser Acrobacia. La planificación de una jornada de montaña corresponde normalmente a Supervivencia. En Empujar o Agarrar aplicá las reglas del capítulo 7: la diferencia de Escala y la Defensa de Maniobra no desaparecen por una Habilidad elevada. El Movimiento y las distancias de viaje se rigen por el capítulo 6.
+
 **Especializaciones:** Escalada; Natación; Carrera y resistencia.
 
 #### Acrobacia
@@ -3878,6 +3882,10 @@ Acrobacia no concede:
 - Movimiento adicional;
 - la capacidad de atravesar físicamente un espacio imposible.
 
+**Aplicación en juego.** Un personaje cruza una viga húmeda: AGI + Acrobacia puede determinar si conserva el equilibrio cuando existe riesgo de caer. Si cae 5 espacios y cumple las condiciones de Caída controlada, la DF es 16 (10 + 2 × (5 − 2)). Un resultado 21 da margen 5, éxito Claro: reduce en 2 los espacios efectivos antes de calcular daño según el capítulo 10. No elimina la caída completa ni la convierte en movimiento gratuito.
+
+**Frontera con otras competencias.** Acrobacia permite maniobrar en vuelo solamente si una regla ya permite volar; no sustituye Pilotaje al controlar un dirigible ni Atletismo al sostener una carga. Una maniobra de Derribar mediante coordinación sigue su procedimiento, oposición y coste específicos; no se resuelve como una prueba libre de esquiva.
+
 **Especializaciones:** Equilibrio; Caídas y aterrizajes; Maniobras aéreas.
 
 #### Sigilo
@@ -3899,6 +3907,10 @@ Cuando otra criatura busca activamente al personaje, la oposición utiliza la co
 La DF aumenta o disminuye según luz, ruido, cobertura, distancia, superficie y atención de los observadores.
 
 Sigilo no permite desaparecer a plena vista sin una explicación física o mágica.
+
+**Aplicación en juego.** Iria (AGI 3, Sigilo Entrenada +2) aprovecha vegetación y ruido ambiental para aproximarse a un puesto sin ser vista. Si el DJ establece DF 16 por las circunstancias y los dados suman 11, el total 16 logra un éxito Ajustado. Su Camuflaje natural describe experiencia específica, no un +1 automático. Si un guardia realiza una búsqueda activa, se utiliza la oposición apropiada en lugar de garantizar que la primera tirada lo mantiene oculto durante toda la escena.
+
+**Frontera con otras competencias.** Sigilo permite evitar ser detectado; Engaño puede ser pertinente para pasar ante alguien visible mediante una identidad falsa, y Latrocinio para manipular una cerradura o sistema de seguridad. Una prueba de Sigilo no abre esa cerradura ni sustituye la búsqueda de rastros con Supervivencia. La distancia, la cobertura y la posibilidad real de percepción importan antes de resolver la oposición.
 
 **Especializaciones:** Movimiento silencioso; Infiltración urbana; Camuflaje natural.
 
@@ -3927,6 +3939,10 @@ Rastrear no produce coordenadas perfectas. La calidad y antigüedad de las huell
 
 Supervivencia no sustituye Naturaleza para identificar científicamente una especie ni Medicina para tratar una lesión.
 
+**Aplicación en juego.** Darek examina huellas en una ruta; utiliza PER 2 + Supervivencia Entrenada (+2). Si los dados suman 13 contra DF 14 de ejemplo, obtiene 17 (margen 3). Puede seguir señales disponibles, pero no recibe posición exacta de una criatura que ya no dejó rastros. Una lluvia posterior puede alterar la información y justificar una nueva resolución si cambia significativamente la situación.
+
+**Frontera con otras competencias.** Supervivencia ayuda a elegir una ruta, preparar el campamento y gestionar amenazas observables del entorno. Identificar la especie de una huella corresponde a Naturaleza; relacionar esa huella con una intrusión y otros indicios corresponde a Investigación. Encontrar agua no garantiza potabilidad ni crea recursos inexistentes. Para kilómetros diarios, ritmo, provisiones y consecuencias ambientales consultá las reglas de viaje del capítulo 6.
+
 **Especializaciones:** Bosque; Montaña; Desierto; Regiones frías.
 
 #### Naturaleza
@@ -3953,6 +3969,10 @@ Naturaleza no:
 - sustituye Alquimia para formular reactivos;
 - revela propiedades mágicas que requieran Arcana.
 
+**Aplicación en juego.** Una naturalista estudia hojas dañadas y marcas sobre una planta. INT + Naturaleza puede identificar su especie y una explicación biológica plausible; PER + Naturaleza puede servir para reconocer detalles observables si ése es el desafío. Si el resultado sugiere una anomalía mágica, reconocer la alteración ecológica no equivale a identificar un hechizo ni su autor.
+
+**Frontera con otras competencias.** Naturaleza puede reconocer una planta conocida; Supervivencia localizar recursos durante un viaje; Alquimia preparar un reactivo; Medicina diagnosticar el efecto de una sustancia en un paciente; Arcana interpretar su mecanismo sobrenatural. Son tareas distintas. Una Especialización en Ecosistemas mágicos no otorga Canalización, percepción sobrenatural ni hechizos.
+
 **Especializaciones:** Botánica; Zoología; Ecosistemas mágicos.
 
 #### Investigación
@@ -3975,6 +3995,10 @@ Usos frecuentes:
 **INT + Investigación** se usa cuando el desafío es comprender cómo se relacionan las pruebas.
 
 Investigar no crea pistas que no existen. Un fallo no borra evidencia; puede significar que no se identifica su importancia, que hace falta más tiempo o que el personaje llega a una conclusión insuficiente según la situación.
+
+**Aplicación en juego.** Una investigadora examina una habitación buscando partículas, objetos desplazados o marcas: PER + Investigación cuando importa localizar el indicio. Después contrasta una carta y los horarios de varios testigos con INT + Investigación si resolver esa relación constituye una tarea realmente distinta. Un resultado Dominante puede aclarar contradicciones entre pruebas accesibles, pero no identifica a un culpable sin evidencia suficiente.
+
+**Frontera con otras competencias.** Investigación encuentra y conecta indicios; Empatía interpreta conductas; Historia aporta contexto histórico; Latrocinio desactiva un mecanismo de seguridad que ya se detectó. Reconocer un código puede depender de la formación y las fuentes disponibles; una tirada alta no concede una lengua desconocida. Un fallo no se remedia repitiendo el mismo registro sin un cambio significativo. Aplicá las reglas de proyectos de investigación del capítulo 18 cuando corresponda una investigación prolongada y estructurada.
 
 **Especializaciones:** Archivística; Investigación forense; Criptoanálisis y correlación.
 
