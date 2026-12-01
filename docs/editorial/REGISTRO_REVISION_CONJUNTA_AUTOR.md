@@ -1515,3 +1515,127 @@ Un Orco no obtiene Intimidación, competencia marcial ni una conducta violenta p
 - **Guerra de las Cadenas**: ruptura del monopolio de rutas y refugios, rebeliones combinadas y alianzas; terminan sometimiento y programas en el territorio del Dominio, sin unificar a todos los Orcos ni abolir toda tiranía mundial. Los Juramentos de Sangre, comunidades Grises, Orcos Comunes y algunos Grandes Orcos intervienen de maneras distintas (incluso bandos opuestos); nadie hereda moral ni culpa. Relaciones actuales variables.
 - Decisiones sugeridas al autor: (1) origen de Sangre por juramento antiguo voluntario y resonancia heredada según tradiciones, sin poderes automáticos; (2) Grises por adaptación posterior a Fractura, o tradición cultural sin cambio biológico; (3) Grandes Orcos por combinación de rareza previa y transformaciones arcanas, por linaje natural exclusivamente o por creación arcana exclusivamente. (4) nombre y condición jugable futura. Recomendar "Grandes Orcos", no "Titanes" (ya vinculado a Gigantes). Fechas exactas, regímenes, gobernantes, ubicación, alcance y reglas pendientes.
 - No confundir el Cisma de la Savia con Guerra de las Cadenas ni atribuir a los Orcos la Fractura del Cielo. No se modifica Maestro, anexo, PDF/DOCX ni Foundry.
+
+
+### RJ-010 — Desarrollo histórico de la Guerra de las Cadenas (propuesta para aprobación)
+
+- Autor define: Orcos de Sangre por antiguo juramento y resonancia hereditaria; Grises por adaptación física y cultural posterior a Fractura; linajes extraordinarios por origen natural y transformaciones arcanas; denominación Grandes Orcos. Nuevos acontecimientos y nombres propuestos sujetos a aprobación: Juramento de la Sangre, Dominio del Yugo, cámaras de transformación, Pacto de los Caminos Libres, Guerra de las Cadenas, Apertura de los Pasos. Se conserva fecha de Fractura c. -900 C. y presente 612 C.; no se fija fecha exacta, geografía, líderes, procedimiento arcano, pigmentación rojiza, Escala ni capacidades diferenciadas. Grises: pigmentación grisácea frecuente, no universal. Herencia de Sangre y parte de Grandes Orcos narrativa, no automática mecánicamente. No altera Trolls/Ogros de Guerra.
+- Texto histórico propuesto (no aplicado):
+
+### La Guerra de las Cadenas
+
+#### Los primeros Hijos del Colmillo
+
+Mucho antes de la Concordia, las poblaciones orcas descendientes de los primeros Hijos del Colmillo se extendieron por territorios muy diferentes. Fundaron comunidades agrícolas, asentamientos fortificados, rutas de intercambio y confederaciones. Algunas otorgaron gran importancia a la guerra; otras encontraron en la resistencia colectiva una manera de preservar sus hogares y su independencia.
+
+Estas antiguas poblaciones constituyen el origen de numerosas comunidades que hoy se identifican como Orcos Comunes. La denominación no expresa una pureza superior ni niega la ascendencia compartida de los demás linajes.
+
+#### El Juramento de la Sangre
+
+Durante la Edad de los Pactos, algunas comunidades orcas establecieron un compromiso religioso y colectivo dedicado a Varkor. Sus integrantes ofrecían voluntariamente su sangre como símbolo de la voluntad de resistir juntos y proteger a quienes habían aceptado bajo su responsabilidad.
+
+Las tradiciones recuerdan este compromiso como el Juramento de la Sangre. Sus palabras y formas rituales variaron entre comunidades, pero compartieron la idea de que una promesa debía sostenerse incluso cuando hacerlo exigiera afrontar la oposición.
+
+Con el paso de las generaciones, en determinadas familias se manifestó una resonancia hereditaria particularmente intensa con el legado de Varkor. De estos linajes proceden los Orcos de Sangre. El juramento y la resonancia no son equivalentes: cualquier persona puede asumir un compromiso, mientras que la manifestación sobrenatural de esa herencia varía entre individuos. No constituye un Vínculo Divino automático ni una garantía de poder mágico.
+
+Algunas interpretaciones conservaron el sentido original de protección mutua; otras utilizaron el juramento como argumento para exigir obediencia. Sus descendientes heredaron una historia, no la obligación de aceptar una doctrina única.
+
+#### Las tierras de ceniza
+
+La Fractura del Cielo, hacia el año -900 C., alteró corrientes mágicas, territorios y antiguas rutas. Muchas poblaciones orcas perdieron asentamientos o debieron desplazarse en busca de agua, alimento y lugares seguros.
+
+Entre ellas, algunas comunidades se establecieron en regiones de piedra, ceniza y corrientes arcanas alteradas. En lugar de esperar a que sus antiguas tierras volvieran a ser habitables, desarrollaron nuevas formas de cultivar, conservar recursos, construir refugios y mantener comunicaciones.
+
+La adaptación prolongada a esos ambientes produjo cambios físicos en diferentes poblaciones. Las pigmentaciones grisáceas se volvieron frecuentes, aunque no universales, y contribuyeron a que estas comunidades fueran conocidas como Orcos Grises.
+
+No todos los asentamientos grises afrontaron las mismas condiciones ni se organizaron de la misma manera. Sus tradiciones se desarrollaron mediante experiencias diversas de supervivencia y reconstrucción. La pigmentación no determina por sí sola su identidad, sus capacidades ni su carácter.
+
+#### El nacimiento del Dominio del Yugo
+
+Durante la larga recomposición posterior a la Fractura, las disputas por las tierras habitables, las reservas de alimentos y los pasos seguros se multiplicaron.
+
+En una región afectada, varias autoridades establecieron una alianza destinada a defender corredores de abastecimiento y refugios. La organización comenzó coordinando su protección, pero sus dirigentes adquirieron un poder creciente sobre quienes dependían de esas rutas.
+
+Lo que había sido una medida de supervivencia terminó convirtiéndose en una estructura de sometimiento. Los tributos se hicieron obligatorios, se restringió la circulación de poblaciones, se impusieron trabajos forzados y se reclutaron combatientes contra su voluntad.
+
+Aquel poder sería recordado como el Dominio del Yugo.
+
+Sus dirigentes defendían una interpretación de Varkor según la cual quien lograba imponerse adquiría el derecho a exigir obediencia. Las autoridades utilizaron esta doctrina para justificar el control de comunidades y recursos.
+
+El Dominio no reunió a toda la ascendencia orca ni estuvo compuesto exclusivamente por Orcos. Entre sus colaboradores, adversarios y pueblos sometidos existieron comunidades de distintas ascendencias y tradiciones.
+
+#### Los Grandes Orcos y las cámaras de transformación
+
+Desde épocas antiguas existían relatos sobre Orcos de tamaño y resistencia excepcionales. Algunas familias transmitían una constitución extraordinaria mucho antes de la formación del Dominio del Yugo.
+
+Durante su expansión, los dirigentes del Dominio promovieron procedimientos arcanos destinados a aumentar la fuerza, el tamaño y la resistencia de determinados combatientes. Especialistas intentaron modificar individuos orcos mediante procesos de transformación cuyo funcionamiento completo permanece poco conocido en el presente.
+
+No todos los sometidos sobrevivieron. Entre quienes lo hicieron hubo resultados diferentes, y muchas alteraciones no perduraron de la misma manera en sus descendientes. En parte de los linajes, sin embargo, determinadas características extraordinarias llegaron a transmitirse.
+
+Estas poblaciones, junto con familias cuya constitución excepcional era anterior al Dominio, dieron origen a la diversidad que actualmente se conoce como Grandes Orcos.
+
+Los Grandes Orcos no constituyen una mezcla obligatoria con Ogros o Gigantes, ni representan una forma superior de la ascendencia orca. Su tamaño no determina su inteligencia, voluntad, moralidad o capacidad para gobernar. Tampoco todos poseen el mismo origen ni las mismas características físicas.
+
+Los descendientes de aquellos que fueron transformados no nacen vinculados al Dominio ni obligados a desempeñar la función que sus antiguos gobernantes pretendían imponerles.
+
+#### El Pacto de los Caminos Libres
+
+La resistencia al Dominio surgió en lugares diferentes. Algunas comunidades rechazaron los tributos; otras ocultaron a personas perseguidas, organizaron evacuaciones o se negaron a entregar nuevos combatientes.
+
+Entre los Orcos de Sangre, determinados grupos invocaron el Juramento de la Sangre para defender a quienes estaban bajo amenaza. Otros permanecieron al servicio de los gobernantes porque interpretaban su compromiso como obediencia a una autoridad.
+
+Comunidades grises utilizaron sus conocimientos de los territorios difíciles para mantener rutas alternativas. Muchos Orcos Comunes organizaron refugios y redes de abastecimiento. Algunos Grandes Orcos escaparon del servicio impuesto y participaron en la defensa de comunidades que habían sido sometidas.
+
+Estas iniciativas no pertenecieron exclusivamente a un linaje; tampoco todos sus miembros participaron en la resistencia. Otros pueblos afectados contribuyeron mediante conocimientos, alimentos, refugios y combatientes.
+
+Una serie de acuerdos entre comunidades resistentes fue recordada como el Pacto de los Caminos Libres. Sus participantes se comprometieron a no entregar a personas perseguidas al Dominio y a mantener abiertas rutas de evacuación y abastecimiento siempre que pudieran defenderlas.
+
+#### La Guerra de las Cadenas
+
+El Dominio intentó recuperar los corredores que escapaban de su control y destruir las comunidades que se negaban a reconocer su autoridad.
+
+Los enfrentamientos se extendieron y dieron lugar a la Guerra de las Cadenas. No fue una guerra entre linajes orcos, sino una lucha contra una estructura de sometimiento en la que participaron facciones y comunidades de diversos pueblos.
+
+Los resistentes comprendieron que derrotar a un ejército no bastaba mientras los gobernantes conservaran el control de los almacenes, los caminos y los lugares de refugio. Su estrategia combinó enfrentamientos armados, reapertura de rutas, alianzas, rescate de personas sometidas y ruptura de los acuerdos que sostenían al régimen.
+
+Las deserciones y las rebeliones internas debilitaron también al Dominio. Algunos de sus combatientes se negaron a obedecer órdenes contra poblaciones con las que mantenían vínculos familiares o comunitarios.
+
+La Apertura de los Pasos es recordada como uno de los acontecimientos decisivos del conflicto. En distintos corredores, comunidades aliadas recuperaron los accesos que el Dominio había utilizado para controlar el tránsito y el abastecimiento. La pérdida de esas rutas quebró su capacidad para sostener la guerra y exigir obediencia a los asentamientos dependientes.
+
+Con el tiempo, los principales centros del Dominio cayeron y sus estructuras de trabajo forzado y transformación impuesta fueron desmanteladas en los territorios recuperados. La victoria no fue simultánea ni absoluta: algunas autoridades negociaron su rendición, otras huyeron y parte de los conflictos locales continuó después de la caída del régimen.
+
+La Guerra de las Cadenas no terminó con toda forma de sometimiento en Tierra Mágica. Sí transformó la memoria política y religiosa de numerosas comunidades orcas.
+
+#### Dos interpretaciones de Varkor
+
+El legado de aquella guerra sigue siendo discutido. Para muchas tradiciones, la victoria de las comunidades resistentes demuestra que el principio del Conflicto permite desafiar incluso a quien parece invencible.
+
+Otras interpretaciones sostienen que el Dominio cayó porque no fue capaz de conservar la fuerza necesaria para mantener su poder. Desde esa perspectiva, la derrota no invalida necesariamente la doctrina de la conquista.
+
+Esta diferencia explica por qué Varkor puede ser venerado como Rompedor de Cadenas y, al mismo tiempo, invocado por quienes defienden el dominio mediante la victoria. No convierte a una deidad del Conflicto en una deidad exclusivamente liberadora ni establece una moral universal para sus hijos.
+
+#### Los descendientes de la guerra
+
+En el presente, año 612 C., los Orcos Comunes, de Sangre, Grises y Grandes Orcos forman parte de sociedades muy diversas. Algunos conservan recuerdos, juramentos o monumentos vinculados a la Guerra de las Cadenas; otros apenas conocen sus acontecimientos.
+
+Los Orcos de Sangre pueden interpretar su legado como protección, compromiso, obediencia o una tradición que ya no desean seguir. Los Grises pueden continuar en territorios difíciles o vivir en sociedades alejadas de aquellos ambientes. Los Grandes Orcos pueden pertenecer a familias antiguas o a linajes relacionados con las transformaciones del Dominio, sin que ninguna procedencia decida su futuro.
+
+Existen alianzas, rivalidades, intercambios y memorias contrapuestas entre estas poblaciones. Ninguna de ellas posee en exclusiva el legado de Varkor.
+
+La historia de los Hijos del Colmillo recuerda que la fuerza no decide por sí sola qué causa merece defenderse. Esa decisión pertenece a quienes la ejercen.
+
+- Texto condensado propuesto para la ficha de Orcos (no aplicado):
+
+###### La Guerra de las Cadenas
+
+Durante la Edad de los Pactos, algunas comunidades orcas establecieron el Juramento de la Sangre: un compromiso voluntario asociado a Varkor, la resistencia colectiva y la protección mutua. De determinadas familias en las que se manifestó una resonancia hereditaria especialmente intensa proceden los Orcos de Sangre.
+
+Mucho después, la Fractura del Cielo obligó a numerosas comunidades a abandonar sus hogares. De poblaciones adaptadas física y culturalmente durante generaciones a territorios alterados surgieron los Orcos Grises.
+
+En la recomposición posterior a la Fractura, una alianza de autoridades que controlaba rutas y refugios se convirtió en el Dominio del Yugo. Sus gobernantes impusieron el sometimiento y promovieron transformaciones arcanas de combatientes. Parte de los linajes extraordinarios surgidos de aquellos procedimientos, junto con familias de gran constitución anteriores al régimen, forman los actuales Grandes Orcos.
+
+La resistencia de diversas comunidades orcas y otros pueblos dio origen a la Guerra de las Cadenas. Mediante alianzas, recuperación de rutas y enfrentamientos armados, los resistentes quebraron el poder del Dominio.
+
+El conflicto dejó interpretaciones enfrentadas sobre el legado de Varkor: la fuerza como derecho a dominar o como medio para resistir el sometimiento. Los actuales linajes orcos no mantienen una única relación entre sí ni están obligados a continuar las luchas de sus antepasados.
+
+- Estado: pendiente aprobación histórica y posterior revisión consolidada de ficha ampliada Orcos; no se modifica Manual Maestro, anexo, cronología, PDF/DOCX ni Foundry. Al aplicar, actualizar las descripciones de los linajes del §28 y ficha sin fijar reglas; agregar referencia histórica y preservar anexo hasta consolidación.
