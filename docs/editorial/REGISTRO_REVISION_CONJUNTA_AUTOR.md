@@ -4101,3 +4101,40 @@ El Enano puede conocer un procedimiento público habitual sin tirar; interpretar
 
 
 - Estado: RJ-019 completada; Ascendencias 12/12 primera y segunda pasada, auditoría cerrada. Próxima unidad: «Paso 2 — Atributos» hasta antes de «Paso 3 — Presupuesto profesional: 25 PD». Anexo, Foundry y exportaciones intactos.
+
+## RJ-020 — Atributos
+
+- Fecha: 2026-12-01. Delegación editorial vigente. Límites únicos: «Paso 2 — Atributos» hasta antes de «Paso 3 — Presupuesto profesional: 25 PD». PDF REV-A012, Pathfinder y archivos individuales del Consejo no consultados; sin paginación nueva.
+- Interrogador: distinguir capacidad general y competencia. Investigador: cotejo de presupuesto inicial, máximo y reglas transversales de Ascendencias y desarrollo. Creador: tres distribuciones ilustrativas y explicación del método. Auditor: suma correcta no garantiza legalidad; comprobaciones de mínimo, máximo y presupuesto. Estratega: guía breve junto a la regla original. Contraargumento: los ejemplos pueden parecer clases obligatorias; se declara expresamente que no son paquetes. Riesgo: confundir método con sustitución de fórmulas fijas; se explicita su precedencia. No se altera balance ni canon.
+- Pruebas reproducibles: validar siete enteros entre 1 y 3 cuya suma sea 13; tres ejemplos válidos y tres inválidos comprobados mediante función JS. No son pruebas empíricas de juego.
+- Blob previo b6b34fa8b87bcf1b28e0196028bafa953a73d2d1; commit 347846666717f271aad51bd3c9992109e862788b; blob nuevo 6dcd213cb6a1df9afe0c41e250cddfe9e83dfd9f. Lectura posterior idéntica; texto previo conservado literalmente, inserción única.
+- Texto incorporado:
+
+#### Cómo distribuir tus seis aumentos
+
+Los Atributos representan capacidades generales, no profesiones. Antes de repartirlos, imaginá cómo suele actuar tu personaje: ¿resuelve problemas mediante esfuerzo físico, observación, conocimiento, concentración o trato con otras personas? Una capacidad elevada no sustituye el aprendizaje de una Habilidad.
+
+Anotá primero un 1 en cada casilla. Cada aumento eleva una casilla en un punto; pasar de 1 a 3 consume dos aumentos. En creación ordinaria ninguna casilla puede quedar por debajo de 1 ni por encima de 3. No hace falta elevar seis Atributos distintos.
+
+| Ejemplo de concepto | FUE | AGI | VIG | INT | PER | VOL | PRE | Aumentos |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Guardiana de caminos | 3 | 2 | 3 | 1 | 2 | 1 | 1 | 6 |
+| Investigador arcano | 1 | 1 | 2 | 3 | 2 | 3 | 1 | 6 |
+| Mediadora viajera | 1 | 2 | 1 | 2 | 2 | 2 | 3 | 6 |
+
+Son ejemplos, no paquetes obligatorios. La guardiana puede negociar, el investigador puede aprender a combatir y la mediadora puede desarrollar magia si adquieren las competencias correspondientes. Sus valores no conceden automáticamente Habilidades, Técnicas, Rasgos ni Hechizos.
+
+#### Elegir el Atributo según el método
+
+La Fuerza puede servir para desplazar una carga; la Agilidad, para mantener el equilibrio al cruzar una superficie estrecha. El Vigor representa la resistencia al esfuerzo, no la capacidad de identificar una enfermedad. El Intelecto ayuda a interpretar información; la Percepción, a advertir indicios. La Voluntad representa concentración y resistencia mental o espiritual; la Presencia, la capacidad de influir mediante la interacción social.
+
+Estas distinciones orientan la elección del Atributo cuando las reglas de una prueba permiten atender al método. No reemplazan una fórmula fija, una Habilidad exigida ni los requisitos de una capacidad. Consultá el Paso 3 y la guía de Habilidades para resolver combinaciones concretas.
+
+#### Comprobación antes de continuar
+
+Sumá los siete valores: en creación ordinaria deben dar 13. Comprobá también cada casilla individualmente. Una distribución de 4, 3, 2, 1, 1, 1, 1 suma 13, pero no es válida porque supera el máximo inicial normal. Una distribución de siete valores 2 tampoco es válida: suma 14 y consume siete aumentos. Un valor de 0 no permite recuperar aumentos durante la creación estándar.
+
+Los seis aumentos iniciales no son PD ni PR. Las mejoras posteriores se rigen por el capítulo de desarrollo y subida de nivel; no reutilices este presupuesto al subir de nivel.
+
+
+- Estado: RJ-020 completada. Ascendencias 12/12 en ambas pasadas, auditoría cerrada; RJ-019 cerrada. Próxima unidad: «Paso 3 — Presupuesto profesional: 25 PD» hasta antes de «Paso 4 — Rasgos: 3 PR». Anexo, Foundry y exportaciones intactos.
