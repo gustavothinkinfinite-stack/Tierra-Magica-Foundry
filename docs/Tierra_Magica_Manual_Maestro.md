@@ -475,6 +475,24 @@ Aster creó una sola Humanidad. No existen subrazas humanas divinas originales. 
 
 Los Humanos participan, junto con otras ascendencias, de la construcción de la civilización arcano-industrial de Tierra Mágica. Sus vidas pueden transcurrir entre aldeas, universidades, talleres, puertos, ferrocarriles o grandes ciudades, sin que ninguna de esas formas de vida les pertenezca en exclusiva.
 
+###### Los primeros asentamientos y la memoria de los caminos
+
+Las antiguas sociedades humanas se formaron en territorios diferentes. Durante la Edad de los Pactos, algunas familias se establecieron cerca de tierras cultivables, otras siguieron rutas comerciales y otras participaron de ciudades compartidas con pueblos que ya habitaban Edria. No existe evidencia de que los Fundadores constituyeran una civilización exclusivamente humana.
+
+Tras la Fractura del Cielo, hacia -900 C., numerosos asentamientos y caminos dejaron de ser habitables. Para algunas familias, sobrevivir significó abandonar un oficio heredado, aceptar la ayuda de comunidades desconocidas o buscar hogar lejos de las tierras de sus antepasados.
+
+Durante aquella recomposición surgió, entre ciertos grupos de desplazados, la tradición conocida como **las Cartas de Hogar**. Familias humanas y sus vecinos de otros pueblos comenzaron a conservar testimonios de procedencia, compromisos de acogida y memorias familiares para ayudar a quienes habían perdido sus hogares. Una carta no garantizaba una propiedad ni creaba ciudadanía universal: era el comienzo de una relación que debía ser reconocida por quienes la recibían.
+
+Las crónicas recuerdan discusiones entre quienes defendían regresar a las antiguas tierras y quienes sostenían que sobrevivir permitía elegir un hogar nuevo. De aquellos conflictos proviene, en diversas tradiciones humanas, una pregunta que todavía se repite: ¿heredamos un lugar, o construimos aquello que llamamos hogar? Véase «Las Cartas de Hogar» en Historia de Tierra Mágica.
+
+###### De las coronas a las ciudades de la Concordia
+
+La Guerra de las Coronas Rotas, entre 0 y 11 C., dejó familias divididas por deudas, reclutamientos, pérdidas y desplazamientos. Personas humanas participaron en los bandos enfrentados y también en las redes de asistencia que dieron origen al Círculo de Sanadores de la Lámpara Blanca. La Concordia de Auraval de 12 C. estableció acuerdos entre potencias, pero no eliminó todas las rivalidades.
+
+Durante los siglos siguientes, la expansión de escuelas, talleres, gremios y redes comerciales modificó las oportunidades de numerosas comunidades. La apertura de la Línea del Espinazo en 447 C. permitió mantener relaciones entre lugares antes separados por viajes prolongados. La Segunda Forja multiplicó los oficios y posibilidades de aprendizaje, pero también creó nuevas dependencias: abandonar una fábrica, una deuda o una concesión podía resultar mucho más difícil que abandonar un camino.
+
+En 612 C., una persona de una aldea puede conocer los grandes avances de Edria principalmente por cartas, mercancías y relatos de viajeros; otra puede crecer entre estaciones y laboratorios. Comparten una Ascendencia, no una experiencia histórica idéntica.
+
 ###### Apariencia y naturaleza
 
 Los Humanos poseen una anatomía humanoide ordinaria, con gran diversidad de estaturas, complexiones, rasgos faciales, cabellos y tonalidades de piel. Necesitan alimento, agua, aire y descanso. Comparados con determinados pueblos longevos, sus vidas son relativamente breves.
@@ -486,6 +504,27 @@ El Don sin Forma expresa su amplitud de posibilidades, no una superioridad biol�
 No existe una cultura humana universal. Dos Humanos de regiones distantes pueden compartir menos costumbres que un Humano y un Enano que crecieron juntos. En Valdoria, Erelia, Kharum o las ciudades portuarias, la identidad de una persona está marcada por su entorno, sus relaciones y sus propias decisiones.
 
 La Ascendencia describe de qué pueblo procede tu personaje; el Origen, su entorno cultural; el Trasfondo, sus experiencias; y las Habilidades, aquello que aprendió a hacer. Su nacimiento no determina su profesión, lengua, religión ni moralidad.
+
+###### Una vida entre culturas
+
+Las tradiciones humanas adquieren matices según la sociedad en que se desarrollan. No son subrazas: un Enano, una Elfa o un Goblin criados en estos mismos entornos pueden compartir muchas de ellas.
+
+- En **Valdoria**, los fueros, el servicio cívico y la vida regional pueden dar importancia a las obligaciones hacia una localidad. Una familia puede sentirse orgullosa de generaciones de servicio, mientras un joven desea cuestionar ese legado.
+- En la **Liga de Bronce**, los talleres, gremios y mercados ofrecen oportunidades de aprendizaje y ascenso, así como conflictos entre trabajadores, compañías y propietarios de patentes.
+- En **Lysendra**, el entorno académico puede convertir un cuaderno de anotaciones o una pregunta difícil en el comienzo de una nueva vida. No todos sus habitantes estudian magia.
+- En **Erelia**, los ríos, bosques y acuerdos locales influyen en las decisiones sobre el territorio. La expansión de una ruta comercial puede suscitar desacuerdos entre vecinos.
+- En **Solenar**, las caravanas, santuarios y tradiciones de hospitalidad pueden reunir comunidades de procedencias diferentes. Recibir a un viajero no exige compartir su fe.
+- En **Kharum** y **Nacariel**, los Humanos conviven con tradiciones de continuidad de las obras, genealogías, comercio marítimo y acuerdos de responsabilidad. La formación se adquiere por participación, no por sangre.
+
+La convivencia con pueblos de ritmos vitales diferentes también influye en las relaciones. Una maestra longeva puede enseñar a varias generaciones de una familia humana; un artesano Humano puede transmitir un taller a aprendices de otra Ascendencia. Estas relaciones no presuponen compatibilidad reproductiva entre pueblos. Las amistades, adopciones, comunidades elegidas y aprendizajes compartidos tienen importancia por sí mismos.
+
+###### Costumbres de elección y continuidad
+
+En ciertas familias vinculadas a las Cinco Sendas, el inicio de una etapa adulta se celebra con una pregunta: qué desea aprender, preservar o cambiar quien empieza a tomar sus propias decisiones. En algunos hogares se conserva una herramienta de un antepasado junto con los nombres de quienes la utilizaron después. Otras comunidades consideran más importante dejar una obra que transmitir un oficio.
+
+Estas costumbres expresan maneras distintas de entender la urgencia y el legado. Para algunas personas, la brevedad de la vida favorece la curiosidad y la ambición; para otras, hace más valioso el descanso, la amistad y la estabilidad. Ninguna reacción es obligatoria por nacimiento.
+
+La libertad también puede dividir a una comunidad. Hay quienes consideran que cada generación debe revisar los acuerdos recibidos y quienes creen que una promesa pierde su valor si puede abandonarse ante cualquier dificultad. Cuando se enfrentan, ambas posiciones pueden apelar a Aster. Las decisiones individuales, no la Ascendencia, determinan cómo responden.
 
 ###### Aster y las Cinco Sendas
 
@@ -14115,6 +14154,18 @@ Las primeras generaciones posteriores a la Fractura estuvieron dominadas por la 
 La aparición de nuevos depósitos de cristal modificó el valor estratégico de regiones enteras. Sin embargo, la extracción temprana era peligrosa y poco comprendida. Muchos depósitos fueron tratados primero como lugares sagrados, amenazas o curiosidades antes de convertirse en recursos económicos.
 
 Los Cristales de Resonancia comenzaron a reconocerse durante este amplio proceso. No originaron los Vínculos Familiares, que ya existían, pero permitieron que algunas comunidades desarrollaran procedimientos más seguros para localizar y estabilizar vínculos compatibles.
+
+### Las Cartas de Hogar
+
+Durante la recomposición posterior a la Fractura del Cielo, aproximadamente entre -900 y -700 C., poblaciones desplazadas de distintas ascendencias intentaron reconstruir vínculos familiares, medios de vida y relaciones de acogida. En algunas comunidades con presencia humana, la pérdida de registros y el desplazamiento de habitantes plantearon un problema: ¿cómo reconocer compromisos hacia personas cuya localidad de procedencia ya no existía o no podía alcanzarse?
+
+Diversas familias, testigos y responsables locales comenzaron a conservar documentos de procedencia, voluntades, compromisos de alojamiento y testimonios de parentesco o convivencia. Estos registros, de formas y materiales distintos, llegaron a conocerse en tradiciones posteriores como las Cartas de Hogar.
+
+No se trató de un único tratado. Algunos grupos se apoyaron en archivos de antiguos asentamientos y otros en testimonios de viajeros, vecinos y familias de acogida. La falta de pruebas, la escasez y las disputas por propiedades abandonadas produjeron desacuerdos. Para algunos, reconocer una carta significaba respetar un derecho anterior; para otros, exigía negociar nuevas obligaciones.
+
+Una tradición recuerda la discusión entre dos familias que reclamaban una vivienda: una había vivido allí antes de la Fractura; la otra la había reconstruido sin saber si sus antiguos habitantes sobrevivían. Las versiones del relato ofrecen soluciones diferentes. Se convirtió en un ejemplo de la tensión entre preservar compromisos heredados y reconocer las vidas construidas después de una pérdida.
+
+Las Cartas no crearon ciudadanía, títulos universales ni una autoridad continental. Su importancia fue cultural: mostraron cómo decisiones de acogida, registro y cooperación podían permitir que una comunidad se formara sin borrar su pasado. Participaron personas de distintas ascendencias. Diversas tradiciones humanas incorporaron su memoria a las enseñanzas de Aster sobre Elección y Legado; otras comunidades las interpretaron mediante sus propias creencias. Su continuidad actual varía por región y no otorga derechos, recursos o competencias automáticamente a personajes.
 
 ### La Guerra de las Cadenas
 
