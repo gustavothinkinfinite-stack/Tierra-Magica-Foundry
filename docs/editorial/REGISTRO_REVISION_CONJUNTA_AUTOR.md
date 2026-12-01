@@ -3492,3 +3492,115 @@ El episodio proporciona una referencia histórica para interpretar tensiones pre
 - Aplicación y verificación: sustitución inversa reproduce exactamente el Maestro previo; bloque completo desde «Características raciales» idéntico, resto intacto. Lectura posterior íntegra y SHA de main coincidentes. Blob previo b378e7e1d084f405e189acca540699feedea046f; commit fb518d8d291f6918812e08d9003da3692bf42f76; blob nuevo 94c06007aa71b38b9c21aeb4fc2b4e1cb429fa7c.
 - Estado: primera pasada 12/12; segunda pasada narrativa 8/12 (Humanos, Enanos, Élficos, Orcos, Goblinoides, Coralios, Terios y Feéricos; 66,7%), 4 pendientes (Ankar, Cristálidos, Verdantes y Micelios) más auditoría transversal. Próxima unidad RJ-L08: Ankar, p. 12 REV-A012, hasta antes de «Cristálidos» (verificar contra PDF); ampliar origen, historia y tradiciones sin alterar mecánica. Capítulo I.3 abierto. PDF/DOCX y Foundry sin cambios.
 
+## RJ-L08 — Ampliación narrativa de Ankar
+
+- Unidad de lectura: REV-A012, p. 12, desde «Ankar» hasta «Ser Ankar no concede Religión, Medicina, Ritualismo, Arcana ni magia divina», antes de «Cristálidos». Límites cotejados con RJ-014 y PDF. Ubicación: I.3, Ankar, y capítulo histórico después de Guerra de las Coronas Rotas y antes del Tratado de Concordia.
+- Interrogador: desarrollar identidad y memoria de pueblos sin fijar geografía política, órdenes universales, destino último de las almas, criterios absolutos de No Muerte ni ritos mecánicos nuevos.
+- Investigador: cotejo con Primera Profanación, Primer Tránsito, Vaelun y Nereth, Tres Obligaciones, Nemor y Aurea, Fractura y Guerra de las Coronas Rotas (0–11 C.), primera Concordia. Se mantiene distinción Ankar/Terio Chacal.
+- Creador: los primeros custodios, el expediente de las Voces Cautivas, vida cotidiana, carácter y afectos, hogares, tradiciones familiares, instituciones locales, cultura religiosa, era arcano-industrial y motivos de aventura.
+- Estratega: otorgar a Ankar identidad narrativa no limitada al duelo o al sacerdocio, con conflictos que permiten a jugadores elegir su propia trayectoria. Separar narración de mecánica y maquetación.
+- Auditor adversarial: evitar definir destino del alma, autenticación espiritual automática, poderes de liberación, autoridad funeraria racial, obligatoriedad moral, condicionar reglas a fe o tratar toda No Muerte como enemiga. Contraargumento: una ampliación excesivamente tanatológica reduciría a los Ankar a una sola vocación; se desarrollan afectos, oficios, nacimientos, humor y vida ordinaria.
+- Decisión del Consejo: aprobación automática por autorización del autor. El alcance narrativo de ficha aumenta de 657 a 2941 palabras (conteo aproximado antes de «Características raciales»); se conserva texto previo y reglas. «El expediente de las Voces Cautivas» es una incorporación creativa, sin fijar bando, ubicación, fecha exacta, procedimiento mágico ni efectos legales universales.
+- Texto añadido antes de «Las Tres Obligaciones»:
+
+###### Los primeros custodios
+
+En algunos relatos antiguos, los primeros Ankar no reciben de Vaelun una corona, una ciudad ni una tierra prometida. Reciben una responsabilidad. Allí donde otros pueblos debían aprender a construir sus hogares, cultivar y defenderse, los Ankar también comenzaron a enfrentarse a una pregunta difícil: ¿cómo ayudar a quien ya no puede protegerse por sus propios medios sin arrebatarle la posibilidad de decidir?
+
+Los testimonios sobre esas primeras generaciones son fragmentarios. Algunas tradiciones recuerdan custodios que viajaban entre comunidades; otras hablan de familias asentadas cerca de caminos, cementerios, lugares de peregrinación y regiones donde se habían producido manifestaciones espirituales peligrosas. Junto a esos relatos existen historias de agricultores, comerciantes y constructores que formaron comunidades duraderas. La necesidad de alimentar a una familia, encontrar un lugar seguro y criar a sus hijos no desapareció por haber recibido un origen divino.
+
+Los encuentros con otros pueblos enriquecieron las interpretaciones del Tránsito. Los Ankar descubrieron prácticas funerarias muy diferentes: personas que conservaban los objetos de sus antepasados, familias que preferían desprenderse de ellos, comunidades que trasladaban sus restos y otras que reservaban espacios permanentes para recordarlos. Una de las grandes discusiones de sus tradiciones consistió en distinguir una costumbre desconocida de una verdadera vulneración de la libertad de un alma.
+
+Durante la Fractura del Cielo, la pérdida de localidades y las alteraciones de las corrientes mágicas plantearon dificultades para quienes debían acompañar a los supervivientes y reconocer restos o fenómenos espirituales. Algunos archivos desaparecieron; muchas familias dejaron de saber qué había ocurrido con quienes no regresaron. Los desplazamientos y la reconstrucción impulsaron nuevos modos de conservar testimonios sin dar por muerto a quien aún podía estar vivo. Para ciertos hogares Ankar, dejar un sitio en blanco en su registro se convirtió en una forma de honestidad: era preferible reconocer que alguien seguía desaparecido antes que inventar la certeza de su final.
+
+No existe una única nación de los Guardianes del Umbral. Se conocen comunidades establecidas desde hace generaciones entre otros pueblos, hogares que preservan tradiciones propias y personas que han formado su identidad lejos de las instituciones asociadas a Vaelun. La promesa de sus orígenes constituye una herencia que puede inspirar una vida, provocar conflictos o ser discutida. No es una fuerza que controle sus decisiones.
+
+###### El expediente de las Voces Cautivas
+
+Durante los últimos años de la Guerra de las Coronas Rotas (0–11 C.), comenzaron a circular testimonios sobre determinados interrogatorios realizados en una instalación militar provisional de Edria. Los responsables afirmaban haber encontrado una manera de continuar obteniendo información de personas fallecidas. Las familias de algunos desaparecidos recibieron versiones incompatibles acerca de su muerte, mientras varios trabajadores se negaban a continuar participando en las tareas de la instalación.
+
+Una pequeña investigación, impulsada por personas de distintas ascendencias, reunió cartas, órdenes de traslado y declaraciones de antiguos empleados. Entre quienes participaron había Ankar, algunos movidos por las enseñanzas del Umbral y otros por razones personales: recuperar a un familiar, defender la memoria de un compañero o demostrar que no todas las historias difundidas sobre el lugar eran verdaderas.
+
+Los testimonios distinguieron prácticas diferentes. En algunos casos se habían presentado como declaraciones de muertos simples interpretaciones de fenómenos residuales, cuya autenticidad no estaba demostrada. En otros se encontró evidencia de retención espiritual contra la voluntad de las personas afectadas. Incluso cuando una presencia podía comunicarse, quienes investigaban debían determinar si hablaba libremente, si había sufrido manipulación y si podía reconocerse su identidad mediante otras pruebas.
+
+El cierre de la instalación no resolvió todas las preguntas. Personal preparado intervino para asistir a las presencias vulnerables y detener las retenciones que pudo identificar. Algunos documentos se perdieron antes de que pudieran examinarse; otras acusaciones nunca llegaron a demostrarse. Tras la guerra, los testimonios que sobrevivieron fueron reunidos en lo que distintas tradiciones conocen como el expediente de las Voces Cautivas.
+
+Entre algunos Guardianes del Umbral el caso adquirió importancia porque mostraba que la defensa de un alma no consiste sólo en destruir aquello que la amenaza. También puede exigir demostrar un abuso, obtener la colaboración de otras personas y reconocer los límites de lo que se sabe. Los custodios que colaboraron con la investigación no representaban a todos los Ankar ni actuaron por una autoridad racial común.
+
+En la era de la Concordia, la memoria del expediente continúa presente en ciertas discusiones religiosas, históricas y profesionales sobre la explotación espiritual. Hay quienes lo utilizan para argumentar que cualquier intento de hablar con un muerto es peligroso; otros consideran que lo esencial es distinguir comunicación, coerción y engaño. La disputa permanece abierta. La historia no estableció una prohibición continental de todo contacto espiritual ni convirtió el Sentido del Umbral en prueba concluyente de identidad o culpabilidad.
+
+- Texto añadido antes de «Tu personaje en Tierra Mágica»:
+
+###### Las Obligaciones en la vida cotidiana
+
+Recordar, Custodiar y Dejar Partir pueden tener significados alejados de un funeral. Un maestro recuerda a quien le enseñó su oficio cuando transmite sus conocimientos; una trabajadora custodia una promesa al negarse a revelar confidencias; un padre deja partir a su hijo cuando acepta que éste tiene derecho a elegir su futuro. En determinadas familias Ankar se utilizan esos ejemplos para explicar las Tres Obligaciones antes de que los niños comprendan la complejidad de las enseñanzas espirituales.
+
+Muchos hogares conservan relatos sobre personas fallecidas, incluyendo sus equivocaciones, sus preferencias y sus pequeñas manías. La memoria no necesita convertir a los muertos en figuras perfectas. A veces una historia graciosa sobre una abuela resulta más valiosa que una declaración solemne sobre sus virtudes. En otras familias se prefiere guardar silencio acerca de ciertos acontecimientos porque quienes los vivieron expresaron el deseo de que no se divulgaran.
+
+El deber de Custodiar también puede provocar desacuerdos entre generaciones. Una persona encargada de conservar las cartas familiares puede negarse a mostrarlas para respetar la intimidad de quien las escribió; otra puede sostener que ciertos documentos contienen información necesaria para reparar una injusticia. En tales situaciones no existe una respuesta automática. Las personas deben decidir qué responsabilidades entran en juego y cómo afectan a quienes todavía viven.
+
+La obligación de Dejar Partir no exige olvidar rápidamente ni sentir vergüenza por el duelo. Algunas tradiciones enseñan que un recuerdo permanece legítimamente mientras resulte importante para quien lo conserva. Lo que se rechaza es convertir ese recuerdo en una razón para apropiarse de otra persona. No todos comprenden esa distinción con facilidad, y los propios Ankar pueden experimentar temor a la muerte, apego excesivo, resentimiento o dificultades para aceptar una pérdida.
+
+###### Rostros, hogares y formas de ser
+
+La silueta alta y esbelta, los rasgos cánidos estilizados y la naturaleza de su origen distinguen a los Ankar ante otros habitantes de Edria. No todos presentan el mismo aspecto, disposición o modo de vestir. Algunos hogares prefieren prendas largas y sobrias para las ceremonias; otros utilizan bordados coloridos, piezas heredadas, joyas de fabricación local o ropas ordinarias propias de su región. Ninguna indumentaria constituye un uniforme de la Ascendencia.
+
+Las relaciones entre personas Ankar pueden adoptar expresiones de afecto contenidas o efusivas, dependiendo de su educación y preferencias. En ciertas comunidades se valora detener una conversación antes de responder a un asunto doloroso; en otras, una reunión familiar puede ser tan ruidosa como la de cualquier pueblo. La serenidad solemne que algunos extranjeros esperan de ellos es una imagen cultural parcial, favorecida por conocerlos únicamente en contextos de duelo o custodia.
+
+En algunos hogares, el nacimiento o la llegada de un nuevo miembro se celebra narrándole la historia de quienes lo reciben. El gesto permite que el recién llegado forme parte de una familia sin exigirle repetir la vida de sus antepasados. Es frecuente que estas celebraciones incluyan a amigos y vecinos de otras ascendencias. Hay comunidades que guardan una pieza artesanal para conmemorar la acogida; otras prefieren una reunión, un juego compartido o una comida especial. Son costumbres locales, no ritos obligatorios.
+
+La transmisión de un oficio puede ser un motivo de orgullo semejante al de cualquier otro pueblo. Un artesano Ankar podría conservar las herramientas de la persona que lo formó, pero reemplazarlas sin sentir que traiciona su memoria. Una actriz podría interpretar antiguas historias llenas de humor; un músico podría componer una melodía dedicada a alguien vivo, y una ingeniera podría sentirse realizada al terminar una obra que otros continuarán manteniendo cuando ella haya cambiado de trabajo.
+
+Para un extranjero, algunos hogares Ankar llaman la atención por sus pequeños espacios destinados a recuerdos familiares: objetos de uso diario, cartas, retratos, juguetes o herramientas que conservan una historia. Su contenido es tan personal que no suele existir una lista fija de lo que debe guardarse. En comunidades acostumbradas a largos viajes, las memorias pueden transmitirse sobre todo por narración, sin depender de un lugar o una colección de objetos.
+
+###### Los distintos caminos del Umbral
+
+Algunas comunidades dan prioridad a los archivos, otras a la asistencia de personas afectadas por fenómenos espirituales y otras a la conservación de lugares de memoria. En una misma región pueden convivir creyentes de Vaelun, familias devotas de Nemor o Aurea y personas que no participan de ningún culto. La cercanía entre sus actividades no elimina las diferencias entre divinidades: Vaelun protege a quien parte, Nemor aquello que permanece en manos de los vivos, y Aurea representa la posibilidad de continuar y renovar la vida después de una pérdida.
+
+Una Casa de la Última Carta puede ser pequeña y estar integrada por vecinos que se ofrecen como testigos de documentos. Otra puede colaborar con profesionales, familias y autoridades locales. Una de sus dificultades consiste en mantener la confianza entre personas que interpretan de manera diferente el valor de una promesa escrita. La falsificación de una voluntad, el extravío de una carta o el intento de utilizar un testimonio para controlar bienes ajenos pueden provocar disputas graves.
+
+Las Vigilias de Puente dan expresión a una tradición diferente. En algunas localidades, personas de distintas profesiones se organizan para ayudar a familias después de accidentes, combates o desastres. Unos ofrecen comida, otros reparan caminos, ayudan a elaborar registros o realizan labores de búsqueda para las que se encuentran preparados. Un integrante Ankar no tiene necesariamente mayor autoridad que sus compañeros; lo esencial es la colaboración entre quienes aportan conocimientos y recursos distintos.
+
+En los Archivos del Último Nombre, conservar el recuerdo de una persona puede exigir verificar testimonios y respetar contradicciones. Un archivo no debería presentar una leyenda como si fuera un acontecimiento comprobado. En ciertas comunidades se conservan juntas versiones diferentes de un mismo episodio para que quienes consulten los documentos sepan dónde termina la certeza y empieza la interpretación.
+
+No todos los Ankar participan de estas instituciones. Algunos las consideran útiles pero prefieren dedicarse a otros asuntos; otros critican la influencia de sus responsables o rechazan que una organización reclame un conocimiento privilegiado acerca de la muerte. Quienes viven en comunidades donde apenas se conocen las Tres Obligaciones pueden descubrirlas tardíamente, reinterpretarlas o no otorgarles mayor importancia que a cualquier otra tradición familiar.
+
+###### Los Guardianes en la era arcano-industrial
+
+La sociedad actual dispone de herramientas para registrar información, examinar materiales y estudiar fenómenos que antiguamente resultaban difíciles de investigar. Un accidente ferroviario, una excavación de ruinas o el descubrimiento de un dispositivo relacionado con manifestaciones espirituales pueden convocar a profesionales de especialidades y ascendencias diferentes.
+
+La presencia de un Ankar en un equipo de investigación no sustituye el conocimiento técnico. Su sensibilidad a determinados fenómenos puede ser importante, pero eso no lo convierte en experto en toda forma de magia o en responsable de solucionar cualquier amenaza espiritual. También puede equivocarse al interpretar una advertencia, como cualquier persona que intenta comprender una situación desconocida.
+
+Las discusiones sobre la No Muerte ilustran diferencias profundas. Algunos consideran intolerable prolongar artificialmente una existencia a costa de otros; otros se preocupan especialmente por reconocer la voluntad de un Revenant o las circunstancias de una presencia espiritual perdida. También existen prejuicios contra todo ser semejante a un fantasma, y pueden utilizarlos incluso personas que poco saben acerca del Umbral. La herencia de Vaelun no resuelve por sí sola el debate entre seguridad, consentimiento y responsabilidad.
+
+Entre quienes estudian tecnologías relacionadas con fenómenos espirituales hay investigadores que buscan proteger a los viajeros, evitar retenciones involuntarias o distinguir un eco de una conciencia. Otros desean obtener un beneficio económico o militar y se enfrentan a preguntas sobre los límites de sus prácticas. El expediente de las Voces Cautivas sigue siendo un recordatorio de que ninguna utilidad justifica por sí sola la apropiación de una persona.
+
+###### Historias para comenzar una aventura
+
+- Una joven Ankar descubre que una carta conservada por su familia contradice la versión oficial sobre un participante de la Guerra de las Coronas Rotas. Puede intentar reconstruir la historia sin recurrir a un contacto espiritual.
+- Un comerciante se niega a entregar a un comprador un objeto heredado cuya procedencia no ha podido verificar; la búsqueda de su legítima historia lo conduce hasta un archivo desaparecido.
+- Un trabajador ferroviario advierte un fenómeno espiritual en una instalación, pero desconoce su naturaleza. Sus compañeros necesitan ayuda para investigar si representa un peligro.
+- Una persona cercana pide ayuda para conservar una relación que ya ha terminado. El personaje debe decidir cómo acompañarla sin prometer aquello que no depende de él.
+- Un Ankar que creció lejos de las tradiciones de Vaelun encuentra en sus viajes una comunidad que espera que actúe como custodio. Puede aceptar el desafío, buscar a alguien preparado o cuestionar la obligación que le atribuyen.
+
+Ninguna de estas historias presupone que el personaje conozca rituales, pertenezca a una autoridad religiosa o disponga de la facultad de liberar almas. Son formas de construir una trayectoria personal desde la cual elegir su formación y sus propias decisiones.
+
+- Texto añadido en historia general:
+
+### El expediente de las Voces Cautivas
+
+En los últimos años de la Guerra de las Coronas Rotas (0–11 C.), una instalación militar provisional fue objeto de denuncias por prácticas destinadas a obtener información de personas fallecidas. La expansión de la guerra mágica había dado lugar a procedimientos experimentales cuya naturaleza y fiabilidad eran desiguales. No se fija por ahora la ubicación de la instalación, su nombre, el bando responsable ni los procedimientos arcanos utilizados.
+
+La investigación inicial partió de discrepancias entre las declaraciones oficiales, las cartas recibidas por familias y testimonios de trabajadores que habían abandonado o se negaban a continuar determinadas tareas. Participaron personas de distintas ascendencias, entre ellas varios Ankar procedentes de entornos familiares y profesionales diferentes. Algunas buscaban a desaparecidos; otras deseaban documentar posibles abusos.
+
+Los documentos conservados distinguen entre manifestaciones residuales interpretadas como declaraciones sin autenticación suficiente y casos en los que se halló evidencia de retención espiritual involuntaria. La discusión sobre identidad, voluntad y coerción exigió contrastar declaraciones, registros de traslado y observaciones de personal preparado; no bastaba advertir una presencia espiritual.
+
+El cese de las actividades de la instalación permitió intervenir para asistir a las presencias afectadas y terminar algunas retenciones. La pérdida de documentos y las diferencias entre testimonios impidieron reconstruir todos los hechos o establecer el destino de todas las personas involucradas. Durante los primeros tiempos de la Concordia, los materiales sobrevivientes circularon y se reunieron en recopilaciones conocidas como el expediente de las Voces Cautivas.
+
+Su memoria adquirió especial importancia para comunidades Ankar vinculadas con las Tres Obligaciones. La historia también fue discutida por investigadores arcanos, familias y personas dedicadas a preservar testimonios. Para algunos, el caso mostraba la necesidad de distinguir efectos residuales, conciencias y coacción; para otros, constituía una advertencia contra procedimientos espirituales experimentales sin garantías.
+
+El caso no se establece como causa directa de ninguna cláusula de la Concordia de Auraval, ni crea un tribunal, una orden Ankar o una prohibición universal de comunicación con muertos. Ilustra un antecedente histórico de los conflictos entre el principio de Tránsito de Vaelun y las prácticas de apropiación espiritual asociadas a Nereth, sin exigir que todos los protagonistas fueran devotos de una u otra divinidad.
+
+- Aplicación y verificación: sustitución inversa reproduce exactamente el Maestro previo; bloque desde «Características raciales» idéntico y resto del Maestro intacto. Lectura íntegra posterior y SHA de main coincidentes. Blob previo 94c06007aa71b38b9c21aeb4fc2b4e1cb429fa7c; commit 9ecd0623b14d447f63d7c08990bd95905480baf4; blob nuevo 667286cd346411029c0b070aca94b7e50dde0015.
+- Estado: primera pasada 12/12; segunda pasada narrativa 9/12 (Humanos, Enanos, Élficos, Orcos, Goblinoides, Coralios, Terios, Feéricos y Ankar; 75%), pendientes Cristálidos, Verdantes y Micelios más auditoría transversal. Próxima unidad RJ-L09: Cristálidos, desde p. 12 hasta comienzo de Verdantes (verificar límite en PDF). Capítulo I.3 abierto. PDF/DOCX y Foundry sin cambios.
+
