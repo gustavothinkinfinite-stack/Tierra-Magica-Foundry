@@ -589,3 +589,17 @@ La clasificación se utiliza para las opciones gratuitas de Don sin Forma. No mo
 En ambos casos, el personaje conserva sus 3 PR generales y adquiere sus Habilidades mediante los procedimientos normales de creación.
 
 - Estado: pendiente de aprobación e incorporación. Referencias visuales orientativas no forman parte del texto canónico. Próxima unidad p.9 desde Enanos, hasta límite físico que se verificará; mantener íntegra cada ficha cuando cruce página. I.3 continúa abierto.
+
+
+## RJ-005 — Página 8 aprobada y formato de Ascendencias ratificado
+- Decisión expresa: «Apruebo la redacción completa de la página 8, el formato editorial para las Ascendencias y autorizo su incorporación al Manual Maestro.»
+- Maestro actualizado en main, commit `3460ae9339ce2433a5bf179a5722a508f03b87fb`, blob `b94b5e3418bb511013d7a1fd47dc3c208873f559`. Lectura completa posterior idéntica a versión preparada; sustitución inversa verifica contenido exterior intacto. Texto anterior preservado en blob `42edf095433252ade55e4f9adaa9da157f35d4f6`, líneas 420–444. +52 líneas netas.
+- TM-I03-004/005/006 aplicadas: once reglas transversales restantes preservadas y agrupadas; doce familias base diferenciadas de variantes mecánicas; Humanos: Escala Mediana, Movimiento 6 y anatomía/sentidos ordinarios, clasificación Don sin Forma (cuatro Menores, dos Significativos), elección gratuita separada de 3 PR, límites y no financiación de mejoras futuras, historia y diversidad conservados. La primera continuación de p.9 se incorporó al cierre humano. Sin cambios a costes, capacidades ni reglas de las demás Ascendencias; no se certifica balance.
+- Formato editorial ratificado para todas las Ascendencias: (1) nombre y denominación mitológica; (2) historia e identidad narrativa; (3) características raciales; (4) capacidades especiales; (5) ejemplos de utilización; (6) límites y restricciones. Adaptar el formato a variantes sin añadir reglas, costes o hechos canónicos. Las imágenes y simulación interactivas del chat fueron orientativas y no se incorporaron al Maestro.
+- Página 8 de referencia cerrada; I.3 abierto; Humanos revisados. P.9 continúa desde «Enanos», con Élficos e inicio de Orcos; verificar el límite físico antes de presentar la revisión y conservar íntegro cada paquete si cruza página. No regenerado PDF/DOCX ni modificado Foundry.
+
+| ID | Decisión | Estado |
+|---|---|---|
+| TM-I03-004 | Aprobar reorganización de reglas transversales | Aplicada |
+| TM-I03-005 | Aprobar doce familias y formato editorial | Aplicada |
+| TM-I03-006 | Aprobar perfil humano y Don sin Forma | Aplicada |
