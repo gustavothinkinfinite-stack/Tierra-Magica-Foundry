@@ -128,3 +128,15 @@ No todas las acciones requieren una prueba. Un personaje competente puede realiz
 | 24+ | Sobrenatural |
 
 - Estado: pendiente de aprobación expresa del texto completo y cierre de I.1; p.4 no cerrada. No cambiar reglas ni avanzar a p.5 sin decisión correspondiente.
+
+
+## RJ-001 — Cierre aprobado de I.1 y página 4 de referencia
+- Decisión expresa del autor: «Apruebo la redacción completa propuesta para la página 4, autorizo su incorporación al Manual Maestro y el cierre del capítulo I.1.»
+- TM-I01-001: aprobada y aplicada. Página de referencia 4 revisada; I.1 cerrado. I.2 revisado parcialmente hasta Dificultades (incluida la fila 24+ de p.5 para no fragmentarla); I.2 permanece abierto.
+- Manual Maestro actualizado en main, commit `5024cce8f190c1d433acdcbaa62207e5e74efdcd`, blob `2e187c99eadd898a2dbaede96f3f54aa5bd93fb4`. Lectura posterior de la totalidad del archivo coincide exactamente con versión preparada. Conservación del texto fuera de la sección comprobada por sustitución inversa. Diez principios, fórmula original y nueve filas de DF preservados; ejemplo 6+5+2+2=15 contra DF 14. No varían mecánicas, numeración de capítulos o canon; escena ilustrativa sin fijar hechos del mundo. Referencias visuales orientativas del chat no incorporadas. Redacción aplicada con formato de la presentación aprobada y ejemplo aritmético explícito.
+- Texto anterior preservado en blob `00f6bf608dbb45ff3a6d5a27347eab9b19d6fd4f` (líneas 87–126). La revisión añadió 40 líneas netas; las referencias de líneas del inventario REV-A009 están ancladas a su blob histórico y deben resolverse por contenido antes de reutilizarlas. El PDF y DOCX REV-A012 se conservan como base fija de lectura, no fueron regenerados; pendientes proyección editorial y repaginación acumulada.
+- Próxima unidad: página 5 original (REV-A012), desde «Ventaja y Desventaja» hasta el primer párrafo de «Ejemplo de juego: una resolución de exploración» inclusive. La fila 24+ Sobrenatural ya está aprobada con p.4 y no se repite. Continuar con revisión de mecánicas y explicación didáctica; no asumir aprobación de C01/C08 ni cerrar I.2 hasta revisar su continuación en p.6.
+
+| ID | Unidad | Decisión del autor | Aplicación | Estado |
+|---|---|---|---|---|
+| TM-I01-001 | RJ-001 / p.4 | Aprobar redacción completa y cerrar I.1 | `5024cce8f190c1d433acdcbaa62207e5e74efdcd`, verificado | Cerrada |
