@@ -3441,7 +3441,7 @@ Registra:
 - **Facetas de Trasfondo:** Rutas y puestos; Mercancías y seguridad;
 - **Idiomas:** Común de Concordia y Kharumita.
 
-El paquete Enano concede Escala Pequeña, Movimiento 5, Cuerpo de Piedra y Sangre de Metal. No consume PD ni los 3 PR generales.
+El paquete Enano concede Escala Pequeña, Movimiento 5, Cuerpo de Piedra y Sangre de Metal. No consume PD ni los 3 PR generales. Su familiaridad con rutas y convoyes no le entrega equipo, licencias ni rangos gratuitos. La identidad narrativa de ambos se ilustra en el Paso 8.
 
 #### 2. Atributos
 
@@ -3476,13 +3476,13 @@ Darek reparte exactamente 6 aumentos:
 | Supervivencia — Montaña | 1 PD |
 | **Total** | **25 PD** |
 
-Las dos Especializaciones tienen su Habilidad madre Entrenada. Parada cumple su requisito de Habilidad marcial Entrenada. Recibir Carga sólo puede utilizarse cuando Darek tenga un arma de Alcance válida y se produzca su disparador.
+Las siete Habilidades cuestan 17 PD; las tres Técnicas básicas, 6 PD; las dos Especializaciones, 2 PD. Total: **17 + 6 + 2 = 25 PD**. Ninguna Habilidad supera Entrenado. Las dos Especializaciones tienen su Habilidad madre Entrenada. Parada cumple su requisito de Habilidad de armas Entrenada; las circunstancias, arma apropiada, Reacción y disparadores de las tres Técnicas se comprueban al utilizarlas.
 
 #### 4. Rasgo y Familiar
 
 Darek gasta sus **3 PR** en **Familiar Mágico**. El vínculo comienza en **Vínculo I — Compañero**.
 
-Bruma utiliza el Perfil Inicial **Explorador** y elige **Volador** como Locomoción:
+Bruma utiliza el Perfil Inicial **Explorador** y elige **Volador** como Locomoción. Esta elección, no su apariencia de ave espiritual, determina su vuelo:
 
 - Escala Pequeña;
 - Movimiento terrestre 4 y vuelo 6;
@@ -3500,7 +3500,11 @@ Bruma utiliza el Perfil Inicial **Explorador** y elige **Volador** como Locomoci
 - comunicación ordinaria mediante emociones y conceptos simples;
 - modo inicial **Autónomo**.
 
-Bruma no obtiene Maná propio, Habilidades completas ni un turno táctico gratuito. Una intervención táctica significativa sigue las reglas de Acción Vinculada del capítulo de Familiares.
+Bruma no obtiene Maná propio, Habilidades completas ni un turno táctico gratuito. Su vuelo no elimina barreras, clima, carga incompatible ni las condiciones de percepción. A 0 Vida queda Incapacitada conforme a las reglas de Familiar; no utiliza por defecto la progresión de Trauma de un PJ.
+
+En modo Autónomo puede aceptar una instrucción simple de vigilar y actuar según su temperamento. Dentro del alcance ordinario del vínculo, transmite emociones y conceptos simples, no una imagen exacta del terreno. Si distinguir un peligro requiere una prueba de percepción, utiliza **2d10 + 4**. Por ejemplo, con dados de 7 y 4 obtiene 15; se compara con la dificultad de la situación. Darek no adquiere automáticamente Sentidos Compartidos, Comunicación Mejorada ni Coordinación Reactiva.
+
+Una intervención táctica coordinada significativa se resuelve en modo Vinculado según el capítulo 14, mediante Acción Vinculada, consumiendo normalmente la Reacción de Darek. Una nueva orden táctica compleja consume su Acción. Las órdenes simples persistentes no autorizan ataques o maniobras gratuitas repetidas.
 
 #### 5. Equipo inicial
 
@@ -3521,7 +3525,7 @@ Darek selecciona:
 
 Respeta el **PEI 20 o = 2.000 c**. Los 280 c de PEI no utilizados se descartan al cerrar la preparación y después recibe la **Reserva líquida de 2 o**.
 
-La Malla exige FUE mínima 1; Darek posee FUE 3 y no sufre penalización por requisito insuficiente.
+La Malla queda equipada y exige FUE mínima 1. La lanza también exige FUE mínima 1; Darek posee FUE 3 y cumple ambos requisitos. En este ejemplo se adquiere equipo inicial adaptado a su Escala real Pequeña y a su anatomía, siempre que haya disponibilidad y acceso válidos en la campaña. Cuerpo de Piedra no permite equiparse con piezas sobredimensionadas. Registra 20 flechas ordinarias, siete raciones y una unidad de cada otro artículo adquirido. La lanza y el arco largo requieren ambas manos para su uso normal: no están preparados para atacar simultáneamente.
 
 #### 6. Valores derivados y ataques
 
@@ -3529,15 +3533,15 @@ Su rango marcial defensivo más alto es Entrenado, por lo que su **Bono Defensiv
 
 Darek registra:
 
-- Vida máxima **16**;
-- Maná máximo **9**;
+- Vida máxima **16** = 10 + 2 × VIG 3;
+- Maná máximo **9** = 6 + 3 × VOL 1;
 - Defensa **14** = 11 + AGI 2 + Bono Defensivo 1;
 - Defensa de Maniobra **14**;
 - Defensa Corporal **14**;
 - Defensa Mental **12**;
 - Protección **3** por Malla;
 - Iniciativa **2d10 + 2**;
-- Movimiento **5** por su paquete Enano;
+- Movimiento **5** y Escala real **Pequeña** por su paquete Enano;
 - umbral informativo de Daño Grave **8**;
 - Reserva líquida **2 o**.
 
@@ -3546,11 +3550,23 @@ Ataques preparados:
 - **Lanza:** ataque **2d10 + 5** = FUE 3 + Armas Marciales 2; Daño **8** = base 5 + FUE 3; Pen 0; requiere 2 manos y posee Alcance.
 - **Arco largo:** ataque habitual **2d10 + 4** = PER 2 + Armas a Distancia 2; Daño **8** = base 5 + FUE 3 limitado por Potencia 3; Pen 1; requiere 2 manos y consume una flecha por disparo.
 
+Respuestas y capacidades preparadas:
+
+- **Parada:** Reacción contra un ataque cuerpo a cuerpo parable, con arma apropiada; +2 Defensa (16 si parte de 14 sin otros cambios).
+- **Intercepción:** Reacción ante un ataque perceptible dirigido a un aliado cercano; se desplaza por una trayectoria válida lo mínimo para interponerse, sin exceder su Movimiento disponible, y pasa a ser objetivo. No concede Defensa adicional ni funciona contra áreas.
+- **Recibir Carga:** Reacción con la lanza preparada cuando un enemigo entra voluntariamente en su alcance mediante desplazamiento directo hacia Darek. Realiza su ataque de lanza antes de que concluya la aproximación; el impacto no detiene automáticamente el movimiento.
+- **Cuerpo de Piedra:** se trata como Mediano sólo para Carga y para resistir Empujar, Derribar o desplazamiento impuesto. Contra Derribar su Defensa de Maniobra ordinaria 14 pasa a 15 por el +1 circunstancial aplicable (B5-I02); ese bono no se extiende a otras maniobras.
+- **Sangre de Metal:** +1 a pruebas de VIG contra toxinas, enfermedades y agotamiento ambiental apropiado. Si el efecto ataca expresamente Defensa Corporal, ésta pasa de 14 a 15 frente a ese efecto. No es un aumento permanente ni se aplican ambos beneficios sin sus propios disparadores.
+
+**Ejemplo de decisión táctica:** si Darek usa Recibir Carga y obtiene 5 y 6 en los dados, su ataque totaliza 16 (11 + 5). Contra Defensa 15 y Protección 2 hipotéticas, impacta y causa 6 de daño (8 − 2, Pen 0). Si ya utilizó su Reacción para ese ataque, no puede gastar de nuevo esa misma Reacción en Parada, Intercepción o una Acción Vinculada de Bruma. Debe decidir qué respuesta priorizar cuando se presente su disparador.
+
 #### 7. Revisión final
 
-Darek es legal porque utiliza exactamente 6 aumentos de Atributo, gasta exactamente 25 PD, no supera límites iniciales de rango o Especializaciones, gasta exactamente 3 PR, completa el perfil numérico de su Familiar y mantiene separado el presupuesto de equipo. Su Origen y Trasfondo explican familiaridades, pero no conceden Habilidades ocultas.
+Darek cumple la creación estándar del Paso 9: registra su identidad completa, utiliza exactamente seis aumentos de Atributo, gasta 25 PD y 3 PR sin superar los límites de rango o Especializaciones, completa el perfil de su Familiar y conserva los presupuestos separados. Su inventario de 1.720 c y su Reserva de 200 c se anotan por separado, con acceso a equipo sujeto a las condiciones de la campaña. Sus capacidades raciales y Técnicas conservan sus disparadores y limitaciones. Su Origen y Trasfondo no conceden Habilidades ocultas.
 
-Este segundo ejemplo demuestra además que **Familiar Mágico no exige ser canalizador** y que invertir los 3 PR en el vínculo no modifica el presupuesto profesional de 25 PD.
+Este segundo ejemplo demuestra además que **Familiar Mágico no exige ser canalizador** y que invertir los 3 PR en el vínculo no modifica el presupuesto profesional de 25 PD. Darek posee Maná máximo 9 por la fórmula general del personaje, pero no adquirió Fuente, Disciplina ni Hechizos: tener Maná no permite lanzar magia automáticamente.
+
+Iria y Darek muestran dos formas válidas de utilizar los mismos presupuestos iniciales sin elegir una clase. A partir de aquí, el capítulo 4 explica cómo desarrollar sus competencias y adquirir nuevas capacidades durante la campaña.
 
 ## 4. Desarrollo y subida de nivel
 
