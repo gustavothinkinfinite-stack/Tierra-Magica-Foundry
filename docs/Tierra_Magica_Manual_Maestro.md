@@ -2132,6 +2132,32 @@ La comunicación a través de redes nunca implicó la desaparición universal de
 
 En la era arcano-industrial, la expansión de las infraestructuras, la intervención del subsuelo y la contaminación pueden afectar a las redes compartidas. Algunas comunidades buscan protegerlas; otras prefieren vivir independientemente de ellas. La relación con una red es una posibilidad cultural y corporal, no destino obligatorio.
 
+###### Los primeros habitantes de las redes
+
+Entre los relatos antiguos de los Micelios existe una pregunta que las distintas comunidades responden de formas diferentes: ¿cuándo comenzó la primera conversación? Algunas tradiciones imaginan a los primeros antepasados reconociéndose a través de filamentos vivos; otras recuerdan a quienes abandonaron un sustrato conocido y encontraron a personas capaces de expresar pensamientos distintos de los suyos. Son relatos sobre el surgimiento de una identidad, no una descripción concluyente de cómo aparecieron los primeros Micelios.
+
+Desde sus primeros tiempos, sus pueblos encontraron maneras de vivir entre ecosistemas muy diferentes. Los lugares húmedos, la abundancia de materia orgánica y la protección frente a condiciones adversas favorecieron el establecimiento de determinadas comunidades. Algunos hogares crecieron cerca de antiguas redes de hongos; otros utilizaron recursos de bosques, cavernas, terrenos agrícolas y asentamientos compartidos con habitantes de otras ascendencias.
+
+Las redes adquirieron distinta importancia según las experiencias de cada lugar. Allí donde existían sustratos vivos compatibles y continuos, conectarse podía facilitar ciertos intercambios entre personas cercanas. En otros asentamientos, la conversación, los relatos escritos, las señales convencionales y la presencia física de los vecinos constituían las principales formas de cooperación. Vivir lejos de una red compartida no significaba abandonar la capacidad de pensar, sentir o construir una comunidad.
+
+La propia diversidad de estas experiencias alimentó diferentes interpretaciones del legado de Eïra. Para algunos devotos, la red representa la relación entre vidas que se sostienen mutuamente sin confundirse. Otros ponen el acento en la transformación de la materia, en la renovación que sigue a la descomposición o en el valor de aquellas formas de vida que apenas se observan a simple vista. Numerosos Micelios explican sus vínculos sociales sin recurrir a ninguna creencia religiosa.
+
+A lo largo de generaciones, los intercambios con otros pueblos permitieron desarrollar oficios, viviendas, técnicas de conservación de provisiones y costumbres compartidas. Las historias miceliales recuerdan tanto a quienes cuidaron sus comunidades de origen como a quienes las dejaron para establecer un hogar nuevo. No existe una sola colonia primordial de la cual dependan todas las personas de esta Ascendencia.
+
+###### El Reencuentro de los Filamentos
+
+Durante las generaciones posteriores a la Fractura del Cielo, aproximadamente entre -900 y -700 C., varios relatos de comunidades miceliales recuerdan una región donde los cambios del terreno interrumpieron redes vivas y caminos que habían permitido mantener relaciones entre asentamientos vecinos. Familias que antes podían encontrarse con relativa facilidad quedaron separadas por derrumbes, terrenos alterados y la pérdida de lugares de abastecimiento.
+
+Al principio, las personas de ambos lados intentaron determinar qué había ocurrido. La ausencia de mensajes en los segmentos de red antes utilizados no permitía saber si alguien había fallecido, se había desplazado o simplemente no podía volver a conectarse. Algunas familias temían perder para siempre a sus allegados; otras se esforzaron por encontrar una ruta alternativa para visitarlos.
+
+Durante el período de separación, los grupos debieron organizar sus vidas con los recursos disponibles. Algunos buscaron apoyo en comunidades de otras ascendencias y se establecieron cerca de lugares con mejores provisiones; otros recuperaron espacios de vivienda y desarrollaron formas de intercambio independientes de las conexiones que habían perdido. Sus integrantes conservaron sus identidades, recuerdos, preferencias y relaciones. No necesitaban unir sus conciencias para continuar tomando decisiones.
+
+El reencuentro se produjo progresivamente mediante viajeros, correspondencia, testimonios y la reapertura de ciertos caminos. Las tradiciones no conservan un único relato sobre la primera reunión, pero sí una escena significativa: personas que habían vivido separadas durante años descubrieron que sus historias ya no coincidían. Unas habían creado nuevos hogares; otras esperaban recuperar cuanto existía antes de la Fractura.
+
+La restauración de redes locales fue importante para quienes deseaban utilizar nuevamente esa forma de comunicación. Sin embargo, varias personas prefirieron permanecer en sus nuevos asentamientos o participar de los encuentros sin conectarse. La decisión suscitó discusiones sobre la pertenencia a una comunidad, la autoridad de quienes administraban sus recursos y la posibilidad de mantener vínculos a pesar de elegir formas de vida diferentes.
+
+El conjunto de esas experiencias llegó a recordarse como el Reencuentro de los Filamentos. Algunas tradiciones miceliales lo utilizan para enseñar que un camino interrumpido no borra la existencia de quienes se encuentran al otro lado. Otras recuerdan la importancia de conservar medios de comunicación diversos y no confiar el futuro de una comunidad a un único recurso. No constituyó el nacimiento de una nación común ni el origen exclusivo de todos los Círculos de Desprendimiento.
+
 ###### Fisiología y diversidad
 
 Los Micelios pueden presentar fibras densas, filamentos, superficies aterciopeladas, colores terrosos y estructuras de fructificación. No existe una única forma corporal ni una sola cultura micelial.
@@ -2160,6 +2186,76 @@ En algunos asentamientos pueden encontrarse instituciones como las siguientes:
 Son ejemplos culturales locales que pueden incluir personas de cualquier Ascendencia. No constituyen autoridades universales ni conceden Habilidades, recursos o contactos gratuitos.
 
 Numerosas tradiciones relacionadas con Eïra celebran el nacimiento, la descomposición y la renovación. Un rito de despedida puede recordar el retorno de los nutrientes al suelo, pero no concede Vínculo Divino ni permite comunicarse automáticamente con los muertos. Un Micelio puede venerar otras divinidades o ninguna.
+
+###### La forma de un pueblo fúngico
+
+Las siluetas de los Micelios son diversas. Una persona puede presentar estructuras de fructificación visibles, superficies aterciopeladas o fibras densas que recorren su cuerpo; otra, pequeñas formaciones de distinto color y formas más discretas. Los tonos terrosos no excluyen otras pigmentaciones. La apariencia de un individuo no permite deducir sus recuerdos, su edad exacta, sus preferencias o su comportamiento.
+
+En ciertas comunidades, la ornamentación busca acompañar la textura y las formas naturales del cuerpo. Los artesanos preparan prendas ligeras, cubiertas protectoras, accesorios y mobiliario capaces de ajustarse a diferentes anatomías. Otros Micelios adoptan estilos de las regiones donde viven, incluso cuando su aspecto difiere considerablemente del de sus vecinos.
+
+Algunas familias conservan retratos en los que se destacan los cambios visibles que han acompañado distintos momentos de una vida. En otras es más importante el significado de un objeto heredado, como una herramienta, una pieza musical o un regalo recibido de alguien cercano. Las estructuras de fructificación y los filamentos pueden formar parte de una descripción corporal, pero sus procesos reproductivos, ciclos y diferencias fisiológicas precisas todavía no se han establecido para todos los linajes.
+
+Un Micelio necesita cuidados adecuados a su naturaleza. La presencia de un hongo en el entorno no garantiza que pueda utilizarlo como sustento ni que sea compatible con su Enlace. Tampoco puede suponerse que una sustancia sea comestible, medicinal, venenosa o inofensiva únicamente por su procedencia fúngica. Comprender esas diferencias exige conocimientos y experiencia.
+
+###### Los hogares de las distintas redes
+
+En algunos asentamientos cercanos a cavernas y galerías húmedas, las familias miceliales han desarrollado tradiciones de construcción y almacenamiento ligadas a las características del subsuelo. Los espacios pueden incluir lugares protegidos de condiciones desfavorables, áreas destinadas a conservar provisiones y salas de reunión preparadas para el uso de personas de otras ascendencias. Los habitantes necesitan conocer los riesgos del lugar, disponer de recursos y mantener aquello que construyen.
+
+En los bosques y terrenos donde abunda materia orgánica, ciertas comunidades recuerdan la importancia de distinguir entre lo que debe conservarse y lo que puede aprovecharse. Las labores de descomposición, preparación de sustratos y cuidado de espacios cultivados pueden constituir oficios locales. Algunas familias trabajan junto a agricultores, Verdantes y otros vecinos, mientras otras encuentran en actividades comerciales o artísticas su principal medio de vida.
+
+Los Micelios también viven en ciudades. Un barrio próximo a talleres, mercados o depósitos puede reunir recursos adecuados, pero generar problemas de contaminación, abastecimiento o conservación. Las viviendas adaptadas, los acuerdos entre vecinos y los conocimientos de distintos profesionales permiten encontrar soluciones. Ningún barrio se convierte en un entorno favorable para todos los Micelios simplemente por ser húmedo.
+
+En determinadas comunidades de viajeros, preparar provisiones y reconocer espacios apropiados para el descanso forma parte de la enseñanza familiar. Una persona puede recorrer puertos, atravesar regiones de montaña o visitar ciudades industriales sin que su cuerpo deba permanecer unido a un sustrato natal. Otro Micelio puede preferir vivir entre quienes conoce desde hace generaciones. La posibilidad de elegir no disminuye el valor de echar raíces en una comunidad.
+
+###### Conectarse sin dejar de ser uno mismo
+
+En las poblaciones donde existe una red compartida, su mantenimiento puede adquirir un valor semejante al de un espacio de reunión. Un vecino puede encontrar allí un medio útil para comunicar una advertencia sencilla; otro puede preferir hablar cara a cara. Algunas personas utilizan esa posibilidad con frecuencia, mientras que otras apenas se conectan. Una conexión no representa la entrega de recuerdos, sentimientos íntimos ni capacidad de decisión a una comunidad.
+
+En ciertas tradiciones se considera una cortesía anunciar para qué se desea establecer un enlace y preguntar si el interlocutor está dispuesto a participar. En otros ambientes, esa pregunta se integra a las actividades habituales de un oficio: trabajar junto a otra persona puede exigir acordar de antemano de qué maneras estarán en contacto. Estas costumbres pueden ser respetadas o discutidas, como cualquier norma social.
+
+Las familias miceliales transmiten historias sobre la importancia de saber estar a solas. Para algunas, la intimidad es una condición necesaria para relacionarse libremente con otras personas. Otras organizan gran parte de su vida alrededor de reuniones y tareas colectivas, sin considerar que eso implique renunciar a la individualidad. También hay comunidades donde las expectativas de participación son exigentes y alguien puede experimentar presión por negarse a seguir una tradición.
+
+Los Círculos de Desprendimiento expresan una de las respuestas a esas tensiones. En algunos lugares facilitan conversaciones sobre la libertad de conservar la intimidad, elegir un hogar o participar voluntariamente de actividades comunes. Pueden colaborar con personas ajenas a las redes o cuestionar la actuación de quienes las administran. No existe un único Círculo que dicte normas a todos los Micelios.
+
+Una persona que decide dejar una comunidad no se vuelve indiferente a quienes creció conociendo. Puede seguir intercambiando cartas, visitar a sus familiares o aprender a utilizar medios de comunicación diferentes. Para ciertas tradiciones inspiradas por el Reencuentro de los Filamentos, la prueba más importante de un vínculo consiste en que pueda mantenerse aun cuando ambas personas tengan derecho a alejarse.
+
+###### La memoria del suelo y el arte de lo que cambia
+
+Los relatos de los Micelios suelen ofrecer imágenes singulares de la transformación. Una mesa gastada, una hoja que se descompone o un edificio restaurado pueden servir para hablar del paso del tiempo. En determinados hogares se considera que una obra incompleta o deteriorada merece atención porque permite recordar tanto aquello que se perdió como el trabajo de quienes la sostienen.
+
+Algunas comunidades han desarrollado tradiciones de escultura, composición de texturas, grabados y pinturas que representan filamentos, agrupaciones de formas y capas superpuestas. Los artistas pueden utilizar materiales vegetales, minerales, tejidos u otros soportes preparados mediante técnicas ordinarias. Representar una red viva en una obra no la convierte en una conexión real. Habrá Micelios que se interesen por esas imágenes y otros que prefieran cualquier otra expresión artística.
+
+Los Archivos de Esporas conservan historias y testimonios mediante documentos, relatos, imágenes y objetos. En ciertos hogares, el nombre recuerda que una historia puede viajar y adquirir nuevos significados cuando alguien la cuenta en otro lugar. Los archivos pueden preservar versiones distintas de un acontecimiento, incluyendo aquellas que cuestionan lo que una comunidad prefería recordar. No contienen los pensamientos de los muertos ni permiten heredar conocimientos por contacto con un filamento.
+
+Las fiestas de distintas poblaciones pueden celebrar el retorno de un viajero, la conclusión de una obra colectiva o la renovación de un espacio que había dejado de utilizarse. Los devotos de Eïra pueden interpretar esos momentos como expresiones de la continuidad y el cambio de la vida. Otros participan por afecto a sus vecinos o por simple disfrute. No todos los Micelios relacionan la descomposición con la religión y ningún rito exige manipular restos.
+
+###### Casas, custodios y convivencia
+
+Las Casas del Sustrato pueden surgir allí donde varias familias necesitan gestionar reservas comunes, protegerlas de la contaminación o acordar cómo utilizar un espacio de abastecimiento. Algunas son pequeñas asociaciones de vecinos; otras colaboran con quienes transportan provisiones, trabajan en talleres o administran terrenos. Sus integrantes pueden tener intereses diferentes y las decisiones de sus responsables no son necesariamente aceptadas por todos.
+
+Los Custodios de la Red Viva cumplen tareas distintas según las condiciones locales. Algunas comunidades encargan a personas preparadas observar cambios en el sustrato, conservar conexiones y documentar interrupciones. Otras dependen de propietarios privados o proyectos comunitarios que involucran a varias ascendencias. La tarea de cuidar una red no convierte a quien la desempeña en dueño de quienes la utilizan.
+
+Los propios Micelios pueden discrepar profundamente sobre qué merece conservarse. Una familia puede preferir invertir recursos en recuperar una antigua conexión; otra, dedicarlos a mejorar una vivienda o a preparar un viaje. Una persona puede sentir una gran responsabilidad hacia su comunidad, otra desconfiar de su autoridad y otra ocuparse principalmente de sus intereses personales. No existe una personalidad micelial colectiva ni una forma única de amar, temer, enfadarse o cooperar.
+
+###### Los Micelios en la era arcano-industrial
+
+El crecimiento de las redes de transporte, los proyectos subterráneos y la actividad industrial plantea nuevas posibilidades y desafíos. Una excavación puede interrumpir un sustrato vivo, mientras una obra de drenaje puede modificar las condiciones de un terreno utilizado por varias familias. En algunos lugares, ingenieros y especialistas miceliales colaboran con otros profesionales para reconocer problemas y comparar soluciones; en otros, los habitantes discuten si conviene conservar una red antigua o utilizar medios de comunicación diferentes.
+
+Las investigaciones de redes capaces de transmitir información más compleja o mágica exigen infraestructuras y procedimientos propios, distintos del Enlace personal. Los debates sobre sus posibilidades también plantean preguntas sobre seguridad, mantenimiento, propiedad de instalaciones y privacidad. Ningún Micelio nace sabiendo diseñarlas y ninguna conexión corporal proporciona acceso automático a ellas.
+
+La capacidad de advertir señales químicas puede contribuir a determinadas investigaciones, pero reconocer una señal no permite explicar por sí solo su origen. Un Micelio que trabaja en medicina, agricultura, cuidado del ambiente o tecnología necesita la preparación correspondiente. Otro puede aplicar sus intereses a las leyes, la navegación, la música, el comercio o cualquier oficio aprendido durante su vida.
+
+Algunos extranjeros todavía imaginan a los Micelios como miembros de una sola conciencia, como seres incapaces de abandonar una colonia o como criaturas que viven únicamente en lugares oscuros. Quienes conocen sus barrios, familias y viajeros encuentran historias mucho más diversas. La conexión con otra persona puede ser una experiencia propia de su naturaleza; decidir qué compartir, con quién vivir y qué hacer con su futuro sigue siendo asunto de cada individuo.
+
+###### Historias para comenzar una aventura
+
+- Un Micelio que vive lejos de su comunidad natal recibe una carta sobre el descubrimiento de antiguos testimonios del Reencuentro de los Filamentos y decide investigar qué ocurrió con su familia.
+- Una compositora quiere preparar una obra sobre el silencio, la conversación y las voces diferentes. Sus viajes la llevan a conocer culturas que celebran la comunicación de formas inesperadas.
+- Un trabajador advierte indicios de alteración biológica cerca de un sustrato comunitario. Sus compañeros aportan conocimientos que serán necesarios para identificar el problema.
+- Una comunidad debe decidir si destina sus provisiones a recuperar una red interrumpida o a mejorar los hogares de sus habitantes. El personaje puede investigar alternativas sin imponer una respuesta.
+- Una aventurera que nunca utilizó un Enlace compartido durante su infancia visita por primera vez una población donde esa costumbre es habitual. Puede sentir curiosidad, desconfiar o considerarla una experiencia más de su viaje.
+
+Estas historias ayudan a definir las inquietudes, las relaciones y las decisiones de un personaje. No conceden conocimientos, posiciones de autoridad, conexiones a distancia ni recursos adicionales.
 
 ###### Tu personaje en Tierra Mágica
 
@@ -14792,6 +14888,18 @@ En algunos lugares, la experiencia condujo a establecer obligaciones de conserva
 La memoria de la Contienda persistió como una discusión acerca de la relación entre autoridad, responsabilidad y acceso a recursos necesarios. Algunas tradiciones familiares reivindican la continuidad de las casas que asumieron el mantenimiento de las obras; otras subrayan la participación de quienes aportaron trabajo sin ser reconocidos como titulares. Ambas pueden ofrecer relatos incompatibles de un mismo episodio. Su transmisión a través de escuelas de oficio, archivos y relatos orales varía por localidad.
 
 Este proceso histórico se limita a sociedades locales del Territorio Oriental. No establece una autoridad insular, fronteras, ciudades, una dinastía común ni derechos políticos vigentes para todos los Anihombres. Tampoco concede adaptaciones o prestaciones raciales adicionales.
+
+### El Reencuentro de los Filamentos
+
+Durante la recomposición posterior a la Fractura del Cielo (c. -900 a -700 C.), las alteraciones del terreno afectaron a caminos y redes miceliales vivas utilizadas por diferentes comunidades de una región de ubicación aún no determinada. La interrupción de las conexiones y la dificultad de trasladarse impidieron que familias que se conocían mantuvieran sus formas habituales de comunicación.
+
+Los grupos separados afrontaron períodos en los que desconocían el destino de sus allegados. La ausencia de mensajes no distinguía a una persona fallecida de otra que seguía viva en un entorno inaccesible. Los habitantes buscaron provisiones, reorganizaron sus lugares de residencia y desarrollaron relaciones con vecinos de distintas ascendencias. La separación no eliminó su conciencia individual.
+
+El reencuentro tuvo lugar gradualmente mediante viajeros, testimonios, cartas y la recuperación de rutas. Algunos grupos reconstruyeron redes locales cuando fue posible; otros prefirieron conservar los medios y vínculos desarrollados durante la separación. La experiencia dio lugar a desacuerdos sobre la posibilidad de volver a las relaciones anteriores y sobre qué obligaciones existían hacia los hogares formados desde entonces.
+
+Las tradiciones posteriores recuerdan estos acontecimientos como el Reencuentro de los Filamentos. Para ciertas comunidades miceliales, representan una enseñanza acerca de la distinción entre persona, comunidad y sustrato de comunicación. Otros pueblos incorporaron a sus relatos la importancia de disponer de caminos y medios diversos para mantener el contacto. No se reconoce una fundación común de los Círculos de Desprendimiento ni una autoridad suprarregional originada en este episodio.
+
+No se establece una única red ancestral, conciencia colectiva, fecha exacta, asentamiento o soberanía. La reconstrucción histórica de caminos y redes no implica que el Enlace racial permita transmitir recuerdos, extender indefinidamente su alcance o funcionar sin contacto directo y consentimiento. Las redes de comunicación compleja siguen requiriendo infraestructura especializada.
 
 ### Las Cartas de Hogar
 
