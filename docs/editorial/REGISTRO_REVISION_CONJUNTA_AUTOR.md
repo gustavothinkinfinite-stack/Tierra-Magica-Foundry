@@ -501,3 +501,91 @@ Por ejemplo, una facultad que mejora la Escala efectiva del personaje para resis
 |---|---|---|
 | TM-I03-002 | Aprobar claridad de identidad y terminología | Aplicada |
 | TM-I03-003 | Aprobar guía y reglas transversales | Aplicada |
+
+
+## RJ-005 — Página 8 de referencia: reglas transversales y Humanos (propuesta)
+- Maestro cotejado blob `42edf095433252ade55e4f9adaa9da157f35d4f6`, líneas 420–444, desde Protección Natural hasta final de Humanos (se incluye continuación y último punto de p.9 para no dividir Don sin Forma ni duplicar información). PDF REV-A012 p.8 y p.9 verificado; p.9 continúa con Enanos después del cierre humano.
+- TM-I03-004 (baja): las once reglas transversales restantes se agrupan por protección/fisiología/anatomía, sentidos/magia y desarrollo/equipo/movimiento. Cotejadas B5-I01/I03/I09/I11/I12, preservando prohibiciones, condiciones y excepciones expresas. Ejemplo Protección 2 y armadura 3 = 3, no 5. No modificar reglas específicas ni certificar balance.
+- TM-I03-005 (baja): diferenciar doce familias base de variantes mecánicas. Se verificaron doce encabezados (Humanos, Enanos, Élficos, Orcos, Goblinoides, Terios, Feéricos, Ankar, Cristálidos, Verdantes, Micelios y Coralios). Mantener una única Ascendencia/paquete según reglas vigentes.
+- TM-I03-006 (baja): perfil humano y Don sin Forma reorganizados; cotejado catálogo I.5 y anexo humano (clasificación, dos menores o un significativo, no duplicación, anatomía/ficción y 3 PR separados, todas las prohibiciones y no financiación futura). No introducir PR canjeables. Los ejemplos ilustrativos no cambian el canon ni añaden rasgos. Se elimina repetición literal de diversidad conservando cada causa enumerada. Contraargumento: las tablas y ejemplos amplían espacio; su utilidad para la consulta justifica su uso. 
+- Redacción propuesta (no aplicada):
+
+##### Protección, fisiología y anatomía
+
+- **Protección Natural y armadura:** no se suman por defecto. Se utiliza el valor mayor. Una barrera independiente sólo añade otra capa si su propia regla lo establece.
+- **Necesidades físicas:** una fisiología diferente no equivale a inmunidad automática. Todo pueblo jugable puede sufrir Fatiga y necesita alguna forma de sustento, descanso y un ambiente viable, salvo regla expresa.
+- **Apéndices adicionales:** tener más miembros, alas, colas, trompas u otros apéndices no concede Acciones ni Reacciones adicionales.
+- **Armas naturales:** son armas disponibles del personaje. No se suman a otras armas ni conceden ataques adicionales por sí mismas. Pueden desarrollarse con Habilidades, Especializaciones y Técnicas físicamente compatibles.
+
+Por ejemplo, si un personaje posee Protección Natural 2 y una armadura con Protección 3, utiliza Protección 3, no 5, salvo una regla expresa que establezca otra interacción.
+
+##### Sentidos y magia
+
+- Los sentidos raciales revelan normalmente presencia o categoría, no causa, identidad, intención, funcionamiento ni método de neutralización. No sustituyen Investigación, Naturaleza, Religión, Arcana, Ritualismo ni Visión Arcana.
+- La percepción o comunicación remota no crea línea de efecto. Las extensiones de percepción, alcance o punto de origen no se encadenan salvo permiso expreso.
+- Una afinidad racial con magia no concede Fuente, Disciplina, Canalización, Hechizos, Reserva, Caudal ni Vínculo Divino salvo regla expresa.
+
+Detectar una presencia sobrenatural, por ejemplo, no significa conocer automáticamente su identidad o la magia que la originó.
+
+##### Desarrollo, equipo y movimiento
+
+- Las capacidades raciales no aumentan automáticamente al subir de nivel.
+- Una capacidad racial no puede adquirirse de nuevo para acumular el mismo beneficio salvo que posea grados expresos.
+- El equipo vestido o empuñado debe ser compatible con la Escala y la anatomía del usuario. El equipo inicial y el de mercados razonablemente diversos puede asumirse adaptado; una pieza única, saqueada o histórica puede requerir modificación.
+- Volar no elimina los costes de Acción, Reacción, Carga, activación de objetos ni otras reglas. Una criatura bajo Carga Pesada o Excesiva no puede usar vuelo racial sostenido salvo regla expresa.
+
+#### Ascendencias jugables
+
+Las siguientes doce familias reúnen las opciones de Ascendencia disponibles para crear personajes. Algunas contienen variantes mecánicas con sus propios paquetes. Las variantes culturales, regionales o de linaje no modifican las reglas de una Ascendencia salvo que su entrada lo indique expresamente. Recordá elegir y registrar un único paquete racial o variante mecánica, según las reglas de creación.
+
+##### Humanos
+
+**Hijos del Camino**
+
+Las tradiciones de Aster recuerdan a los Humanos como los Hijos del Camino, nacidos de la Primera Elección. Según estos relatos, Aster creó una sola Humanidad y se negó a imponerle una función primordial estrecha. Sus descendientes no heredaron un único destino, sino la posibilidad de elegir su camino.
+
+No existen subrazas humanas divinas originales. La diversidad de la Humanidad nació de las migraciones, los climas, las culturas, las mezclas poblacionales, la magia, la religión, las guerras, el aislamiento, la alimentación, la historia y la adaptación.
+
+El **Don sin Forma** expresa esta amplitud de posibilidades, no superioridad sobre otros pueblos. Un Humano puede seguir casi cualquier profesión, culto o disciplina, pero no recibe por ese motivo fuerza, longevidad, sentidos o resistencia sobrenaturales.
+
+###### Características raciales
+
+| Característica | Valor |
+|---|---|
+| Escala | Mediana |
+| Movimiento | 6 |
+| Anatomía y sentidos | Humanoides ordinarios |
+
+###### Don sin Forma
+
+Durante la creación, elegí gratuitamente una de estas dos opciones:
+
+- Un Rasgo General Significativo compatible.
+- Dos Rasgos Generales Menores compatibles.
+
+Esta elección se suma a los 3 PR generales de creación; no los consume ni se convierte en PR adicionales intercambiables. La anatomía y la situación del personaje deben justificar los Rasgos elegidos.
+
+| Rasgos Menores compatibles por defecto | Clasificación |
+|---|---|
+| Sentido Agudo | Menor (1 PR) |
+| Trepador Natural | Menor (1 PR) |
+| Afinidad Sobrenatural | Menor (1 PR) |
+| Resistencia Ambiental Menor | Menor (1 PR) |
+
+| Rasgos Significativos compatibles por defecto | Clasificación |
+|---|---|
+| Visión en la Oscuridad | Significativo (2 PR) |
+| Resistencia Ambiental Significativa | Significativo (2 PR) |
+
+La clasificación se utiliza para las opciones gratuitas de Don sin Forma. No modifica el coste normal de los Rasgos ni transforma el Don en una reserva de PR. La elección gratuita no paga mejoras posteriores del Rasgo.
+
+**Límites:** Don sin Forma no puede utilizarse para aumentar Atributos, Ataque, Defensa, daño, Protección, Vida o Maná. Tampoco concede Rasgos raciales, Familiar Mágico, Vínculo Divino, Pactos, Fuentes mágicas especiales ni Rasgos cuyo acontecimiento de ficción todavía no haya ocurrido. No permite combinar un Significativo con un Menor ni duplicar beneficios para acumular bonificaciones.
+
+**Ejemplos de elección:**
+
+- Una exploradora de cavernas elige Visión en la Oscuridad, si su anatomía y su historia lo justifican.
+- Un explorador elige Sentido Agudo y Trepador Natural, si ambos Rasgos son compatibles y están justificados.
+
+En ambos casos, el personaje conserva sus 3 PR generales y adquiere sus Habilidades mediante los procedimientos normales de creación.
+
+- Estado: pendiente de aprobación e incorporación. Referencias visuales orientativas no forman parte del texto canónico. Próxima unidad p.9 desde Enanos, hasta límite físico que se verificará; mantener íntegra cada ficha cuando cruce página. I.3 continúa abierto.
