@@ -3109,14 +3109,18 @@ Cuando completes este paso, conservá las elecciones que originan cada valor. As
 
 ### Paso 8 — Identidad y datos narrativos
 
-Verifica primero que ya estén registrados los tres elementos estructurados del Paso 1:
+Hasta aquí elegiste de qué pueblo procede tu personaje, dónde se formó, qué aprendió y cuáles son sus capacidades. Ahora queda responder una pregunta igual de importante: ¿quién es la persona que tomará las decisiones cuando comience la aventura?
+
+No necesitás escribir una biografía extensa. Una identidad breve, con deseos, relaciones y motivos para actuar, puede resultar más fácil de interpretar que una historia llena de acontecimientos que nunca entrarían en juego. Podrás desarrollarla mientras vivís tus primeras aventuras.
+
+Verificá primero que ya estén registrados los tres elementos estructurados del Paso 1:
 
 - **Ascendencia** exacta y cualquier elección interna requerida;
 - **Origen** y su Faceta de Origen;
 - **Trasfondo** y sus dos Facetas;
 - **Idiomas:** Común de Concordia + lengua regional del Origen + cualquier Lengua de trabajo válida.
 
-Después anota al menos:
+Después anotá al menos:
 
 - nombre;
 - descripción física;
@@ -3127,6 +3131,70 @@ Después anota al menos:
 - relación con el Familiar si posee uno.
 
 Estos datos pueden abrir o cerrar posibilidades narrativas, pero no entregan bonos ocultos fuera de las reglas.
+
+#### Darle vida a tu personaje
+
+Utilizá estas preguntas como una guía de interpretación. No son compras, Rasgos ni requisitos mecánicos adicionales.
+
+| Aspecto | Pregunta que te ayuda a definirlo |
+|---|---|
+| Apariencia y presencia | ¿Qué perciben los demás al conocerte? ¿Qué detalle de tu cuerpo, vestimenta o manera de hablar recordarán? |
+| Personalidad | ¿Cómo reaccionás ante una dificultad, una discusión o una persona desconocida? |
+| Motivación | ¿Qué deseás conseguir y por qué es importante para vos? |
+| Vínculos | ¿A quién querés, a quién le debés algo o con quién mantuviste una relación significativa? |
+| Convicciones | ¿Qué promesa, principio o límite te cuesta abandonar cuando algo sale mal? |
+| Dificultades personales | ¿Qué temor, error o contradicción puede complicar tus propias decisiones? |
+| Razón para aventurarte | ¿Qué cambió en tu vida para que dejaras tu situación anterior? ¿Por qué recorrerías este camino junto al grupo? |
+
+No todas las respuestas tienen que ser extraordinarias. Buscar trabajo, proteger un hogar, recuperar una amistad o descubrir qué existe al otro lado de una frontera son motivaciones tan válidas como investigar una antigua ruina. Una dificultad personal puede dar profundidad a tu interpretación, pero no constituye automáticamente un Rasgo negativo ni aumenta tu presupuesto de PR.
+
+Pensá también en cómo suele relacionarse tu personaje con quienes lo acompañan. Podés interpretar a alguien reservado, desconfiado o con objetivos propios sin impedir que el resto de los jugadores participe. Si una rivalidad, secreto o conflicto forma parte de su historia, acordá con el Director de Juego y las demás personas involucradas cómo incorporarlo cuando corresponda.
+
+#### Diferenciar la historia de las capacidades
+
+Tu pasado explica por qué elegiste determinadas competencias. No reemplaza las reglas para adquirirlas ni concede recursos que no figuren en tu ficha.
+
+- Haber crecido en una familia de comerciantes puede explicar tu conocimiento de los mercados. No te entrega una empresa, una fortuna, un crédito ilimitado ni rangos de Habilidad por sí solo.
+- Haber servido en una guardia puede justificar relaciones con antiguos compañeros. No te otorga automáticamente autoridad, licencias, acceso a instalaciones restringidas o equipo militar.
+- Una promesa religiosa puede expresar una convicción personal. Un Vínculo Divino, un Pacto Externo y otras relaciones que produzcan efectos mecánicos requieren las capacidades y condiciones correspondientes.
+- Si practicás magia, registrá la Fuente, las Disciplinas y las demás elecciones exigidas por las reglas. Un relato sobre tu primer encuentro con la magia no sustituye ninguna de ellas.
+- Si tenés un Familiar Mágico, conservá las elecciones y el vínculo registrados en el Paso 5. Explicá qué los une, qué desea esa criatura por sí misma y en qué podrían discrepar. Su lealtad no elimina su individualidad, sus condiciones de participación ni las reglas del vínculo.
+
+Los vínculos personales pueden ser reales e importantes en la historia, sin convertirse en ventajas garantizadas. Si querés que una persona, organización o lugar tenga un papel concreto durante la campaña, conversá con el Director de Juego para situarlo en el mundo. No anotes como propiedad o recurso disponible algo que todavía no fue establecido.
+
+#### Dos historias posibles
+
+Los siguientes retratos utilizan los personajes de los ejemplos completos de creación que aparecen más adelante. Son historias hipotéticas para mostrar cómo una identidad puede relacionarse con las elecciones de juego, no acontecimientos nuevos de la historia de Edria ni fichas adicionales.
+
+**Iria, la exploradora arcana**
+
+Iria es una Elfa de Origen Ereliano que aprendió a registrar caminos y organizar campamentos antes de dedicarse a explorar ruinas. Lleva consigo un cuaderno de observaciones, presta especial atención a los cambios del entorno y se impacienta cuando alguien prefiere ocultar sus dudas antes que reconocer un error.
+
+En una de sus primeras expediciones encontró indicios que no supo interpretar. Desde entonces quiere comprender qué ocurrió en aquel lugar y evitar que otro grupo cometa los mismos errores. Una compañera de viaje le enseñó a comparar sus notas con las de otras personas antes de extraer conclusiones; Iria aún conserva algunas de sus anotaciones.
+
+Puede encontrar en el grupo personas capaces de interpretar los fenómenos que escapan a su formación y compañeros con quienes compartir los riesgos de una expedición. Sus Habilidades aprendidas y sus capacidades élficas le proporcionan recursos diferentes para investigar, pero ninguna le revela automáticamente el secreto de una ruina.
+
+**Darek, el guardián de convoyes**
+
+Darek es un Enano de Origen Kharumita que trabajó en caravanas y conoce las rutinas de los puestos de abastecimiento. Prefiere revisar un camino antes de comprometer un convoy con él; en ocasiones, su insistencia en prepararse resulta irritante para quienes desean partir de inmediato.
+
+Su Familiar, Bruma, es una pequeña ave espiritual cautelosa que prioriza conservar una vía de retirada. Darek valora sus advertencias, aunque ambos pueden discrepar cuando un compromiso exige permanecer en un lugar peligroso. Su relación se sostiene por la experiencia compartida y no por la idea de que una criatura existe sólo para obedecer.
+
+Darek busca una oportunidad para utilizar lo aprendido en las rutas y descubrir qué clase de responsabilidad desea asumir por voluntad propia. Puede aceptar un nuevo encargo, unirse a expedicionarios o acompañar a quienes necesitan atravesar una región difícil. Su experiencia y sus relaciones no le entregan caravanas, contratos ni tripulaciones gratuitas.
+
+#### Una identidad breve, lista para jugar
+
+Podés resumir tu personaje en unas pocas líneas con estos datos:
+
+- **Nombre y aspecto:** quién sos y cómo te reconocen.
+- **Historia inmediata:** de dónde venís y qué estabas haciendo antes de la aventura.
+- **Propósito:** qué querés conseguir ahora.
+- **Vínculo importante:** quién o qué te importa.
+- **Una contradicción o dificultad:** qué podría ponerte ante una decisión difícil.
+- **Razón para acompañar al grupo:** qué te vincula con sus objetivos.
+
+Añadí los detalles de magia, creencias y Familiar cuando correspondan. Conservá tus elecciones estructuradas y capacidades en sus casillas reglamentarias. El personaje puede cambiar de opinión, hacer nuevas amistades y desarrollar su historia durante el juego; cuando uno de esos cambios implique un efecto mecánico, aplicá las reglas de adquisición, coste y progresión pertinentes.
+
 
 ### Paso 9 — Lista de comprobación final
 
