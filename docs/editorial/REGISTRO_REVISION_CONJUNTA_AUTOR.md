@@ -603,3 +603,130 @@ En ambos casos, el personaje conserva sus 3 PR generales y adquiere sus Habilida
 | TM-I03-004 | Aprobar reorganización de reglas transversales | Aplicada |
 | TM-I03-005 | Aprobar doce familias y formato editorial | Aplicada |
 | TM-I03-006 | Aprobar perfil humano y Don sin Forma | Aplicada |
+
+
+## RJ-006 — Página 9 de referencia: Enanos, Élficos y Orcos (propuesta)
+- Maestro cotejado blob `b94b5e3418bb511013d7a1fd47dc3c208873f559`, líneas 498–526, desde Enanos hasta cierre Orcos. PDF REV-A012 p.9 termina después de Escala Mediana Orcos; se incluyen sus cuatro puntos de p.10 para no fragmentar ficha. P.10 siguiente unidad comenzará Goblinoides. 
+- TM-I03-007 (media): Cuerpo de Piedra no mejora Defensa general, pero B5-I02 ya aprobado concede +1 circunstancial únicamente contra Derribar, no Empujar/Agarrar/Desarmar. Ejemplo Empujar 2 a 1 espacios corroborado por anexo Enanos; Sangre de Metal mantiene dos disparadores, sin acumulación sin condición propia.
+- TM-I03-008 (baja): Sentidos Élficos y Resonancia cotejados con anexo y B5-I03; preservar +1 PER contextual, no aumento general ni información de causa/identidad. Identidad Oscura no concede Visión en la Oscuridad automáticamente, corroborada en anexo. 
+- TM-I03-009 (media): Voluntad del Colmillo 1/Escena, todas las fuentes deben proceder exclusivamente de dolor/miedo/agotamiento físico, ignora sólo una fuente; consume uso si otra persiste; antes de tirar y antes de agrupar/cancelar conforme B5-I07. Complexión Orca +1 FUE efectiva sólo Carga/levantar/arrastrar/fuerza bruta objetos inertes. Se aclaran reglas vigentes, no crear excepciones nuevas. Formato ratificado aplicado a las tres fichas; conservar todas características, ejemplos y restricciones; no certificar balance global. Contraargumento: repetir B5 en fichas amplía texto y puede producir divergencias futuras; mantener trazabilidad de referencias y cotejar con cierre normativo al actualizar.
+- Redacción propuesta (no aplicada):
+
+##### Enanos
+
+**Hijos de la Piedra**
+
+Los Enanos son la creación más deliberada atribuida a Khorun durante la Primera Forja. Los mitos cuentan que el Primer Forjador formó sus huesos con piedra, fortaleció su sangre con metal, les dio voluntad con el fuego profundo y después les entregó herramientas.
+
+Por eso la creación material ocupa un lugar central en muchas sociedades enanas, aunque no determina la profesión de cada individuo.
+
+Las tradiciones distinguen Enanos de Montaña, Profundos, de Forja y Errantes. Representan historias y culturas diferentes, no castas mecánicas obligatorias.
+
+###### Características raciales
+
+| Característica | Valor |
+|---|---|
+| Escala | Pequeña |
+| Movimiento | 5 |
+
+###### Capacidades especiales
+
+**Cuerpo de Piedra.** Para calcular la Carga y resistir Empujar, Derribar o desplazamiento físico impuesto, tratá al Enano como de Escala Mediana. Su Escala real sigue siendo Pequeña.
+
+Contra Derribar, obtené además +1 circunstancial a Defensa de Maniobra, conforme a la aclaración B5-I02. Esta bonificación se aplica exclusivamente al resistir esa maniobra y no se acumula con mejoras equivalentes.
+
+**Sangre de Metal.** Obtenés +1 a las pruebas de Vigor (VIG) para resistir toxinas, enfermedades y agotamiento ambiental apropiado. Si uno de esos efectos ataca expresamente la Defensa Corporal, obtenés +1 a esa Defensa contra ese efecto. No se suman ambos modificadores a una misma resolución sin sus propios disparadores.
+
+###### Ejemplos de utilización
+
+- Una criatura Pequeña consigue Empujar con margen Claro y normalmente desplazaría a su objetivo 2 espacios. Contra un Enano, que resiste como Mediano, el desplazamiento se reduce a 1 espacio, si el terreno permite moverlo.
+- Si alguien intenta Derribar al Enano, Cuerpo de Piedra concede +1 circunstancial a su Defensa de Maniobra.
+- Al resistir una toxina mediante una prueba de VIG, el Enano aplica el +1 de Sangre de Metal.
+
+###### Límites y restricciones
+
+Cuerpo de Piedra no aumenta Ataque, daño, alcance, Defensa general, espacio ocupado ni acceso a equipo sobredimensionado. No convierte al Enano en Mediano cuando él mismo intenta Empujar. El +1 específico de B5-I02 no se extiende a Empujar, Agarrar, Desarmar u otras interacciones.
+
+Sangre de Metal no protege de heridas, hambre, sueño insuficiente ni daño general. Un Enano puede sufrir Fatiga y los demás estados ordinarios. Forja, minería, Ingeniería y Artesanía son conocimientos que debe adquirir normalmente, no competencias raciales gratuitas.
+
+##### Élficos
+
+**Hijos de la Savia**
+
+Los Élficos descienden del único Pueblo Élfico Primordial de Eïra. A lo largo de milenios de migraciones, guerras, filosofías, culturas y exposición a distintas formas de magia, surgieron numerosas poblaciones.
+
+- Los Altos Elfos desarrollaron tradiciones de estudio y transformación deliberada.
+- Los Elfos Silvanos integraron sus asentamientos con los ecosistemas vivos, sin rechazar necesariamente la tecnología.
+- Los Elfos Oscuros descienden de poblaciones adaptadas a las profundidades. Su oscuridad no determina su moral.
+- También existen numerosas poblaciones comunes o mixtas.
+
+Estas historias forman parte de la diversidad élfica, pero no determinan la profesión, religión ni conducta de un personaje.
+
+###### Características raciales
+
+| Característica | Valor |
+|---|---|
+| Escala | Mediana |
+| Movimiento | 6 |
+
+###### Capacidades especiales
+
+**Sentidos Élficos.** Obtenés +1 a las pruebas de Percepción (PER) únicamente cuando distinguir detalles naturales sutiles mediante vista u oído sea determinante para la resolución.
+
+**Resonancia de la Savia.** Podés advertir una alteración mágica significativa que afecte directamente a seres vivos, procesos vitales o un ecosistema, siempre que el área afectada sea razonablemente perceptible.
+
+###### Ejemplos de utilización
+
+- Una exploradora élfica observa marcas naturales sutiles sobre la corteza de un árbol. Si distinguirlas es determinante para su prueba, aplica +1 PER.
+- Un Elfo observa vegetación afectada por una alteración mágica significativa. Si el área es perceptible, Resonancia de la Savia puede advertirle que existe una anomalía. Identificar su causa requiere los conocimientos, la investigación o la magia apropiados.
+
+###### Límites y restricciones
+
+Sentidos Élficos no es un aumento permanente de PER y no mejora Iniciativa, ataques ni Defensa. Tampoco permite percibir estímulos que una barrera impide detectar.
+
+Resonancia de la Savia no revela automáticamente el hechizo, la Fuente, el responsable, la posición exacta ni la solución. No equivale a Detectar Magia, curar, diagnosticar una enfermedad ni comunicarse con las plantas.
+
+Ser Alto, Silvano, Oscuro o Común no concede INT, AGI, Naturaleza, Sigilo, magia ni moral automática. Un Elfo Oscuro no recibe Visión en la Oscuridad por su identidad cultural; necesita una capacidad adquirida legalmente o los medios apropiados.
+
+##### Orcos
+
+**Hijos del Colmillo**
+
+Los Orcos representan una de las cuatro respuestas de Varkor al conflicto: la fuerza dirigida por la voluntad.
+
+Su herencia expresa poder físico, disciplina, determinación y la capacidad de continuar cuando otros abandonan.
+
+Sus sociedades pueden tomar la forma de imperios militares, confederaciones tribales, pueblos nómadas, guardianes fronterizos, compañías mercenarias, órdenes profesionales o comunidades que consideran la violencia un último recurso porque conocen su coste.
+
+Ningún Orco nace moralmente malvado. La herencia de Varkor no obliga a vivir como guerrero.
+
+###### Características raciales
+
+| Característica | Valor |
+|---|---|
+| Escala | Mediana |
+| Movimiento | 6 |
+
+###### Capacidades especiales
+
+**Complexión Orca.** Obtenés +1 FUE efectiva exclusivamente para Carga, levantar, arrastrar o aplicar fuerza bruta contra objetos inertes.
+
+**Voluntad del Colmillo.** Una vez por Escena, antes de tirar los dados, podés ignorar una fuente de Desventaja en una prueba si todas las fuentes de Desventaja presentes proceden exclusivamente de dolor, miedo o agotamiento físico.
+
+Registrá todas las fuentes antes de agruparlas y cancelarlas según las reglas generales. Voluntad ignora una sola fuente elegible para esa prueba. Si otra fuente elegible permanece, el uso se consume igualmente y la Desventaja restante se resuelve normalmente. Si existe una fuente de Desventaja ajena a dolor, miedo o agotamiento físico, no se puede activar esta capacidad.
+
+###### Ejemplos de utilización
+
+- Una ingeniera orca intenta levantar una compuerta metálica inmóvil. Puede utilizar +1 FUE efectiva para ese esfuerzo, pero eso no reemplaza Ingeniería ni repara la máquina automáticamente.
+- Un explorador orco tiene Desventaja únicamente por miedo. Antes de tirar puede utilizar Voluntad del Colmillo para ignorar esa fuente en esa prueba; sigue asustado.
+- Una combatiente orca sufre Desventaja por dolor y miedo. Puede ignorar una de las dos fuentes; la otra permanece. Si también existe Desventaja por oscuridad, no puede activar Voluntad del Colmillo.
+
+###### Límites y restricciones
+
+Complexión Orca no modifica Ataque, daño, Agarrar, Empujar, Derribar, Defensa ni Vida. Un enemigo que se resiste no se convierte en objeto inerte por estar sujeto.
+
+Voluntad del Colmillo no concede Ventaja, no elimina la condición que originó el problema ni retira las penalizaciones de Movimiento por Fatiga. No se puede declarar después de conocer el resultado de los dados.
+
+Un Orco no obtiene Intimidación, competencia marcial ni una conducta violenta por nacimiento.
+
+- Estado: pendiente aprobación e incorporación. I.3 abierto; no se modifica Maestro, PDF/DOCX ni implementación.
