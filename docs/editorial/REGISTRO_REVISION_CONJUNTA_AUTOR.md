@@ -1639,3 +1639,139 @@ La resistencia de diversas comunidades orcas y otros pueblos dio origen a la Gue
 El conflicto dejó interpretaciones enfrentadas sobre el legado de Varkor: la fuerza como derecho a dominar o como medio para resistir el sometimiento. Los actuales linajes orcos no mantienen una única relación entre sí ni están obligados a continuar las luchas de sus antepasados.
 
 - Estado: pendiente aprobación histórica y posterior revisión consolidada de ficha ampliada Orcos; no se modifica Manual Maestro, anexo, cronología, PDF/DOCX ni Foundry. Al aplicar, actualizar las descripciones de los linajes del §28 y ficha sin fijar reglas; agregar referencia histórica y preservar anexo hasta consolidación.
+
+
+## RJ-010 — Redacción consolidada de los Orcos con Guerra de las Cadenas (propuesta definitiva)
+
+- Autor aprueba desarrollo histórico de Guerra de las Cadenas y acontecimientos y solicita redacción consolidada para revisión definitiva. Texto histórico íntegro aprobado sigue registrado en apartado previo, aún sin aplicar. Se integra el resumen aprobado antes de Los caminos; se actualizan las cuatro descripciones de linajes y se distingue Escala Mediana del paquete de las constituciones extraordinarias aún no regladas. Resto del texto propuesto y mecánicas preservados exactamente. Manual Maestro blob 4767c42bc3aed30d35dca564115d6adae784f58a.
+- Redacción consolidada propuesta (no aplicada):
+
+##### Orcos
+
+**Hijos del Colmillo**
+
+*«Nada que no pueda defender su existencia tiene garantizado conservarla.»* — Máxima de las tradiciones de Varkor.
+
+La fuerza puede levantar una muralla o derribarla, proteger a una comunidad o someterla. Para los Hijos del Colmillo, la voluntad que dirige esa fuerza es tan importante como el poder necesario para ejercerla.
+
+Los Orcos son herederos de la Primera Guerra. Su historia está ligada a la resistencia, la disciplina, la determinación y la capacidad de continuar frente a aquello que intenta detenerlos. No todos consideran que vencer sea la forma más importante de demostrar su fortaleza; para algunos, lo verdaderamente difícil es decidir cuándo no combatir.
+
+###### El Primer Desafío
+
+Varkor, Señor de la Primera Guerra, encarna el Conflicto. Antes de él ya existían la depredación, la competencia y la violencia. La Primera Guerra representa el momento primordial en que el conflicto adquirió forma consciente como oposición entre voluntades.
+
+Las tradiciones cuentan que Varkor se presentó ante las criaturas capaces de enfrentarse a él. Clavó un arma en la tierra —o sus propias manos, según la versión del relato— y les formuló un desafío. Aquellas que permanecieron frente a él fueron marcadas con su sangre, y de ellas surgieron los primeros pueblos de la Guerra.
+
+Los relatos recuerdan este acontecimiento como el Primer Desafío. Su significado pertenece a la cosmología de Tierra Mágica; los detalles materiales de la sangre divina y del nacimiento de aquellos pueblos admiten distintas interpretaciones religiosas y simbólicas.
+
+###### Las Cuatro Virtudes de Varkor
+
+Las tradiciones de la Primera Guerra distinguen cuatro respuestas al conflicto:
+
+- **El Colmillo:** dio origen a los Orcos y representa la fuerza dirigida mediante voluntad y disciplina.
+- **La Garra:** dio origen a los Trolls y representa la resistencia, la adaptación al daño y la negativa a desaparecer.
+- **El Puño:** dio origen a los Ogros y representa la potencia directa capaz de transformar una situación mediante la fuerza.
+- **El Ojo:** dio origen a los Goblinoides y representa la comprensión del conflicto mediante información, oportunidad, estrategia y coordinación.
+
+Una antigua formulación varkoriana afirma: «El Colmillo avanzó. La Garra resistió. El Puño quebró. El Ojo comprendió. Entonces Varkor derramó su sangre y dijo: Ahora sabéis luchar».
+
+Estas Virtudes describen capacidades valoradas por sus tradiciones, no una jerarquía de pueblos ni una obligación moral.
+
+###### Apariencia y naturaleza
+
+Los Orcos son humanoides. La complexión robusta y los colmillos visibles son características frecuentes, aunque sus cuerpos y apariencias presentan una amplia diversidad. El paquete racial jugable actual utiliza Escala Mediana; las constituciones extraordinarias de determinados linajes no cuentan todavía con una Escala reglamentaria propia.
+
+Su constitución favorece determinados esfuerzos físicos, particularmente al transportar cargas, levantar objetos o superar obstáculos materiales. Sus colmillos, sin embargo, no constituyen por sí solos un arma natural reglada.
+
+Como otros pueblos, necesitan alimento, agua, aire, descanso y cuidados. Pueden sufrir enfermedades, heridas, miedo, dolor y agotamiento. La determinación que caracteriza su herencia les permite sobreponerse ocasionalmente a una dificultad concreta, pero no elimina su naturaleza vulnerable.
+
+###### La Guerra de las Cadenas
+
+Durante la Edad de los Pactos, algunas comunidades orcas establecieron el Juramento de la Sangre: un compromiso voluntario asociado a Varkor, la resistencia colectiva y la protección mutua. De determinadas familias en las que se manifestó una resonancia hereditaria especialmente intensa proceden los Orcos de Sangre.
+
+Mucho después, la Fractura del Cielo obligó a numerosas comunidades a abandonar sus hogares. De poblaciones adaptadas física y culturalmente durante generaciones a territorios alterados surgieron los Orcos Grises.
+
+En la recomposición posterior a la Fractura, una alianza de autoridades que controlaba rutas y refugios se convirtió en el Dominio del Yugo. Sus gobernantes impusieron el sometimiento y promovieron transformaciones arcanas de combatientes. Parte de los linajes extraordinarios surgidos de aquellos procedimientos, junto con familias de gran constitución anteriores al régimen, forman los actuales Grandes Orcos.
+
+La resistencia de diversas comunidades orcas y otros pueblos dio origen a la Guerra de las Cadenas. Mediante alianzas, recuperación de rutas y enfrentamientos armados, los resistentes quebraron el poder del Dominio.
+
+El conflicto dejó interpretaciones enfrentadas sobre el legado de Varkor: la fuerza como derecho a dominar o como medio para resistir el sometimiento. Los actuales linajes orcos no mantienen una única relación entre sí ni están obligados a continuar las luchas de sus antepasados.
+
+###### Los caminos de los Hijos del Colmillo
+
+Las tradiciones orcas reconocen diferentes poblaciones y linajes. Entre ellos se encuentran los Orcos Comunes, los Orcos de Sangre, los Orcos Grises y los Grandes Orcos.
+
+**Orcos Comunes.** Esta denominación reúne una amplia diversidad de poblaciones descendientes de los primeros Hijos del Colmillo. Sus comunidades pueden encontrarse en aldeas agrícolas, ciudades, puertos, caravanas y territorios fronterizos. No representa una única nación, cultura o forma de vida ni una herencia más pura que las demás.
+
+**Orcos de Sangre.** Descienden de familias vinculadas al antiguo Juramento de la Sangre, en las que se manifestó una resonancia hereditaria especialmente intensa con el legado de Varkor. Algunas comunidades mantienen tradiciones de compromiso, resistencia y protección mutua; otras interpretan el juramento de maneras diferentes. La resonancia varía entre individuos y no concede automáticamente poderes mágicos, capacidades físicas adicionales ni Vínculo Divino.
+
+**Orcos Grises.** Sus antepasados se adaptaron durante generaciones a territorios de piedra, ceniza y corrientes arcanas alteradas tras la Fractura del Cielo. Sus transformaciones físicas y culturales dieron lugar a diversas poblaciones, en las que las pigmentaciones grisáceas son frecuentes, pero no universales. No existe una única cultura gris, ni su origen concede automáticamente resistencias ambientales o capacidades adicionales.
+
+**Grandes Orcos.** Comprenden familias de constitución extraordinaria anteriores al Dominio del Yugo y linajes descendientes de individuos que experimentaron transformaciones arcanas durante aquel régimen. No son Ogros ni Gigantes, ni representan una forma superior de la ascendencia orca. Sus cuerpos y orígenes son diversos. No poseen todavía un paquete racial independiente ni proporcionan gratuitamente una Escala mayor o bonificaciones adicionales.
+
+Estas identidades no establecen una jerarquía de pureza, una profesión obligatoria ni una moral hereditaria. Las diferencias históricas y físicas no modifican por sí solas las reglas del paquete racial vigente.
+
+###### Sociedad y cultura
+
+Los Orcos no forman una única civilización. A lo largo de su historia, distintas comunidades han organizado confederaciones, estados urbanos, poblaciones agrícolas, pueblos nómadas, órdenes profesionales, compañías mercenarias y asentamientos fronterizos.
+
+Algunas tradiciones conceden un lugar central a la disciplina militar y al honor de los compromisos adquiridos. Otras valoran la negociación, la cooperación y la resistencia frente a la adversidad. También existen sociedades que defienden la conquista o el dominio mediante la fuerza, y otras que consideran la violencia un último recurso precisamente porque conocen su coste.
+
+En Edria conviven Orcos dedicados al comercio, la ingeniería, la agricultura, el derecho, las armas y el arte. En una época de desarrollo arcano-industrial, la resistencia de un pueblo puede depender tanto de sus abastecimientos, conocimientos y acuerdos como de su capacidad militar.
+
+El Origen y el Trasfondo de tu personaje explican su cultura y sus experiencias; su ascendencia no determina sus idiomas, profesión ni lealtades.
+
+###### Varkor y el significado de la fuerza
+
+Varkor no representa el Mal ni la violencia irracional. Su principio comprende oposición, competencia, desafío y resistencia. Puede expresarse mediante una guerra, una negociación difícil, una rivalidad intelectual o la lucha por sobrevivir ante un entorno hostil.
+
+Para algunas de sus tradiciones, destruir a quien no puede ofrecer resistencia demuestra poco sobre la capacidad del vencedor. Otras interpretan la victoria como una justificación del dominio y la conquista. Estas diferencias originan disputas religiosas y culturales: no existe una doctrina universal de honor atribuible a todos los seguidores de Varkor.
+
+Una artesana que mantiene abierto un puente, una médica que permanece durante una epidemia o un soldado que rechaza una orden injusta pueden afrontar desafíos igualmente difíciles. La fuerza no decide qué causa merece defenderse.
+
+Como ejemplo de una posible costumbre local, algunas comunidades pueden practicar la Mesa del Acuerdo Difícil, donde cada parte de una disputa debe explicar primero la necesidad de su adversario. No constituye una ley universal ni concede Persuasión, Liderazgo o bonificaciones gratuitas.
+
+Venerar a Varkor es una elección. Un Orco puede seguir a otra divinidad o a ninguna; el Vínculo Divino se adquiere conforme a sus reglas ordinarias.
+
+###### Interpretar a un Orco
+
+Tu personaje puede ser una veterana que ha decidido abandonar la guerra, un ingeniero que trabaja en obras de emergencia, una comerciante que protege a sus compañeros de viaje o un guerrero que busca un adversario digno.
+
+También puede ser alguien que desea demostrar que la fortaleza no consiste en dominar a otros, sino en sostener una decisión cuando hacerlo resulta difícil. O puede cuestionar por completo las tradiciones de su comunidad y buscar un camino propio.
+
+No necesita ser guerrero, violento ni devoto de Varkor para pertenecer a los Hijos del Colmillo.
+
+**Semilla de aventura:** un contrato te obliga a custodiar un convoy, pero un derrumbe amenaza a viajeros sin recursos. ¿Qué promesa merece sostenerse y qué consecuencias tendrá romper la otra?
+
+###### Características raciales
+
+| Característica | Valor |
+|---|---|
+| Escala | Mediana |
+| Movimiento | 6 |
+
+###### Capacidades especiales
+
+**Complexión Orca.** Obtenés +1 FUE efectiva exclusivamente para Carga, levantar, arrastrar o aplicar fuerza bruta contra objetos inertes.
+
+**Voluntad del Colmillo.** Una vez por Escena, antes de tirar los dados, podés ignorar una fuente de Desventaja en una prueba si todas las fuentes de Desventaja presentes proceden exclusivamente de dolor, miedo o agotamiento físico.
+
+Registrá todas las fuentes antes de agruparlas y cancelarlas según las reglas generales. Voluntad ignora una sola fuente elegible para esa prueba. Si otra fuente elegible permanece, el uso se consume igualmente y la Desventaja restante se resuelve normalmente. Si existe una fuente de Desventaja ajena a dolor, miedo o agotamiento físico, no se puede activar esta capacidad.
+
+###### Ejemplos de utilización
+
+- Una ingeniera orca intenta levantar una compuerta metálica inmóvil. Puede utilizar +1 FUE efectiva para ese esfuerzo, pero eso no reemplaza Ingeniería ni repara la máquina automáticamente.
+- Un explorador orco tiene Desventaja únicamente por miedo. Antes de tirar puede utilizar Voluntad del Colmillo para ignorar esa fuente en esa prueba; sigue asustado.
+- Una combatiente orca sufre Desventaja por dolor y miedo. Puede ignorar una de las dos fuentes; la otra permanece. Si también existe Desventaja por oscuridad, no puede activar Voluntad del Colmillo.
+
+###### Límites y restricciones
+
+Complexión Orca no modifica Ataque, daño, Agarrar, Empujar, Derribar, Defensa ni Vida. Un enemigo que se resiste no se convierte en objeto inerte por estar sujeto.
+
+Voluntad del Colmillo no concede Ventaja, no elimina la condición que originó el problema ni retira las penalizaciones de Movimiento por Fatiga. No se puede declarar después de conocer el resultado de los dados.
+
+Un Orco no obtiene Intimidación, competencia marcial ni una conducta violenta por nacimiento. Tampoco adquiere gratuitamente magia, Maná, Vínculo Divino, familiares ni conocimientos profesionales. Las reglas generales de sustento, descanso, Vida, Incapacitación, Trauma y equipo siguen aplicándose.
+
+**Para crear tu personaje:** elegí una Ascendencia, un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Un Orco de Sangre que desee Afinidad Sobrenatural debe adquirirla conforme a sus costes y requisitos; cualquier otro Rasgo adicional se adquiere por sus reglas normales, sin acumular beneficios incompatibles.
+
+- Estado: pendiente aprobación expresa de redacción consolidada Orcos y autorización de incorporación al Maestro, incluyendo historia íntegra en capítulo histórico. Al aplicar, actualizar §28 sobre linajes, cronología relativa y referencias cruzadas, preservar el anexo como fuente previa hasta consolidación (corregir referencias ahora obsoletas si es necesario para evitar contradicciones). No introducir reglas nuevas, tamaño reglado, pigmentación rojiza, fechas exactas, ubicación ni responsables concretos. I.3 abierto. No se modifica Maestro, anexo, PDF/DOCX ni Foundry.
