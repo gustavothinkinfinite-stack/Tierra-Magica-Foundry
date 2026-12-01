@@ -1784,3 +1784,142 @@ Un Orco no obtiene Intimidación, competencia marcial ni una conducta violenta p
 - Blob anterior: 4767c42bc3aed30d35dca564115d6adae784f58a. Commit: 0d0c9eb07663f91972f88298c3d389a1ab6f2a63. Blob nuevo: d9880bbba862917cadc464c2bf571effcb8757f5.
 - Verificación: lectura posterior idéntica al resultado esperado; inversión de las sustituciones reproduce el documento previo. Ficha e historia exactas al registro; Escala Mediana y Movimiento 6 del paquete, Complexión Orca y Voluntad del Colmillo (B5-I07) preservadas. No nuevas reglas, ni Escala propia de Grandes Orcos, ni cambios a Trolls/Ogros, ni pigmentación rojiza obligatoria, ni fechas/geografía concretas.
 - Siguiente revisión: Goblinoides, REV-A012 p. 10, desde Goblinoides hasta antes de Terios. Cuatro de doce Ascendencias aprobadas en formato ampliado; I.3 abierto. El anexo se conserva hasta futura consolidación. PDF/DOCX y Foundry sin modificar.
+
+
+## RJ-011 — Revisión ampliada de Ascendencias: Goblinoides (propuesta)
+
+- Alcance: REV-A012 p. 10, desde Goblinoides hasta antes de Terios / Anihombres. Formato RJ-007. Fuentes: Manual Maestro blob d9880bbba862917cadc464c2bf571effcb8757f5, §3 Goblinoides, B5-I06 y B5-I07, §28 Varkor/Hijos del Ojo, Anexo Canónico Goblinoides (18-11-2026); Pathfinder 2e capítulo 2 como referencia de estructura.
+- Consejo: recuperar la identidad del Ojo, diferencias anatómicas y culturales, no inventar fechas ni origen concreto de los tres pueblos; no asignar Kobolds. Distinguir cada paquete; Ojo 1/Escena +1 a prueba propia antes de dados por oportunidad pertinente, sin transmisión por Ayuda ni Iniciativa automática. Goblin Escurridizo y Bugbear Complexión preservados. Hobgoblin sólo Ojo, sin Señal de Coordinación ni Disciplina Preparada; asimetría reconocida en B5-I06, no afirmar equivalencia estadística ni modificar sin autorización. Nombres, diferencias históricas, estaturas/longevidad y balance pendientes. Ejemplos culturales locales no se canonizan universalmente.
+- Redacción propuesta (no aplicada):
+
+##### Goblinoides
+
+**Hijos del Ojo**
+
+*«El más fuerte no siempre vence.»* — Enseñanza atribuida a Varkor.
+
+Una fortaleza puede caer sin que se derribe una sola de sus murallas. Un ejército puede ser derrotado antes de encontrarse con su adversario. Un puente puede salvarse gracias a quien descubre una grieta antes que los demás.
+
+Los Goblinoides son herederos de una de las cuatro respuestas de Varkor al conflicto: la capacidad de comprender una situación y reconocer la oportunidad que otros todavía no han visto.
+
+Su historia reúne pueblos de anatomías y tradiciones diferentes, unidos por un origen cosmológico común. Aquello que descubran y la manera en que decidan utilizarlo les pertenece a ellos.
+
+###### El cuarto camino de Varkor
+
+Las tradiciones de la Primera Guerra cuentan que, ante el Primer Desafío de Varkor, no bastó con resistir ni con golpear más fuerte. Mientras el Colmillo avanzaba, la Garra resistía y el Puño quebraba los obstáculos, el Ojo observó el terreno, escuchó a sus compañeros y encontró el instante preciso.
+
+De aquella respuesta surgieron, según los relatos, los Goblinoides, Hijos del Ojo.
+
+Varkor representa el Conflicto, no el Mal. Descubrir una debilidad puede servir para tender una emboscada, pero también para reforzar una construcción antes de su derrumbe, negociar una tregua o rescatar a quienes han quedado aislados.
+
+El Primer Desafío pertenece a la cosmología de Tierra Mágica. Los detalles del nacimiento de los primeros Goblinoides admiten distintas interpretaciones religiosas y simbólicas.
+
+###### Tres pueblos, una herencia
+
+La familia goblinoide reúne actualmente tres pueblos jugables: Goblins, Hobgoblins y Bugbears. Comparten su origen asociado al Ojo de Varkor, pero presentan diferencias anatómicas y tradiciones históricas reconocibles.
+
+La forma en que se originaron sus diferencias y los acontecimientos que consolidaron sus identidades todavía no están establecidos por completo. Ninguno constituye una fase de crecimiento de los otros, una forma superior de toda la familia ni una casta destinada a servir a las demás.
+
+###### Goblins
+
+Los Goblins son humanoides de Escala Pequeña, ágiles en espacios donde criaturas mayores tienen dificultades para desplazarse. En muchas sociedades se los reconoce por su capacidad para adaptarse a situaciones cambiantes.
+
+Sus comunidades pueden encontrarse en aldeas agrícolas, talleres, puertos, minas, rutas comerciales y ciudades. A lo largo de su historia han desarrollado tradiciones relacionadas con la exploración, la invención, el comercio, el trabajo artesanal y la búsqueda de soluciones prácticas.
+
+Mientras determinadas tradiciones artesanales enanas valoran especialmente la durabilidad de una obra durante generaciones, algunas tradiciones goblin prefieren diseños que puedan repararse, modificarse y mejorarse rápidamente. Ambos enfoques tienen ventajas y limitaciones, y ninguno caracteriza a todos los integrantes de esos pueblos.
+
+Un Goblin no nace sabiendo construir máquinas, preparar sustancias alquímicas o sabotear mecanismos. Esos conocimientos dependen de su aprendizaje.
+
+###### Hobgoblins
+
+Los Hobgoblins son humanoides de Escala Mediana. Entre sus tradiciones históricas más reconocidas se encuentran la organización de grandes grupos, la administración, el abastecimiento, las fortificaciones y la coordinación de esfuerzos.
+
+Algunas sociedades hobgoblin han desarrollado ejércitos disciplinados y cadenas de mando; otras han establecido repúblicas, ligas defensivas, gremios, órdenes profesionales o asambleas sin mandos permanentes.
+
+La diferencia entre coordinar y someter a otros ha sido objeto de debate en numerosas culturas vinculadas al conflicto. Una organización puede proteger a sus integrantes o utilizar sus estructuras para limitar su libertad.
+
+No todos los Hobgoblins valoran la obediencia ni aspiran a dirigir a otros. Un Hobgoblin puede improvisar, dedicarse al arte, desconfiar de las autoridades o preferir una vida independiente. La disciplina organizada es una enseñanza cultural, no una competencia innata.
+
+###### Bugbears
+
+Los Bugbears son Goblinoides corpulentos, situados en el extremo superior de la Escala Mediana en el paquete jugable básico. Su constitución favorece determinados esfuerzos físicos, en especial el transporte de cargas y la manipulación de objetos pesados.
+
+Las tradiciones históricas de diversas poblaciones bugbear incluyen la caza, la vigilancia, la aproximación discreta y la emboscada. Su combinación de corpulencia y discreción contradice la idea de que toda criatura poderosa debe afrontar los conflictos mediante la fuerza frontal.
+
+No todos los Bugbears son cazadores, combatientes o exploradores. También pueden dedicarse a la enseñanza, la navegación, la construcción, el arte o cualquier otra profesión. Ser Bugbear no concede por sí solo entrenamiento en Sigilo ni resistencia universal.
+
+###### Sociedad y cultura
+
+Los Goblinoides no constituyen una única nación ni una sociedad uniforme. En la Edria de 612 C., los tres pueblos participan en comunidades agrícolas, ciudades, talleres, puertos y ferrocarriles, donde conviven con otras ascendencias.
+
+La expansión arcano-industrial ofrece nuevas oportunidades para quienes estudian la relación entre información, tecnología, recursos y organización. Un descubrimiento puede transformar un taller; una nueva ruta puede alterar el comercio de una región; un error de abastecimiento puede hacer fracasar una expedición.
+
+Como ejemplos de posibles costumbres locales, algunos talleres pueden celebrar la Prueba de Revisión: antes de inaugurar una máquina, invitan a otra persona a señalar su fallo más peligroso. En ciertos consejos puede practicarse el Relevo Público, donde los responsables salientes entregan sus registros, incluidos sus errores. No son instituciones universales ni conceden bonificaciones gratuitas.
+
+El Origen y el Trasfondo de tu personaje determinan su entorno cultural y sus experiencias; su Ascendencia no establece una lengua, profesión o lealtad obligatoria.
+
+###### Varkor y el valor de comprender
+
+Para muchas tradiciones de los Hijos del Ojo, la victoria depende de reconocer aquello que puede cambiar el resultado de una situación. La información, la preparación y la cooperación pueden ser tan importantes como la fuerza física.
+
+Algunas comunidades interpretan esta enseñanza como una invitación a estudiar, prever y resolver problemas colectivamente. Otras emplean la astucia para obtener ventajas personales, dominar a sus adversarios o justificar el engaño.
+
+El conocimiento de una oportunidad no determina qué debe hacerse con ella. Venerar a Varkor es una elección religiosa: un Goblinoide puede seguir a otra divinidad o a ninguna. El Vínculo Divino, la magia y los conocimientos profesionales se adquieren según sus reglas.
+
+###### Interpretar a un Goblinoide
+
+Tu personaje puede ser una inventora goblin que busca mejorar una máquina defectuosa, un hobgoblin que organiza expediciones de rescate o una bugbear que protege caravanas en rutas peligrosas.
+
+También puede ser un agricultor, una cronista, un médico, una exploradora o alguien que ha decidido abandonar las expectativas de su comunidad. No necesita ser estratega, militar, saboteador ni devoto de Varkor para pertenecer a los Hijos del Ojo.
+
+**Semilla de aventura:** tres testigos conocen partes distintas del sabotaje de una línea férrea. La verdad puede salvar una ciudad o iniciar una guerra: ¿quién merece conocerla primero?
+
+###### Características raciales
+
+Elegí uno de los tres paquetes goblinoides jugables. Todos comparten Ojo para la Oportunidad y cada uno utiliza las características propias que figuran a continuación. No sumes beneficios de varios paquetes.
+
+| Ascendencia | Escala | Movimiento | Capacidad compartida | Capacidad adicional |
+|---|---|---|---|---|
+| Goblin | Pequeña | 6 | Ojo para la Oportunidad | Escurridizo |
+| Hobgoblin | Mediana | 6 | Ojo para la Oportunidad | Ninguna |
+| Bugbear | Mediana | 6 | Ojo para la Oportunidad | Complexión Bugbear |
+
+###### Capacidad compartida: Ojo para la Oportunidad
+
+Una vez por Escena, antes de tirar los dados de una prueba propia, obtenés +1 si aprovechás una oportunidad concreta surgida de información recién obtenida, un cambio real de situación o una debilidad específica ya descubierta. La oportunidad debe ser pertinente para esa prueba.
+
+Ojo para la Oportunidad no crea información, no revela debilidades ocultas y no permite reutilizar la misma circunstancia como oportunidades distintas. No concede Ayuda automáticamente ni transmite su bonificación a otros personajes mediante Ayuda. No otorga una bonificación automática a Iniciativa.
+
+###### Goblin: Escurridizo
+
+Podés atravesar el espacio ocupado por una criatura de Escala Mediana o mayor cuando exista espacio físico suficiente.
+
+Ese tránsito cuenta como terreno difícil y no podés terminar tu Movimiento dentro del espacio ocupado por otra criatura. Escurridizo no permite atravesar barreras físicas ni anula las Reacciones que otras reglas habiliten.
+
+###### Hobgoblin
+
+El paquete racial del Hobgoblin incluye Ojo para la Oportunidad y no posee una segunda capacidad racial automática.
+
+Las tradiciones de organización y disciplina no conceden Liderazgo, Ingeniería, logística, competencias con armas, Acciones adicionales ni otras Habilidades gratuitas. Señal de Coordinación y Disciplina Preparada no forman parte de los Rasgos raciales jugables vigentes.
+
+###### Bugbear: Complexión Bugbear
+
+Se te considera de Escala Grande únicamente para Carga y para aplicar fuerza bruta contra objetos inertes.
+
+Tu Escala real continúa siendo Mediana. No obtenés alcance, daño, Defensa, bonificaciones de maniobras contra criaturas ni derecho a utilizar armas o equipo de Escala Grande por esta capacidad. Complexión Bugbear tampoco concede Sigilo.
+
+###### Ejemplos de utilización
+
+- Una goblin encuentra espacio suficiente para atravesar el espacio de una guardia de Escala Mediana. Ese tránsito cuenta como terreno difícil y debe terminar fuera del espacio ocupado. Si una Reacción enemiga es válida, Escurridizo no la impide.
+- Un hobgoblin recibe un registro nuevo que demuestra que una entrega llegó tarde. Antes de realizar una prueba propia de negociación pertinente puede declarar Ojo para la Oportunidad y aplicar +1. El rasgo no revela mentiras desconocidas ni puede volver a utilizarse por esa misma circunstancia como si fuese una oportunidad nueva.
+- Una bugbear ayuda a levantar una compuerta metálica inmóvil. Su Escala efectiva Grande se aplica a esa fuerza bruta y a Carga; si intenta Derribar a un adversario, no obtiene esa mejora.
+
+###### Límites y restricciones
+
+Los Goblinoides no reciben gratuitamente rangos de Habilidad, Maná, Visión en la Oscuridad, familiares, recetas ni conocimientos profesionales. Ojo para la Oportunidad no concede Acciones o Reacciones adicionales. Las reglas generales de sustento, descanso, Fatiga, Vida, Incapacitación, Trauma, curación y equipo siguen aplicándose.
+
+**Para crear tu personaje:** registrá Goblin, Hobgoblin o Bugbear como tu Ascendencia, y elegí un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Las profesiones, los Rasgos adicionales, la magia y las Habilidades requieren sus costes y condiciones habituales.
+
+**Kobolds:** no forman parte de las opciones goblinoides jugables del Manual Básico. Su origen permanece abierto hasta desarrollar la cosmología dracónica.
+
+- Estado: pendiente aprobación expresa de ficha ampliada de Goblinoides. I.3 abierto. No se modifica Maestro, anexo, PDF/DOCX ni Foundry.
