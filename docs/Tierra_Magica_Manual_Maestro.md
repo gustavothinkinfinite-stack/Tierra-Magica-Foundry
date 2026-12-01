@@ -4024,6 +4024,10 @@ Cuando hay resistencia, la DF depende de intereses, riesgo, autoridad, relación
 
 Persuasión no convierte una petición imposible en razonable ni elimina la agencia del objetivo.
 
+**Aplicación en juego.** Una mediadora pide a un puesto de control autorización para cruzar por una ruta alternativa, presentando documentos y argumentos auténticos. Si la propuesta es plausible pero hay resistencia, puede utilizar PRE + Persuasión. Con PRE 3, Persuasión Entrenada (+2) y dados 6 y 5, obtiene 16; contra DF 14 hipotética, margen 2, éxito Ajustado. El resultado puede conseguir el permiso que estaba en condiciones de concederse, no autoridad permanente sobre el puesto.
+
+**Frontera con otras competencias.** Persuasión negocia mediante razones y cooperación; Engaño presenta una falsedad; Intimidación presiona mediante consecuencias temidas; Empatía ayuda a reconocer reacciones e intereses observables. La Especialización Negociación no garantiza descuentos ni modifica precios de catálogo automáticamente.
+
 **Especializaciones:** Negociación; Diplomacia; Oratoria.
 
 #### Engaño
@@ -4049,6 +4053,10 @@ La oposición depende de cómo se compruebe el engaño:
 
 Una mentira bien dicha no cambia registros, pruebas físicas ni recuerdos de testigos.
 
+**Aplicación en juego.** Un personaje presenta una identidad falsa ante un empleado. Si éste puede examinar su conducta, puede oponerse con PER + Empatía; si comprueba los documentos disponibles, puede emplear INT + Investigación. Un disfraz físicamente convincente requiere los recursos y condiciones apropiados; no crea documentación ni conocimientos profesionales que el personaje no posee.
+
+**Frontera con otras competencias.** Engaño sostiene una versión falsa; Sigilo evita ser detectado y Persuasión plantea una propuesta cooperativa. Una coartada exitosa no reescribe registros oficiales: si aparecen nuevas pruebas contradictorias, la situación puede cambiar. Tampoco permite repetir gratuitamente una mentira fallida sin un cambio significativo.
+
 **Especializaciones:** Suplantación; Disfraz; Coartadas e identidades de cobertura.
 
 #### Intimidación
@@ -4071,6 +4079,10 @@ En combate se aplica la regla específica de **Intimidar o Amenazar**: normalmen
 
 Fuera de combate, el éxito produce una reacción coherente con lo que el objetivo realmente teme y con las opciones disponibles. No fuerza rendición, confesión verdadera o traición automática.
 
+**Aplicación en juego.** En combate una guardiana formula una amenaza concreta y comprensible. Con PRE 2, Intimidación Entrenada (+2) y dados que suman 10, obtiene 14 y alcanza una Defensa Mental 14 hipotética. Gasta su Acción; si la amenaza tiene éxito, hasta el final del siguiente turno del objetivo, su próxima prueba hostil directamente contra la guardiana sufre Desventaja. Tras aplicarla, el efecto termina. No afecta automáticamente a ataques contra otros aliados ni elimina la Acción del objetivo. Se aplica el procedimiento del capítulo 8.
+
+**Frontera con otras competencias.** Una demostración de fuerza puede justificar FUE + Intimidación, pero no causa daño ni concede una maniobra de Atletismo gratuita. En un interrogatorio la presión puede provocar una reacción plausible, no garantiza una confesión verdadera. Para repetir la misma amenaza durante una Escena debe haber un cambio material de circunstancias.
+
 **Especializaciones:** Coacción física; Presión social; Interrogatorio.
 
 #### Empatía
@@ -4091,6 +4103,10 @@ Puede oponerse a Engaño cuando el método sea leer a la persona, no comprobar l
 
 Empatía **no es un detector de mentiras**. Puede indicar que algo resulta extraño, que una persona parece contener información o que una emoción no encaja; no revela automáticamente cuál es la verdad ni lee pensamientos.
 
+**Aplicación en juego.** Darek (PER 2, Empatía Aprendiz +1) conversa con un contratante que se muestra evasivo. Con dados que suman 11 obtiene 14; si el DJ estableció DF 12 para reconocer indicios emocionales observables, tiene éxito Ajustado. Puede advertir tensión o vacilación sin saber automáticamente si hay mentira, miedo, cansancio u otra causa. Si una prueba se opone directamente a Engaño, utilizá la regla de enfrentadas.
+
+**Frontera con otras competencias.** Empatía interpreta conductas y reacciones, Investigación contrasta la versión con evidencias y Persuasión intenta obtener cooperación. Reconocer miedo no concede control mental, no autoriza leer pensamientos ni obliga a otra persona a revelar lo que oculta.
+
 **Especializaciones:** Lectura emocional; Conducta bajo presión; Dinámicas sociales.
 
 #### Historia
@@ -4109,6 +4125,10 @@ Usos frecuentes:
 - relacionar un objeto con una época.
 
 Historia no revela automáticamente secretos actuales ni sustituye Investigación para descubrir qué ocurrió en una escena concreta.
+
+**Aplicación en juego.** Un personaje examina una construcción en ruinas con un emblema reconocible. INT + Historia puede situar sus motivos en una tradición o período conocido, siempre que disponga de conocimiento y evidencias suficientes. No determina automáticamente quién ocupó el edificio ayer ni qué hay detrás de una puerta cerrada.
+
+**Frontera con otras competencias.** Historia aporta el contexto de sucesos y sociedades; Investigación relaciona documentos o evidencias concretas; Religión interpreta símbolos doctrinales y Arcana estudia mecanismos sobrenaturales. Consultá la historia canónica de Edria en la Parte II como referencia del Director de Juego, no como conocimiento automático de todos los personajes.
 
 **Especializaciones:** Historia antigua; Historia política; Historia militar.
 
@@ -4135,6 +4155,10 @@ Religión puede determinar que un personaje conoce cómo debe realizarse un rito
 - magia;
 - una Fuente Divina;
 - capacidad de completar un Ritual mágico para el que falten otros requisitos.
+
+**Aplicación en juego.** Una estudiosa observa un símbolo litúrgico y escucha una plegaria. INT + Religión puede reconocer una tradición documentada del Panteón Central cuando la información y formación sean suficientes. Si los signos son ambiguos, el resultado puede limitarse a identificar rasgos comunes sin afirmar qué entidad está realmente presente.
+
+**Frontera con otras competencias.** Religión reconoce doctrinas, prácticas y organizaciones; Historia reconstruye su contexto; Arcana analiza fenómenos mágicos; Ritualismo ejecuta el método Ritual cuando se cumplen los requisitos. Conocer una oración no concede por sí mismo Vínculo Divino ni permite lanzar hechizos. La devoción del personaje y las capacidades sobrenaturales adquiridas son cosas diferentes.
 
 **Especializaciones:** Teología comparada; Ritos y liturgia; Cultos y organizaciones religiosas.
 
@@ -4173,6 +4197,10 @@ Medicina no:
 
 Algunos hechizos exigen expresamente Medicina Entrenada o Experta.
 
+**Aplicación en juego.** Darek cuenta con Medicina Entrenada y un Kit Médico. En una escena de combate decide utilizar su Acción para prestar Primeros Auxilios a un compañero con Sangrado ordinario. Debe poder acceder al herido y cumplir las condiciones del procedimiento. Un éxito puede detener ese Sangrado conforme a las reglas de Vida y recuperación; no recupera inmediatamente los puntos de Vida perdidos ni reduce automáticamente Trauma. Los tratamientos de lesiones graves siguen su procedimiento propio.
+
+**Frontera con otras competencias.** Medicina diagnostica los efectos de una lesión o sustancia sobre un paciente; Naturaleza puede identificar el organismo que la produjo y Alquimia analizar o formular un preparado. La Especialización Traumatología no convierte una Herida Grave en daño ordinario por sí sola. Se aplican las reglas y límites de los capítulos 10 y 11 cuando interviene Restauración mágica.
+
 **Especializaciones:** Cirugía; Traumatología; Toxicología.
 
 #### Arcana
@@ -4200,6 +4228,10 @@ Arcana no concede:
 - Hechizos;
 - Maná;
 - identificación perfecta de un efecto desconocido sin evidencia.
+
+**Aplicación en juego.** Iria (INT 2, Arcana Aprendiz +1) examina signos perceptibles de una anomalía. Si el DJ establece DF 14 para interpretar un aspecto accesible a su formación y obtiene 6 y 5, su total es 14: éxito Ajustado. Puede comprender el principio que la evidencia permite, no conocer automáticamente el nombre, creador, alcance o funcionamiento completo de un efecto desconocido. Si el análisis exige un rango superior, no lo sustituye una tirada elevada.
+
+**Frontera con otras competencias.** Arcana estudia la teoría y naturaleza sobrenatural; Canalización realiza magia Directa; Ritualismo permite ejecutar procedimientos rituales; Ingeniería examina sistemas técnicos o dispositivos cuando ése es el problema. La Resonancia de la Savia de un Elfo puede advertir una anomalía que afecta lo vivo, pero no concede Arcana ni sustituye la investigación de su causa.
 
 **Especializaciones:** Teoría de la Trama; Anomalías y zonas de saturación; Entidades externas; Artefactos mágicos.
 
