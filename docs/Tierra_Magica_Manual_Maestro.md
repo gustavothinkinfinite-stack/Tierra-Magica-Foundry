@@ -5087,6 +5087,10 @@ El personaje posee una prótesis integrada que sustituye una extremidad u órgan
 
 **Límites:** no concede Atributos, Acción, ataque, Protección, herramientas integradas ni capacidades extraordinarias. Una prótesis con arma, blindaje, motor, almacenamiento, dispositivo arcano u otra función adicional debe pagar y cumplir las reglas de equipo, Proyecto o capacidad correspondiente.
 
+**Aplicación en juego.** Una artesana perdió un brazo antes de comenzar sus aventuras y su historia justifica una prótesis integrada que cumple sus funciones ordinarias. Adquiere Prótesis Mayor por 2 PR y registra la parte sustituida, su naturaleza y sus límites. Puede manejar herramientas compatibles con esa extremidad, pero utiliza sus propios Atributos, Habilidades y equipo para trabajar. Conserva 1 PR general para otra elección admisible.
+
+**Frontera y compatibilidad.** Una mano protésica que permite sujetar un martillo no concede el martillo, entrenamiento de fabricación ni un ataque especial. Si se desea integrar un arma, blindaje o mecanismo, debe existir equipo, Proyecto o capacidad expresa que establezca sus requisitos, coste y efecto. El Rasgo no autoriza diseñar gratuitamente ese dispositivo ni convierte una capacidad corporal ordinaria en una mejora de Atributo. La fabricación y los Proyectos se rigen por el capítulo 18.
+
 #### Afinidad Sobrenatural — 1 PR
 **Tipo:** Innato. **Disponible en creación.**
 
@@ -5095,6 +5099,10 @@ Al adquirirlo elige una **afinidad sobrenatural estrecha y concreta**, por ejemp
 **Efecto:** +1 a pruebas de **PER** destinadas únicamente a advertir manifestaciones directamente perceptibles de esa afinidad.
 
 **Límites:** percibir no equivale a identificar. No concede Arcana, Religión, Fuente, Disciplina, Hechizos, Maná ni información sobre causa, intención o funcionamiento. La afinidad elegida es fija salvo transformación significativa.
+
+**Aplicación en juego.** Una investigadora de PER 2 elige Afinidad Sobrenatural (espíritus) por 1 PR. Ante una manifestación espiritual directamente perceptible, el Director establece una prueba de PER para advertirla. Si los dados suman 11 y no hay otra competencia aplicable, obtiene 11 + 2 + 1 = **14**, frente a una DF 14 de ejemplo. El éxito permite advertir esa manifestación; no revela por sí mismo quién es el espíritu ni qué desea.
+
+**Frontera y compatibilidad.** Una puerta cerrada, un ocultamiento efectivo o una manifestación que no puede percibirse directamente no se convierten en un canal de detección por este Rasgo. Detectar indicios y explicar su naturaleza son tareas distintas; Arcana, Religión u otras competencias se aplican si corresponde. Afinidad con espíritus no concede el +1 a toda magia. Si otra fuente otorga una prestación equivalente en la misma prueba, se usa la regla de efectos equivalentes (B5-I11), no dos bonos idénticos.
 
 #### Resistencia Ambiental — 1 o 2 PR
 **Tipo:** Innato. **Disponible en creación. Rasgo con grados.**
@@ -5106,6 +5114,17 @@ Al adquirirlo elige **una exposición ambiental concreta**: frío, calor, gran a
 
 **Límites:** los grados no se acumulan entre sí. No concede inmunidad, no protege de daño mágico o ataques que sólo compartan una descripción temática y no elimina necesidades de alimento, agua, descanso, aire o equipo salvo que otra regla lo diga.
 
+**Aplicación en juego.** Dos personajes con VIG 2 resisten una exposición al frío ambiental contra DF 14 de ejemplo, sin Habilidad ni modificadores adicionales:
+
+| Elección | Tirada ilustrativa | Total |
+|---|---|---:|
+| Menor (frío), 1 PR | 2d10: 8 y 3; +2 VIG +1 Rasgo | 14 |
+| Significativo (frío), 2 PR | 3d10: 8, 3 y 6; conserva 8 y 6; +2 VIG | 16 |
+
+Ambos superan la prueba, pero el grado Significativo utiliza Ventaja en lugar del +1; no añade ese bono. La Ventaja se rige por las reglas generales, incluida la cancelación con Desventaja.
+
+**Frontera y compatibilidad.** Resistir el frío ambiental durante un viaje no protege automáticamente de un ataque de hielo mágico, ni evita todas las consecuencias del clima, ni sustituye abrigo, descanso o sustento. Una adaptación racial con el mismo efecto y exposición no se acumula con su equivalente general; compará el alcance de ambas entradas según B5-I11. No se deduce un coste de progresión por la diferencia de PR de los grados.
+
 #### Vuelo Natural — 4 PR
 **Tipo:** Innato, Excepcional.
 
@@ -5115,9 +5134,40 @@ El personaje posee anatomía capaz de vuelo sostenido y puede volar hasta su Mov
 
 **Disponibilidad:** un personaje estándar sólo posee 3 PR en creación, por lo que **no puede comprar Vuelo Natural con su presupuesto ordinario de nivel 1**. Puede existir si un paquete racial, concesión expresa de campaña o futura regla de progresión lo habilita.
 
+**Aplicación en juego.** Supongamos un personaje con Movimiento 6 y anatomía apta cuyo acceso a Vuelo Natural está expresamente habilitado por una regla válida. En condiciones ordinarias y sin sobrecostes puede recorrer 2 espacios en tierra y 4 por el aire dentro del mismo Movimiento: 2/6 + 4/6 = 1. Si tiene velocidades distintas, utiliza el presupuesto fraccional del cierre normativo (B5-I01). No dispone de otros 6 espacios de vuelo después de agotar su Movimiento terrestre.
+
+**Frontera y compatibilidad.** La capacidad de volar no elimina obstáculos ni condiciones físicas que impidan sustentarse. Con Carga Pesada o Excesiva no puede utilizar este Rasgo; si existe una caída efectiva se aplican las reglas correspondientes. Una Ascendencia que concede su propia capacidad de vuelo se rige por su entrada, sin tener que pagar nuevamente una propiedad equivalente. El ejemplo no habilita la compra ordinaria de los 4 PR con los 3 disponibles, no concede un precio posterior en PD ni amplía el catálogo de Don sin Forma.
+
 ### Compatibilidad con Don sin Forma
 
 Don sin Forma puede elegir gratuitamente únicamente Rasgos Generales compatibles con su propia regla. En el catálogo anterior son compatibles por defecto **Sentido Agudo, Visión en la Oscuridad, Trepador Natural, Afinidad Sobrenatural y Resistencia Ambiental**, siempre que el concepto explique la propiedad. No puede utilizarse para Vínculos, Pactos, Familiar Mágico, Prótesis derivada de un acontecimiento todavía inexistente, Corpulento, Masivo, Vuelo Natural ni para duplicar una capacidad racial.
+
+#### Aplicar Don sin Forma durante creación
+
+La elección gratuita de la Ascendencia Humano permite **un Rasgo General Significativo compatible o dos Rasgos Generales Menores compatibles**, nunca una combinación de un Significativo y un Menor. La clasificación de las opciones admitidas por defecto es:
+
+| Menores: elegir dos compatibles | Significativos: elegir uno compatible |
+|---|---|
+| Sentido Agudo | Visión en la Oscuridad |
+| Trepador Natural | Resistencia Ambiental Significativa |
+| Afinidad Sobrenatural | |
+| Resistencia Ambiental Menor | |
+
+Verificá los requisitos anatómicos y narrativos de cada opción y registrá sus elecciones obligatorias. Anotá por separado el origen gratuito de Don sin Forma y las compras con los 3 PR generales. No conviertas la elección gratuita en puntos intercambiables, no la uses para pagar mejoras posteriores y no dupliques sus beneficios adquiriendo una propiedad equivalente.
+
+**Ejemplo de elección Significativa:** una exploradora humana registra Visión en la Oscuridad mediante Don sin Forma. No gasta PR por esa elección. Si su historia justifica Familiar Mágico, puede adquirirlo por los 3 PR generales y aplicar el Paso 5; no puede obtenerlo mediante el Don.
+
+**Ejemplo de elección de dos Menores:** otro Humano registra Sentido Agudo (oído) y Resistencia Ambiental Menor (frío) mediante el Don. Conserva los 3 PR generales y debe satisfacer las condiciones de cualquier compra posterior de creación. No puede utilizar una de esas dos elecciones como descuento para Resistencia Ambiental Significativa ni sumar ambos grados para conseguir +1 y Ventaja.
+
+#### Comprobación final de Rasgos
+
+- Registrá la procedencia de cada Rasgo, su coste cuando corresponda y todas las elecciones exigidas.
+- Verificá que los PR generales de creación no superen 3 y que las capacidades gratuitas provengan de reglas expresas, sin convertirse en PR.
+- Compará los efectos y sus límites para evitar duplicaciones.
+- Comprobá que los Rasgos no concedan entrenamientos, recursos o acciones que su texto no autoriza; recalculá sólo los derivados afectados.
+- Si una elección exige un Familiar, un vínculo o una condición, completá el registro correspondiente antes de iniciar la partida.
+
+Con estas comprobaciones podés cerrar las propiedades persistentes de tu personaje. El capítulo siguiente desarrolla cómo se utilizan sus capacidades dentro del turno y el desplazamiento.
 
 ## 6. Turno, movimiento y posición
 
