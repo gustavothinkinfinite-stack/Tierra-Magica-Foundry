@@ -3604,3 +3604,109 @@ El caso no se establece como causa directa de ninguna cláusula de la Concordia 
 - Aplicación y verificación: sustitución inversa reproduce exactamente el Maestro previo; bloque desde «Características raciales» idéntico y resto del Maestro intacto. Lectura íntegra posterior y SHA de main coincidentes. Blob previo 94c06007aa71b38b9c21aeb4fc2b4e1cb429fa7c; commit 9ecd0623b14d447f63d7c08990bd95905480baf4; blob nuevo 667286cd346411029c0b070aca94b7e50dde0015.
 - Estado: primera pasada 12/12; segunda pasada narrativa 9/12 (Humanos, Enanos, Élficos, Orcos, Goblinoides, Coralios, Terios, Feéricos y Ankar; 75%), pendientes Cristálidos, Verdantes y Micelios más auditoría transversal. Próxima unidad RJ-L09: Cristálidos, desde p. 12 hasta comienzo de Verdantes (verificar límite en PDF). Capítulo I.3 abierto. PDF/DOCX y Foundry sin cambios.
 
+## RJ-L09 — Ampliación narrativa de Cristálidos
+
+- Unidad de lectura: REV-A012, p. 12, desde «Cristálidos» hasta el final de «Conductor Vivo», antes de «Verdantes» que comienza en p. 13. Límites cotejados con RJ-015 y PDF. Ubicación: I.3, Cristálidos, e historia general, después de los siglos de estandarización y Acuerdos de la Segunda Llave, antes de la apertura de Línea del Espinazo.
+- Interrogador: mantener abierta la aparición y fisiología exactas de las matrices completamente cristalinas, el lugar y fecha particulares del acontecimiento, sin fijar parentesco, reproducción, metamorfosis, nueva religión ni nación única.
+- Investigador: cotejo con Khorun y la Primera Forja, pueblos posteriores, Fractura del Cielo, siglos de estandarización (150–447 C.), Segunda Forja (460–612 C.), y B5-I03/B5-I08/B5-I10. Matriz Mixta única variante jugable actual.
+- Creador: historia y dispersión; Exposición de las Formas Vivas; facetas e identidad, artes, hogares, matrices, celebraciones, Casas de Faceta, Mesas de Calibración, Círculos de Desacople, oficios y aventuras. Se enfatiza una historia artística y social en lugar de reducir el pueblo a conflictos industriales.
+- Estratega: desarrollar una identidad propia, amplia, útil para construir personajes y legible al principiante. Paginación posterior; conservar reglas y los textos previos.
+- Auditor adversarial: evitar convertir cuerpos en baterías, equipo, cristales de resonancia, reservas, acoplamientos improvisados, asignar carácter por color, definir fisiologías jugables avanzadas o conferir protección natural. Contraargumento: hacer que todo lore se centre en explotación o ingeniería empobrece el mundo; se desarrolla expresión artística, relaciones afectivas, vida cotidiana y diversidad.
+- Decisión del Consejo: aprobación automática por autorización del autor. Extensión narrativa de ficha de 598 a 2774 palabras (conteo aproximado antes de «Características raciales»). Nuevo acontecimiento «La Exposición de las Formas Vivas», de alcance cultural localizado; se mantienen abiertas fecha particular, ubicación, organización y aspectos fisiológicos no ratificados. 
+- Texto añadido antes de «Fisiología y variantes»:
+
+###### La materia que llegó a tener historia
+
+«La piedra conserva la forma de lo que fue; una persona puede elegir qué forma desea dar a su vida». Esta enseñanza aparece en algunas tradiciones cristálidas vinculadas a Khorun. Su sentido no es que las personas deban permanecer inalterables, sino que todo cambio supone una relación entre aquello que existía antes y aquello que puede llegar a ser.
+
+Los relatos sobre los primeros Cristálidos ofrecen imágenes diferentes de su aparición en regiones ricas en minerales arcanos. Algunos recuerdan lugares donde el brillo de los minerales acompañaba la vida cotidiana; otros hablan de pueblos que aprendieron a reconocer una afinidad entre sus propios cuerpos y determinadas manifestaciones de energía. No se conserva una descripción concluyente de cómo aparecieron sus primeros antepasados, ni se ha establecido que todas sus familias procedan de un mismo lugar.
+
+Mucho antes de que la industria arcana pudiera producir dispositivos de uso extendido, las comunidades cristálidas ya habían desarrollado formas de trabajo, intercambio y convivencia. Algunas prosperaron cerca de explotaciones minerales y talleres compartidos con Enanos y otros pueblos. Otras se establecieron en zonas agrícolas y rutas comerciales, donde el conocimiento de la tierra y las relaciones entre vecinos importaban más que la afinidad con la energía. Sus historias no comenzaron con la invención de una máquina a la cual pudieran conectarse.
+
+La Fractura del Cielo cambió la distribución de numerosos depósitos arcanos y alteró el valor estratégico de las regiones donde se encontraban. Poblaciones antes alejadas de las grandes rutas vieron llegar trabajadores, estudiosos y comerciantes. En otros lugares, la inestabilidad del terreno o de las corrientes mágicas llevó a familias a buscar otros hogares. Algunas comunidades cristálidas se integraron en nuevos asentamientos; otras conservaron el recuerdo de los lugares que habían dejado atrás sin establecer un derecho exclusivo sobre sus minerales.
+
+Las familias que se dispersaron llevaron consigo técnicas artesanales, relatos y formas de convivencia. Un Cristálido nacido lejos de una región mineral puede conocerla por las historias de sus mayores o no poseer ningún vínculo cultural con ella. Su anatomía no lo obliga a regresar a una tierra ancestral, y poseer cristales artificiales o minerales arcanos no permite crear por sí solo a otro miembro de su pueblo.
+
+###### La Exposición de las Formas Vivas
+
+Durante los siglos de estandarización de Edria, entre aproximadamente 150 y 447 C., se multiplicaron los encuentros comerciales en los que talleres, estudiosos y artesanos mostraban nuevas técnicas de fabricación y objetos extraordinarios. En una de estas reuniones se preparó una exhibición de minerales arcanos, instrumentos y representaciones de las anatomías cristálidas. La convocatoria atrajo a familias interesadas en conocer el trabajo de los participantes, pero también a comerciantes que esperaban obtener información acerca del valor material y las posibilidades de conducción de los cuerpos.
+
+Los organizadores quisieron clasificar algunas de las representaciones según la apariencia de las facetas y los minerales que parecían recordar. Varios participantes cuestionaron que esa presentación pudiera sugerir que observar un rostro era suficiente para decidir la naturaleza o utilidad de una persona. Artistas cristálidos propusieron entonces una muestra diferente: cada retrato debía presentar una historia elegida por quien aparecía representado, en lugar de limitarse a la descripción de su cuerpo.
+
+La primera sala de esa nueva propuesta reunía piezas de oficios muy distintos. Entre los relatos transmitidos se menciona el retrato pintado de una agricultora, acompañado de sus notas acerca de un huerto; la figura de un músico realizada por una amiga y una serie de dibujos en los que una persona había representado los cambios de su rostro a lo largo de los años. También había ejercicios de modelado y estudios anatómicos preparados con la participación voluntaria de sus protagonistas. Las obras no pretendían ocultar sus diferencias corporales, sino devolver a cada persona la posibilidad de expresar qué significaban.
+
+La exposición fue discutida por sus contemporáneos. Algunos estudiosos defendieron la importancia de recopilar y comparar observaciones para comprender fisiologías poco conocidas. Otros aceptaron que era necesario distinguir una representación de una persona de una muestra mineral. Hubo comerciantes que abandonaron la reunión sin conseguir la información que buscaban, mientras talleres y artistas encontraron nuevos públicos para sus obras.
+
+En tradiciones posteriores, aquel encuentro recibió el nombre de Exposición de las Formas Vivas. Su recuerdo no depende de que todas las piezas originales hayan sobrevivido. Algunos pueblos conservan versiones de aquellos retratos; otras comunidades han desarrollado exposiciones propias donde se presentan obras de personas de diversas ascendencias. El episodio contribuyó a que, en determinados ambientes artísticos, una faceta llegara a entenderse como parte de una biografía y no como el equivalente de una etiqueta de material.
+
+La Exposición no fundó una autoridad científica ni estableció leyes generales sobre investigación. Tampoco puso fin a los prejuicios acerca de los Cristálidos. Para algunos artistas actuales representa una apertura de posibilidades estéticas; para ciertas familias, la memoria de quienes se negaron a ser descritos únicamente por su posible utilidad económica. Otros Cristálidos apenas conocen esa historia y encuentran su identidad en tradiciones completamente diferentes.
+
+- Texto añadido antes de «Tu personaje en Tierra Mágica»:
+
+###### El rostro, las facetas y la identidad
+
+La variedad de los Cristálidos puede apreciarse en la silueta de sus cuerpos, en contrastes entre tejidos y estructuras minerales, en vetas de color, transparencias parciales y superficies opacas. Una persona puede poseer facetas discretas, claramente visibles en sus manos o rostro, mientras otra presenta formaciones minerales extensas. Estas diferencias permiten imaginar personajes con apariencias muy distintas dentro de la misma Ascendencia.
+
+En algunas culturas cristálidas se considera interesante representar las facetas de una persona con sus irregularidades, en lugar de idealizar la simetría. En otras, se admiran determinados estilos de ornamentación o pulido superficial apropiados para cada anatomía. Una cicatriz puede ser recordada con orgullo, indiferencia o tristeza según lo que haya significado para su portador; no existe una tradición universal que convierta cada marca en símbolo de valentía.
+
+Los cambios visibles que ciertas familias llaman mudanza de faceta pueden ofrecer una ocasión para conservar un retrato o comparar antiguas imágenes de una persona. En algunos hogares se acompaña ese momento con una comida, una conversación o un pequeño regalo. En otros, los cambios corporales se consideran un asunto privado. La mudanza no constituye por sí sola una etapa vital fija, una evolución mágica ni un proceso mediante el cual puedan adquirirse capacidades nuevas.
+
+La apariencia mineral tampoco convierte al cuerpo en un objeto disponible para quienes desean examinarlo. Así como una persona puede decidir qué prendas lleva o cómo se presenta públicamente, un Cristálido puede preferir cubrir parte de sus facetas, adornarlas o dejarlas visibles. En ciertas comunidades se pregunta antes de tocar una estructura mineral ajena, especialmente cuando se pretende observarla de cerca o realizar un estudio. En la convivencia cotidiana, aprender a respetar esas preferencias es tan importante como aprender cualquier otra forma de cortesía.
+
+###### Matrices distintas, vidas compartidas
+
+Las personas de Matriz Mixta necesitan sustento, descanso y cuidados adecuados. Pueden sentir agotamiento, enfermar o sufrir lesiones. Sus estructuras minerales forman parte de un cuerpo que vive, no de una armadura externa colocada encima de él. Las necesidades de las fisiologías completamente cristalinas todavía no se describen de manera completa: su presencia en el mundo es anterior al desarrollo de reglas jugables que permitan representarlas con rigor.
+
+La diversidad entre matrices ha contribuido al desarrollo de formas diferentes de convivencia. Un hogar compartido puede adaptar bancos, herramientas, camas y prendas para ajustarse a cuerpos con estructuras prominentes. Un profesional de la salud que atiende personas de anatomías variadas necesita conocer los métodos apropiados para cada una; no basta saber trabajar con piedra, practicar magia o reparar artefactos.
+
+Algunas familias han conservado recuerdos de antepasados con una apariencia muy diferente de la de sus integrantes actuales. Otras mantienen relaciones con personas cristálidas de matrices distintas a través del comercio, la amistad y las comunidades de residencia. Estos vínculos no establecen reglas generales de reproducción, herencia, transformación corporal o parentesco biológico entre matrices. Ponen de relieve que compartir una cultura no exige que todos los integrantes posean una anatomía idéntica.
+
+###### Casas, celebraciones y maneras de relacionarse
+
+En determinadas comunidades, las Casas de Faceta conservan dibujos, relatos de familia, genealogías y testimonios de quienes participaron en la creación de talleres, jardines, asociaciones comerciales o viviendas. Algunas ocupan una sala independiente; otras funcionan como pequeñas colecciones cuidadas en hogares compartidos. Sus documentos no están necesariamente relacionados con descubrimientos minerales: la historia de una cocinera, una maestra o una persona que nunca viajó puede ser tan importante como la de un ingeniero reconocido.
+
+En ciertos lugares se organiza una reunión familiar cuando se termina una obra que ha requerido meses o años de esfuerzo. Los participantes muestran aquello que cada uno ha aportado, sea una herramienta, un tejido, un libro, alimentos o simplemente tiempo de trabajo. La costumbre se inspira en interpretaciones de la Forma de Khorun: algo no adquiere valor sólo por el material del que está hecho, sino por el modo en que las personas lo transforman y utilizan. Otros hogares celebran sus logros sin vincularlos a ninguna divinidad.
+
+Algunas tradiciones estéticas aprovechan la luz que incide sobre las superficies minerales y las diferencias de textura. Eso se manifiesta en giros de danza, retratos realizados desde varios ángulos y prendas que contrastan con las facetas corporales. En poblaciones donde estas obras circulan entre diferentes ascendencias, las técnicas se han incorporado también al retrato de personas sin estructuras cristalinas. La cultura no pertenece exclusivamente a quienes poseen un determinado cuerpo.
+
+Los Cristálidos pueden disfrutar del juego, la conversación, las celebraciones, los vínculos afectivos o la tranquilidad de una actividad solitaria. No son seres fríos por estar asociados con minerales, ni su forma de pensar está obligada a ser metódica o inflexible. En determinados talleres se aprecia la paciencia y la precisión; en otros espacios se valoran la improvisación, el humor y la disposición a cambiar de opinión. Son las experiencias de sus integrantes las que dan significado a esos valores.
+
+###### Los Cristálidos y la era de las máquinas
+
+La llegada de la Segunda Forja multiplicó las oportunidades laborales y científicas relacionadas con materiales y energía arcana. Algunas Mesas de Calibración reúnen a especialistas de varios pueblos para estudiar interfaces compatibles, registrar incidentes y evaluar formas de interrumpir una operación. Sus miembros pueden tener opiniones diferentes acerca de qué riesgos resultan aceptables, incluso cuando comparten formación técnica.
+
+En algunos lugares, los Círculos de Desacople surgieron para representar a quienes deciden participar como conductores vivos. En algunos entornos, un trabajador puede negociar las condiciones de una tarea junto con otros profesionales; en otros, la presión económica o las exigencias de un empleador pueden dificultar que se rechace una operación. Las discusiones sobre seguridad y consentimiento también afectan a trabajadores que no son Cristálidos.
+
+Existen comunidades orgullosas de su participación en grandes obras arcanas. Para ellas, contribuir voluntariamente al funcionamiento de un proyecto puede ser tan digno como diseñarlo, construirlo o repararlo. Otras consideran que cierto tipo de trabajo ha ocupado demasiado espacio en la imagen pública de su pueblo. Una persona que acepta colaborar no es menos libre por disfrutar su oficio; quien se niega no está desperdiciando su naturaleza.
+
+En las rutas de Edria, un Cristálido puede encontrar gente que espera que identifique cualquier cristal con sólo mirarlo, que confunde una faceta con una reserva de energía o que supone que sabe reparar máquinas. También puede encontrarse con especialistas, vecinos y comerciantes que jamás han asociado su Ascendencia con un oficio determinado. En los lugares donde se acumulan prejuicios, un personaje tiene diversos caminos: explicarse, ignorar una pregunta, reclamar un trato justo o demostrar de qué es capaz a través de su formación.
+
+La interacción de su cuerpo con energía mágica no sustituye una Fuente, una reserva ni la capacidad de un operador. Una comunidad puede desarrollar una gran tradición científica sin que un Cristálido que nunca estudió esos temas lleve conocimientos incorporados a su anatomía.
+
+###### Historias para comenzar una aventura
+
+- Una artista encuentra un retrato atribuido a la Exposición de las Formas Vivas. Las cartas que acompañan la obra podrían cambiar la versión conocida de aquel encuentro.
+- Una familia ha vivido durante generaciones en una región de minas, pero la aparición de una nueva explotación amenaza su vivienda. El personaje debe decidir qué vale la pena defender y qué horizonte desea construir.
+- Un Cristálido acepta participar en una expedición para estudiar una máquina antigua. Allí descubre que sus compañeros confunden su capacidad para reconocer determinados estados energéticos con conocimiento sobre el dispositivo.
+- Un miembro de una Casa de Faceta recibe el encargo de localizar a una persona retratada en antiguos documentos. El camino pasa por comunidades de matrices y costumbres distintas.
+- Un inventor de otra Ascendencia necesita colaborar con un conductor vivo para un proyecto compatible. Quienes participan deben resolver no sólo los desafíos de ingeniería, sino también las condiciones de trabajo, las responsabilidades y sus propios objetivos.
+
+Estas posibilidades permiten crear Cristálidos con opiniones, deseos, profesiones y trayectorias diferentes, sin transformar un elemento de su historia en una ventaja racial gratuita.
+
+- Texto añadido en historia general:
+
+### La Exposición de las Formas Vivas
+
+Durante los siglos de estandarización (c. 150 a 447 C.), una reunión comercial y técnica de Edria incluyó una exhibición de minerales arcanos, instrumentos y representaciones de anatomías cristálidas. El aumento del intercambio entre talleres y regiones propiciaba la comparación de materiales y el interés por fisiologías capaces de interactuar con ciertas corrientes mágicas. No se fija la ciudad, la fecha particular ni una organización responsable única.
+
+Parte de la presentación clasificaba representaciones corporales según la apariencia de sus estructuras minerales. Algunos participantes cuestionaron que esas categorías pudieran confundirse con el valor material de una persona o utilizarse para atribuirle capacidades sin examinarlas. Artistas y familias cristálidas, con apoyo de participantes de otras ascendencias, prepararon una exhibición diferente en la que quienes eran representados podían decidir qué historias acompañaban sus retratos.
+
+Las tradiciones recuerdan retratos de personas dedicadas a distintos oficios, dibujos de cambios corporales a lo largo de una vida, piezas artesanales y representaciones anatómicas preparadas con participación voluntaria. Los debates del encuentro incluyeron el valor de la investigación comparativa y la distinción entre observar un cuerpo, estudiarlo con métodos apropiados y tratarlo como un material disponible para terceros.
+
+El encuentro no dio lugar a una regulación común de Edria. Sin embargo, algunas comunidades incorporaron su recuerdo a exposiciones artísticas, archivos familiares y reflexiones sobre la representación pública de personas de anatomías diversas. La transmisión posterior dio al episodio el nombre de Exposición de las Formas Vivas.
+
+Su legado no es exclusivamente cristálido: algunas tradiciones de retrato y representación de otras ascendencias adoptaron procedimientos semejantes. Su importancia dentro de determinadas comunidades cristálidas reside en haber afirmado la posibilidad de mostrar la propia anatomía sin reducir la biografía a una descripción de materiales o a una función técnica. No estableció nuevos linajes, conocimientos automáticos, derechos universales, técnicas de conducción ni una institución continental.
+
+- Aplicación y verificación: sustitución inversa reproduce exactamente el Maestro previo; bloque desde «Características raciales» idéntico, resto intacto. Lectura íntegra posterior y SHA de main coincidentes. Blob previo 667286cd346411029c0b070aca94b7e50dde0015; commit f71df90ae7c3dcaec7d60fcf536574786274b059; blob nuevo c01bfbef1d06eabfe3f4c6931922a7bce9c05c6e.
+- Estado: primera pasada 12/12; segunda pasada narrativa 10/12 (Humanos, Enanos, Élficos, Orcos, Goblinoides, Coralios, Terios, Feéricos, Ankar y Cristálidos; 83,3%), pendientes Verdantes y Micelios más auditoría transversal. Próxima unidad RJ-L10: Verdantes, desde p. 13 REV-A012 hasta antes de Micelios (verificar página final). Capítulo I.3 abierto. PDF/DOCX y Foundry sin cambios.
+
