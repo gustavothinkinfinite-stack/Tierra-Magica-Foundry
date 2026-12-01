@@ -2742,3 +2742,156 @@ La naturaleza fúngica no concede inmunidad a daño, Sangrado, enfermedad, toxin
 - Aplicación y verificación: reemplazo exclusivo de Micelios en §3; bloque mecánico original íntegro; historia general, cosmología, anexo y otras Ascendencias sin cambios. Lectura posterior idéntica; sustitución inversa reproduce versión anterior. Blob anterior b46558b7319dbd4c74a7876140f8a9f6333c7483; commit cb469f9e4488fcabbc130311dc138a36ff736fe1; blob nuevo 0c3ae4cf7d20e54797c8339fe420dd162f7ca71c.
 - Estado: Micelios aprobados e incorporados; 11/12 Ascendencias revisadas en formato ampliado (91,67%). Capítulo I.3 abierto. Siguiente unidad: Coralios, desde encabezado de p. 14 REV-A012 hasta antes del cierre normativo u otro encabezado inmediato; verificar límites exactos del PDF. No regenerado PDF/DOCX; Foundry sin cambios.
 
+## DECISIÓN EDITORIAL DEL AUTOR — PRIORIDAD DE LORE (1/12/2026)
+
+El autor solicita priorizar significativamente historia, identidad, formas de vida y atractivo narrativo de todas las Ascendencias. Autoriza revisar las fichas previamente aprobadas para incrementar el lore insuficiente; esto no revoca decisiones mecánicas y canónicas previas. No omitir historia por el espacio provisional de dos páginas. Resolver doble página, tipografía legible ligeramente menor y cantidad reducida de imágenes en maquetación futura. Si el texto no cabe con legibilidad adecuada, priorizar contenido y consultar diseño/páginas antes de comprimirlo hasta hacerlo ilegible.
+
+El Consejo adopta estos criterios: para cada Ascendencia, mito y origen distinguibles, historia con acontecimientos y consecuencias concretas, vida cotidiana, apariencia y diversidad, valores y costumbres de culturas reconocibles (sin determinismo individual), organización comunitaria, relaciones con otros pueblos, creencias, regiones y contextos históricos, diferencias entre ramas, tensiones e ideas para interpretar personajes. Crear acontecimientos cuando aporten identidad y sean coherentes con la cronología; incorporar desarrollo histórico completo en sección histórica y referencias cruzadas cuando corresponda; distinguir contenido nuevo, canon existente y relatos míticos. Priorizar narrativa evocadora, no acumular listas de restricciones ni generalidades. Conservar reglas vigentes.
+
+Diagnóstico inicial: primera pasada 11/12 antes de RJ-018. Todas las fichas ya revisadas tenían lore, pero la profundidad era desigual. Medición orientativa: palabras entre encabezado de Ascendencia y «Características raciales», no métrica única de calidad ni mínimo obligatorio. Tras incorporar Coralios:
+
+| Ascendencia | Palabras introductorias y de lore aprox. | Foco de ampliación |
+|---|---:|---|
+| Humanos | 794 | Historia social y expansión de comunidades, contrastes cotidianos entre regiones. |
+| Enanos | 1023 | Profundizar periodos históricos, vida familiar, divergencias entre tradiciones y relaciones con otros pueblos. |
+| Élficos | 1405 | Aprovechar Cisma de la Savia ya desarrollado; vida social y consecuencias históricas actuales. |
+| Orcos | 1496 | Aprovechar Guerra de las Cadenas; comunidades y diferencias cotidianas de linajes. |
+| Goblinoides | 1313 | Aprovechar Travesía de los Siete Pasos; culturas particulares de las tres ramas y relaciones. |
+| Terios / Anihombres | 487 | Historia propia del Territorio Oriental y comunidades continentales, linajes con diferencias culturales; prioridad alta. |
+| Feéricos | 497 | Historia de las ramas y vida diaria, relaciones con el entorno y otros pueblos; prioridad alta. |
+| Ankar | 657 | Consecuencias históricas de la misión de Vaelun, prácticas y controversias culturales concretas. |
+| Cristálidos | 598 | Origen, adaptación, historia del uso arcano-industrial y experiencia de comunidades. |
+| Verdantes | 619 | Historia de migraciones, biomas, culturas concretas y relaciones, no sólo necesidades físicas. |
+| Micelios | 633 | Historia de redes y comunidades, identidad y organización cultural, no sólo mecánicas de comunicación. |
+| Coralios | 1404 | Ya redactado bajo nuevo criterio; verificar coherencia en la segunda pasada. |
+
+Se dispone una segunda pasada de las doce fichas, una por ejecución, iniciando Humanos y conservando las grandes historias ya aprobadas. La auditoría deberá revisar también los anexos y capítulo histórico para evitar pérdidas, repeticiones o contradicciones; si una ficha ya cumple el estándar, documentar evidencia. La tarea horaria «Revisión Tierra Mágica» fue actualizada, manteniendo su frecuencia y aprobación autónoma. No se cerrará el apartado antes de concluir esta pasada y auditoría conjunta.
+
+## RJ-018 — Coralios (página 14)
+
+- Fecha: 2026-12-01. Aprobación automática por delegación del autor. Se aplica desde esta unidad la nueva prioridad de lore.
+- Alcance verificado REV-A012: desde «Coralios» p. 14 hasta el final de «La capacidad histórica de ciertos Coralios para relacionarse con magia oceánica no forma parte del paquete base», antes de «Notas de balance y progresión racial».
+- Interrogador Metódico: distinguir origen, biología, formas de vida, cultura y capacidades; respiración separada de hidratación, locomoción y percepción.
+- Investigador Resolutivo: cotejo §26 Primera Semilla, anexo «Coralios — Pueblos de los Arrecifes Vivos», Historia de Tierra Mágica (Carrera y Crisis de Nacre 598 C.), geografía de Nacariel, Cobravia y Puerto Umbral, §35 Oria y culto de Vael; B5-I01/I03/I05/I09/I11/I12. No asignar conocimiento del destino de expediciones ni fijar nuevas ciudades. Criterios editoriales derivados de comparación anterior de Pathfinder sin copiar.
+- Creador: desarrollar relatos de origen (imagen oral y dicho local nuevos), ciudades vivientes, relaciones con tierra, efectos generales de transformaciones ambientales, vida familiar, variantes culturales, tensiones comerciales, costumbre de registro de travesías (ejemplo local nuevo), Consejos de Marea, Casas de Crecimiento, Ligaduras de Sal y Archivistas del Fondo ya previstos. Enlazar a la historia existente de Nacre sin cambiar acontecimientos fechados ni resolver misterios. Las adiciones culturales son decisiones editoriales autorizadas; las interpretaciones y ejemplos locales no afirman instituciones universales.
+- Auditor Adversarial: conservar 5 terrestre y 6 acuático, presupuesto fraccional; 2/5+3/6=9/10 aceptable, 3/5+3/6=11/10 no. Anfibio 1 PR como fuente independiente no cura deshidratación, Protección Natural 1 no acumula armadura, Sentido de Corriente limitado a estímulo determinante, Resonancia Oceánica no habilitada. Sin balance empírico certificado.
+- Estratega: consolidar en ficha una historia rica con presencia geográfica, culturas, costumbres y vida cotidiana; mantener íntegro el paquete mecánico. Adoptar nuevo criterio para las doce Ascendencias.
+- Objeción principal: extender la historia y reducir fuente sin límite podría perjudicar legibilidad y provocar contradicciones. Separar edición de contenido de maquetación; preferir más páginas a letra ilegible de ser necesario, sin fijar decisión gráfica todavía. No convertir tendencias de una comunidad en carácter obligatorio de todo el pueblo.
+
+### Texto definitivo incorporado
+
+##### Coralios
+
+*Pueblos de los Arrecifes Vivos*
+
+*«El mar recuerda caminos que la tierra todavía no conoce.»* — Dicho de navegantes coralios de tradición costera.
+
+Al llegar a una ciudad coralina, un viajero puede encontrar casas que crecen junto a los arrecifes, pasajes donde la luz se fragmenta en el agua y talleres cuyos artesanos reparan canales y estructuras vivas. En otro rincón de Tierra Mágica, una Coralio que jamás conoció una ciudad submarina puede trabajar en un astillero, conducir una embarcación o estudiar en una academia. Ambas pertenecen a un pueblo cuya historia se desarrolla entre dos mundos.
+
+###### Cuando despertaron los arrecifes
+
+Los Coralios descienden de antiguos arrecifes transformados por la Primera Semilla de Eïra. Los relatos sobre su origen recuerdan un tiempo en que la vida consciente despertó más allá de las costas, en ecosistemas donde las corrientes llevaban nutrientes, la luz cambiaba con la profundidad y las formas minerales y orgánicas coexistían.
+
+En algunas tradiciones orales, aquel despertar se representa como el momento en que una comunidad de seres del arrecife aprendió a escuchar las diferencias entre el ritmo propio y el movimiento del océano. El relato es una imagen fundacional, no una descripción demostrada de cómo se desarrolló su conciencia. Lo que establece la cosmología es su origen en arrecifes transformados por la Primera Semilla; los detalles precisos de sus primeras generaciones permanecen abiertos.
+
+Los Coralios no son Elementales de Agua de Khorun, ni Terios acuáticos de ascendencia animal, ni estatuas minerales animadas. Son seres biológicos conscientes. Aunque sus cuerpos contienen estructuras coralinas, pueden crecer, sentir, enfermar, lesionarse y desarrollar relaciones personales.
+
+###### De las ciudades vivientes a las costas
+
+Desde sus primeros asentamientos, los pueblos coralios pudieron aprovechar la vida y las estructuras de los arrecifes para construir hogares. En las comunidades submarinas, una vivienda puede formar parte de un entorno en crecimiento que requiere cuidados, conocimiento de las corrientes y mantenimiento. Construir no es sólo levantar una pared: en ciertos lugares implica saber qué materiales pueden convivir con el ecosistema que sostiene a sus habitantes.
+
+La historia coralina no quedó confinada al mar. Su fisiología anfibia permitió establecer relaciones con habitantes de las costas, desarrollar intercambios de alimentos, herramientas y materiales, y participar en rutas que conectaron comunidades de distintas ascendencias. En algunos lugares se formaron barrios portuarios donde conviven familias criadas en tierra y personas procedentes de los arrecifes. Otras comunidades conservaron una mayor independencia o limitaron los contactos por razones de seguridad, recursos o tradición.
+
+La Fractura del Cielo alteró territorios y corrientes mágicas del mundo. En las regiones marinas afectadas, reconstruir rutas, identificar áreas peligrosas y conservar comunidades dependientes de condiciones ambientales concretas planteó desafíos que no podían resolverse únicamente por la capacidad de respirar bajo el agua. Las historias locales específicas de reubicación y pérdida siguen abiertas; no se atribuye a todos los Coralios un único éxodo.
+
+###### El mar en la era de la Concordia
+
+Durante la expansión comercial y tecnológica, las rutas marítimas adquirieron una importancia nueva. Los Coralios participan en ellas junto con otros pueblos: no poseen por nacimiento el derecho a controlar puertos o aguas, ni conocimientos exclusivos del océano.
+
+En Nacariel, ciudad libre de tradiciones marítimas y comerciales, pueden encontrarse Coralios ligados a transportes, seguros, exploración y vida portuaria. En Cobravia, importante puerto industrial de la Liga de Bronce, las oportunidades del trabajo marítimo conviven con las tensiones entre actividad industrial y cuidado de las aguas. En Puerto Umbral, la incertidumbre de las expediciones oceánicas puede enfrentar a quienes desean abrir nuevos caminos con quienes prefieren proteger rutas ya conocidas.
+
+A finales del siglo VI C., la Carrera de Nacre intensificó el interés por las islas emergentes, las ruinas y los recursos potenciales del Mar de Nacre. En 598 C., tres expediciones desaparecieron en la **Crisis de Nacre**. Su destino no se conoce. Para una familia coralina, la noticia puede representar una pérdida personal, un motivo de investigación o una advertencia sobre los peligros de confundir familiaridad con el mar con dominio de todas sus fuerzas. La participación concreta de determinados pueblos o personas en aquellas expediciones no está establecida universalmente.
+
+En el presente, estos acontecimientos ofrecen motivos para viajar, investigar o discutir el destino de las comunidades costeras. Véase «La expansión exterior y la Carrera de Nacre» y «La Crisis de Nacre — 598 C.» en Historia de Tierra Mágica.
+
+###### Apariencia, familias y formas de vida
+
+Los Coralios presentan estructuras calcáreas vivas integradas con tejidos flexibles. Pueden poseer crestas ramificadas, superficies estriadas, membranas o pigmentaciones muy diversas. El color, la forma de una cresta o el grosor aparente de una placa no determinan la moral, la inteligencia, la posición social ni las capacidades mágicas.
+
+Entre sus formas de vida pueden distinguirse comunidades de arrecife, comunidades litorales y comunidades de interior. Estas denominaciones describen experiencias culturales y condiciones de residencia; no son subrazas mecánicas ni jerarquías de autenticidad.
+
+En una ciudad submarina, las familias pueden organizar sus tareas alrededor de canales, espacios habitables y recursos compartidos. En un puerto, la vida cotidiana puede girar en torno a los horarios de carga, los mercados y las relaciones con vecinos de tierra firme. Un Coralio que creció tierra adentro puede conocer mejor el ferrocarril que una embarcación. Mantener la hidratación y cuidar su cuerpo forma parte de su cotidianeidad en cualquiera de esos ambientes.
+
+###### Costumbres, valores y desacuerdos
+
+En algunas comunidades de arrecife se considera valioso pensar en las consecuencias que una decisión dejará a quienes habiten el mismo lugar después. Una construcción mal cuidada o una corriente desviada puede afectar a muchas familias. Esta experiencia inspira tradiciones de responsabilidad compartida, aunque no impide la ambición, los conflictos políticos o la búsqueda de independencia individual.
+
+En poblaciones vinculadas al comercio marítimo, la capacidad de negociar, cumplir compromisos y preparar una travesía puede adquirir especial prestigio. Otras comunidades desarrollan costumbres relacionadas con las despedidas, el regreso y las historias de quienes cruzaron grandes distancias.
+
+Una costumbre local que puede encontrarse en algunos hogares es conservar un registro de las travesías familiares y contar, al regreso de un viaje importante, qué cambió en el mundo y en la persona que volvió. No se trata de memorias almacenadas en el coral ni de una práctica universal. El afecto por un lugar tampoco obliga a permanecer en él.
+
+Los desacuerdos más importantes no siempre oponen a los Coralios con otros pueblos. Una comunidad puede debatir si permite una nueva instalación industrial, si abre sus rutas a comerciantes extranjeros o si preserva un espacio de crecimiento coralino frente a la necesidad de ampliar viviendas. Quienes defienden una posición pueden tener motivos igualmente comprensibles, y ninguna postura representa a toda la Ascendencia.
+
+###### Instituciones y vida compartida
+
+Entre las instituciones que pueden encontrarse en distintas localidades se incluyen:
+
+- **Consejos de Marea:** espacios de negociación sobre acceso al agua, seguridad de muelles y necesidades comunes.
+- **Casas de Crecimiento:** organizaciones de aprendizaje y conservación de técnicas de mantenimiento de estructuras vivas.
+- **Ligaduras de Sal:** redes de intercambio entre comunidades submarinas, costeras y de superficie.
+- **Archivistas del Fondo:** personas y organizaciones dedicadas a conservar testimonios de viajes, naufragios y expediciones.
+
+Pueden incluir participantes de cualquier Ascendencia. No son autoridades universales, ciudades establecidas en el mapa ni fuentes de competencias, contactos o recursos gratuitos.
+
+###### Fe y visiones del mundo
+
+Muchas tradiciones coralinas relacionan a Eïra con la vida de los arrecifes, la renovación y las transformaciones del entorno. Hay navegantes que veneran a Vael, el Navegante, por los riesgos del viaje, y comerciantes o custodios de acuerdos que honran a Oria, la Balanza. Otras personas siguen divinidades distintas o ninguna.
+
+Los Coralios no poseen un vínculo automático con la magia oceánica. Algunas tradiciones y especialistas han estudiado la relación de ciertos miembros de su pueblo con corrientes arcanas del mar, pero conocer esas historias no equivale a dominar una Fuente, Disciplina o Hechizo.
+
+###### Interpretar a un Coralio
+
+¿Tu hogar se encuentra bajo el agua, en un puerto o tierra adentro? ¿Qué aprendiste de las personas que te criaron? ¿Considerás que una ruta debe permanecer abierta para todos, o que una comunidad tiene derecho a proteger sus aguas? ¿Tenés una razón para investigar las expediciones perdidas de Nacre?
+
+Tu personaje puede ser explorador, médica, artista, constructora, soldado, comerciante o cualquier otra persona cuya formación lo permita. Su identidad nace de sus experiencias, decisiones y vínculos; no de una profesión impuesta por su fisiología.
+
+###### Características raciales
+
+- **Escala:** Mediana.
+- **Movimiento terrestre:** 5.
+- **Movimiento acuático:** 6.
+- **Respiración Anfibia:** puede respirar agua y aire mientras se mantenga razonablemente hidratado. No concede inmunidad a presión, temperatura, corrientes, contaminación ni desecación.
+- **Esqueleto Coralino:** Protección Natural 1; no se suma con armadura.
+- **Sentido de Corriente:** +1 PER cuando corrientes, vibraciones o cambios de presión del agua sean el medio determinante para percibir algo. No es Percepción general.
+- La capacidad histórica de ciertos Coralios para relacionarse con magia oceánica no forma parte del paquete base; una futura Resonancia Oceánica debe aparecer como Rasgo, linaje o capacidad específica.
+
+###### Respiración, hidratación y protección
+
+Respiración Anfibia depende de que permanezcas razonablemente hidratado. La necesidad de hidratación no desaparece porque puedas respirar agua. Aplicá las reglas generales de exposición, Fatiga y sustento según la situación; no existe un reloj racial universal de daño por horas (B5-I09).
+
+El Rasgo general **Anfibio (1 PR)** puede proporcionar una fuente de respiración independiente de la hidratación racial (B5-I05). Permite respirar aire y agua ordinarios, pero no hidrata ni cura la deshidratación, Fatiga o exposición y no concede inmunidades. Las prestaciones idénticas no se acumulan ni se cobran dos veces por la misma función; esta compra representa una fuente independiente cuando la respiración racial no funciona por deshidratación.
+
+Esqueleto Coralino concede Protección Natural 1. Si utilizás una armadura con Protección 2, aplicás 2 y no 3. No concede armas naturales, aumento de Escala ni resistencia automática a la presión o Trauma.
+
+###### Movimiento y Sentido de Corriente
+
+Al combinar desplazamiento terrestre y acuático en un mismo Movimiento, sumá las fracciones del presupuesto consumidas en cada medio (B5-I01). Con Movimiento terrestre 5 y acuático 6, recorrer dos espacios en tierra y tres en agua consume 2/5 + 3/6 = 9/10, si no hay sobrecostes. Recorrer tres y tres consume 11/10 y excede la reserva disponible.
+
+Sentido de Corriente requiere que las corrientes, vibraciones o cambios de presión del agua sean determinantes para la percepción. Aplicá el +1 PER sólo cuando exista acceso al estímulo y se cumplan sus condiciones. No funciona como sonar universal, localización precisa automática, detección de magia ni identificación del causante de una vibración (B5-I03).
+
+###### Ejemplos de utilización
+
+- **El muelle sumergido:** una Coralio cruza dos espacios en tierra y tres en agua, dentro de su presupuesto de Movimiento. No dispone de otra reserva completa al cambiar de medio.
+- **La vibración:** detecta una alteración perceptible en el agua y aplica +1 PER si corresponde una prueba en la que ese estímulo sea determinante. No descubre automáticamente qué máquina la produce.
+- **El viaje seco:** un Coralio deshidratado con Anfibio puede respirar por esa fuente independiente, pero sigue sufriendo las consecuencias de deshidratación conforme a las reglas.
+- **La armadura:** una Coralio con Protección Natural 1 y armadura de Protección 2 aplica Protección 2, sin acumulación.
+
+###### Límites y restricciones
+
+Respiración y locomoción no eliminan peligros de profundidad, presión, contaminación, temperatura o corrientes. Se mantienen las reglas generales de Vida, Fatiga, sustento, descanso, Trauma, Incapacitación, curación y equipo. Resonancia Oceánica sigue fuera del paquete racial vigente: requeriría una capacidad explícita con condiciones y costes propios.
+
+**Para crear tu personaje:** registrá Coralio como tu Ascendencia y describí su anatomía, comunidad y experiencia. Elegí Origen y Trasfondo por separado. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Las Habilidades, Rasgos generales, magia y conocimientos profesionales requieren sus costes y requisitos habituales.
+
+- Aplicación y verificación: reemplazo exclusivo de Coralios en §3, bloque mecánico original íntegro; historia general, cosmología, anexo y otras Ascendencias conservadas. Lectura posterior idéntica. Sustitución inversa reproduce versión anterior. Blob anterior 0c3ae4cf7d20e54797c8339fe420dd162f7ca71c; commit a995c4d6a33ae6194112f4bb91ddf51db23d59e6; blob nuevo b5cfc88c6f52cead5cfc07db6f3f54f0dec9a2dc.
+- Estado: primera pasada 12/12 Ascendencias revisadas e incorporadas (100%). Segunda pasada de profundidad narrativa 1/12 (Coralios, nuevo estándar aplicado en RJ-018; comprobación transversal pendiente), 11 fichas por volver a evaluar y ampliar. Capítulo I.3 y apartado Ascendencias permanecen abiertos. Próxima unidad: Humanos, auditoría de profundidad narrativa RJ-L01, desde su encabezado p. 9 hasta Enanos; verificar límites del PDF. No regenerado PDF/DOCX; Foundry sin cambios.
+
