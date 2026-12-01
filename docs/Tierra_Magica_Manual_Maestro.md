@@ -5468,6 +5468,25 @@ Ritmo Cauteloso concede Ventaja. Ritmo Rápido impone Desventaja.
 
 Mapas fiables, hitos claros o conocimiento local pueden eliminar la incertidumbre y hacer innecesaria una prueba. No conceden un +X universal.
 
+**Procedimiento de una jornada con incertidumbre.**
+
+1. Identificá la ruta, el medio del grupo, el terreno efectivo y el ritmo ya declarado. Calculá el progreso previsto.
+2. Determiná si existe incertidumbre significativa de navegación, terreno o exposición. Si la ruta conocida es rutinaria y las condiciones no generan riesgo relevante, no se tira.
+3. Si hace falta resolverla, establecé la DF de Viaje según la situación efectiva. Elegí al guía que intenta resolverla y los apoyos que realmente pueden intervenir.
+4. Aplicá la Ventaja o Desventaja del ritmo junto con otros modificadores válidos. Varias fuentes de Ventaja no se acumulan; Ventaja y Desventaja se cancelan según la regla general.
+5. Resolvé PER + Supervivencia, compará el total con la DF y aplicá la consecuencia del resultado que corresponda.
+
+**Ejemplo de ritmo y dificultad.** Iria, con PER 2 y Supervivencia Entrenada (+2), guía al grupo a pie a través de bosque difícil donde la navegación presenta incertidumbre. La DF base es 14 y la distancia normal de referencia es 12 km. Comparemos dos jornadas alternativas declaradas de antemano:
+
+| Ritmo | Progreso previsto | Dados ilustrativos | Total |
+|---|---:|---|---:|
+| Cauteloso | 9 km | 3d10: 8, 6, 3; conserva 8 y 6 | 18 |
+| Rápido | 15 km | 3d10: 8, 6, 3; conserva 6 y 3 | 13 |
+
+En la primera alternativa obtiene margen 4 y mantiene el progreso previsto. En la segunda falla y debe resolverse una consecuencia pertinente. Elegir Rápido no incrementa la DF base: impone Desventaja, y su prueba de esfuerzo al completar la jornada es independiente. No se elige el ritmo después de ver los dados.
+
+Un compañero que pueda interpretar señales, aportar información o colaborar de manera significativa puede proporcionar Ayuda cuando cumpla la regla general. No todos los viajeros tiran para sustituir el resultado del guía, ni se añaden dados por cada ayudante. Un mapa fiable puede resolver la incertidumbre de orientación sin resolver por ello un peligro físico distinto.
+
 #### Resultado de la prueba de Viaje
 
 **Ajustado:** el grupo mantiene la ruta prevista y completa la distancia calculada.
@@ -5491,6 +5510,21 @@ Una **Pifia** puede justificar dos consecuencias compatibles o una complicación
 
 La misma jornada no se repite una y otra vez con distintos guías hasta obtener un resultado mejor si no cambian de forma significativa mapa, información, ruta, tiempo o método.
 
+**Interpretar el margen.** Se utiliza el criterio general del capítulo 2: Ajustado de 0 a 4, Claro de 5 a 9 y Dominante desde 10. Como ejemplo independiente, un guía con PER 2 y Supervivencia Experta (+4) intenta atravesar un bosque difícil a pie, ritmo normal, con DF 14 y progreso previsto de 12 km. No hay otros modificadores.
+
+| Dados conservados | Total | Margen | Ejemplo de resolución |
+|---|---:|---:|---|
+| 4 y 4 | 14 | 0 | Ajustado: mantiene la ruta y los 12 km previstos. |
+| 7 y 6 | 19 | 5 | Claro: mantiene el progreso y reconoce a tiempo un sitio apto para campamento. |
+| 9 y 9 | 24 | 10 | Dominante: encuentra un atajo real, si existe; hasta unos 13,2 km de progreso tomando como máximo el 10% adicional. |
+| 4 y 3 | 13 | −1 | Fallo: por un desvío pierde aproximadamente 25% de progreso y avanza unos 9 km. |
+
+El atajo no es una recompensa obligatoria por cada Dominante, y la pérdida del 25% no es el único fallo posible. El último ejemplo aplica **una** consecuencia: la pérdida de progreso por el desvío. No se añade además una segunda pérdida idéntica por el mismo hecho.
+
+**Hazañas y Pifias.** Si los dos dados conservados muestran 1 naturales, se trata de una Pifia (en el ejemplo anterior, 2 + 6 = 8 y falla). Podrían aparecer dos consecuencias compatibles —por ejemplo, un desvío que consume tiempo y la exposición a una zona inundada que realmente existe— o una complicación especialmente grave. El resultado extraordinario se interpreta después de establecer éxito o fallo: una Pifia que alcance la DF no borra el éxito, y una Hazaña que no la alcance no convierte el fallo en éxito.
+
+Una consecuencia debe derivar de la ruta y de lo que estaba en juego. Un puesto de control puede retrasar la llegada; una zona sin agua puede comprometer el sustento; un derrumbe puede cerrar el paso. No es necesario transformar cada problema en una escena de combate ni repetir la prueba sin un cambio material de situación.
+
 #### Clima y visibilidad
 
 El clima puede empeorar la categoría efectiva del terreno.
@@ -5503,6 +5537,12 @@ Como referencia:
 Ejemplo: una carretera embarrada que empeora una categoría se trata como Sendero para distancia y DF.
 
 Viajar de noche sin iluminación o visión adecuada puede empeorar una categoría y hacer necesarias pruebas que durante el día serían rutinarias.
+
+**Ejemplo de cambio de categoría.** Un grupo a pie planea una jornada por camino mantenido a ritmo Normal: 24 km. Si la lluvia fuerte vuelve el camino embarrado y empeora una categoría, se usa la referencia de Sendero (24 × 0,75 = **18 km**), con DF base 12 si existe incertidumbre que requiera Prueba de Viaje. Si declara Cauteloso para esa jornada, la distancia prevista es 18 × 0,75 = **13,5 km** y obtiene Ventaja cuando la prueba sea necesaria. No se conserva la distancia de carretera mientras se aplica la dificultad del terreno empeorado.
+
+Cuando una tormenta sobreviene a mitad de jornada, considerá el progreso ya realizado, las condiciones del tramo pendiente y los recursos disponibles. Ese cambio material puede justificar una nueva resolución de viaje; no se recalcula retrospectivamente como si el grupo hubiera recorrido todo el camino bajo tormenta ni se tira de nuevo sólo para mejorar el resultado anterior.
+
+La visión nocturna o una fuente de iluminación apropiada puede resolver un problema concreto de visibilidad, pero no vuelve firme un camino inundado, no elimina nieve profunda ni vuelve visible aquello que esa capacidad no permite percibir. Si el fenómeno impide físicamente el paso, una dificultad más alta no garantiza que exista una ruta transitable.
 
 #### Ríos, barrancos y obstáculos
 
@@ -5521,6 +5561,20 @@ La solución puede requerir:
 - recurrir a magia.
 
 El tiempo utilizado cuenta contra la jornada.
+
+**Resolver el obstáculo según el método.** No todas las soluciones utilizan Supervivencia ni exigen necesariamente una tirada. La posibilidad física, las herramientas, la competencia y el riesgo determinan cómo se resuelve:
+
+| Situación | Método posible y límite |
+|---|---|
+| Buscar un vado en una zona desconocida | PER + Supervivencia si existe incertidumbre; encontrarlo no garantiza que corriente, profundidad y firmeza permitan cruzar con una carreta. |
+| Trepar un desnivel con apoyos y cuerda | Atletismo con el Atributo apropiado si el riesgo exige prueba; la cuerda no vuelve físicamente posible un paso sin soporte. |
+| Conducir una carreta por un paso estrecho transitable | Manejo cuando exista riesgo real de perder el control; no sustituye una reparación del vehículo. |
+| Evaluar y reparar un puente dañado | Ingeniería puede determinar el problema; la reparación puede requerir Artesanía, materiales, herramientas y tiempo según el procedimiento aplicable. |
+| Utilizar magia para superar el obstáculo | Hechizo o Ritual concreto con capacidad, objetivos y requisitos válidos; el mero acceso a una Fuente no crea un paso. |
+
+**Ejemplo de demora.** En una jornada a pie por camino mantenido, a ritmo Normal, el grupo dedica dos de las ocho horas previstas de desplazamiento a encontrar y atravesar un cruce imprevisto. Si las seis horas restantes transcurren en camino ordinario sin otras demoras, la aproximación temporal es 24 × 6/8 = **18 km** de progreso, sin contar desplazamiento útil adicional que realmente se haya hecho al resolver el cruce. No es una penalización fija por cualquier río: depende del tiempo realmente ocupado. Si la pérdida de progreso ya representa esa misma demora como consecuencia de una Prueba de Viaje, no se registra dos veces.
+
+Si el cruce no resulta viable para todas las criaturas, monturas y vehículos necesarios, las opciones son buscar otra ruta, resolver el obstáculo con medios suficientes o detenerse. Una prueba exitosa de orientación no transporta al grupo al otro lado de un obstáculo físicamente infranqueable.
 
 #### Forraje y alimentación durante el viaje
 
