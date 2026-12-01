@@ -2790,7 +2790,7 @@ La **guía práctica de cada Habilidad**, con Atributos habituales, usos, oposic
 
 Una Especialización cuesta **1 PD** y requiere la Habilidad madre en Entrenado. Durante la creación inicial hay un máximo de **2 Especializaciones por Habilidad madre**. Representa dominio profundo dentro de una Habilidad y no concede un bono numérico universal por sí sola. Sirve para justificar conocimiento especializado, procedimientos, prerrequisitos y Técnicas cuando corresponda.
 
-Ejemplos: Espadas, Hachas, Lanzas; Cirugía, Traumatología, Toxicología; Vapor, Autómatas, Armamento; Bosque, Montaña, Desierto; Pociones, Venenos, Explosivos.
+Ejemplos: Espadas, Hachas, Lanzas; Cirugía, Traumatología, Toxicología; Vapor, Autómatas, Armamento; Bosque, Montaña, Desierto; Medicinales, Toxinas, Explosivos.
 
 #### Técnicas
 
@@ -2805,6 +2805,30 @@ Las Fuentes son **Alma, Divina, Ambiental y Externa**. Las Disciplinas son **Evo
 Una Disciplina cuesta normalmente **2 PD**. Los Hechizos cuestan por grado **1 PD Menor, 2 PD Básico, 3 PD Avanzado, 5 PD Maestro y 8+ PD Legendario**. Aprender un hechizo y pagar su Maná al lanzarlo son economías distintas.
 
 El Grimorio canónico contiene **60 hechizos** y se encuentra en el capítulo correspondiente. No se obtienen versiones gratuitas mediante nombres históricos o variantes narrativas.
+
+#### Ejemplo de presupuesto completo: exploradora de rutas
+
+Una exploradora puede invertir sus 25 PD sin comprar magia ni Técnicas. Este ejemplo representa a alguien que conoce caminos, interpreta indicios y sabe defenderse; no es una clase ni un paquete obligatorio.
+
+| Compra | Coste |
+|---|---:|
+| Supervivencia Experto | 7 PD |
+| Atletismo, Investigación, Armas a Distancia, Naturaleza y Persuasión Entrenado (3 PD cada una) | 15 PD |
+| Especializaciones Bosque (Supervivencia) y Arcos (Armas a Distancia) | 2 PD |
+| Medicina Aprendiz | 1 PD |
+| **Total** | **25 PD** |
+
+La exploradora tiene una sola Habilidad Experta y sus dos Especializaciones pertenecen a Habilidades con rango suficiente. Su Trasfondo puede explicar dónde aprendió estas competencias, pero no paga ninguna de ellas. Todavía debe elegir sus Rasgos con PR y su equipo conforme a las reglas de creación.
+
+#### Elegir competencias y comprobar requisitos
+
+Al investigar un puente dañado, advertir indicios, interpretar su estructura y repararlo pueden constituir tareas distintas. Investigación permite relacionar evidencias, Ingeniería examinar el funcionamiento de la estructura y Artesanía intervenir materialmente cuando el trabajo lo permita. No se suman automáticamente las tres Habilidades en una sola prueba ni se repite la misma resolución cambiando su nombre.
+
+Una Especialización en Arcos no convierte Armas a Distancia Aprendiz en Entrenado. Un modificador de equipo tampoco satisface un requisito de rango. Si una Técnica exige Experto, comprueba el rango base antes de pagarla; su coste por sí solo no autoriza adquirirla.
+
+Para un personaje que desea aprender magia, reservar 3 PD para Canalización Entrenada y 2 PD para una Disciplina supone gastar 5 PD. Todavía quedan 20 PD para otras compras, incluidos los Hechizos que cumplan sus requisitos. Adquirir una Disciplina no equivale a adquirir todos sus Hechizos. Consultá el Grimorio para comprobar el grado, los requisitos y el coste de cada elección.
+
+Antes de pasar a Rasgos, revisá el coste acumulado de cada Habilidad, el máximo de una Experta, las Especializaciones por Habilidad madre, el máximo de tres Disciplinas y los requisitos individuales de Técnicas y Hechizos. Una lista que suma 25 PD puede seguir siendo inválida: dos Habilidades Expertas cuestan 14 PD, pero infringen el límite inicial; una Especialización de 1 PD con su Habilidad madre en Aprendiz tampoco cumple los requisitos.
 
 ### Paso 4 — Rasgos: 3 PR
 
