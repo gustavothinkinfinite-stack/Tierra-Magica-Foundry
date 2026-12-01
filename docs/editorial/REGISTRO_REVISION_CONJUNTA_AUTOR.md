@@ -4422,3 +4422,32 @@ Cuando completes este paso, conservá las elecciones que originan cada valor. As
 - Consejo: se prioriza la utilidad del ejemplo sin convertirlo en repetición de los capítulos de combate y Familiares. Contraargumento: agregar explicación de cada reacción aumenta longitud; se conserva sólo lo necesario para usar esta ficha. No se modifica el balance.
 - Verificación: blob nuevo íntegro igual a lo preparado, sustitución inversa reproduce el Maestro previo. Blob anterior 5669995846a3887d271c516642ee43fc8b265916; nuevo 7567607c69679973c8324985d19df916383ebb5d; commit c91d18a0fe843e830b2d01ac5f625e295a68a78c. PDF/DOCX y Foundry no regenerados ni modificados.
 - Estado: RJ-029 cerrada. **I.3 Creación de personaje paso a paso: cierre editorial sustantivo de esta ronda**, tras revisión de las 12 familias de Ascendencias, nueve pasos y los ejemplos Iria y Darek/Bruma. No equivale a certificación global de balance, pruebas en mesa, implementación ni maquetación definitiva. No repetir revisiones salvo contradicción concreta. Próxima unidad RJ-030: inicio de I.4 «Desarrollo y subida de nivel» hasta el siguiente bloque de contenido, delimitar según encabezados vigentes.
+
+## RJ-030 — Desarrollo y subida de nivel: progresión y gasto en Habilidades
+
+- Fecha: 2026-12-01. Límites: «4. Desarrollo y subida de nivel» hasta antes de «Cómo se usan las Habilidades». PDF REV-A012, Pathfinder y documentos individuales de personalidades no consultados; sin paginación inventada.
+- Consejo: Interrogador distingue total, gasto y saldo; Investigador coteja los 20 niveles y costes acumulados; Creador incorpora una trayectoria ilustrativa y seis casos; Auditor comprueba puertas de nivel, ahorro sin doble conteo y Especialización; Estratega conserva el procedimiento vigente y evita repetir el catálogo. Contraargumento: los ejemplos pueden parecer una ruta obligatoria; se presentan como decisiones opcionales. No se introducen reglas ni acontecimientos históricos. Pendiente prueba empírica.
+- Comprobaciones: 20 totales de nivel coinciden con 25+4×(nivel−1); diferencias 4, 6 y 8 PD; saldo 33−29=4. Inserción única; texto anterior intacto. Blob previo 7567607c69679973c8324985d19df916383ebb5d; nuevo 707cd9d56340f416675fb29108dea76309146818; commit b33714b8a096d308221f57d31f42acdfd0044ef9; lectura íntegra posterior idéntica.
+- Texto incorporado:
+
+### Ejemplo de progresión: aprender sin perder la identidad
+
+Una exploradora que comenzó con 25 PD gastados llega a nivel 2. Tiene 29 PD totales y 4 disponibles. Puede mejorar Supervivencia de Entrenado a Experto por 7 − 3 = 4 PD, si cumple los requisitos, o reservar esos puntos. No recibe automáticamente mayor Vida, Defensa ni un nuevo Atributo por subir de nivel.
+
+Si decide ahorrar, al llegar a nivel 3 tendrá 33 PD totales y seguirá habiendo gastado 25: dispone de 8 PD. Si entonces mejora Supervivencia por 4 PD, habrá gastado 29 y conservará 4. No suma otra vez los puntos ahorrados al total del nivel: ya están incluidos.
+
+Más adelante, al alcanzar nivel 9, puede mejorar una Habilidad Experta a Maestro por 13 − 7 = 6 PD si dispone de ellos. Tener 6 PD disponibles a nivel 8 no permite anticipar esa compra. A nivel 15, mejorar de Maestro a Gran Maestro cuesta 21 − 13 = 8 PD y exige la Especialización coherente cuando corresponda. El coste de adquirir una Especialización que todavía no posea es independiente.
+
+| Situación | Resultado |
+|---|---|
+| Nivel 2, 25 PD gastados | 4 PD disponibles |
+| Nivel 3, 25 PD gastados | 8 PD disponibles |
+| Nivel 3, 29 PD gastados | 4 PD disponibles |
+| Nivel 8, 6 PD disponibles, Habilidad Experta | Maestro todavía no permitido |
+| Nivel 9, 6 PD disponibles, Habilidad Experta | Puede comprar Maestro si cumple los requisitos |
+| Nivel 15, 8 PD disponibles, Habilidad Maestra con Especialización requerida ya adquirida | Puede comprar Gran Maestro si cumple los requisitos |
+
+Antes de gastar, pensá qué experiencia de la aventura querés reflejar: una ruta difícil puede inspirar entrenamiento en Supervivencia, una investigación puede orientar hacia Historia o Investigación, y una derrota puede motivar una Técnica defensiva. Son motivos narrativos, no recompensas gratuitas ni requisitos adicionales. Consultá las secciones de cada capacidad antes de adquirirla.
+
+
+- Estado: RJ-030 cerrada. I.3 cerrado; ambas pasadas de Ascendencias 12/12. Próxima unidad RJ-031: «Cómo se usan las Habilidades» hasta antes de «Guía práctica de las 26 Habilidades». Anexo y Foundry intactos; sin exportaciones.
