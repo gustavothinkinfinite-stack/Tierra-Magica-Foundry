@@ -2537,3 +2537,102 @@ Matriz Mixta no concede Protección natural, inmunidad a toxinas, resistencia a 
 - Aplicación y verificación: sustitución exclusiva de Cristálidos en §3, bloque mecánico original íntegro; historia general, cosmología, anexo y restantes Ascendencias sin cambios. Lectura posterior idéntica; sustitución inversa reproduce la versión anterior. Blob anterior 1c5edb537de54b8529a9df385bfc6b24f02ebe10; commit 2943ccbb30134192df9b7ab25d788ba83e665997; blob nuevo 987a1a60adcf1c478569d19fa212a69a27dd8f33.
 - Estado: Cristálidos aprobados e incorporados; 9/12 Ascendencias revisadas en formato ampliado (75%). Capítulo I.3 abierto. Siguiente unidad: Verdantes, desde encabezado de p. 13 REV-A012 hasta antes de Micelios; verificar límite final en PDF. No regenerado PDF/DOCX; Foundry sin cambios.
 
+## RJ-016 — Verdantes
+
+- Fecha: 2026-12-01. Orden manual «avanzar»; aprobación automática conforme a delegación del autor.
+- Alcance: desde «Verdantes» (inicio en p. 13 de REV-A012, identificado en RJ-015) hasta el final de su bloque racial, «Sangrado puede representar pérdida de savia o fluidos vasculares. Medicina sigue siendo la Habilidad pertinente cuando exista un método aplicable», inmediatamente antes de «Micelios». No se pudo consultar de nuevo el PDF en esta ejecución para verificar la página final; límites exactos comprobados en el Manual Maestro.
+- Interrogador Metódico: separar fisiología vegetal, elección de bioma, sustento, Enraizar y cultura; no confundir Verdantes con Dríades, Trents o Micelios.
+- Investigador Resolutivo: cotejo con §26 Primera Semilla, anexo «Verdantes — Pueblos de raíz y camino», cierre B5-I02/I09/I10/I11/I12. Se mantiene el criterio editorial de referencia Pathfinder de descripción, selección y ejemplos, sin adoptar reglas o texto externo.
+- Creador: entrada narrativa, historia y relación cultural con ambientes diversos y era arcano-industrial; tabla ilustrativa de anatomías, Casas del Riego, Archivos de Anillos y Caminos de Germinación ya propuestos en anexo. Sin fechas, migraciones concretas ni geografías nuevas.
+- Auditor Adversarial: una sola modalidad de Adaptación de Bioma (no protección acumulada), sustento completo sin curación o Maná por fotosíntesis, Enraizar con Acción, soporte válido, liberación con 1 Movimiento y +1 contra Derribar conforme B5-I02. Casos: barro no implica agua somera ni respiración; calor no implica deshidratación o fuego mágico; Sangrado representa fluido vascular sin eliminar condición. No se otorgan Protección ni armas por descripción corporal. Equilibrio empírico pendiente.
+- Estratega: ampliar lore y explicación sin cambiar el bloque racial original; distinguir ejemplos de anatomía de decisiones mecánicas registradas. Se conservan incógnitas de evolución y geografía.
+- Objeción principal: adaptar la fisiología a la ficción no debe convertir al Verdante en inmune a peligros, autosuficiente indefinidamente o capaz de curarse sin las reglas generales. Se rechazan esos atajos; se preserva una sola ventaja de bioma.
+
+### Texto definitivo incorporado
+
+##### Verdantes
+
+*Pueblos de raíz y camino*
+
+Una caminante Verdante se detiene al borde de un camino polvoriento, revisa sus provisiones de agua y busca un sitio luminoso donde descansar. Sus hojas y raíces forman parte de su cuerpo, pero su vida no termina en la tierra donde nació. Al igual que otros habitantes de Tierra Mágica, puede viajar, aprender, elegir un oficio y construir su propio futuro.
+
+###### Origen e historia
+
+Los Verdantes surgieron de formas de vida posteriores a los Tres Primeros Pueblos de Eïra. Su origen se vincula con la Primera Semilla, aunque no pertenecen a la Savia élfica, la Sangre de los Terios ni la familia feérica de la Hoja. Son organismos vegetales móviles y conscientes, distintos de las Dríades, los Trents y los Micelios de naturaleza fúngica.
+
+A lo largo de generaciones, sus linajes se adaptaron a ecosistemas diversos. Las selvas, los humedales, las regiones áridas y las tierras frías favorecieron formas corporales diferentes, sin producir una sola cultura verdante. Los detalles de su aparición, de las primeras comunidades y de sus migraciones antiguas permanecen abiertos.
+
+Las necesidades de luz, agua y nutrientes influyeron en la manera de establecerse, viajar y relacionarse con otros pueblos. La transformación de territorios y climas puede exigir nuevas rutas o decisiones comunitarias. En la era arcano-industrial, sistemas de irrigación, viviendas y obras de infraestructura pueden facilitar la convivencia, aunque también plantean conflictos por acceso a recursos y contaminación.
+
+Muchas comunidades recuerdan a Eïra mediante celebraciones del primer brote y relatos de las estaciones. Pueden conmemorar nacimientos, migraciones y pérdidas, sin constituir necesariamente rituales mágicos. Otros Verdantes siguen creencias diferentes o ninguna.
+
+###### Linajes y adaptaciones
+
+Las formas corporales incluyen corteza flexible, tallos articulados, hojas, fibras y raíces capaces de permitir el desplazamiento. Un Verdante puede presentar características de un ambiente sin compartir personalidad, profesión o cultura con otros individuos de forma semejante.
+
+| Ambiente ilustrativo | Posibles características corporales | Ejemplo de Adaptación de Bioma |
+|---|---|---|
+| Jungla | Hojas amplias y tallos flexibles | Eliminar el sobrecoste de vegetación ordinaria transitable |
+| Pantano | Raíces adaptadas a suelos húmedos | Eliminar el sobrecoste del barro o del agua somera, elegí uno |
+| Tundra | Cubiertas vegetales compactas | +1 VIG contra frío ambiental |
+| Desierto | Hojas reducidas o estructuras carnosas | +1 VIG contra calor o deshidratación ambiental, elegí uno |
+
+Estos ambientes no son paquetes raciales independientes. La apariencia sólo describe la anatomía; no concede armadura, armas naturales ni otras facultades gratuitas. La Adaptación de Bioma es una sola elección mecánica dentro del paquete Verdante.
+
+###### Comunidades y tradiciones
+
+En distintas regiones pueden encontrarse instituciones que atienden necesidades compartidas por los Verdantes y otros habitantes:
+
+- **Casas del Riego:** espacios de negociación sobre canales, reservas y distribución de agua.
+- **Archivos de Anillos:** lugares dedicados a conservar testimonios e historias comunitarias.
+- **Caminos de Germinación:** redes o rutas locales de asistencia a viajeros.
+
+Son ejemplos culturales, no organizaciones universales ni localizaciones establecidas en el mapa. No conceden gratuitamente Habilidades, equipo ni recursos.
+
+La convivencia puede suscitar desacuerdos: un canal que abastece un barrio puede reducir el agua disponible para otros, y una fábrica puede ofrecer empleo e iluminación mientras perjudica el sustrato de una comunidad. Ser Verdante no obliga a rechazar la industria ni a defender una postura determinada.
+
+###### Tu personaje en Tierra Mágica
+
+¿Qué aspecto tiene tu cuerpo? ¿Qué ambiente influyó en tu anatomía? ¿Qué provisiones necesitás para viajar? ¿Creciste entre cultivadores, comerciantes, ingenieros, viajeros o personas de otros pueblos?
+
+Tu linaje no predetermina tu Origen ni tu Trasfondo. Podés ser aventurero, navegante, artista, médico, diplomático, trabajador de una ciudad o cualquier otra persona cuya formación permita ese oficio.
+
+###### Características raciales
+
+- **Escala:** Mediana.
+- **Movimiento:** 6.
+- **Sustento Vegetal:** necesita agua, luz suficiente y nutrientes compatibles; esas necesidades ocupan la misma función de supervivencia que alimento e hidratación para otros pueblos. Puede obtener parte de ellos de un entorno apropiado o transportarlos como provisiones. Sigue necesitando Descanso Completo y puede sufrir Fatiga.
+- **Enraizar:** Acción sobre suelo apropiado; mientras permanece inmóvil se considera +1 categoría de Escala efectiva sólo para resistir Empujar, Derribar y desplazamiento físico impuesto. Liberarse cuesta 1 punto de Movimiento. Enraizar no recupera Vida ni Maná.
+- **Adaptación de Bioma:** elige un bioma en creación. La adaptación concede una ventaja anatómica estrecha: o +1 VIG contra una exposición ambiental definitoria, o elimina una causa concreta de terreno difícil. Ejemplos: jungla, vegetación ordinaria; pantano, barro o agua somera; tundra, +1 VIG contra frío ambiental; desierto, +1 VIG contra calor o deshidratación ambiental. No concede inmunidad al bioma completo.
+- Sangrado puede representar pérdida de savia o fluidos vasculares. Medicina sigue siendo la Habilidad pertinente cuando exista un método aplicable.
+
+###### Sustento y adaptación
+
+Aunque tu cuerpo sea vegetal, necesitás agua, luz suficiente y nutrientes compatibles. Podés satisfacer parte de esas necesidades mediante el entorno cuando sea adecuado o mediante provisiones apropiadas. No se obtienen curación, Maná ni Descanso Completo automáticamente por fotosíntesis, agua o contacto con tierra. Si faltan recursos, aplicá las reglas generales de exposición, Fatiga y descanso según la situación, sin inventar un plazo racial fijo de daño (B5-I09).
+
+En creación registrá un bioma y **una sola modalidad** de Adaptación de Bioma: +1 VIG contra una exposición ambiental concreta o eliminación de una causa específica de terreno difícil. Precisá cuál. Elegir pantano, por ejemplo, no otorga simultáneamente ventajas contra barro, agua somera, humedad, venenos, enfermedades o criaturas de ese ambiente. Respirar, nadar, hidratarse y desplazarse son facultades diferentes.
+
+###### Enraizar
+
+Para Enraizar necesitás una Acción y suelo apropiado. Mientras el anclaje se mantenga, permanecés inmóvil y se aplica la mejora de Escala efectiva indicada en el rasgo. Liberarte cuesta un punto de Movimiento.
+
+**Contra Derribar**, aplicá además +1 circunstancial a Defensa de Maniobra mientras el anclaje siga siendo válido (B5-I02). No se extiende a Empujar, Agarrar ni Desarmar ni modifica la Defensa general, Escala real, ataque, daño, alcance o Carga. Para Empujar, calculá la distancia por diferencia de Escala conforme a las reglas generales.
+
+Si el soporte desaparece antes del ataque, no existe anclaje. Si desaparece como parte de la resolución del mismo efecto, usá el estado inicial para resolver la resistencia y después deshacé el anclaje o aplicá Caídas si corresponde. Si estás Incapacitado, no podés liberarte voluntariamente. El anclaje no proporciona Protección ni recuperación automática.
+
+###### Ejemplos de utilización
+
+- **El sendero inundado:** una Verdante adaptada al barro ignora ese sobrecoste concreto de terreno difícil. No ignora por ello el agua somera ni puede respirar bajo el agua.
+- **El viaje al desierto:** un Verdante que eligió +1 VIG contra calor ambiental aplica esa ventaja frente a la exposición correspondiente, no frente a deshidratación, fuego mágico ni toda amenaza del desierto. Sigue necesitando agua, luz y nutrientes.
+- **La defensa del puente:** una Verdante gasta una Acción para Enraizar sobre suelo apropiado antes de resistir Derribar. Aplica la mejora de Escala efectiva y el +1 circunstancial previsto, sin impedir automáticamente el éxito de la maniobra.
+- **La herida de savia:** un Verdante sufre Sangrado por pérdida de fluidos vasculares. El nombre del fluido no cambia la condición ni elimina la necesidad de tratamiento. Medicina es pertinente cuando existe un método aplicable.
+
+###### Límites y restricciones
+
+La naturaleza vegetal no concede inmunidad general a toxinas, enfermedad, exposición, hambre, Fatiga, daño, Sangrado, Trauma o Incapacitación. Poseer corteza, espinas o raíces no otorga Protección, ataques naturales, armas, equipo ni Habilidades por sí mismo. A 0 Vida se aplican las reglas generales de Incapacitado y Trauma; las facultades pasivas dependen de que se mantengan sus requisitos físicos (B5-I10).
+
+**Para crear tu personaje:** registrá Verdante como tu Ascendencia, su aspecto corporal y la Adaptación de Bioma elegida. Seleccioná Origen y Trasfondo según tu historia personal. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales y otras facultades requieren sus costes y condiciones habituales.
+
+- Aplicación y verificación: reemplazo exclusivo de Verdantes en §3; bloque mecánico original íntegro; historia general, cosmología, anexo y demás Ascendencias sin cambios. Lectura posterior idéntica; sustitución inversa reproduce versión anterior. Blob anterior 987a1a60adcf1c478569d19fa212a69a27dd8f33; commit 47177a536daa0c0d99c58cf6a487c3cfb4e6c760; blob nuevo b46558b7319dbd4c74a7876140f8a9f6333c7483.
+- Estado: Verdantes aprobados e incorporados; 10/12 Ascendencias revisadas en formato ampliado (83,33%). Capítulo I.3 abierto. Siguiente unidad: Micelios, desde su encabezado hasta antes de Coralios; verificar páginas si el PDF vuelve a estar accesible. No regenerado PDF/DOCX; Foundry sin cambios.
+
