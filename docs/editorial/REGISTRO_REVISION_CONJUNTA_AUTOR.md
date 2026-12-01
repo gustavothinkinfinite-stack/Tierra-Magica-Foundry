@@ -4249,3 +4249,49 @@ Al terminar, comprobá que el coste de creación sea 3 PR, que exista un solo pe
 
 
 - Estado: RJ-023 cerrada; Ascendencias 12/12 ambas pasadas y auditoría cerrada. Próxima unidad: «Paso 6 — Equipo inicial, PEI y Reserva» hasta antes de «Paso 7 — Valores derivados». Anexo, Foundry y exportaciones intactos.
+
+## RJ-024 — Equipo inicial, PEI y Reserva
+
+- Fecha: 2026-12-01; delegación vigente. Límites únicos: «Paso 6 — Equipo inicial, PEI y Reserva» hasta antes de «Paso 7 — Valores derivados». PDF REV-A012, Pathfinder y documentos individuales del Consejo no consultados; sin paginación inventada.
+- Interrogador: separar presupuesto y moneda. Investigador: contraste con ejemplo de Iria y apartado «PEI y Reserva inicial» y unidades comerciales. Creador: ejemplo parcial de inventario y cinco casos límite. Auditor: impedir descuentos implícitos, conversión de PEI y acceso automático. Estratega: remitir al catálogo del capítulo 9 sin duplicarlo. Contraargumento: listas recomendadas pueden confundirse con paquetes obligatorios; se declara subtotal ilustrativo sin descuento. Riesgo residual: acceso depende de campaña. Tres comprobaciones aritméticas correctas (390, 1610, 40); sin pruebas empíricas ni cambios mecánicos. Inserción única; resto intacto.
+- Blob previo 74cfd450910db158591984e061725c386ef1d990; commit bed88a4352ff0325dc87ca03a7776fe7f38e1c14; blob nuevo b28c86e78a4d9d958051178a13ea81619a4bd5d9; lectura posterior idéntica. Registro previo be39ef3b905d3a44fa035dbbce8fb306bb7bc7ce.
+- Texto incorporado:
+
+#### Preparar el equipo según tu historia
+
+Pensá primero en lo que tu personaje necesita para su actividad habitual y en lo que espera encontrar durante la aventura. Una cartógrafa puede priorizar instrumentos, provisiones y protección de sus documentos; un guardia puede necesitar armamento compatible con su Fuerza y entrenamiento. La profesión anterior explica estas elecciones, pero no concede objetos gratuitos. La apariencia o procedencia de un objeto tampoco altera su precio ni sus propiedades.
+
+Consultá el capítulo 9 para elegir objetos concretos. Diferenciá el precio exacto de la disponibilidad y del permiso de acceso: un artículo asequible puede no estar a la venta en la comunidad inicial. Si el catálogo indica precio variable o sin precio establecido, no lo incorpores a la Compra libre estándar asignándole un precio por tu cuenta.
+
+#### Ejemplo de compra y registro
+
+Una exploradora prepara parte de su inventario con los siguientes artículos de precio exacto del catálogo:
+
+| Artículo | Cantidad comercial | Precio en cobres |
+|---|---|---:|
+| Kit Cartográfico | 1 | 100 |
+| Kit de Escalada | 1 | 100 |
+| Kit de Campaña | 1 | 100 |
+| Provisiones para 7 días | 1 | 20 |
+| Estuche impermeable de mapas/documentos | 1 | 50 |
+| Materiales de escritura | 1 | 20 |
+| **Subtotal** | | **390** |
+
+Este subtotal deja 1.610 c de PEI para otras compras permitidas. No representa un paquete con descuento ni una lista obligatoria. Si decide cerrar su inventario con sólo esos artículos, pierde los 1.610 c restantes y recibe exclusivamente los 200 c de Reserva líquida. Antes de cerrar, debe comprobar el acceso y los requisitos aplicables a cada objeto.
+
+La cantidad comercial no siempre equivale a una unidad física: comprar dos lotes de 20 flechas ordinarias a 2 p cada uno cuesta 40 c y entrega 40 flechas. Anotá las unidades físicas que realmente quedan disponibles, sin cobrar cada flecha como un lote entero.
+
+#### Errores frecuentes al cerrar la preparación
+
+| Situación | Resolución |
+|---|---|
+| El inventario cuesta exactamente 2.000 c. | Respeta el límite monetario; aún deben verificarse requisitos y acceso. |
+| El inventario cuesta 2.001 c. | No es válido en creación estándar; hay que ajustar las compras. |
+| Sobran 300 c de PEI. | Se descartan al cerrar; la Reserva sigue siendo 200 c. |
+| Un objeto terminado cuesta 2.500 c, pero sus materiales cuestan menos. | No puede adquirirse con PEI mediante fabricación previa. |
+| Un arma exige una Fuerza o anatomía incompatible. | El presupuesto suficiente no elimina el requisito. |
+
+Al terminar, anotá por separado inventario, equipo preparado, cantidades y dinero líquido. La Reserva se concede una sola vez al cerrar la creación estándar; no se renueva al revisar la ficha ni al subir de nivel.
+
+
+- Estado: RJ-024 cerrada; Ascendencias 12/12 ambas pasadas y auditoría cerrada. Próxima unidad RJ-025: «Paso 7 — Valores derivados» hasta el siguiente encabezado de creación. Anexo, Foundry y exportaciones intactos.
