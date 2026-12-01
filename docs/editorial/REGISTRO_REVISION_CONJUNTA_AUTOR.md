@@ -323,3 +323,95 @@ Iria, la exploradora que conoceremos en el capítulo de creación de personajes,
 | TM-I02-002 | Desempate Atributo + Habilidad | Aplicada |
 | TM-I02-003 | Mantener flujo original | Cerrada con objeción registrada |
 | C01/C08 | Regla universal | Criterio aplicado; armonización específica pendiente |
+
+
+## RJ-003 — Página 6 de referencia: ejemplos y comienzo de creación (propuesta)
+- Maestro cotejado, blob `79adcba7661a0bfbeeb362aee2777a8ffa9e49d1`, desde línea 279 («Primero consulta...») hasta línea 318 (3 PR); se incluye línea 319 (PEI y Reserva) de p.7 sólo para conservar la lista completa. Límites físicos verificados en PDF REV-A012 p.6 y p.7. No se altera lo que sigue («No se convierten...»).
+- TM-I02-004 (baja): ejemplos demasiado técnicos; emplear diálogos originales. Ficha de Iria verificada en I.3 ejemplo completo (PER 2, INT 2, Supervivencia Entrenada, Arcana Aprendiz, Bosque). Cálculos 9+8+2+2=21, 21-14=7, 12+2+1=15<16 y 13+2+2=17 para ambos participantes correctos. Especialización no da bono universal. Se aclara que un éxito no supera peligros adicionales; nueva prueba sólo si cambia la situación. Actualizar ejemplo social al desempate aprobado (Atributo+Habilidad).
+- TM-I03-001 (baja): presentar concepto antes de presupuestos; explicitar cuatro recursos y Reserva líquida separada, PEI no es dinero. Verificado I.3, Paso 6 y glosario. Ningún cambio en costes, cantidades o prerrequisitos. Contraargumento: diálogos amplían extensión y ejemplos podrían hacer creer que siempre se usan diálogos literales; indicar que son una forma posible de jugar.
+- Texto propuesto a partir de la continuación del ejemplo de Iria (no aplicado; el encabezado de ejemplo y párrafo introductorio aprobado en p.5 se conservan):
+
+#### Primera escena: encontrar el camino
+
+Iria consulta su mapa para confirmar una ruta conocida. Tiene tiempo suficiente y no hay incertidumbre significativa.
+
+**Jugadora de Iria:** Consulto el mapa y compruebo que seguimos el camino correcto.
+
+**Director de Juego:** Reconocés la ruta. No hace falta tirar: tenés la información y el tiempo necesarios.
+
+Más adelante, una crecida ha cubierto el paso habitual. Todavía es posible cruzar, pero encontrar una ruta segura bajo presión exige una prueba. Si el grupo no la encuentra, perderá tiempo buscando otro paso.
+
+**Director de Juego:** El agua ha cubierto el sendero. La Dificultad para encontrar una ruta segura es 14 (Demandante). ¿Qué hacés?
+
+**Jugadora de Iria:** Observo la corriente, la profundidad, la vegetación arrastrada y los posibles puntos de apoyo.
+
+Iria utiliza Percepción (PER 2) y Supervivencia Entrenada (+2). Su Especialización Bosque representa experiencia concreta en ese entorno, pero no añade por sí sola un bono numérico a la prueba.
+
+Otro viajero con competencia apropiada examina desde un punto seguro la estabilidad de los apoyos y aporta información útil. Su Ayuda concede Ventaja a Iria.
+
+Iria tira tres dados de diez caras y obtiene 9, 8 y 3. Conserva los dos más altos:
+
+**9 + 8 + PER 2 + Supervivencia 2 = 21.**
+
+El total supera DF 14 por un margen de 7: éxito Claro.
+
+**Director de Juego:** Encontrás una línea segura entre los apoyos firmes. El grupo puede cruzar por ella y ahorrar tiempo gracias a tu precisión.
+
+El grado de éxito no concede información ajena a la acción ni elimina peligros que no se hayan resuelto. En este caso, el paso encontrado permite cruzar sin otra incertidumbre significativa.
+
+#### Segunda escena: el misterio de las ruinas
+
+Al otro lado, Iria descubre una marca arcana dañada sobre una ruina.
+
+**Jugadora de Iria:** Intento reconocer la marca. ¿Puedo saber qué significa?
+
+**Director de Juego:** Es difícil distinguir los trazos. Realizá una prueba de Intelecto y Arcana contra DF 16 (Difícil).
+
+Iria utiliza Intelecto (INT 2) y Arcana Aprendiz (+1). Los dados suman 12: 
+
+**12 + INT 2 + Arcana 1 = 15.**
+
+El total no alcanza DF 16: fallo.
+
+**Director de Juego:** No conseguís identificarla con la información disponible.
+
+Iria no puede repetir inmediatamente la misma pregunta utilizando Arcana, Investigación u otra Habilidad sólo para buscar un resultado mejor. Más tarde, el grupo encuentra una inscripción relacionada. Esa nueva información cambia la situación; si la marca sigue siendo relevante, una nueva prueba puede estar justificada.
+
+### Ejemplo breve: prueba enfrentada social
+
+Un informante intenta sostener una coartada mientras una investigadora observa su conducta. No existe una Defensa pasiva adecuada y ambos compiten directamente, por lo que se realiza una prueba enfrentada.
+
+| | Informante | Investigadora |
+|---|---:|---:|
+| Atributo | Presencia (PRE) 2 | Percepción (PER) 2 |
+| Habilidad | Engaño Entrenado (+2) | Empatía Entrenada (+2) |
+| Suma de los dados | 13 | 13 |
+| Resultado total | 17 | 17 |
+| Atributo + Habilidad | 4 | 4 |
+
+Como ambos obtienen el mismo total, se compara exclusivamente la suma de Atributo y Habilidad, sin dados ni otros modificadores. En este caso, ambos tienen +4, por lo que el empate persiste y se mantiene la situación anterior: la investigadora no obtiene de esa lectura conductual una razón suficiente para desmontar la coartada.
+
+Esto no la obliga a creer al informante ni convierte Empatía en un detector de mentiras. Sólo determina qué consigue en esa confrontación concreta con la información disponible.
+
+## 3. Creación de personaje paso a paso
+
+### Antes de comenzar
+
+¿A quién querés interpretar? Quizás a una exploradora de ruinas, un artesano que combina magia e ingeniería, o alguien que encuentra su lugar en el mundo a través de sus aventuras.
+
+En Tierra Mágica no necesitás elegir una clase obligatoria. Primero imaginá a tu personaje: quién es, de dónde viene, qué sabe hacer y qué desea conseguir. A lo largo de este capítulo encontrarás las reglas para transformar esa idea en un personaje listo para jugar.
+
+### Resumen del proceso
+
+Al crear un personaje de nivel 1, disponés de cuatro recursos de creación separados. Cada uno cumple una función diferente:
+
+| Recurso | Cantidad inicial | Para qué se utiliza |
+|---|---:|---|
+| Aumentos de Atributo | 6 | Repartir entre los siete Atributos iniciales. |
+| Puntos de Desarrollo (PD) | 25 | Adquirir Habilidades, Especializaciones, Técnicas, Disciplinas y Hechizos. |
+| Puntos de Rasgo (PR) | 3 | Adquirir Rasgos de creación. |
+| Presupuesto de Equipo Inicial (PEI) | 20 monedas de oro (2.000 cobres) | Preparar el equipo inicial. |
+
+Además, cuando termina la preparación del equipo, el personaje recibe una Reserva líquida de 2 monedas de oro (200 cobres). A diferencia del PEI, esta reserva sí es dinero disponible para utilizar durante el juego.
+
+- Decisión pendiente: aprobar redacción, incorporación y cierre de I.2; I.3 continúa abierto. No se modificó el Maestro, PDF/DOCX ni implementación.
