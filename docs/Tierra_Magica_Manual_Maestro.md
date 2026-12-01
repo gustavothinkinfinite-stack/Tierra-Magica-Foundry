@@ -4951,12 +4951,20 @@ Al adquirirlo elige un sentido ordinario que el personaje posea físicamente: vi
 
 **Límites:** no mejora Iniciativa, ataques, Investigación general ni otros sentidos; no atraviesa barreras ni convierte el sentido en sobrenatural. Varias fuentes equivalentes sobre el mismo sentido no se acumulan: se usa el mejor beneficio.
 
+**Aplicación en juego.** Iria posee PER 2 y Sentido Agudo (olfato). En una prueba de PER sin Habilidad aplicable para distinguir un olor tenue físicamente perceptible, si los dados suman 12 obtiene 12 + 2 + 1 = **15**, en lugar de 14. Contra una DF 15 de ejemplo, alcanza la dificultad.
+
+**Frontera y compatibilidad.** Advertir un olor no equivale a identificar una sustancia, su origen o peligrosidad. El +1 no se aplica a toda una Investigación sólo porque haya olores en la escena. Una Elfa con Sentido Agudo (vista) que observa un detalle natural sutil también cubierto por Sentidos Élficos usa el mejor beneficio, +1, no +2. Iria eligió olfato, que es distinto de los sentidos cubiertos por esa capacidad racial.
+
 #### Visión en la Oscuridad — 2 PR
 **Tipo:** Innato. **Disponible en creación.**
 
 El personaje puede distinguir formas, movimiento, obstáculos y criaturas mediante visión en **oscuridad mundana completa hasta 6 espacios** como si existiera iluminación tenue suficiente para actuar.
 
 **Límites:** no permite distinguir color ni detalle fino sin luz, no atraviesa humo, niebla, paredes u ocultación física y no vence oscuridad sobrenatural salvo que esa oscuridad lo permita expresamente. No concede un bono a PER: elimina únicamente la imposibilidad o penalización causada por falta de luz dentro de su alcance.
+
+**Aplicación en juego.** En una cámara sin iluminación mundana, una exploradora distingue una columna a 3 espacios y una criatura visible a 5. Una puerta a 7 espacios queda fuera del alcance del Rasgo. Si necesita reconocer los colores o detalles finos de un sello pintado, todavía requiere luz suficiente u otro medio válido.
+
+**Frontera y compatibilidad.** Percibir formas no garantiza detectar criaturas ocultas: se aplican las reglas de percepción y Sigilo. Un ataque contra un objetivo visible dentro de los 6 espacios no sufre una penalización causada exclusivamente por esa oscuridad mundana, pero mantiene los demás requisitos y modificadores, como cobertura y alcance. El humo que impide ver sigue siendo un obstáculo. No modifica PER ni aumenta el alcance del arma.
 
 #### Anfibio — 1 PR
 **Tipo:** Innato. **Disponible en creación.**
@@ -4965,12 +4973,20 @@ El personaje puede respirar aire y agua ordinarios de forma funcional.
 
 **Límites:** no concede Movimiento de nado, no elimina pruebas de Natación, no protege de presión, temperatura, corrientes, contaminación, toxinas ni deshidratación y no permite respirar en un medio que no contenga una forma compatible de aire o agua.
 
+**Aplicación en juego.** Un personaje entra en una galería inundada con agua ordinaria compatible con su anatomía. Puede respirar sin contener el aliento por el mero hecho de estar sumergido. Si intenta avanzar contra una corriente fuerte, el Director puede exigir una prueba de Atletismo, con Natación como Especialización pertinente cuando corresponda.
+
+**Frontera y compatibilidad.** El Rasgo no concede Atletismo ni su Especialización. Respirar bajo el agua no equivale a nadar eficazmente. Si existen frío extremo, contaminación o presión peligrosa, siguen aplicándose sus reglas. Una capacidad racial que establezca locomoción acuática se resuelve por su propia entrada, de forma independiente de la respiración.
+
 #### Trepador Natural — 1 PR
 **Tipo:** Innato. **Disponible en creación.**
 
 La anatomía del personaje está adaptada a trepar. En una superficie físicamente trepable con apoyos razonables, cada espacio de ascenso o desplazamiento de escalada cuesta **1 punto de Movimiento** en lugar de tratarse por defecto como desplazamiento dificultado.
 
 **Límites:** una pared lisa, techo, hielo, superficie móvil o ascenso peligroso puede seguir exigiendo **Atletismo** y equipo. El Rasgo no concede Movimiento adicional ni permite adherirse a superficies que no ofrecen apoyo físico.
+
+**Aplicación en juego.** Un personaje de Movimiento 6 asciende 4 espacios por roca estable con apoyos razonables. En ese tramo consume 4 puntos y conserva **2 puntos de Movimiento**. Si esos 4 espacios tuvieran el coste ordinario de desplazamiento dificultado de 2 puntos por espacio, exigirían 8 puntos en total. El Rasgo cambia el coste, no el Movimiento base.
+
+**Frontera y compatibilidad.** Si los apoyos se desprenden o están cubiertos de hielo, pueden exigirse Atletismo, equipo y una resolución del riesgo. El Rasgo no convierte una superficie lisa en trepable ni concede la Especialización Escalada, inmunidad a caídas ni adhesión sobrenatural. No aplica un descuento adicional sobre una propiedad equivalente.
 
 #### Cola Prensil — 1 PR
 **Tipo:** Innato. **Disponible en creación.**
@@ -4979,12 +4995,20 @@ El personaje posee una cola u órgano posterior capaz de sujetar y manipular obj
 
 **Límites:** no concede Acción, Reacción, ataque, recarga ni uso de objeto adicionales. No permite obtener simultáneamente el beneficio mecánico de un escudo mientras se emplea un arma de dos manos, ni satisface por sí sola una exigencia de precisión extraordinaria.
 
+**Aplicación en juego.** Un explorador de anatomía compatible lleva herramientas en sus manos y sostiene una bolsa ligera apropiada con la cola. Si utiliza ese órgano para accionar una palanca sencilla y la situación exige una Acción, emplea su Acción normal. No puede realizar simultáneamente otra tarea que también la consuma.
+
+**Frontera y compatibilidad.** Mantener un objeto no equivale a utilizarlo mecánicamente. Sostener un escudo con la cola mientras se empuña un arma de dos manos no concede el beneficio simultáneo del escudo. No se obtienen ataques, recargas ni usos adicionales, y los objetos mantienen sus requisitos físicos, de Carga y de activación.
+
 #### Miembros Extra — 2 PR
 **Tipo:** Innato. **Disponible en creación.**
 
 El personaje posee **un par adicional de miembros manipuladores funcionales**. Pueden sostener, transportar y manipular objetos apropiados y permiten mantener hasta dos objetos adicionales preparados físicamente.
 
 **Límites:** no conceden Acciones, Reacciones, ataques, Bloqueos, recargas o Sostenimientos adicionales; no aumentan Carga; no permiten sumar varios escudos ni combinar el beneficio de un arma de dos manos con un escudo salvo regla expresa. Una tarea que requiera una Acción sigue consumiendo una sola Acción aunque intervengan varios miembros.
+
+**Aplicación en juego.** Un personaje de cuatro brazos mantiene una poción y una herramienta apropiadas en sus miembros adicionales mientras sostiene otros objetos en sus manos habituales. Si la poción exige una Acción, utilizarla sigue consumiendo esa Acción y una dosis. No puede ejecutar otro ataque que requiera Acción por tener brazos libres.
+
+**Frontera y compatibilidad.** Cuatro manos no equivalen a dos turnos. No se suman beneficios de escudos ni se combina su beneficio con un arma de dos manos salvo autorización expresa. Los objetos siguen sujetos a Carga y requisitos. Mantenerlos físicamente preparados no sustituye la Acción Preparar del capítulo 6 ni reduce el coste de activar un dispositivo, recargar o usar una capacidad.
 
 #### Corpulento — 2 PR
 **Tipo:** Innato. **Disponible en creación.**
