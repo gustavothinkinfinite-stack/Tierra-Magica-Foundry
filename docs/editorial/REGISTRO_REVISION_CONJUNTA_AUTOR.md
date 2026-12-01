@@ -415,3 +415,16 @@ Al crear un personaje de nivel 1, disponés de cuatro recursos de creación sepa
 Además, cuando termina la preparación del equipo, el personaje recibe una Reserva líquida de 2 monedas de oro (200 cobres). A diferencia del PEI, esta reserva sí es dinero disponible para utilizar durante el juego.
 
 - Decisión pendiente: aprobar redacción, incorporación y cierre de I.2; I.3 continúa abierto. No se modificó el Maestro, PDF/DOCX ni implementación.
+
+
+## RJ-003 — Página 6 aprobada; cierre del capítulo I.2
+- Decisión expresa: «Apruebo la redacción completa de la página 6, autorizo su incorporación al Manual Maestro y el cierre del capítulo I.2.»
+- Manual Maestro actualizado en main, commit `6d89ccf9be4e737aa0d5bd1253b67d2f51f73e9f`, blob `3655caba46bef6887b02d079a87bd879aa988305`. Lectura posterior completa idéntica al archivo preparado; sustitución inversa comprueba que el contenido fuera de unidad se mantuvo intacto. Texto original preservado en blob `79adcba7661a0bfbeeb362aee2777a8ffa9e49d1` líneas 279–319. Cambio neto +47 líneas.
+- TM-I02-004: diálogos y ejemplos aprobados, Atributos/Habilidades de Iria cotejados anteriormente, cálculos verificados, desempate conforme a Atributo+Habilidad. No se alteraron mecánicas ni canon. TM-I03-001: introducción a creación aprobada, seis aumentos, 25 PD, 3 PR, PEI 20 o equivalente a 2.000 cobres y Reserva 2 o = 200 cobres preservados. La cuarta entrada de PEI de p.7 se integró con su tabla para no fragmentar la explicación. No se incorporaron referencias visuales provisionales; las tablas Markdown conservan los datos.
+- Página 6 de referencia cerrada; I.2 cerrado por autorización expresa. I.3 abierto. C01/C08 siguen pendientes de armonización particular en sus propios capítulos; no implica cierre global de esas dependencias. No se regeneraron PDF/DOCX ni se modificó Foundry.
+- Próxima unidad: p.7 original, desde «No se convierten unas en otras. El paquete racial jugable...» (ajustar concordancia con «recursos», sin alterar norma); el primer punto PEI ya fue tratado. Confirmar último texto físico antes de revisión.
+
+| ID | Decisión | Estado |
+|---|---|---|
+| TM-I02-004 | Aprobar ejemplos y cierre I.2 | Cerrada |
+| TM-I03-001 | Aprobar introducción y recursos iniciales | Aplicada; I.3 abierto |
