@@ -1775,3 +1775,12 @@ Un Orco no obtiene Intimidación, competencia marcial ni una conducta violenta p
 **Para crear tu personaje:** elegí una Ascendencia, un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Un Orco de Sangre que desee Afinidad Sobrenatural debe adquirirla conforme a sus costes y requisitos; cualquier otro Rasgo adicional se adquiere por sus reglas normales, sin acumular beneficios incompatibles.
 
 - Estado: pendiente aprobación expresa de redacción consolidada Orcos y autorización de incorporación al Maestro, incluyendo historia íntegra en capítulo histórico. Al aplicar, actualizar §28 sobre linajes, cronología relativa y referencias cruzadas, preservar el anexo como fuente previa hasta consolidación (corregir referencias ahora obsoletas si es necesario para evitar contradicciones). No introducir reglas nuevas, tamaño reglado, pigmentación rojiza, fechas exactas, ubicación ni responsables concretos. I.3 abierto. No se modifica Maestro, anexo, PDF/DOCX ni Foundry.
+
+
+### RJ-010 — resolución definitiva y aplicación
+
+- Autor aprueba redacción consolidada Orcos y autoriza incorporar la historia íntegra de la Guerra de las Cadenas al Manual Maestro.
+- Aplicación: ficha Orcos de §3 reemplazada íntegramente por texto consolidado; historia íntegra insertada después de la recomposición posterior a la Fractura y antes de la recuperación de redes. Entrada cronológica relativa sin fecha exacta; §28 actualizado para los cuatro linajes y referencia a historia; anexo corregido sólo en 4 pasajes obsoletos (Escala del paquete, encabezado, Sangre/Grises y Grandes Orcos) para evitar contradicciones, sin eliminar contenido.
+- Blob anterior: 4767c42bc3aed30d35dca564115d6adae784f58a. Commit: 0d0c9eb07663f91972f88298c3d389a1ab6f2a63. Blob nuevo: d9880bbba862917cadc464c2bf571effcb8757f5.
+- Verificación: lectura posterior idéntica al resultado esperado; inversión de las sustituciones reproduce el documento previo. Ficha e historia exactas al registro; Escala Mediana y Movimiento 6 del paquete, Complexión Orca y Voluntad del Colmillo (B5-I07) preservadas. No nuevas reglas, ni Escala propia de Grandes Orcos, ni cambios a Trolls/Ogros, ni pigmentación rojiza obligatoria, ni fechas/geografía concretas.
+- Siguiente revisión: Goblinoides, REV-A012 p. 10, desde Goblinoides hasta antes de Terios. Cuatro de doce Ascendencias aprobadas en formato ampliado; I.3 abierto. El anexo se conserva hasta futura consolidación. PDF/DOCX y Foundry sin modificar.
