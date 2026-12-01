@@ -1394,9 +1394,52 @@ Matriz Mixta no concede Protección natural, inmunidad a toxinas, resistencia a 
 
 ##### Verdantes
 
-**Trasfondo.** Los Verdantes son pueblos naturales posteriores a los Tres Primeros Pueblos de Eïra. Son formas de vida vegetales móviles y conscientes, distintas tanto de las Dríades feéricas como de los Trents. Sus linajes se han adaptado a selvas, desiertos, pantanos, tundras y otros ecosistemas, por lo que no existe una única apariencia ni una cultura verdante universal. Su biología no los obliga a ser guardianes de la naturaleza, sacerdotes de Eïra ni habitantes de regiones salvajes.
+*Pueblos de raíz y camino*
 
-Los Verdantes son organismos vegetales móviles y conscientes, distintos de Dríades y Trents.
+Una caminante Verdante se detiene al borde de un camino polvoriento, revisa sus provisiones de agua y busca un sitio luminoso donde descansar. Sus hojas y raíces forman parte de su cuerpo, pero su vida no termina en la tierra donde nació. Al igual que otros habitantes de Tierra Mágica, puede viajar, aprender, elegir un oficio y construir su propio futuro.
+
+###### Origen e historia
+
+Los Verdantes surgieron de formas de vida posteriores a los Tres Primeros Pueblos de Eïra. Su origen se vincula con la Primera Semilla, aunque no pertenecen a la Savia élfica, la Sangre de los Terios ni la familia feérica de la Hoja. Son organismos vegetales móviles y conscientes, distintos de las Dríades, los Trents y los Micelios de naturaleza fúngica.
+
+A lo largo de generaciones, sus linajes se adaptaron a ecosistemas diversos. Las selvas, los humedales, las regiones áridas y las tierras frías favorecieron formas corporales diferentes, sin producir una sola cultura verdante. Los detalles de su aparición, de las primeras comunidades y de sus migraciones antiguas permanecen abiertos.
+
+Las necesidades de luz, agua y nutrientes influyeron en la manera de establecerse, viajar y relacionarse con otros pueblos. La transformación de territorios y climas puede exigir nuevas rutas o decisiones comunitarias. En la era arcano-industrial, sistemas de irrigación, viviendas y obras de infraestructura pueden facilitar la convivencia, aunque también plantean conflictos por acceso a recursos y contaminación.
+
+Muchas comunidades recuerdan a Eïra mediante celebraciones del primer brote y relatos de las estaciones. Pueden conmemorar nacimientos, migraciones y pérdidas, sin constituir necesariamente rituales mágicos. Otros Verdantes siguen creencias diferentes o ninguna.
+
+###### Linajes y adaptaciones
+
+Las formas corporales incluyen corteza flexible, tallos articulados, hojas, fibras y raíces capaces de permitir el desplazamiento. Un Verdante puede presentar características de un ambiente sin compartir personalidad, profesión o cultura con otros individuos de forma semejante.
+
+| Ambiente ilustrativo | Posibles características corporales | Ejemplo de Adaptación de Bioma |
+|---|---|---|
+| Jungla | Hojas amplias y tallos flexibles | Eliminar el sobrecoste de vegetación ordinaria transitable |
+| Pantano | Raíces adaptadas a suelos húmedos | Eliminar el sobrecoste del barro o del agua somera, elegí uno |
+| Tundra | Cubiertas vegetales compactas | +1 VIG contra frío ambiental |
+| Desierto | Hojas reducidas o estructuras carnosas | +1 VIG contra calor o deshidratación ambiental, elegí uno |
+
+Estos ambientes no son paquetes raciales independientes. La apariencia sólo describe la anatomía; no concede armadura, armas naturales ni otras facultades gratuitas. La Adaptación de Bioma es una sola elección mecánica dentro del paquete Verdante.
+
+###### Comunidades y tradiciones
+
+En distintas regiones pueden encontrarse instituciones que atienden necesidades compartidas por los Verdantes y otros habitantes:
+
+- **Casas del Riego:** espacios de negociación sobre canales, reservas y distribución de agua.
+- **Archivos de Anillos:** lugares dedicados a conservar testimonios e historias comunitarias.
+- **Caminos de Germinación:** redes o rutas locales de asistencia a viajeros.
+
+Son ejemplos culturales, no organizaciones universales ni localizaciones establecidas en el mapa. No conceden gratuitamente Habilidades, equipo ni recursos.
+
+La convivencia puede suscitar desacuerdos: un canal que abastece un barrio puede reducir el agua disponible para otros, y una fábrica puede ofrecer empleo e iluminación mientras perjudica el sustrato de una comunidad. Ser Verdante no obliga a rechazar la industria ni a defender una postura determinada.
+
+###### Tu personaje en Tierra Mágica
+
+¿Qué aspecto tiene tu cuerpo? ¿Qué ambiente influyó en tu anatomía? ¿Qué provisiones necesitás para viajar? ¿Creciste entre cultivadores, comerciantes, ingenieros, viajeros o personas de otros pueblos?
+
+Tu linaje no predetermina tu Origen ni tu Trasfondo. Podés ser aventurero, navegante, artista, médico, diplomático, trabajador de una ciudad o cualquier otra persona cuya formación permita ese oficio.
+
+###### Características raciales
 
 - **Escala:** Mediana.
 - **Movimiento:** 6.
@@ -1404,6 +1447,33 @@ Los Verdantes son organismos vegetales móviles y conscientes, distintos de Drí
 - **Enraizar:** Acción sobre suelo apropiado; mientras permanece inmóvil se considera +1 categoría de Escala efectiva sólo para resistir Empujar, Derribar y desplazamiento físico impuesto. Liberarse cuesta 1 punto de Movimiento. Enraizar no recupera Vida ni Maná.
 - **Adaptación de Bioma:** elige un bioma en creación. La adaptación concede una ventaja anatómica estrecha: o +1 VIG contra una exposición ambiental definitoria, o elimina una causa concreta de terreno difícil. Ejemplos: jungla, vegetación ordinaria; pantano, barro o agua somera; tundra, +1 VIG contra frío ambiental; desierto, +1 VIG contra calor o deshidratación ambiental. No concede inmunidad al bioma completo.
 - Sangrado puede representar pérdida de savia o fluidos vasculares. Medicina sigue siendo la Habilidad pertinente cuando exista un método aplicable.
+
+###### Sustento y adaptación
+
+Aunque tu cuerpo sea vegetal, necesitás agua, luz suficiente y nutrientes compatibles. Podés satisfacer parte de esas necesidades mediante el entorno cuando sea adecuado o mediante provisiones apropiadas. No se obtienen curación, Maná ni Descanso Completo automáticamente por fotosíntesis, agua o contacto con tierra. Si faltan recursos, aplicá las reglas generales de exposición, Fatiga y descanso según la situación, sin inventar un plazo racial fijo de daño (B5-I09).
+
+En creación registrá un bioma y **una sola modalidad** de Adaptación de Bioma: +1 VIG contra una exposición ambiental concreta o eliminación de una causa específica de terreno difícil. Precisá cuál. Elegir pantano, por ejemplo, no otorga simultáneamente ventajas contra barro, agua somera, humedad, venenos, enfermedades o criaturas de ese ambiente. Respirar, nadar, hidratarse y desplazarse son facultades diferentes.
+
+###### Enraizar
+
+Para Enraizar necesitás una Acción y suelo apropiado. Mientras el anclaje se mantenga, permanecés inmóvil y se aplica la mejora de Escala efectiva indicada en el rasgo. Liberarte cuesta un punto de Movimiento.
+
+**Contra Derribar**, aplicá además +1 circunstancial a Defensa de Maniobra mientras el anclaje siga siendo válido (B5-I02). No se extiende a Empujar, Agarrar ni Desarmar ni modifica la Defensa general, Escala real, ataque, daño, alcance o Carga. Para Empujar, calculá la distancia por diferencia de Escala conforme a las reglas generales.
+
+Si el soporte desaparece antes del ataque, no existe anclaje. Si desaparece como parte de la resolución del mismo efecto, usá el estado inicial para resolver la resistencia y después deshacé el anclaje o aplicá Caídas si corresponde. Si estás Incapacitado, no podés liberarte voluntariamente. El anclaje no proporciona Protección ni recuperación automática.
+
+###### Ejemplos de utilización
+
+- **El sendero inundado:** una Verdante adaptada al barro ignora ese sobrecoste concreto de terreno difícil. No ignora por ello el agua somera ni puede respirar bajo el agua.
+- **El viaje al desierto:** un Verdante que eligió +1 VIG contra calor ambiental aplica esa ventaja frente a la exposición correspondiente, no frente a deshidratación, fuego mágico ni toda amenaza del desierto. Sigue necesitando agua, luz y nutrientes.
+- **La defensa del puente:** una Verdante gasta una Acción para Enraizar sobre suelo apropiado antes de resistir Derribar. Aplica la mejora de Escala efectiva y el +1 circunstancial previsto, sin impedir automáticamente el éxito de la maniobra.
+- **La herida de savia:** un Verdante sufre Sangrado por pérdida de fluidos vasculares. El nombre del fluido no cambia la condición ni elimina la necesidad de tratamiento. Medicina es pertinente cuando existe un método aplicable.
+
+###### Límites y restricciones
+
+La naturaleza vegetal no concede inmunidad general a toxinas, enfermedad, exposición, hambre, Fatiga, daño, Sangrado, Trauma o Incapacitación. Poseer corteza, espinas o raíces no otorga Protección, ataques naturales, armas, equipo ni Habilidades por sí mismo. A 0 Vida se aplican las reglas generales de Incapacitado y Trauma; las facultades pasivas dependen de que se mantengan sus requisitos físicos (B5-I10).
+
+**Para crear tu personaje:** registrá Verdante como tu Ascendencia, su aspecto corporal y la Adaptación de Bioma elegida. Seleccioná Origen y Trasfondo según tu historia personal. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales y otras facultades requieren sus costes y condiciones habituales.
 
 ##### Micelios
 
