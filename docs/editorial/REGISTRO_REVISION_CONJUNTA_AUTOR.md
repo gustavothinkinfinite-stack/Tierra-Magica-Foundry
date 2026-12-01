@@ -4451,3 +4451,11 @@ Antes de gastar, pensá qué experiencia de la aventura querés reflejar: una ru
 
 
 - Estado: RJ-030 cerrada. I.3 cerrado; ambas pasadas de Ascendencias 12/12. Próxima unidad RJ-031: «Cómo se usan las Habilidades» hasta antes de «Guía práctica de las 26 Habilidades». Anexo y Foundry intactos; sin exportaciones.
+
+## RJ-031 — Cómo se usan las Habilidades
+
+- Fecha: 2026-12-01. RJ-030 ya constaba cerrada al recibir la orden Avanzar; se evitó repetirla. Alcance exclusivo: «Cómo se usan las Habilidades» hasta antes de «Guía práctica de las 26 Habilidades».
+- Ejecución: ampliación de 670 a 1.544 unidades aproximadas de texto (incluida sintaxis Markdown), tabla de cinco situaciones, distinción explícita entre tarea rutinaria e imposible, prueba contra DF, enfrentada y Defensa; rango base frente a modificadores, un Atributo y una Habilidad principal; método declarado antes de dados; márgenes, Hazaña/Pifia, desempate, Ayuda, repetición, herramientas, Especializaciones, agencia social y límites de información. Ejemplos de Iria (2d10=11 + INT 2 + Supervivencia 2 = 15 vs DF 14), Darek (Especialización Montaña no suma bono), y oposición empatada en total 17 (desempate 5 vs 4). Márgenes 0/5/10 y fallo -1 contrastados con capítulo 2. No se asignan DF universales ni capacidades nuevas.
+- Consejo: se integra orientación práctica sin sustituir el motor fundamental ni duplicar toda la guía de 26 Habilidades. Contraargumento: repetir el capítulo 2 íntegro dificultaría consulta; se usan referencias y ejemplos breves. No se cambia el sistema ni costes.
+- Verificación: el texto completo recuperado después del commit coincide con el preparado, sustitución inversa reproduce el Maestro anterior. Blob previo 707cd9d56340f416675fb29108dea76309146818; nuevo 287a5424d025ddd21394acf4dc93d45840f5954e; commit 28dab17f77eaea2154c74872b51f72cdcaf86d72. Foundry, anexo, PDF/DOCX intactos.
+- Estado: RJ-031 cerrada; I.4 abierto. Próxima unidad RJ-032: «Guía práctica de las 26 Habilidades», comenzar por Habilidades físicas y de exploración según encabezados existentes; cotejar y enriquecer sólo donde aporte utilidad real. No reabrir progresión ni creación salvo contradicción concreta.
