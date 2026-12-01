@@ -365,39 +365,58 @@ Al crear un personaje de nivel 1, disponés de cuatro recursos de creación sepa
 
 Además, cuando termina la preparación del equipo, el personaje recibe una Reserva líquida de 2 monedas de oro (200 cobres). A diferencia del PEI, esta reserva sí es dinero disponible para utilizar durante el juego.
 
-No se convierten unas en otras. El **paquete racial jugable** se equilibra aparte y no consume los 25 PD ni los 3 PR generales del personaje.
+Estos recursos de creación no se convierten entre sí. El paquete racial jugable se equilibra por separado y no consume los 25 Puntos de Desarrollo (PD) ni los 3 Puntos de Rasgo (PR) generales del personaje.
 
-Procedimiento:
+### Guía de creación en doce pasos
 
-1. definir concepto y registrar exactamente una Ascendencia, un Origen y un Trasfondo; aplicar el paquete racial, elegir sus Facetas y anotar los idiomas iniciales;
-2. repartir los siete Atributos;
-3. planificar los 25 PD y comprobar requisitos antes de comprar;
-4. comprar Habilidades;
-5. comprar Especializaciones y Técnicas;
-6. si usa magia, comprar Disciplinas y Hechizos;
-7. gastar los 3 PR en Rasgos;
-8. si posee Familiar Mágico, definir vínculo y perfil simplificado;
-9. seleccionar equipo con PEI 20 o y cerrar la preparación material;
-10. calcular valores derivados;
-11. completar identidad y datos narrativos;
-12. ejecutar la lista final de legalidad antes de comenzar a jugar.
+1. **Definí tu concepto.** Registrá exactamente una Ascendencia, un Origen y un Trasfondo. Aplicá el paquete racial, elegí las Facetas correspondientes y anotá los idiomas iniciales.
+2. **Distribuí los Atributos.** Repartí los seis aumentos disponibles entre tus siete Atributos iniciales siguiendo sus reglas.
+3. **Planificá los PD.** Decidí cómo utilizar tus 25 Puntos de Desarrollo y comprobá los requisitos de cada elección antes de adquirirla.
+4. **Adquirí Habilidades.** Elegí las competencias que representan el entrenamiento y los conocimientos de tu personaje.
+5. **Elegí Especializaciones y Técnicas.** Desarrollá sus capacidades particulares respetando los requisitos de cada una.
+6. **Desarrollá su magia, si corresponde.** Adquirí las Disciplinas y los Hechizos que el personaje pueda aprender.
+7. **Elegí los Rasgos.** Utilizá los 3 PR generales de creación según las reglas correspondientes.
+8. **Definí su Familiar Mágico, si posee uno.** Registrá el vínculo y el perfil simplificado del Familiar.
+9. **Prepará su equipo.** Utilizá el Presupuesto de Equipo Inicial (PEI) de 20 o y cerrá la preparación material según sus reglas.
+10. **Calculá los valores derivados.** Completá los valores de la ficha que dependen de tus elecciones.
+11. **Completá su identidad.** Añadí los datos narrativos que definen al personaje.
+12. **Revisá la ficha.** Utilizá la lista final de comprobación de requisitos y legalidad antes de comenzar a jugar.
+
+Este orden sirve como guía. Si una elección requiere otra, primero debés cumplir el requisito correspondiente; el orden de presentación no permite ignorarlo.
 
 ### Paso 1 — Concepto, Ascendencia, Origen y Trasfondo
 
-Primero define quién es el personaje: qué hace, de dónde viene, qué desea, qué relaciones importantes posee y qué lugar ocupa en Tierra Mágica.
+Antes de elegir números, imaginá a la persona que vas a interpretar. ¿Qué hace? ¿De dónde viene? ¿Qué desea conseguir? ¿Qué relaciones son importantes para ella? ¿Qué lugar ocupa en el mundo de Tierra Mágica?
 
-**Pueblo/herencia, cultura, origen, profesión, religión, personalidad y moral son capas distintas.** El pueblo jugable puede conceder un paquete racial innato porque representa anatomía, fisiología, sentidos, movimiento, adaptaciones o relaciones sobrenaturales propias de esa familia. Cultura y Origen no conceden por sí mismos Atributos, Habilidades, PD, PR, Defensa, Vida, Maná, Acciones, Técnicas ni competencias gratuitas.
+El concepto resume libremente quién es tu personaje, pero no sustituye las tres elecciones de identidad obligatorias.
 
-Los paquetes raciales siguientes forman parte de la creación vigente de playtest. **Se equilibran aparte de los 3 PR generales y de los 25 PD profesionales.** Elegir un paquete racial no reduce esos presupuestos.
+#### Las tres elecciones de identidad
 
-Un origen militar, académico, religioso, gremial, criminal, rural o privilegiado puede justificar conocimientos, contactos, licencias o elecciones de equipo, pero esas ventajas deben respetar los presupuestos normales de creación. Un origen religioso no concede automáticamente Vínculo Divino; uno arcano-industrial no concede dispositivos excepcionales gratis.
+- **Ascendencia:** determina el pueblo jugable o la variante mecánica de tu personaje. Su paquete racial puede representar anatomía, fisiología, sentidos, movimiento, adaptaciones o relaciones sobrenaturales propias de esa familia.
+- **Origen:** representa la sociedad o región donde se formó principalmente el personaje. Determina su Familiaridad Cultural, Perfil Lingüístico y una Faceta de Origen.
+- **Trasfondo:** representa la trayectoria práctica del personaje antes de comenzar sus aventuras. Determina su Familiaridad Práctica y dos Facetas de Trasfondo.
+
+Por ejemplo, Iria es una Elfa cuya formación tuvo lugar en Erelia y cuya trayectoria se relaciona con la exploración. Su Ascendencia es Elfo, su Origen es Ereliano y su Trasfondo es Expedición y Cartografía.
+
+Dos personajes de la misma Ascendencia pueden haber crecido en sociedades diferentes, ejercido profesiones distintas y elegido sus propias creencias. Tu Ascendencia no determina tu cultura, profesión, religión, personalidad ni moral.
+
+Cultura y Origen no conceden por sí mismos Atributos, Habilidades, PD, PR, Defensa, Vida, Maná, Acciones, Técnicas ni competencias gratuitas. El Trasfondo tampoco concede rangos de Habilidad ni recursos mecánicos por inferencia. Los beneficios de identidad son los establecidos expresamente por sus reglas.
+
+Los paquetes raciales disponibles para la creación se equilibran por separado de los 3 PR generales y los 25 PD profesionales. Elegir uno no reduce esos presupuestos.
+
+Una trayectoria militar, académica, religiosa, gremial, criminal, rural o privilegiada puede explicar conocimientos, contactos, licencias o elecciones de equipo cuando las reglas y la situación lo permitan. Las ventajas mecánicas y materiales que correspondan deben respetar los presupuestos normales de creación. Haber recibido una formación religiosa no concede automáticamente Vínculo Divino; haber trabajado en un taller arcano-industrial tampoco concede dispositivos excepcionales gratis.
 
 #### Reglas transversales de los paquetes raciales
 
-- **Raza/pueblo no determina cultura, profesión, religión, personalidad ni moral.**
+Estas reglas se aplican a todos los paquetes raciales jugables y ayudan a entender los límites de las capacidades que conceden.
+
+- La raza o pueblo del personaje no determina su cultura, profesión, religión, personalidad ni moral.
 - Ningún paquete racial concede rangos gratuitos de Habilidad ni aumentos generales de Atributo.
-- Una capacidad racial que modifica **Escala efectiva** sólo funciona en las interacciones que enumera; no aumenta alcance, daño, Defensa, espacio ocupado, armas utilizables ni otras magnitudes por inferencia.
-- Varias mejoras equivalentes de Escala efectiva **no se acumulan** salvo que una regla lo permita expresamente.
+- Si una capacidad racial modifica la Escala efectiva, sólo se aplica a las interacciones que esa capacidad enumera. No aumenta por inferencia el alcance, daño, Defensa, espacio ocupado, tamaño de armas utilizables ni otras magnitudes.
+- Varias mejoras equivalentes de Escala efectiva no se acumulan, salvo que una regla lo permita expresamente.
+
+Por ejemplo, una facultad que mejora la Escala efectiva del personaje para resistir un empujón no aumenta por ese motivo el alcance de sus ataques ni el daño de sus armas.
+
 - **Protección Natural y armadura no se suman** por defecto; se usa el valor mayor. Una barrera independiente sólo añade otra capa si su propia regla lo establece.
 - Fisiología distinta **no equivale a inmunidad automática**. Todo pueblo jugable puede sufrir Fatiga y necesita alguna forma de sustento, descanso y ambiente viable salvo regla expresa.
 - Miembros, alas, colas, trompas u otros apéndices adicionales **no conceden Acciones ni Reacciones adicionales**.
