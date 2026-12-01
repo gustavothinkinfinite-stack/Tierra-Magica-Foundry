@@ -1931,3 +1931,221 @@ Los Goblinoides no reciben gratuitamente rangos de Habilidad, Maná, Visión en 
 - Propuesta no canónica: durante la Primera Guerra, el Ojo se manifestó en tres formas primordiales coexistentes, no una transformación entre pueblos. Mito de las **Tres Miradas**: Mirada de la Brecha (encontrar ruta/alternativa: Goblins, cuerpos pequeños y paso entre cuerpos mayores); Mirada del Conjunto (comprender interdependencias y coordinar esfuerzos: Hobgoblins, Escala Mediana; organización cultural, no capacidad innata nueva); Mirada del Instante (observar, esperar y actuar en momento decisivo: Bugbears, robustos, Escala Mediana alta y fuerza para objetos, no Sigilo gratuito). Son interpretaciones tradicionales del Ojo, no otras virtudes primordiales, castas, profesiones o moral obligatoria. Detalles literales del mito abiertos; propuesta de origen directo simultáneo distinta de sucesión/evolución.
 - Propuesta histórica: **Travesía de los Siete Pasos**, Edad de los Pactos antes de Fractura del Cielo, fecha y ubicación sin fijar. Una red de comunidades diversas quedó aislada cuando una serie de derrumbes y crecidas interrumpió corredores de intercambio y evacuación. Un intento anterior de reabrir la ruta principal fracasó. Expediciones de distintos pueblos colaboraron para reconocer itinerarios alternativos, coordinar suministros/refugios y superar obstáculos físicos y peligros; Goblins, Hobgoblins y Bugbears aportaron capacidades y conocimientos aprendidos, sin tareas exclusivas. Siete pasos es denominación de tradición histórica para corredores/etapas recuperados, no mapa canónico ni número de rutas mundiales. **Pacto de las Tres Miradas**: acuerdos entre ciertas comunidades para compartir información de rutas, ofrecer refugio y registrar riesgos; sin autoridad racial universal. No toda comunidad participó, ni toda identidad goblinoide nace de ese evento. Posteriormente Fractura del Cielo alteró rutas, dispersó algunos asentamientos y favoreció nuevos contactos; la historia inspira prácticas de innovación, logística y aproximación prudente. Sin conectar causalmente Fractura con el evento ni modificar Guerra de las Cadenas.
 - Opciones para decisión: tres formas desde Primera Guerra (recomendado), ancestro común con diferenciación gradual o transformación arcana; acontecimiento fundacional expedición/rescate (recomendado), alianza comercial o guerra defensiva; pacto opcional local frente a institución universal (desaconsejada). No se alteran capacidades, ni se establecen colores/estaturas/longevidad, ni se propone Kobold como cuarta rama. No se modifica Maestro, anexo, PDF/DOCX ni Foundry.
+
+
+## RJ-011 — Resolución histórica y aplicación bajo autorización general del Consejo
+
+- Decisiones expresas del autor (1/12/2026): tres manifestaciones primordiales del Ojo de Varkor, Travesía de los Siete Pasos, comunidades independientes con alianzas y rivalidades variables. Autor autoriza aprobación e incorporación automática de las decisiones del Consejo de los 5, en ejecuciones horarias o ante «Avanzar», sin aprobación rutinaria individual. Mantener revisión secuencial por unidad natural, verificar y documentar, consultar sólo bloqueos sustantivos. Prioridad manual escrito; no Foundry ni exportación final. 
+- Consejo: mito de las Tres Miradas distinto de las cuatro Virtudes; cada pueblo coexistente desde origen, no casta ni estadios de crecimiento. Acontecimiento cooperativo y regional, no otra guerra civil. Pacto local entre comunidades independientes. Nombres de siete pasos introducidos por decisión creativa autorizada; nombres tradicionales sin trazado, geografía, fecha ni personajes específicos fijados. Fractura posterior, no causal. Auditor: riesgo de determinismo cultural y asimetría Hobgoblin; se mantienen reglas B5-I06/B5-I07 exactamente (no se afirma equilibrio). No se asignan Kobolds ni se establecen estaturas o longevidades.
+- Texto histórico incorporado (aprobación automática):
+
+### Las Tres Miradas y la Travesía de los Siete Pasos
+
+#### Las Tres Miradas
+
+Las tradiciones de la Primera Guerra cuentan que, ante el Primer Desafío de Varkor, no bastó con avanzar, resistir o golpear con mayor fuerza. El Ojo comprendió que una misma dificultad admitía respuestas diferentes.
+
+La primera mirada encontró una abertura donde otros sólo veían un obstáculo. La segunda comprendió cómo podían combinarse los esfuerzos de quienes afrontaban el desafío. La tercera reconoció el momento en que una intervención precisa podía cambiar el resultado.
+
+De estas tres manifestaciones primordiales del Ojo de Varkor surgieron, respectivamente, los Goblins, los Hobgoblins y los Bugbears. Los relatos las denominan la Mirada de la Brecha, la Mirada del Conjunto y la Mirada del Instante.
+
+Los tres pueblos coexistieron desde su origen, con constituciones diferentes. Los Goblins poseen cuerpos pequeños; los Hobgoblins, cuerpos medianos; y los Bugbears, una constitución corpulenta. Ninguno representa una etapa de crecimiento, transformación o perfeccionamiento de los otros.
+
+La forma material exacta de aquella creación pertenece a las interpretaciones del mito. Las Tres Miradas son expresiones del Ojo, no nuevas Virtudes Primordiales ni obligaciones que determinen la personalidad, profesión o moralidad de sus descendientes.
+
+#### Los caminos antiguos
+
+Durante la Edad de los Pactos, comunidades goblinoides y de otros pueblos se establecieron en regiones donde el intercambio dependía de antiguos pasos terrestres. Las autoridades de cada asentamiento conservaban su independencia y sus acuerdos podían cambiar con el tiempo.
+
+Una sucesión de crecidas y derrumbes interrumpió los corredores de una amplia región. Algunos caminos desaparecieron bajo las aguas; otros quedaron bloqueados por desprendimientos. El colapso de pasos utilizados durante generaciones dejó a comunidades enteras sin acceso regular a alimentos, medicamentos y otros recursos esenciales.
+
+Los primeros intentos de restaurar el camino principal fracasaron. Se perdieron suministros y vidas, y los asentamientos que aún podían comunicarse comenzaron a discrepar sobre la distribución de reservas y el destino de las expediciones.
+
+#### La Travesía de los Siete Pasos
+
+En lugar de concentrar todos sus esfuerzos en un único corredor, algunas comunidades organizaron expediciones para reconocer itinerarios alternativos. Sus integrantes incluyeron Goblins, Hobgoblins, Bugbears y miembros de otros pueblos, entre ellos exploradores, personas que conocían el terreno, especialistas en construcción y responsables de abastecimiento.
+
+Encontrar una abertura no garantizaba que pudiera utilizarse para transportar alimentos. Reconocer un paso seguro tampoco servía si los viajeros no podían alcanzar otro refugio antes de agotar sus provisiones. La expedición necesitaba combinar observación, experiencia, coordinación y esfuerzo físico.
+
+Los relatos conservan siete nombres tradicionales para los corredores y etapas que hicieron posible la travesía: el Paso de las Aguas, el Paso de la Grieta, el Paso de las Terrazas, el Paso del Puente Roto, el Paso de la Niebla, el Paso del Refugio y el Paso del Regreso. Sus trazados exactos no están establecidos; las fuentes posteriores discrepan incluso sobre qué trayectos pertenecían a la expedición inicial y cuáles fueron recuperados por otros grupos.
+
+En el Paso de la Grieta, exploradores encontraron un camino que evitaba un desfiladero bloqueado. El hallazgo no resolvió por sí solo el problema: hicieron falta nuevos reconocimientos para comprobar qué cargas podían pasar y qué sectores debían reforzarse.
+
+El Paso del Puente Roto recuerda un cruce cuya estructura no podía sostener el tránsito ordinario. Las expediciones reconstruyeron una vía provisional empleando los materiales y conocimientos disponibles. Su éxito dependió del trabajo conjunto, no de una única persona capaz de levantar una pieza pesada.
+
+En el Paso de la Niebla, los viajeros esperaron hasta que mejoraran las condiciones antes de trasladar a las personas más vulnerables. La demora generó desacuerdos, pero evitó exponer a toda la columna a un trayecto que no podía reconocer.
+
+A medida que nuevos corredores se conectaban, las comunidades pudieron intercambiar suministros y evacuar a quienes necesitaban abandonar zonas inhabitables. No todos los asentamientos fueron recuperados ni todas las expediciones regresaron. La victoria consistió en evitar que la pérdida de un camino condenara a toda una región.
+
+Las crónicas recuerdan aquel proceso como la Travesía de los Siete Pasos. Su importancia para los Goblinoides proviene de que numerosas tradiciones interpretaron lo ocurrido mediante las Tres Miradas. Sin embargo, ninguna ascendencia tuvo el monopolio de la exploración, la organización o el esfuerzo físico.
+
+#### El Pacto de las Tres Miradas
+
+Tras la recuperación de los corredores, determinadas comunidades establecieron acuerdos para compartir registros de rutas, advertir de peligros y ofrecer refugio a viajeros en dificultades cuando sus recursos lo permitieran.
+
+Este conjunto de acuerdos fue recordado como el Pacto de las Tres Miradas. No creó un imperio ni una autoridad universal sobre los tres pueblos. Cada comunidad conservó sus propias instituciones, obligaciones y formas de gobierno.
+
+Con el paso de los siglos, algunos acuerdos perduraron, otros fueron sustituidos y otros desaparecieron. La memoria del Pacto inspiró tradiciones de intercambio de información y cooperación, pero también generó disputas sobre quién debía sostener los refugios y asumir el coste de mantener los caminos.
+
+#### De los antiguos pasos a la era arcano-industrial
+
+Mucho después, la Fractura del Cielo, hacia el año -900 C., volvió a transformar territorios y corrientes mágicas. La pérdida de antiguas rutas y la aparición de nuevos corredores afectaron a algunas sociedades goblinoides como a tantos otros pueblos.
+
+Durante los siglos posteriores, ciertas tradiciones goblin favorecieron soluciones revisables y adaptables; determinadas comunidades hobgoblin desarrollaron sistemas complejos de administración y abastecimiento; y diversas sociedades bugbear conservaron conocimientos asociados a la exploración, la vigilancia y el trabajo físico. No fueron caminos exclusivos: cada pueblo participó también en las actividades de los demás y en las tradiciones de sociedades mixtas.
+
+La expansión de las redes comerciales y los ferrocarriles, particularmente durante la Segunda Forja, ofreció nuevos ámbitos donde aplicar conocimientos adquiridos mediante enseñanza y experiencia.
+
+En el presente, año 612 C., existen comunidades goblinoides independientes, alianzas, empresas, repúblicas y otras formas de organización. Algunas recuerdan la Travesía como ejemplo de cooperación, otras ponen énfasis en la independencia de sus asentamientos y otras apenas conservan su memoria.
+
+La herencia del Ojo no dicta qué debe hacerse con una oportunidad. La historia de sus tres pueblos muestra que comprender una dificultad puede ser el comienzo de una solución, pero elegir qué hacer con ese conocimiento sigue siendo responsabilidad de cada individuo.
+
+- Ficha consolidada incorporada (aprobación automática):
+
+##### Goblinoides
+
+**Hijos del Ojo**
+
+*«El más fuerte no siempre vence.»* — Enseñanza atribuida a Varkor.
+
+Una fortaleza puede caer sin que se derribe una sola de sus murallas. Un ejército puede ser derrotado antes de encontrarse con su adversario. Un puente puede salvarse gracias a quien descubre una grieta antes que los demás.
+
+Los Goblinoides son herederos de una de las cuatro respuestas de Varkor al conflicto: la capacidad de comprender una situación y reconocer la oportunidad que otros todavía no han visto.
+
+Su historia reúne pueblos de anatomías y tradiciones diferentes, unidos por un origen cosmológico común. Aquello que descubran y la manera en que decidan utilizarlo les pertenece a ellos.
+
+###### El cuarto camino de Varkor
+
+Las tradiciones de la Primera Guerra cuentan que, ante el Primer Desafío de Varkor, no bastó con resistir ni con golpear más fuerte. Mientras el Colmillo avanzaba, la Garra resistía y el Puño quebraba los obstáculos, el Ojo observó el terreno, escuchó a sus compañeros y encontró el instante preciso.
+
+De aquella respuesta surgieron, según los relatos, los Goblinoides, Hijos del Ojo.
+
+Varkor representa el Conflicto, no el Mal. Descubrir una debilidad puede servir para tender una emboscada, pero también para reforzar una construcción antes de su derrumbe, negociar una tregua o rescatar a quienes han quedado aislados.
+
+El Primer Desafío pertenece a la cosmología de Tierra Mágica. Los detalles del nacimiento de los primeros Goblinoides admiten distintas interpretaciones religiosas y simbólicas.
+
+###### Tres pueblos, una herencia
+
+La familia goblinoide reúne actualmente tres pueblos jugables: Goblins, Hobgoblins y Bugbears. Comparten su origen asociado al Ojo de Varkor, pero presentan diferencias anatómicas y tradiciones históricas reconocibles.
+
+Los tres pueblos poseen un origen primordial compartido y distinto en sus tres manifestaciones. Ninguno constituye una fase de crecimiento de los otros, una forma superior de toda la familia ni una casta destinada a servir a las demás.
+
+###### Las Tres Miradas
+
+Según las tradiciones de la Primera Guerra, el Ojo de Varkor comprendió que un mismo desafío podía superarse mediante respuestas diferentes. De sus tres manifestaciones primordiales surgieron los Goblins, Hobgoblins y Bugbears.
+
+La Mirada de la Brecha representa encontrar una alternativa donde otros sólo ven un obstáculo; la Mirada del Conjunto, comprender cómo combinar esfuerzos; y la Mirada del Instante, reconocer el momento adecuado para actuar. Son interpretaciones tradicionales del Ojo, no nuevas Virtudes Primordiales ni profesiones o capacidades obligatorias.
+
+Los tres pueblos coexistieron desde su origen. Sus diferencias anatómicas no constituyen etapas de una transformación ni una jerarquía de superioridad. Los detalles materiales de su creación permanecen abiertos a interpretación.
+
+###### La Travesía de los Siete Pasos
+
+Durante la Edad de los Pactos, crecidas y derrumbes dejaron aisladas numerosas comunidades. Expediciones integradas por Goblins, Hobgoblins, Bugbears y otros pueblos recuperaron corredores alternativos, organizaron abastecimientos y establecieron refugios. No todos los asentamientos pudieron recuperarse.
+
+El acontecimiento fue recordado como la Travesía de los Siete Pasos. Inspiró el Pacto de las Tres Miradas, mediante el cual determinadas comunidades acordaron compartir información, advertir de peligros y mantener refugios cuando sus recursos lo permitieran.
+
+El Pacto no creó una autoridad universal. Los pueblos goblinoides conservaron sus identidades y siguieron desarrollando sociedades independientes, alianzas y rivalidades diversas. Tras la Fractura del Cielo y los cambios de los siglos posteriores, sus tradiciones continuaron transformándose hasta la actual era arcano-industrial.
+
+###### Goblins
+
+Los Goblins son humanoides de Escala Pequeña, ágiles en espacios donde criaturas mayores tienen dificultades para desplazarse. En muchas sociedades se los reconoce por su capacidad para adaptarse a situaciones cambiantes.
+
+Sus comunidades pueden encontrarse en aldeas agrícolas, talleres, puertos, minas, rutas comerciales y ciudades. A lo largo de su historia han desarrollado tradiciones relacionadas con la exploración, la invención, el comercio, el trabajo artesanal y la búsqueda de soluciones prácticas.
+
+Mientras determinadas tradiciones artesanales enanas valoran especialmente la durabilidad de una obra durante generaciones, algunas tradiciones goblin prefieren diseños que puedan repararse, modificarse y mejorarse rápidamente. Ambos enfoques tienen ventajas y limitaciones, y ninguno caracteriza a todos los integrantes de esos pueblos.
+
+Un Goblin no nace sabiendo construir máquinas, preparar sustancias alquímicas o sabotear mecanismos. Esos conocimientos dependen de su aprendizaje.
+
+###### Hobgoblins
+
+Los Hobgoblins son humanoides de Escala Mediana. Entre sus tradiciones históricas más reconocidas se encuentran la organización de grandes grupos, la administración, el abastecimiento, las fortificaciones y la coordinación de esfuerzos.
+
+Algunas sociedades hobgoblin han desarrollado ejércitos disciplinados y cadenas de mando; otras han establecido repúblicas, ligas defensivas, gremios, órdenes profesionales o asambleas sin mandos permanentes.
+
+La diferencia entre coordinar y someter a otros ha sido objeto de debate en numerosas culturas vinculadas al conflicto. Una organización puede proteger a sus integrantes o utilizar sus estructuras para limitar su libertad.
+
+No todos los Hobgoblins valoran la obediencia ni aspiran a dirigir a otros. Un Hobgoblin puede improvisar, dedicarse al arte, desconfiar de las autoridades o preferir una vida independiente. La disciplina organizada es una enseñanza cultural, no una competencia innata.
+
+###### Bugbears
+
+Los Bugbears son Goblinoides corpulentos, situados en el extremo superior de la Escala Mediana en el paquete jugable básico. Su constitución favorece determinados esfuerzos físicos, en especial el transporte de cargas y la manipulación de objetos pesados.
+
+Las tradiciones históricas de diversas poblaciones bugbear incluyen la caza, la vigilancia, la aproximación discreta y la emboscada. Su combinación de corpulencia y discreción contradice la idea de que toda criatura poderosa debe afrontar los conflictos mediante la fuerza frontal.
+
+No todos los Bugbears son cazadores, combatientes o exploradores. También pueden dedicarse a la enseñanza, la navegación, la construcción, el arte o cualquier otra profesión. Ser Bugbear no concede por sí solo entrenamiento en Sigilo ni resistencia universal.
+
+###### Sociedad y cultura
+
+Los Goblinoides no constituyen una única nación ni una sociedad uniforme. En la Edria de 612 C., los tres pueblos participan en comunidades agrícolas, ciudades, talleres, puertos y ferrocarriles, donde conviven con otras ascendencias.
+
+La expansión arcano-industrial ofrece nuevas oportunidades para quienes estudian la relación entre información, tecnología, recursos y organización. Un descubrimiento puede transformar un taller; una nueva ruta puede alterar el comercio de una región; un error de abastecimiento puede hacer fracasar una expedición.
+
+Como ejemplos de posibles costumbres locales, algunos talleres pueden celebrar la Prueba de Revisión: antes de inaugurar una máquina, invitan a otra persona a señalar su fallo más peligroso. En ciertos consejos puede practicarse el Relevo Público, donde los responsables salientes entregan sus registros, incluidos sus errores. No son instituciones universales ni conceden bonificaciones gratuitas.
+
+El Origen y el Trasfondo de tu personaje determinan su entorno cultural y sus experiencias; su Ascendencia no establece una lengua, profesión o lealtad obligatoria.
+
+###### Varkor y el valor de comprender
+
+Para muchas tradiciones de los Hijos del Ojo, la victoria depende de reconocer aquello que puede cambiar el resultado de una situación. La información, la preparación y la cooperación pueden ser tan importantes como la fuerza física.
+
+Algunas comunidades interpretan esta enseñanza como una invitación a estudiar, prever y resolver problemas colectivamente. Otras emplean la astucia para obtener ventajas personales, dominar a sus adversarios o justificar el engaño.
+
+El conocimiento de una oportunidad no determina qué debe hacerse con ella. Venerar a Varkor es una elección religiosa: un Goblinoide puede seguir a otra divinidad o a ninguna. El Vínculo Divino, la magia y los conocimientos profesionales se adquieren según sus reglas.
+
+###### Interpretar a un Goblinoide
+
+Tu personaje puede ser una inventora goblin que busca mejorar una máquina defectuosa, un hobgoblin que organiza expediciones de rescate o una bugbear que protege caravanas en rutas peligrosas.
+
+También puede ser un agricultor, una cronista, un médico, una exploradora o alguien que ha decidido abandonar las expectativas de su comunidad. No necesita ser estratega, militar, saboteador ni devoto de Varkor para pertenecer a los Hijos del Ojo.
+
+**Semilla de aventura:** tres testigos conocen partes distintas del sabotaje de una línea férrea. La verdad puede salvar una ciudad o iniciar una guerra: ¿quién merece conocerla primero?
+
+###### Características raciales
+
+Elegí uno de los tres paquetes goblinoides jugables. Todos comparten Ojo para la Oportunidad y cada uno utiliza las características propias que figuran a continuación. No sumes beneficios de varios paquetes.
+
+| Ascendencia | Escala | Movimiento | Capacidad compartida | Capacidad adicional |
+|---|---|---|---|---|
+| Goblin | Pequeña | 6 | Ojo para la Oportunidad | Escurridizo |
+| Hobgoblin | Mediana | 6 | Ojo para la Oportunidad | Ninguna |
+| Bugbear | Mediana | 6 | Ojo para la Oportunidad | Complexión Bugbear |
+
+###### Capacidad compartida: Ojo para la Oportunidad
+
+Una vez por Escena, antes de tirar los dados de una prueba propia, obtenés +1 si aprovechás una oportunidad concreta surgida de información recién obtenida, un cambio real de situación o una debilidad específica ya descubierta. La oportunidad debe ser pertinente para esa prueba.
+
+Ojo para la Oportunidad no crea información, no revela debilidades ocultas y no permite reutilizar la misma circunstancia como oportunidades distintas. No concede Ayuda automáticamente ni transmite su bonificación a otros personajes mediante Ayuda. No otorga una bonificación automática a Iniciativa.
+
+###### Goblin: Escurridizo
+
+Podés atravesar el espacio ocupado por una criatura de Escala Mediana o mayor cuando exista espacio físico suficiente.
+
+Ese tránsito cuenta como terreno difícil y no podés terminar tu Movimiento dentro del espacio ocupado por otra criatura. Escurridizo no permite atravesar barreras físicas ni anula las Reacciones que otras reglas habiliten.
+
+###### Hobgoblin
+
+El paquete racial del Hobgoblin incluye Ojo para la Oportunidad y no posee una segunda capacidad racial automática.
+
+Las tradiciones de organización y disciplina no conceden Liderazgo, Ingeniería, logística, competencias con armas, Acciones adicionales ni otras Habilidades gratuitas. Señal de Coordinación y Disciplina Preparada no forman parte de los Rasgos raciales jugables vigentes.
+
+###### Bugbear: Complexión Bugbear
+
+Se te considera de Escala Grande únicamente para Carga y para aplicar fuerza bruta contra objetos inertes.
+
+Tu Escala real continúa siendo Mediana. No obtenés alcance, daño, Defensa, bonificaciones de maniobras contra criaturas ni derecho a utilizar armas o equipo de Escala Grande por esta capacidad. Complexión Bugbear tampoco concede Sigilo.
+
+###### Ejemplos de utilización
+
+- Una goblin encuentra espacio suficiente para atravesar el espacio de una guardia de Escala Mediana. Ese tránsito cuenta como terreno difícil y debe terminar fuera del espacio ocupado. Si una Reacción enemiga es válida, Escurridizo no la impide.
+- Un hobgoblin recibe un registro nuevo que demuestra que una entrega llegó tarde. Antes de realizar una prueba propia de negociación pertinente puede declarar Ojo para la Oportunidad y aplicar +1. El rasgo no revela mentiras desconocidas ni puede volver a utilizarse por esa misma circunstancia como si fuese una oportunidad nueva.
+- Una bugbear ayuda a levantar una compuerta metálica inmóvil. Su Escala efectiva Grande se aplica a esa fuerza bruta y a Carga; si intenta Derribar a un adversario, no obtiene esa mejora.
+
+###### Límites y restricciones
+
+Los Goblinoides no reciben gratuitamente rangos de Habilidad, Maná, Visión en la Oscuridad, familiares, recetas ni conocimientos profesionales. Ojo para la Oportunidad no concede Acciones o Reacciones adicionales. Las reglas generales de sustento, descanso, Fatiga, Vida, Incapacitación, Trauma, curación y equipo siguen aplicándose.
+
+**Para crear tu personaje:** registrá Goblin, Hobgoblin o Bugbear como tu Ascendencia, y elegí un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Las profesiones, los Rasgos adicionales, la magia y las Habilidades requieren sus costes y condiciones habituales.
+
+**Kobolds:** no forman parte de las opciones goblinoides jugables del Manual Básico. Su origen permanece abierto hasta desarrollar la cosmología dracónica.
+
+- Aplicación y verificación: reemplazo exclusivo de Goblinoides en §3, historia íntegra en Historia de Tierra Mágica antes de Fractura, entrada cronológica relativa y referencia desde cosmología de Varkor. Anexo conservado, restantes Ascendencias y reglas preservadas. Lectura posterior idéntica; sustituciones inversas reproducen texto anterior. Blob anterior d9880bbba862917cadc464c2bf571effcb8757f5; commit 7263483059290e9b5ec093118ac741a84ace8b81; blob nuevo 74159f1e4fbb5a103373ef21b216f4940f2bf56d.
+- Estado: Goblinoides aprobados e incorporados; 5/12 Ascendencias revisadas con formato ampliado (41,67%). Capítulo I.3 abierto. Siguiente unidad: Terios / Anihombres, desde encabezado en p. 10 de REV-A012 hasta siguiente familia Feéricos; revisar límites exactos del PDF antes de fijar página final, analizar las variantes sin sumar paquetes. Si no hay PDF accesible, usar encabezados exactos sin inventar paginación. No regenerado PDF/DOCX; Foundry sin cambios.
