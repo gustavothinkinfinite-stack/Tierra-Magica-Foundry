@@ -4465,7 +4465,11 @@ Canalización por sí sola no concede:
 - una Fuente;
 - efectos mágicos no escritos.
 
-No posee Especializaciones básicas.
+**Aplicación en juego.** Iria posee Canalización Entrenada (+2), INT 2, Fuente Alma, Evocación y Proyectil Ígneo. Ese hechizo exige una Acción y 3 Maná, y utiliza INT + Canalización contra Defensa. Con dados 6 y 5 obtiene 15; contra Defensa 15 hipotética impacta. Que su Canalización sea Entrenada también satisface la competencia operativa de los hechizos Menores y Básicos, pero no la de un Avanzado. Un lanzamiento válido fallido consume los recursos pagados conforme al capítulo 11.
+
+**Frontera con otras competencias.** Arcana analiza un fenómeno; Canalización permite ejecutar magia Directa conforme a la entrada del hechizo; Ritualismo constituye otra competencia. Tener Maná o conocer una teoría no habilita por sí solo el lanzamiento. Sobrecarga, Ilusiones persistentes y demás procedimientos tienen sus fórmulas específicas: el Atributo sugerido no las reemplaza.
+
+No posee Especializaciones básicas. La excepción al requisito de Especialización para Gran Maestro no elimina las puertas de nivel ni el coste de adquirir el rango.
 
 #### Ritualismo
 
@@ -4484,7 +4488,11 @@ Un Ritual puede usar otro Atributo si su naturaleza lo exige, pero la Habilidad 
 
 Ritualismo no convierte un Ritual en una Acción de combate ni elimina su Tiempo, componentes, participantes o requisitos.
 
-No posee Especializaciones básicas.
+**Aplicación en juego.** El Círculo de Protección del capítulo 15 es Básico, DF 15 y requiere 30 minutos. Su Director debe aportar 3 Maná y satisfacer todos los requisitos de competencia, preparación, Fuente y componentes del ritual. Un Director con INT 3 y Ritualismo Entrenado (+2), que cumple esas condiciones, obtiene 6 y 5 en los dados: total 16, margen 1. Los asistentes útiles están limitados por la entrada (hasta dos, máximo 1 Maná cada uno); no generan un bono +1 por persona ni sustituyen el aporte mínimo del Director.
+
+**Frontera con otras competencias.** Religión puede explicar un rito doctrinal; Arcana puede estudiar sus principios sobrenaturales; Ritualismo realiza el procedimiento cuando está habilitado. Canalización Entrenada no sustituye Ritualismo Entrenado. Una tirada favorable no reduce por sí sola el Tiempo ni permite ejecutar un ritual sin componentes esenciales o fuera de su alcance.
+
+No posee Especializaciones básicas. Para subir a Gran Maestro se aplican los costes y puertas de nivel generales, sin exigir una Especialización inexistente.
 
 #### Manejo
 
@@ -4508,6 +4516,10 @@ Atributos alternativos:
 Conducir en condiciones normales puede no requerir tirada.
 
 Manejo no sustituye Pilotaje para navegación instrumental compleja ni Ingeniería para reparar el vehículo.
+
+**Aplicación en juego.** Una carreta atraviesa una ruta mantenida en condiciones normales: si no hay incertidumbre relevante, no hace falta tirar. Si aparece un obstáculo que exige una maniobra peligrosa, una conductora con AGI 2 y Manejo Entrenada (+2) obtiene 6 y 5, total 15; contra DF 14 hipotética alcanza un éxito Ajustado. Las consecuencias dependen del obstáculo, el perfil y la situación: no se modifica el Movimiento base del vehículo por el rango.
+
+**Frontera con otras competencias.** Manejo controla el desplazamiento inmediato; Supervivencia puede ayudar a elegir una ruta segura e Ingeniería diagnostica o repara un sistema. Un jinete con montura entrenada y controlada utiliza su Movimiento según las reglas del capítulo 22; una intervención táctica significativa de la montura normalmente consume la Acción del jinete y no crea una Reacción gratuita. Consultá el capítulo 6 para las distancias de viaje.
 
 **Especializaciones:** Monturas; Vehículos terrestres; Maquinaria móvil.
 
@@ -4533,6 +4545,10 @@ Atributos alternativos:
 Operación rutinaria en condiciones seguras puede no requerir tirada.
 
 Pilotaje no sustituye Ingeniería para reparar el sistema ni Manejo para una montura o vehículo terrestre simple.
+
+**Aplicación en juego.** Una piloto debe mantener el rumbo de un dirigible durante una maniobra peligrosa. Si el método depende principalmente de interpretar instrumental, el DJ puede admitir INT + Pilotaje. Con INT 3, Pilotaje Entrenada (+2) y dados 7 y 5, obtiene 17: contra DF 16 hipotética tiene margen 1, éxito Ajustado. Ello no repara una máquina dañada ni altera por sí solo la Defensa del dirigible.
+
+**Frontera con otras competencias.** Pilotaje resuelve el control de trayectoria y navegación instrumental, Manejo el control inmediato de monturas o transporte terrestre simple, e Ingeniería la diagnosis del sistema. La velocidad y horarios de ferrocarriles, dirigibles y embarcaciones dependen de su ruta o perfil, no de la tabla de viaje terrestre. El capítulo 22 define los perfiles reducidos y sus restricciones; una Habilidad alta no concede combustible, Energía, tripulación o Acciones adicionales.
 
 **Especializaciones:** Dirigibles; Embarcaciones; Vehículos ferroviarios.
 
