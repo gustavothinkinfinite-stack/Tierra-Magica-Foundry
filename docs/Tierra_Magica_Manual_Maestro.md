@@ -4695,7 +4695,13 @@ El coste se paga por cada aumento realizado. Por ejemplo:
 - subir AGI 3→4 cuesta 13 PD;
 - subir AGI 3→5 exige primero 3→4 y después 4→5: **13 + 18 = 31 PD**.
 
-Los valores 6+ son sobrenaturales y no pertenecen a la progresión ordinaria.
+Los valores 6+ son sobrenaturales y no pertenecen a la progresión ordinaria. El máximo ordinario de 3 durante creación no se mantiene como límite permanente, pero los aumentos posteriores requieren pagar todos los pasos hasta el valor deseado.
+
+#### Ahorrar para una mejora
+
+Cada nivel posterior al primero aporta 4 PD al total acumulado; no entrega aumentos gratuitos de Atributo. Una mejora puede exigir reservar PD durante varios niveles. Por ejemplo, Darek comienza con VIG 3 y 25 PD gastados. Si no realiza otras compras hasta nivel 5, su total es 41 y dispone de 16 PD. Puede pagar 13 PD para elevar VIG a 4: habrá gastado 38 PD y conservará 3. No puede usar esos 3 puntos para adquirir parte del siguiente aumento ni convertirlos en PR o dinero.
+
+Si quisiera pasar de VIG 4 a 5, el siguiente paso cuesta otros 18 PD. La inversión anterior no se devuelve ni sustituye el nuevo coste. Un valor temporalmente elevado por equipo o magia no equivale a un aumento permanente comprado con PD.
 
 ### Rasgos después de creación
 
@@ -4709,6 +4715,14 @@ La excepción canónica ya cuantificada es:
 
 Otros Rasgos sólo se compran con PD si su propia entrada o una regla posterior establece expresamente un coste de progresión.
 
+#### Incorporar un Rasgo durante la historia
+
+Distinguí los cambios narrativos de los efectos mecánicos. Una lesión, vínculo, adaptación o transformación puede justificar una nueva propiedad, pero no fija por sí sola un coste de PD ni autoriza una mejora gratuita. Consultá el capítulo 5 para el efecto, condiciones, coste y límites expresamente establecidos.
+
+Por ejemplo, una exploradora que comenzó sin Familiar Mágico y llega a nivel 3 con 25 PD gastados dispone de 8 PD. Si existe una justificación narrativa real para establecer un vínculo y cumple la entrada del Rasgo, puede adquirir Familiar Mágico por 6 PD. Registra 31 PD gastados y 2 disponibles. Selecciona el Perfil Inicial y las elecciones que correspondan; el vínculo comienza en Vínculo I. No recibe otros 3 PR, no cambia automáticamente su Maná ni adquiere un segundo turno. Su desarrollo posterior sigue el capítulo 14.
+
+El precio de este Rasgo es una excepción expresa, no una tasa de conversión. No uses su equivalencia aparente para determinar el coste de otro Rasgo cuyo precio posterior no esté definido.
+
 ### Equipo y dinero al subir de nivel
 
 El **PEI 20 o** pertenece únicamente a la creación inicial. No se renueva con los niveles.
@@ -4721,7 +4735,18 @@ Después de comenzar el juego, armas, armaduras, herramientas, dispositivos, com
 - acceso narrativo;
 - otra fuente explícita del mundo.
 
-Gastar PD en una capacidad no crea automáticamente el objeto físico asociado. Conocer una Fórmula, por ejemplo, no crea dosis preparadas.
+Gastar PD en una capacidad no crea automáticamente el objeto físico asociado. Conocer una Fórmula, por ejemplo, no crea dosis preparadas. La Reserva líquida de 2 o recibida durante creación tampoco vuelve a concederse por subir de nivel.
+
+#### Separar recursos y competencias
+
+| Si el personaje desea… | Se resuelve mediante… |
+|---|---|
+| Mejorar Medicina de Aprendiz a Entrenado | Diferencia de coste acumulado en PD. |
+| Adquirir un Kit Médico | Compra, fabricación, recompensa u otra fuente válida de equipo. |
+| Preparar una Fórmula conocida | Receta, materiales, instalación, tiempo y competencia correspondientes. |
+| Aprender una Técnica de combate | PD y requisitos de la Técnica; el arma necesaria se obtiene aparte. |
+
+Por ejemplo, un personaje tiene 3 o de dinero de juego y compra un Kit Médico de precio exacto 2 o cuando el catálogo está disponible y tiene acceso. Su saldo queda en 1 o (100 c), sin alterar sus PD gastados. El Kit proporciona herramientas; no entrega Medicina Entrenada ni consumibles ilimitados. Si no tiene acceso válido a la compra, disponer del importe no la habilita por sí solo. Consultá los capítulos 9, 18 y 19 para equipo, fabricación y economía.
 
 ### Recalcular la ficha después de una mejora
 
@@ -4739,6 +4764,28 @@ Ejemplos:
 **Aumentar un máximo no recupera el recurso actual.** Si Vida máxima pasa de 14 a 16, la Vida actual no aumenta sólo por haber subido el máximo. Lo mismo ocurre con Maná. La recuperación se obtiene mediante las reglas normales de curación, descanso u otras fuentes válidas.
 
 Si un máximo disminuye, el valor actual no puede permanecer por encima del nuevo máximo y se reconcilia hacia abajo.
+
+#### Qué actualizar y qué conservar
+
+| Cambio | Comprobaciones principales |
+|---|---|
+| FUE | Carga y requisitos físicos; ataque o daño sólo cuando el perfil utiliza FUE. |
+| AGI | Defensa, Defensa de Maniobra y pruebas o ataques que usan AGI. |
+| VIG | Vida máxima, Defensa Corporal y umbral informativo de Daño Grave; pruebas que usan VIG. |
+| INT | Pruebas y hechizos que utilizan INT; no concede rangos de Habilidad. |
+| PER | Bono de Iniciativa y pruebas o ataques que usan PER. |
+| VOL | Maná máximo, Defensa Mental y pruebas que utilizan VOL. |
+| PRE | Pruebas o capacidades cuyo Atributo aplicable sea PRE. |
+| Rango de Habilidad de arma | Bono de esa competencia y Bono Defensivo si cambia el mayor rango base entre las cuatro Habilidades de armas. |
+| Equipo, Ascendencia o Rasgo modificado por regla válida | Únicamente los efectos y condiciones que la regla establece; no se vuelven a conceder los presupuestos iniciales. |
+
+Usá las fórmulas del Paso 7 para los valores ordinarios y anotá aparte los modificadores situacionales. Un aumento del rango de Armas a Distancia de Entrenado a Experto eleva el Bono Defensivo de +1 a +2 sólo si era el mayor rango base y no existía otro superior. Si otra Habilidad de arma ya estaba en Experto, el Bono Defensivo sigue siendo +2: no se suman ambos.
+
+**Ejemplo de Vigor:** en la mejora hipotética de Darek de VIG 3 a 4, su Vida máxima pasa de 16 a 18, la Defensa Corporal ordinaria de 14 a 15 y el umbral informativo de Daño Grave de 8 a 9. Si tenía 10 Vida actual antes de comprar la mejora, sigue teniendo 10 tras recalcular. Sangre de Metal mantiene sus condiciones específicas; no se convierte en aumento general de Defensa Corporal. Su Maná, Movimiento y Defensa ordinaria no cambian por ese aumento de VIG.
+
+**Ejemplo de Voluntad:** una mejora de VOL 2 a 3 cuesta 9 PD. La fórmula de Maná máximo pasa de 12 a 15 y la Defensa Mental ordinaria de 13 a 14; si el personaje tenía 6 Maná actual, continúa con 6. El aumento del máximo no activa un Descanso ni concede un hechizo nuevo.
+
+Al cerrar cada compra, registrá el nuevo rango o Atributo, los PD consumidos, los valores derivados afectados, los recursos actuales y las capacidades cuyos requisitos o efectos deban actualizarse. No recalcules cambiando valores que la compra no modifica.
 
 ### Lista de comprobación de subida de nivel
 
