@@ -3660,6 +3660,25 @@ Puertas de nivel:
 
 Una Habilidad Gran Maestro requiere al menos una Especialización coherente cuando esa Habilidad disponga de Especializaciones en su catálogo. Canalización y Ritualismo carecen de Especializaciones básicas y están exentas sólo de ese requisito.
 
+### Ejemplo de progresión: aprender sin perder la identidad
+
+Una exploradora que comenzó con 25 PD gastados llega a nivel 2. Tiene 29 PD totales y 4 disponibles. Puede mejorar Supervivencia de Entrenado a Experto por 7 − 3 = 4 PD, si cumple los requisitos, o reservar esos puntos. No recibe automáticamente mayor Vida, Defensa ni un nuevo Atributo por subir de nivel.
+
+Si decide ahorrar, al llegar a nivel 3 tendrá 33 PD totales y seguirá habiendo gastado 25: dispone de 8 PD. Si entonces mejora Supervivencia por 4 PD, habrá gastado 29 y conservará 4. No suma otra vez los puntos ahorrados al total del nivel: ya están incluidos.
+
+Más adelante, al alcanzar nivel 9, puede mejorar una Habilidad Experta a Maestro por 13 − 7 = 6 PD si dispone de ellos. Tener 6 PD disponibles a nivel 8 no permite anticipar esa compra. A nivel 15, mejorar de Maestro a Gran Maestro cuesta 21 − 13 = 8 PD y exige la Especialización coherente cuando corresponda. El coste de adquirir una Especialización que todavía no posea es independiente.
+
+| Situación | Resultado |
+|---|---|
+| Nivel 2, 25 PD gastados | 4 PD disponibles |
+| Nivel 3, 25 PD gastados | 8 PD disponibles |
+| Nivel 3, 29 PD gastados | 4 PD disponibles |
+| Nivel 8, 6 PD disponibles, Habilidad Experta | Maestro todavía no permitido |
+| Nivel 9, 6 PD disponibles, Habilidad Experta | Puede comprar Maestro si cumple los requisitos |
+| Nivel 15, 8 PD disponibles, Habilidad Maestra con Especialización requerida ya adquirida | Puede comprar Gran Maestro si cumple los requisitos |
+
+Antes de gastar, pensá qué experiencia de la aventura querés reflejar: una ruta difícil puede inspirar entrenamiento en Supervivencia, una investigación puede orientar hacia Historia o Investigación, y una derrota puede motivar una Técnica defensiva. Son motivos narrativos, no recompensas gratuitas ni requisitos adicionales. Consultá las secciones de cada capacidad antes de adquirirla.
+
 ### Cómo se usan las Habilidades
 
 Una Habilidad no es una lista cerrada de botones. Representa entrenamiento en un campo y se combina con el Atributo que describa **cómo** se intenta la acción.
