@@ -3968,3 +3968,80 @@ No se establece una única red ancestral, conciencia colectiva, fecha exacta, as
 - Aplicación y verificación: sustitución inversa reproduce exactamente el Maestro previo; bloque desde «Características raciales» idéntico, resto intacto. Lectura íntegra posterior y SHA de main coincidentes. Blob previo 2adb16507d081455fddc3369054812cdcd3a2462; commit 0f30ec4f65235d3f0ba73216c663adecc275d52b; blob nuevo fd7cd5eb46dbff1e1934a87684344f01f73dcb0c.
 - Estado: primera pasada 12/12; segunda pasada narrativa 12/12 (Humanos, Enanos, Élficos, Orcos, Goblinoides, Coralios, Terios, Feéricos, Ankar, Cristálidos, Verdantes y Micelios; 100%). Coralios ya recibió ampliación en RJ-018. Próxima unidad: auditoría transversal del capítulo I.3 desde la introducción de Ascendencias hasta antes de Origen/Trasfondo, incluyendo cotejo de cronología, coherencia, identidad cultural, referencias cruzadas, legibilidad, reglas y duplicaciones del anexo; revisar y registrar hallazgos sin cambios de balance no autorizados. No cerrar I.3 hasta completar auditoría. PDF/DOCX y Foundry sin cambios.
 
+## RJ-L12 — Auditoría transversal y cierre editorial de las Ascendencias
+
+- Fecha: 2026-12-01. Orden manual «avanzar», aplicación automática de decisiones del Consejo bajo delegación del autor.
+- Alcance documental: REV-A012, pp. 8–14 según registro de lecturas RJ-005 a RJ-018; desde «Reglas transversales de los paquetes raciales» y «Ascendencias jugables» hasta antes de «Identidad estructurada de creación: Ascendencia, Origen y Trasfondo», incluidas «Notas de balance y progresión racial» y el cierre B5. Contraste adicional con Historia de Tierra Mágica, cronología, anexo de doce Ascendencias y referencia rápida. Se usa copia vigente de Maestro y registro; entorno y seis archivos de personalidades no disponibles en esta ejecución, así que no se reabre PDF ni se afirma una comprobación visual nueva. Se aplica la estructura de cinco perspectivas ya conocida de revisiones anteriores.
+- Interrogador: distinguir cierre del apartado de Ascendencias de cierre de I.3 entero; aún quedan Origen, Trasfondo y resto de creación. El número de páginas actual no está determinado.
+- Investigador: inventario de doce familias y dieciséis opciones registrables conforme §3, cotejo literal de los 12 bloques mecánicos presentes en el registro RJ-007 a RJ-018, confirmación de 12 aclaraciones B5 intactas; contraste de los 15 nombres históricos con secciones de Historia, línea temporal, cosmología y límites de geografía. Los Coralios se vinculan a Carrera/Crisis de Nacre ya ratificadas; no se inventa resolución. Las fechas imprecisas no se convierten en exactas.
+- Creador: orientación rápida con 12 familias, formato coherente de subtítulos de identidad e interpretación, seis referencias históricas explícitas añadidas, rescate de semillas de aventura del anexo (Feéricos, Ankar, Cristálidos, Verdantes y Coralios), cronología complementaria con 11 acontecimientos o tradiciones.
+- Estratega: preservar el lore y organizar dos rutas de lectura (creación rápida y lectura narrativa); evitar imprimir el anexo anterior como un segundo conjunto obligatorio de fichas. Las 9.703 palabras aproximadas del anexo de dobles páginas conservadas como antecedente y recursos de producción, no eliminadas. El estándar de extensión se evalúa por cobertura, no por cuota uniforme de palabras. Coralios y Humanos son más breves, pero ya cumplen origen, historia, cultura, identidad y reglas.
+- Auditor adversarial: riesgo principal, duplicar reglas y producir falsa equivalencia entre familias, culturas y paquetes; riesgo adicional, una longitud imposible de encajar a razón de dos páginas por familia con tipografía legible. Se corrige ambigüedad de Voluntad del Colmillo únicamente en el resumen del anexo (una fuente de Desventaja elegible, todas deben ser elegibles), conforme al bloque vigente y B5-I07. Se actualizan glosario e índice temático hacia el bloque principal. No hay cambios de balance, ni pruebas de juego empíricas, ni validación de PDF. 
+- Decisión de Consejo: aprobar 13 grupos de modificaciones editoriales, cerrar la revisión de contenido de las doce Ascendencias tras comprobaciones, mantener abierto el resto de I.3 y la maquetación, sin nueva regla ni modificación del canon histórico previo. 
+- Resultado cuantitativo (conteo aproximado antes de «Características raciales», por separación en espacios):
+  
+| Ascendencia | Lore antes auditoría | Lore posterior | Reglas coincidentes con registro e intactas |
+|---|---:|---:|---|
+| Humanos | 1637 | 1637 | Sí |
+| Enanos | 2098 | 2098 | Sí |
+| Élficos | 2467 | 2467 | Sí |
+| Orcos | 2616 | 2616 | Sí |
+| Goblinoides | 2438 | 2438 | Sí |
+| Terios / Anihombres | 2467 | 2477 | Sí |
+| Feéricos | 3074 | 3139 | Sí |
+| Ankar | 2941 | 3031 | Sí |
+| Cristálidos | 2774 | 2814 | Sí |
+| Verdantes | 3191 | 3230 | Sí |
+| Micelios | 3154 | 3164 | Sí |
+| Coralios | 1404 | 1493 | Sí |
+| Total | 30261 | 30604 | 12/12 |
+
+- Cambios aplicados: Guía inicial y tabla de elección; Formato y referencia histórica: Terios / Anihombres; Formato y referencia histórica: Feéricos; Formato y referencia histórica: Ankar; Formato y referencia histórica: Cristálidos; Formato y referencia histórica: Verdantes; Formato y referencia histórica: Micelios; Formato y rescate de semillas Coralios; Cronología complementaria con 11 acontecimientos; Control de duplicación y precedencia del anexo; Aclarar Voluntad del Colmillo en resumen histórico; Glosario: fuente normativa; Índice temático actualizado.
+- Nuevos textos de navegación y cronología:
+
+##### Cómo elegir tu Ascendencia y leer este apartado
+
+Si es tu primera partida, no necesitás memorizar las historias de los doce pueblos para crear tu personaje. Podés comenzar por la tabla de orientación, elegir la familia que más te interese y leer su presentación. Luego buscá **Características raciales** dentro de esa entrada y anotá la opción exacta indicada en tu ficha. Consultá las reglas transversales y el cierre normativo cuando una capacidad remita a ellos. Después continuá con Origen y Trasfondo.
+
+Si preferís conocer el mundo antes de decidir, leé las historias, culturas y tradiciones a tu ritmo. Cada entrada reúne ejemplos de cómo viven sus integrantes, preguntas para construir tu personaje y referencias al capítulo **Historia de Tierra Mágica**. Esas costumbres pueden inspirar tu historia, pero no te obligan a repetirla.
+
+| Familia | Qué podés descubrir | Qué registrás como Ascendencia |
+|---|---|---|
+| Humanos | Elección, diversidad de culturas y legados de Aster. | Humano |
+| Enanos | El Primer Golpe, la vida entre Holdas y la responsabilidad por las obras. | Enano |
+| Élficos | La Savia de Eïra, la separación del pueblo primordial y sus tradiciones. | Elfo |
+| Orcos | El Colmillo de Varkor, los juramentos y la lucha contra el sometimiento. | Orco |
+| Goblinoides | Tres formas de comprender una oportunidad y la historia de sus caminos. | Goblin, Hobgoblin o Bugbear |
+| Terios / Anihombres | Una enorme diversidad de cuerpos, hogares y linajes animales. | Terio/Anihombre; anotá también Linaje, Variedad y Adaptaciones |
+| Feéricos | Cuatro formas de habitar el mundo y una familia de orígenes naturales y sobrenaturales. | Hada, Sátiro, Dríade o Silfo |
+| Ankar | El Umbral, la memoria, los vínculos y el derecho a dejar partir. | Ankar |
+| Cristálidos | Materia consciente, diversidad corporal, arte y relación con la energía arcana. | Cristálido de Matriz Mixta |
+| Verdantes | Vida vegetal consciente, distintos biomas y libertad de elegir dónde vivir. | Verdante; anotá una Adaptación de Bioma |
+| Micelios | Vida fúngica, redes vivas, cooperación y conciencia individual. | Micelio |
+| Coralios | Arrecifes, culturas de costa y tierra adentro, y los misterios del mar. | Coralio |
+
+Las doce familias no equivalen a doce países ni a doce paquetes mecánicos: algunas ofrecen varias opciones registrables. Las características y sus límites se encuentran en las respectivas entradas, no en esta tabla.
+
+### Cronología complementaria de las Ascendencias
+
+Los siguientes episodios permiten localizar la historia de los pueblos sin convertir cada tradición local en un hecho de alcance continental. Las fechas aproximadas indican períodos conocidos de la historia general; no establecen años, lugares o instituciones que todavía permanecen abiertos.
+
+| Período | Acontecimiento o tradición | Relación principal |
+|---|---|---|
+| Edad de los Pactos, tras el Cisma y antes de la Fractura (fecha imprecisa) | Mesas de las Raíces Separadas: recuperación de testimonios y vínculos entre comunidades desplazadas. | Élficos |
+| Edad de los Pactos, después de la Travesía y antes de la Fractura (fecha imprecisa) | Marcas del Camino Cambiante: registro de rutas y cambios comprobados. | Goblinoides |
+| Recomposición posterior a la Fractura (c. -900 a -700 C.) | Cartas de Hogar: procedencia, acogida y reconstrucción de vínculos. | Humanos |
+| Recomposición posterior a la Fractura (c. -900 a -700 C.) | Contienda de las Compuertas: conflictos locales por obras hidráulicas en el Territorio Oriental. | Terios |
+| Recomposición posterior a la Fractura (c. -900 a -700 C.) | Reencuentro de los Filamentos: separación y reencuentro de comunidades independientes de sus redes. | Micelios |
+| Después de la Apertura de los Pasos (fecha imprecisa) | Jornada del Eslabón Abierto: conmemoraciones de la resistencia y sus consecuencias. | Orcos |
+| Últimos años de la Guerra de las Coronas Rotas y primeros tiempos de la Concordia | Expediente de las Voces Cautivas: investigación de la retención espiritual y sus testimonios. | Ankar |
+| Primera Concordia (12 a c. 150 C.) | Jardín de los Cuatro Suelos: espacios adaptados para convivencia entre necesidades distintas. | Verdantes |
+| Siglos de estandarización (c. 150 a 447 C.) | Acuerdos de la Segunda Llave: continuidad, mantenimiento y acceso a infraestructuras. | Enanos |
+| Siglos de estandarización (c. 150 a 447 C.) | Exposición de las Formas Vivas: representación del cuerpo y de la identidad personal. | Cristálidos |
+| Segunda Forja (c. 460 a 612 C.) | Vigilia de las Ramas Marcadas: conflicto y negociación por una obra próxima a una arboleda significativa. | Feéricos |
+
+La cronología esencial precedente recoge el Cisma de la Savia, la Travesía de los Siete Pasos, la Guerra de las Cadenas y la Crisis de Nacre (598 C.), esta última de interés especial para numerosas historias de los Coralios. No se conoce el orden preciso de los episodios que pertenecen a un mismo intervalo. Sus desarrollos completos se encuentran en las secciones de Historia de Tierra Mágica y su contexto narrativo en las entradas de Ascendencias.
+
+- Aplicación y verificación: lectura posterior íntegra del Maestro coincidente con versión preparada y SHA de main; 12 bloques desde «Características raciales» idénticos al registro aprobado y a la versión previa, cierre B5 idéntico, todos los 15 acontecimientos encontrados en cronología esencial o complementaria. Blob previo fd7cd5eb46dbff1e1934a87684344f01f73dcb0c; commit 7d932f0394a5f9c94645037e72a5c0e6454dff21; blob nuevo ef4094717d5d9d492aa494b44489ee9bbbf45f34.
+- Estado: ampliación narrativa 12/12; revisión individual 12/12; auditoría transversal y correcciones editoriales concluidas. Apartado de Ascendencias cerrado **en contenido**, salvo futuras erratas o balance ratificado. I.3 no se da por cerrado porque Origen, Trasfondo y el resto de creación requieren su revisión propia. Próxima unidad RJ-019: desde «Identidad estructurada de creación: Ascendencia, Origen y Trasfondo» / tablas de Origen y Trasfondo hasta el siguiente bloque de creación (verificar límites de páginas en REV-A012 si está disponible y declarar por encabezados si no). Pendientes posteriores: maquetación del libro, comprobación visual y pruebas empíricas; no regenerado PDF/DOCX ni modificado Foundry.
+
