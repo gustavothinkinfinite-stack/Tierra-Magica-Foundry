@@ -3182,3 +3182,83 @@ La Jornada no constituye un pacto sobrenatural, una obligación religiosa, una l
 - Aplicación y verificación: tres inserciones narrativas en ficha Orcos y una subsección histórica dentro de Guerra de las Cadenas. Contenido previo y mecánicas intactos; resto del Maestro sin cambios. Sustitución inversa reproduce versión anterior. Verificación SHA de main y lectura íntegra por blob idéntica. Blob anterior 1342f279de110121586449c8bced09fa01a5d6f9; commit 79af64a1c228aa32a9832de50929b6ccea64c110; blob nuevo 0290d5cb0b3e16f57df73449f5996568ac4eb8d0.
 - Estado: primera pasada 12/12; segunda pasada narrativa 5/12 (Humanos, Enanos, Élficos, Orcos y Coralios; 41,67%), 7 pendientes más auditoría transversal. Próxima unidad RJ-L05: Goblinoides, desde encabezado de p. 10 REV-A012 hasta Terios; preservar Travesía de los Siete Pasos y profundizar culturas de las tres ramas. Capítulo I.3 abierto; PDF/DOCX y Foundry sin cambios.
 
+## RJ-L05 — Goblinoides: segunda pasada de profundidad narrativa (página 10)
+
+- Fecha: 2026-12-01. Aprobación automática conforme a delegación del autor y prioridad de lore.
+- Alcance verificado REV-A012: desde «Goblinoides» p. 10 hasta inmediatamente antes de «Terios / Anihombres» p. 10. Adición histórica en §2 Las Tres Miradas y la Travesía de los Siete Pasos, antes de «De los antiguos pasos a la era arcano-industrial».
+- Interrogador Metódico: precisar identidad independiente de Goblins, Hobgoblins y Bugbears y separar sus tres manifestaciones originarias de tendencias, formación y capacidades.
+- Investigador Resolutivo: cotejo de cosmología Varkor, Tres Miradas, Travesía y Pacto, Fractura, Segunda Forja, Orígenes y ciudades de Edria. Mantener exclusión Kobolds y dejar su cosmología abierta.
+- Creador: Marcas del Camino Cambiante, práctica histórica nueva autorizada de validación local de rutas, señales y registros tras la Travesía, con conflictos por información pública/estratégica y continuidad después de Fractura. Desarrollo de hogares, oficios, costumbres, valores y defectos culturales de los tres pueblos, arquitectura a distintas Escalas, relaciones e interpretación. No se fija localización universal ni fecha puntual.
+- Auditor Adversarial: preservar tres manifestaciones primordiales y comunidades independientes con alianzas/rivalidades variables; no crear jerarquías, mentalidad obligatoria, idioma racial, Sigilo o Ingeniería gratuitos, relés ni capacidades nuevas. Bloque mecánico íntegro, incluido Hobgoblin sin segunda prestación automática. No se certifica balance.
+- Estratega: dar a cada pueblo una identidad cotidiana reconocible y conectada con la historia común, no reducirlo a oficio o función militar. Objeción: convertir observación y coordinación en rasgos de personalidad universales o saber enciclopédico borraría diversidad y requisitos de juego; la tradición nueva es local y exige aprendizaje.
+- Resultados cuantitativos: 1313 → 2438 palabras aproximadas de introducción/lore (+1125, +85,7%), además de subsección histórica adicional. Extensión no sustituye valoración de calidad; maquetación pendiente.
+
+### Adiciones a la ficha
+
+###### Las Marcas del Camino Cambiante
+
+La Travesía no terminó cuando se recuperaron los últimos pasos. Quienes dependían de aquellos corredores debían decidir cómo conservar y transmitir lo aprendido sin confiar ciegamente en mapas que podían quedar anticuados.
+
+En algunas comunidades se desarrollaron las **Marcas del Camino Cambiante**: señales, tablillas y registros que distinguían los trayectos comprobados de aquellos que sólo se conocían por relatos. Indicaban, según las prácticas locales, qué había cambiado, cuándo se había revisado el paso o para qué cargas era transitable. En los refugios, los viajeros podían comparar versiones y añadir sus observaciones.
+
+No todas las comunidades compartían la información con la misma libertad. Algunas consideraban que advertir de un peligro constituía una responsabilidad hacia cualquier viajero; otras reservaban los itinerarios seguros para sus aliados o cobraban por sus mapas. El valor de una información dependía tanto de su utilidad como de la confianza en quien la proporcionaba.
+
+Tras la Fractura del Cielo, numerosas señales antiguas dejaron de ser fiables. Las comunidades que conservaron esta tradición tuvieron que aprender a revisar sus propios conocimientos. En el presente, su memoria puede inspirar prácticas de cartografía, registro de incidentes y verificación de testimonios, sin constituir una lengua racial ni proporcionar acceso gratuito a rutas. Véase «Las Marcas del Camino Cambiante» en Historia de Tierra Mágica.
+
+###### La vida entre los Goblins
+
+En algunos barrios goblin, un espacio pequeño puede albergar hogares, mercados y talleres unidos por pasajes estrechos, escaleras, estantes y zonas de trabajo compartidas. Las dimensiones del mobiliario y de las viviendas pueden adaptarse a sus habitantes, sin que eso implique vivir necesariamente en túneles o espacios improvisados. En comunidades mixtas, diseñar un lugar accesible a personas de Escalas diferentes exige colaboración.
+
+Una costumbre de ciertos talleres consiste en conservar piezas fallidas junto a los modelos terminados. Un aprendiz puede descubrir por qué se abandonó un diseño, proponer reparar un defecto o recuperar una idea que en su momento no funcionó. Otras familias prefieren transmitir un oficio con procedimientos establecidos y desconfían de cambios que puedan comprometer su sustento.
+
+La curiosidad, la iniciativa y la capacidad de resolver un problema con los recursos disponibles son valores reconocibles en muchas tradiciones goblin; también pueden convertirse en imprudencia, exceso de confianza o preferencia por beneficios inmediatos. No todos sus miembros se sienten cómodos improvisando. Hay Goblins meticulosos, conservadores, estudiosos y personas cuya mayor aspiración es una vida tranquila.
+
+En comunidades rurales, estos valores pueden manifestarse en el cuidado de cultivos, la reparación de herramientas y la adaptación de los hogares a estaciones difíciles. Las historias familiares suelen importar tanto como cualquier innovación.
+
+###### La vida entre los Hobgoblins
+
+En algunas poblaciones hobgoblin, aprender a formar parte de un grupo incluye comprender cómo una responsabilidad afecta a quienes cumplen las demás. En vez de limitarse a las órdenes militares, esta idea puede expresarse en la preparación de una fiesta, el cuidado de enfermos, el funcionamiento de un mercado o el sostenimiento de una caravana.
+
+El Relevo Público, practicado en determinados consejos locales, puede incluir el relato de decisiones que no dieron resultado. Hay comunidades donde se valora que un responsable justifique sus decisiones ante sus vecinos; otras prefieren estructuras jerárquicas y consideran que discutir una orden en momentos críticos pone a todos en peligro.
+
+Las tradiciones hobgoblin pueden enfatizar el compromiso, la preparación y el sentido de responsabilidad colectiva. Esos valores también pueden producir rigidez, preocupación excesiva por el orden o desconfianza hacia quienes rechazan los procedimientos establecidos. Algunos hogares cultivan deliberadamente la improvisación, el juego, las artes y la libertad de cuestionar a quienes enseñan.
+
+Una hobgoblin criada en un puerto puede aprender a coordinar mercancías con personas de lenguas distintas; otro, en una comunidad que desconfía de los gobiernos, puede valorar su independencia por encima de cualquier estructura formal. Sus experiencias no se reducen a la obediencia.
+
+###### La vida entre los Bugbears
+
+Las tradiciones de algunas comunidades bugbear valoran observar antes de intervenir. Un relato familiar puede recordar a quien esperó el momento de rescatar viajeros atrapados por una crecida, acompañó en silencio a un enfermo o evitó una pelea que habría puesto en peligro a un grupo. La espera deliberada es distinta de la pasividad y no implica ser reservado por naturaleza.
+
+En hogares vinculados a antiguos caminos y refugios, enseñar a orientarse, reconocer señales y cuidar a quienes viajan puede ser importante. Algunas familias mantienen relatos de cacerías y competiciones, mientras otras celebran obras realizadas en común, trabajos portuarios o actividades artísticas. Una persona de constitución corpulenta puede aprender a moverse con discreción, pero esa formación no nace de su tamaño.
+
+En ciudades de arquitectura pensada para cuerpos más pequeños, los Bugbears pueden contribuir a discusiones sobre la adaptación de viviendas, espacios de trabajo y transportes. No todos desean que su fuerza determine las tareas que se les asignan. Una comunidad puede valorar la paciencia y la intervención precisa o, por el contrario, esperar demostraciones públicas de poder y coraje.
+
+Los Bugbears comparten con otros pueblos experiencias de amistad, familia, crianza y aprendizaje. Un joven puede conservar una tradición de exploración sin querer convertirse en cazador. Una artesana corpulenta puede preferir labores minuciosas a transportar cargas. Una familia que desaparece de un mapa puede dejar una historia tan importante como cualquier hazaña.
+
+###### Relaciones, hogares y disputas en el presente
+
+En Cobravia, talleres goblin y especialistas hobgoblin o bugbear pueden participar en las mismas cadenas de producción, competir por contratos o cuestionar sistemas laborales que consideran injustos. En Verdelinde, personas de los tres pueblos pueden estudiar rutas fluviales o dedicarse a oficios ajenos a la explotación de recursos. Nacariel ofrece un contexto para tradiciones de navegación, mapas y seguros; Risco de Ceniza, un escenario de disputa por información minera y concesiones.
+
+Los Goblinoides conservan lazos religiosos con Varkor y con los pueblos de sus otras Virtudes, sin que ello garantice alianzas con los Orcos. En las sociedades de la Confederación de Kharum y otras regiones, el intercambio entre métodos de mantenimiento, diseño y organización puede generar cooperación y rivalidad. Las relaciones dependen de instituciones y personas, no de una división permanente de Ascendencias.
+
+En ciertos hogares se cuentan las historias de la Brecha, el Conjunto y el Instante a los niños como preguntas: ¿qué alternativa no vimos?, ¿con quién necesitábamos colaborar?, ¿cuándo debimos actuar? Las respuestas pueden ser muy diferentes. Las tres Miradas no son un método sobrenatural de adivinación, ni un argumento para asignar a cada integrante de una familia un papel obligatorio.
+
+Los pactos entre pueblos independientes pueden fallar por algo tan cotidiano como el coste de mantener un refugio, el acceso a un mercado o la propiedad de un registro. Esos conflictos ayudan a representar sociedades con objetivos propios, no tres castas subordinadas a un mismo dirigente.
+
+### Desarrollo histórico incorporado
+
+#### Las Marcas del Camino Cambiante
+
+En los siglos posteriores a la Travesía de los Siete Pasos, algunos participantes del Pacto de las Tres Miradas desarrollaron procedimientos locales para conservar y revisar información sobre los corredores recuperados. Los relatos recuerdan señales de paso, notas sobre obstáculos y registros que permitían distinguir observaciones recientes de noticias transmitidas por viajeros.
+
+Estas prácticas recibieron en ciertas tradiciones el nombre de Marcas del Camino Cambiante. No formaban un único sistema de escritura: cada comunidad podía desarrollar sus convenciones, y los viajeros debían conocerlas o aprenderlas de quienes las utilizaban.
+
+Los acuerdos dieron lugar a disputas. Compartir información sobre un paso podía salvar a viajeros, pero también revelar una ruta utilizada por una comunidad para conservar su independencia. Algunos asentamientos intercambiaban advertencias de peligro sin cobrar; otros protegían mapas y registros por razones comerciales o defensivas. No todas las comunidades cumplían las mismas condiciones.
+
+Después de la Fractura del Cielo, las alteraciones de rutas y territorios volvieron obsoletos numerosos registros. Allí donde persistió la tradición se destacó la necesidad de comprobar información antes de confiar en ella. Durante la era de la Concordia, algunos cartógrafos, administradores de rutas y organizaciones locales recuperaron esa memoria al desarrollar sus propios procedimientos, junto a tradiciones de otros pueblos.
+
+Las Marcas no establecen una red internacional vigente, una lengua universal ni un beneficio racial. La historia de sus diferentes usos ilustra cómo una información puede servir para cooperar, competir o ejercer control, y cómo cambia su valor cuando dejan de cumplirse las condiciones en que fue obtenida.
+
+- Aplicación y verificación: cinco inserciones narrativas en ficha Goblinoides y una subsección histórica. Contenido previo conservado, bloque mecánico idéntico; resto del Maestro intacto. Sustitución inversa reproduce versión anterior. Lectura posterior íntegra idéntica por blob y SHA de main. Blob anterior 0290d5cb0b3e16f57df73449f5996568ac4eb8d0; commit 5e0522152f96be384f7999847c48cdbc28953723; blob nuevo becdc4cb557a27fbe26737a48c72f21ee6a09eb0.
+- Estado: primera pasada 12/12; segunda pasada narrativa 6/12 (Humanos, Enanos, Élficos, Orcos, Goblinoides y Coralios; 50%), 6 pendientes más auditoría transversal. Próxima unidad RJ-L06: Terios/Anihombres, desde encabezado de p. 10 REV-A012 hasta antes de Feéricos en p. 11; prioridad alta, ampliar historia propia, Territorio Oriental (macrogeografía aprobada, sociedades de inspiración japonesa feudal), culturas y linajes sin fijar soberanías o fronteras no ratificadas. Capítulo I.3 abierto; PDF/DOCX y Foundry sin cambios.
+
