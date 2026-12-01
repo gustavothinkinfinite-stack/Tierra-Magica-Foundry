@@ -167,37 +167,114 @@ Tampoco se tira para convertir en posible algo que la situación establece como 
 
 ### Ventaja y Desventaja
 
-Con Ventaja se tiran 3d10 y se conservan los dos dados más altos. Con Desventaja se conservan los dos más bajos. Varias fuentes de Ventaja no se acumulan entre sí y lo mismo ocurre con Desventaja. Una Ventaja y una Desventaja se cancelan.
+A veces, las circunstancias favorecen o dificultan una acción de forma especial. Cuando una regla o situación concede Ventaja o Desventaja, se tiran tres dados de diez caras (3d10) en lugar de dos.
+
+- **Ventaja:** conservá los dos resultados más altos.
+- **Desventaja:** conservá los dos resultados más bajos.
+
+Por ejemplo, si obtenés 8, 3 y 6, con Ventaja sumás 8 + 6 = 14; con Desventaja, 3 + 6 = 9. Después añadís los valores y modificadores correspondientes a la prueba.
+
+Varias fuentes de Ventaja se consideran una sola Ventaja. Lo mismo ocurre con Desventaja. Si están presentes ambas, se cancelan y la prueba se realiza normalmente con 2d10, sin importar cuántas fuentes haya de cada una.
 
 ### Hazañas y Pifias
 
-Una **Hazaña** ocurre cuando los dos dados conservados muestran 10 y 10 naturales. Una **Pifia** ocurre cuando muestran 1 y 1 naturales. Con Ventaja o Desventaja sólo cuentan los dados finalmente conservados.
+Una **Hazaña** ocurre cuando los dos dados conservados muestran 10 y 10 naturales. Una **Pifia** ocurre cuando muestran 1 y 1 naturales.
 
-Primero se determina éxito o fallo por el total y después se interpreta el resultado extraordinario. Una Hazaña no convierte automáticamente un fallo en éxito y una Pifia no convierte automáticamente un éxito en fallo.
+Sólo cuenta lo que muestran los dados conservados, sin añadir Atributos, Habilidades ni modificadores para reconocer una Hazaña o Pifia.
+
+Primero determiná el éxito o el fallo de acuerdo con el criterio de resolución de la prueba. En una prueba contra una Dificultad, compará el total con la DF. Después interpretá el resultado extraordinario.
+
+**Regla universal:** una Hazaña nunca convierte un fallo en éxito, y una Pifia nunca convierte un éxito en fallo.
+
+Esta regla se aplica a todo el sistema. Sus consecuencias deben ser coherentes con la acción intentada y la situación.
+
+Por ejemplo, un personaje puede fallar al intentar abrir un mecanismo complejo y, gracias a una Hazaña, descubrir una pista útil sin llegar a abrirlo.
+
+También puede superar una prueba con una Pifia: alcanza su objetivo, pero puede sufrir una complicación apropiada.
 
 ### Margen y grados de resultado
 
-Cuando una regla necesita medir el margen: Ajustado 0-4; Claro 5-9; Dominante 10+. El margen no tiene que calcularse en todas las pruebas.
+Cuando una regla requiere medir el grado de éxito, restá la Dificultad al total de una prueba exitosa:
+
+**Margen de éxito = total de la prueba - DF**
+
+| Margen | Grado de éxito |
+|---:|---|
+| 0-4 | Ajustado |
+| 5-9 | Claro |
+| 10+ | Dominante |
+
+Si obtenés un total de 21 contra DF 14, el margen es 7: éxito Claro.
+
+No es necesario calcularlo en todas las pruebas.
 
 ### Ayuda
 
-La ayuda requiere un contribuyente significativo, competencia o método apropiado y una situación en la que ayudar sea realmente posible. Normalmente concede Ventaja. Varias personas ayudando no generan dados adicionales indefinidamente.
+Los personajes pueden colaborar cuando sus acciones aportan algo significativo a la tarea, disponen de la competencia o el método apropiado y realmente pueden intervenir.
+
+La Ayuda normalmente concede **Ventaja** a quien realiza la prueba.
+
+Por ejemplo, un personaje puede iluminar el interior de un mecanismo y señalar un componente mientras otro lo examina. Si esa colaboración ayuda de forma significativa, puede conceder Ventaja.
+
+Varias personas ayudando no añaden dados adicionales.
 
 ### Repetición
 
-Una prueba idéntica no se repite hasta que exista un cambio significativo: más tiempo, herramientas distintas, información nueva, ayuda pertinente, otra posición, otro método o aceptación de un riesgo/coste diferente.
+Una prueba idéntica no se repite hasta que cambie algo significativo. Si fallás, no podés volver a tirar simplemente para buscar un resultado favorable.
+
+Para realizar una nueva prueba debe existir un cambio significativo:
+
+- Más tiempo.
+- Otras herramientas.
+- Información nueva.
+- Ayuda pertinente.
+- Otra posición.
+- Otro método.
+- La aceptación de un riesgo o coste diferente.
+
+Por ejemplo, si no conseguís abrir una cerradura, repetir exactamente el mismo intento no justifica otra prueba. Conseguir una herramienta apropiada o descubrir información sobre el mecanismo sí podría cambiar la situación.
 
 ### Pruebas enfrentadas
 
-Se reservan para competencia directa entre dos actores cuando no existe una defensa pasiva adecuada. Ambos realizan la prueba pertinente y gana el total mayor. En empate se compara el bono relevante; si persiste, prevalece el statu quo o el defensor según la situación.
+Cuando dos participantes compiten directamente entre sí y no existe una defensa pasiva adecuada, ambos realizan la prueba pertinente. Gana quien obtenga el total mayor.
+
+Si ambos obtienen el mismo total, compará únicamente la suma del **Atributo y la Habilidad** utilizados en cada prueba.
+
+No se tienen en cuenta los dados ni los modificadores circunstanciales u otros modificadores de la prueba en este desempate.
+
+Si el empate persiste, se mantiene la situación anterior o prevalece el defensor, según corresponda.
+
+#### Ejemplo práctico
+
+| | Personaje A | Personaje B |
+|---|---:|---:|
+| Resultado total | 17 | 17 |
+| Atributo | 2 | 2 |
+| Habilidad | 3 | 2 |
+| Bono de desempate | 5 | 4 |
+
+Aunque ambos participantes obtuvieron un resultado total de 17, gana el primero por su bono de 5 frente a 4.
 
 ### Flujo de resolución
 
-Cuando una acción requiere resolución completa, el orden general es: declarar la intención; pagar costes obligatorios; comprobar requisitos; resolver Reacciones válidas; realizar la prueba si corresponde; determinar éxito/fallo y Hazaña/Pifia; aplicar efectos; aplicar consecuencias. Los costes ya pagados no se reembolsan por fallar salvo regla expresa.
+Cuando una acción requiere una resolución completa, se sigue este procedimiento:
+
+1. Declará qué intenta hacer el personaje.
+2. Pagá los costes obligatorios.
+3. Comprobá los requisitos.
+4. Resolvé las Reacciones válidas.
+5. Realizá la prueba, si corresponde.
+6. Determiná éxito o fallo y si hay Hazaña o Pifia.
+7. Aplicá los efectos.
+8. Aplicá las consecuencias.
+
+Los costes ya pagados no se recuperan por fallar, salvo que una regla indique expresamente lo contrario.
 
 ### Ejemplo de juego: una resolución de exploración
 
-Iria, la exploradora del ejemplo de creación, atraviesa con su grupo una zona boscosa inundada. El ejemplo muestra cuándo tirar, Ayuda, Ventaja, Especializaciones, margen y Repetición sin crear reglas nuevas.
+Iria, la exploradora que conoceremos en el capítulo de creación de personajes, atraviesa con su grupo una zona boscosa inundada.
+
+Acompañaremos sus decisiones para comprender cuándo se realiza una prueba, cómo intervienen la Ayuda, la Ventaja y las Especializaciones, qué representa el margen y cuándo puede repetirse un intento.
 
 Primero consulta un mapa propio para confirmar una ruta que conoce y dispone de tiempo suficiente. No existe incertidumbre significativa: el Director no pide tirada.
 
