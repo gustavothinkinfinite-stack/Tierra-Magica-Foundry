@@ -5294,6 +5294,10 @@ Un caballo puede desplazarse mucho más rápido durante períodos breves, pero n
 
 La velocidad de un grupo la determina normalmente **el miembro, montura o vehículo más lento que deba permanecer con el grupo**.
 
+Antes de estimar una llegada, distinguí la distancia prevista de la distancia realmente recorrida. Una ruta debe existir y ser transitable para el grupo; las cifras de jornada son referencias para planificar, no un derecho a recorrer esa distancia aunque se presenten obstáculos, cambios de clima, descansos insuficientes o desvíos.
+
+**Ejemplo de grupo mixto.** Tres viajeros montados acompañan una carreta por una calzada mantenida. Aunque sus caballos de silla puedan sostener 40 km/día en las condiciones de referencia, el grupo que debe permanecer junto a la carreta planifica normalmente 24 km/día. No suma las velocidades ni calcula un promedio. Si se separan, cada grupo debe considerar de nuevo su medio, ruta y logística.
+
 #### Caminos, senderos y campo traviesa
 
 La distancia base se multiplica por la condición del terreno:
@@ -5316,6 +5320,10 @@ A ritmo normal esto produce:
 Una carreta sólo utiliza una distancia de campo traviesa si **las ruedas pueden físicamente atravesar el terreno**. Un bosque sin paso, un lodazal profundo, una pendiente rocosa o un vado imposible pueden detenerla por completo aunque la tabla muestre una referencia numérica.
 
 Un caballo tampoco ignora el terreno: raíces, pendientes, barro, vegetación y necesidad de elegir pasos reducen su ventaja.
+
+**Ejemplo comparativo.** En condiciones ordinarias, una expedición a caballo por sendero firme estima 40 × 0,75 = **30 km** en una jornada normal. Si abandona ese sendero para cruzar terreno difícil, la referencia pasa a 40 × 0,50 = **20 km**. Una carreta no adquiere permiso para cruzar terreno severo porque matemáticamente 24 × 0,25 dé 6 km: primero necesita un paso real compatible con sus ruedas.
+
+Si una jornada combina terrenos distintos, no apliques la distancia diaria completa de cada terreno como si el grupo dispusiera de varias jornadas. Como aproximación para planificar, distribuí el tiempo de desplazamiento efectivo entre los tramos. Por ejemplo, cuatro horas a pie por camino mantenido representan aproximadamente 12 km y otras cuatro horas por terreno difícil representan 6 km, para **18 km** en ocho horas, a ritmo normal y sin demoras. Es una estimación proporcional, no una nueva unidad de resolución obligatoria. La situación real puede modificar el progreso.
 
 #### Efectos de abandonar los caminos
 
@@ -5346,6 +5354,10 @@ Pero normalmente implica:
 
 Salir del camino **no provoca automáticamente un encuentro hostil**. El peligro puede manifestarse como pérdida de tiempo, clima, terreno, recursos, una lesión, una criatura, una patrulla, bandidos o una anomalía mágica según la región.
 
+**Decidir una ruta.** Una expedición a pie puede comparar un recorrido de 48 km por camino mantenido con uno de 30 km por bosque difícil. En condiciones de referencia, el primero exige dos jornadas de 24 km; el segundo requiere dos jornadas de 12 km y parte de una tercera. El bosque podría seguir siendo preferible si el camino atraviesa un puesto de control que el grupo necesita evitar, pero no es automáticamente más rápido. Confirmá además si existe el supuesto atajo, si permite alcanzar el destino y si todo el grupo puede atravesarlo.
+
+El Director presenta los datos que los viajeros pueden conocer razonablemente antes de elegir: tipo de terreno, infraestructura visible, peligros conocidos y posibles restricciones. Una elección informada no elimina los riesgos desconocidos ni garantiza un encuentro determinado.
+
 #### Ritmo de viaje
 
 Antes de comenzar la jornada el grupo declara un ritmo:
@@ -5368,6 +5380,23 @@ Ejemplos sobre camino:
 
 El ritmo se aplica después del modificador de terreno.
 
+#### Cómo calcular la distancia prevista
+
+1. Elegí el medio de desplazamiento que limita al grupo y su distancia base.
+2. Aplicá el multiplicador del terreno efectivo, incluyendo las modificaciones de clima cuando correspondan.
+3. Aplicá el multiplicador del ritmo declarado.
+4. Comprobá las demoras, obstáculos y pruebas que puedan modificar el progreso real conforme a los apartados siguientes.
+
+**Distancia prevista = distancia base × factor de terreno × factor de ritmo.**
+
+| Medio y terreno | Cauteloso | Normal | Rápido |
+|---|---:|---:|---:|
+| A pie, sendero firme | 13,5 km | 18 km | 22,5 km |
+| A caballo, terreno difícil | 15 km | 20 km | 25 km |
+| Carreta, camino mantenido | 18 km | 24 km | 30 km |
+
+Los valores conservan los decimales durante el cálculo y sirven para estimar el progreso, sujeto a la ruta y las reglas de llegada. La Ventaja o Desventaja del ritmo modifica la prueba de Viaje **cuando ésta sea necesaria**. No obliga a tirar en una ruta rutinaria que no presenta incertidumbre. El esfuerzo al final de una jornada completa a ritmo Rápido se comprueba por separado, aunque no haya sido necesaria una prueba de Viaje.
+
 #### Fatiga por ritmo Rápido
 
 Al final de una jornada completa a ritmo Rápido:
@@ -5380,6 +5409,12 @@ Con fallo, la criatura o equipo de viaje aumenta su Fatiga un paso: Fresco → F
 Un resultado Colapsado impide continuar un esfuerzo significativo.
 
 Un Descanso Completo efectivo trata la Fatiga conforme a las reglas normales. El ritmo Rápido es por tanto más peligroso cuando la jornada termina en una situación donde el grupo no puede descansar con seguridad.
+
+**Ejemplo a pie.** Una viajera de VIG 2 y Atletismo Entrenado (+2) completa una jornada a ritmo Rápido. Su prueba de esfuerzo contra DF 14 suma 2d10 + 4. Si los dados suman 9, obtiene 13 y falla: si estaba Fresca, pasa a Fatigada. Si en otra prueba pertinente los dados suman 10, obtiene 14 y tiene éxito; esa prueba no añade un paso de Fatiga, pero tampoco elimina uno previo. Aplicá los modificadores que corresponda en cada situación.
+
+**Ejemplo con montura sin perfil detallado.** Un jinete con AGI 3 y Manejo Entrenado (+2) administra el esfuerzo durante una jornada Rápida. Con dados que suman 8, obtiene 13 contra DF 14 y falla; el fallo se registra como Fatiga del animal cuyo esfuerzo administra, no automáticamente como Fatiga personal del jinete. Si hay un perfil detallado con resistencia apropiada, se utiliza la vía prevista en la regla original.
+
+No confundas la prueba de Viaje del guía con estas pruebas de esfuerzo. La Desventaja concedida por el ritmo Rápido se refiere a la prueba de Viaje; no se traslada automáticamente a todas las demás tiradas de la jornada. Las consecuencias de Fatiga y su recuperación se consultan en el capítulo 10; la llegada a un lugar no garantiza un Descanso Completo efectivo.
 
 #### Marcha forzada
 
@@ -5397,6 +5432,18 @@ A pie se usa normalmente VIG + Atletismo. Para monturas o equipos de tiro se usa
 Con fallo, aumenta la Fatiga un paso.
 
 El núcleo normal sólo contempla **hasta dos bloques adicionales** —12 horas totales de desplazamiento—. Superar ese límite es una situación excepcional y puede impedir un Descanso Completo, agotar animales o producir consecuencias adicionales según las condiciones.
+
+**Calcular una ampliación de jornada.** El incremento por cada bloque se calcula sobre la distancia de una jornada **normal** ya modificada por terreno, no sobre la distancia de ritmo Rápido ni sobre la suma del bloque anterior. Por ejemplo, a pie por sendero firme la jornada normal es 24 × 0,75 = 18 km. Cada bloque adicional aporta aproximadamente 18 × 0,25 = 4,5 km.
+
+| Jornada a ritmo Normal | Progreso previsto | Pruebas por bloques adicionales |
+|---|---:|---|
+| 8 horas | 18 km | Ninguna por marcha forzada |
+| 10 horas | 22,5 km | DF 14 |
+| 12 horas | 27 km | DF 14 y DF 16 |
+
+Las cifras suponen que el grupo puede completar cada bloque. Si una criatura Fresca falla el primer bloque, se vuelve Fatigada. En la siguiente prueba de esfuerzo físico prolongado aplica la Desventaja de Fatigado cuando corresponda, según el capítulo 10. Si falla el segundo bloque, pasa a Exhausta. Una criatura que ya está Exhausta y falla una prueba pertinente pasa a Colapsada y no puede continuar ese esfuerzo significativo. Una prueba exitosa no recupera la Fatiga existente. No se garantiza la distancia estimada cuando el grupo no puede terminar el trayecto.
+
+La elección de ritmo y las horas adicionales representan decisiones diferentes. No omitas la prueba de esfuerzo de una jornada completa Rápida cuando corresponda por el hecho de realizar las pruebas de bloques adicionales; tampoco aumentes las horas por el simple hecho de elegir ritmo Rápido. Las reglas del esfuerzo, la situación de las monturas y las posibilidades reales de descanso siguen aplicándose.
 
 #### Prueba de Viaje
 
