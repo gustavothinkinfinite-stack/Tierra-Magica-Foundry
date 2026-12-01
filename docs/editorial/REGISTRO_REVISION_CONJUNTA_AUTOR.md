@@ -730,3 +730,128 @@ Voluntad del Colmillo no concede Ventaja, no elimina la condición que originó 
 Un Orco no obtiene Intimidación, competencia marcial ni una conducta violenta por nacimiento.
 
 - Estado: pendiente aprobación e incorporación. I.3 abierto; no se modifica Maestro, PDF/DOCX ni implementación.
+
+
+## RJ-007 — Revisión ampliada de Ascendencias: Humanos (propuesta)
+
+- Decisión del autor: integrar el lore ampliado y las reglas en cada Ascendencia; retomar Humanos con el Consejo de los 5. Esta aprobación modifica el criterio editorial, no aprueba automáticamente las nuevas redacciones.
+- Alcance: REV-A012, p. 8 desde Humanos y continuación al principio de p. 9 hasta antes de Enanos. Las reglas generales de Ascendencias conservan su aprobación. La propuesta RJ-006 (Enanos, Élficos y Orcos) sigue sin aprobar ni aplicar y deberá adaptarse al criterio ampliado.
+- Fuentes: Manual Maestro, blob b94b5e3418bb511013d7a1fd47dc3c208873f559, §3 Humanos (líneas 448–497), §29 Aster y la Primera Elección y Anexo Canónico de las doce ascendencias (18-11-2026, líneas 13714–13760); referencia editorial Pathfinder 2e Reglas básicas, capítulo 2 (archivo aportado), sin traslado de mecánicas ni canon ajeno.
+- Consejo: distinguir mito de hecho, evitar fechas/estaturas/edades y compatibilidad interespecie no definidos, integrar identidad y cultura antes de reglas, mantener íntegros los términos cuantificados previamente aprobados. Riesgo: crecimiento y duplicación del contenido. Se recomienda una fuente operativa única; la futura consolidación del anexo y referencias cruzadas requiere verificación de cobertura y aprobación, no eliminación anticipada. No implica maquetación fija de dos páginas.
+- Redacción propuesta (no aplicada):
+
+##### Humanos
+
+**Hijos del Camino**
+
+*«Ningún camino existe hasta que alguien decide recorrerlo.»* — Máxima atribuida a las tradiciones de Aster.
+
+Los Humanos son herederos de la Primera Elección. Su historia no está ligada a un único destino, sino a las posibilidades que se abren ante cada decisión. Desde quienes recorren territorios desconocidos hasta quienes dedican su vida a construir, enseñar o cuidar de otros, todos pueden dejar una huella en el mundo.
+
+###### La Primera Elección
+
+Aster, Señor de las Mil Sendas, encarna la Elección. Las antiguas tradiciones cuentan que reunió barro, agua, minerales, fibras vegetales y sangre de criaturas vivientes para dar forma al primer Humano.
+
+Cuando las demás deidades preguntaron qué don concedería a su creación, Aster respondió: «Ninguno».
+
+Al despertar al primer Humano, no le asignó una misión. En lugar de señalarle un destino, le preguntó qué quería hacer.
+
+El Humano contempló el horizonte.
+
+—Quiero saber qué hay allí.
+
+—Ve y descúbrelo —respondió Aster.
+
+Aquel acontecimiento es conocido como la Primera Elección. Los detalles del relato pueden entenderse de manera literal o simbólica. Su significado es que la Humanidad nació sin una especialización primordial dominante, no que los demás pueblos carezcan de libertad para elegir.
+
+###### Una Humanidad, innumerables historias
+
+Aster creó una sola Humanidad. No existen subrazas humanas divinas originales. Con el transcurso de las generaciones, migraciones, climas, culturas, mezclas poblacionales, magia, religión, guerras, aislamiento, alimentación, historia y adaptación dieron origen a una gran diversidad de pueblos y costumbres.
+
+Los Humanos participan, junto con otras ascendencias, de la construcción de la civilización arcano-industrial de Tierra Mágica. Sus vidas pueden transcurrir entre aldeas, universidades, talleres, puertos, ferrocarriles o grandes ciudades, sin que ninguna de esas formas de vida les pertenezca en exclusiva.
+
+###### Apariencia y naturaleza
+
+Los Humanos poseen una anatomía humanoide ordinaria, con gran diversidad de estaturas, complexiones, rasgos faciales, cabellos y tonalidades de piel. Necesitan alimento, agua, aire y descanso. Comparados con determinados pueblos longevos, sus vidas son relativamente breves.
+
+El Don sin Forma expresa su amplitud de posibilidades, no una superioridad biológica. Su nacimiento no les proporciona por sí solo fuerza extraordinaria, longevidad, sentidos sobrenaturales ni resistencia especial.
+
+###### Sociedad y cultura
+
+No existe una cultura humana universal. Dos Humanos de regiones distantes pueden compartir menos costumbres que un Humano y un Enano que crecieron juntos. En Valdoria, Erelia, Kharum o las ciudades portuarias, la identidad de una persona está marcada por su entorno, sus relaciones y sus propias decisiones.
+
+La Ascendencia describe de qué pueblo procede tu personaje; el Origen, su entorno cultural; el Trasfondo, sus experiencias; y las Habilidades, aquello que aprendió a hacer. Su nacimiento no determina su profesión, lengua, religión ni moralidad.
+
+###### Aster y las Cinco Sendas
+
+Las tradiciones asterianas representan la Elección mediante cinco grandes imágenes:
+
+- **El Camino:** explorar, descubrir y abrir nuevas rutas.
+- **La Mano:** crear, construir y reparar.
+- **La Voz:** enseñar, negociar y organizar voluntades.
+- **La Mirada:** observar, investigar y comprender.
+- **La Huella:** transmitir conocimiento, memoria y obras a las generaciones futuras.
+
+Estas Sendas no son castas, profesiones ni poderes especiales. Una persona puede seguir varias, cambiar de rumbo o no identificarse con ninguna. Tampoco todos los Humanos veneran a Aster.
+
+Como ejemplos de posibles costumbres locales, algunas comunidades pueden mantener Casas de Relevo para continuar obras inconclusas, Círculos de Horizonte para registrar descubrimientos y preguntas pendientes, Mesas de Segunda Firma para revisar acuerdos heredados o Talleres de Preguntas donde se estudian los errores del pasado. No son instituciones universales ni conceden beneficios mecánicos por nacimiento.
+
+###### La urgencia y el legado
+
+Una tradición cuenta que Aster contempló la muerte de un Humano que había dejado una obra sin terminar. Por un instante creyó haber creado un pueblo condenado a abandonar todo aquello que comenzaba. Entonces otro Humano recogió las herramientas del fallecido, consultó sus notas y continuó su trabajo.
+
+De ese relato nace la idea del Legado: una vida puede terminar mientras aquello que transmite perdura. Una familia, una ciudad, una obra o un descubrimiento pueden atravesar generaciones. También pueden hacerlo una injusticia, una deuda o una guerra.
+
+La posibilidad de elegir no garantiza que las decisiones sean buenas. La libertad implica responsabilidad por sus consecuencias.
+
+###### Interpretar a un Humano
+
+Tu personaje puede ser una exploradora que desea conocer lugares que nadie de su comunidad ha visitado, un aprendiz empeñado en continuar el trabajo de su maestra, una mediadora que intenta reconciliar comunidades enfrentadas o alguien que ha decidido abandonar las expectativas de su familia.
+
+También puede buscar fortuna, poder, conocimiento, redención o simplemente un lugar al que pertenecer. No necesita ser ambicioso, aventurero ni religioso para expresar su identidad.
+
+**Semilla de aventura:** heredaste el mapa de alguien que nunca regresó. La última anotación indica a quién pedir permiso antes de entrar.
+
+###### Características raciales
+
+| Característica | Valor |
+|---|---|
+| Escala | Mediana |
+| Movimiento | 6 |
+| Anatomía y sentidos | Humanoides ordinarios |
+
+###### Don sin Forma
+
+Durante la creación, elegí gratuitamente una de estas dos opciones:
+
+- Un Rasgo General Significativo compatible.
+- Dos Rasgos Generales Menores compatibles.
+
+Esta elección se suma a los 3 PR generales de creación; no los consume ni se convierte en PR adicionales intercambiables. La anatomía y la situación del personaje deben justificar los Rasgos elegidos.
+
+| Rasgos Menores compatibles por defecto | Clasificación |
+|---|---|
+| Sentido Agudo | Menor (1 PR) |
+| Trepador Natural | Menor (1 PR) |
+| Afinidad Sobrenatural | Menor (1 PR) |
+| Resistencia Ambiental Menor | Menor (1 PR) |
+
+| Rasgos Significativos compatibles por defecto | Clasificación |
+|---|---|
+| Visión en la Oscuridad | Significativo (2 PR) |
+| Resistencia Ambiental Significativa | Significativo (2 PR) |
+
+La clasificación se utiliza para las opciones gratuitas de Don sin Forma. No modifica el coste normal de los Rasgos ni transforma el Don en una reserva de PR. La elección gratuita no paga mejoras posteriores del Rasgo.
+
+**Límites:** Don sin Forma no puede utilizarse para aumentar Atributos, Ataque, Defensa, daño, Protección, Vida o Maná. Tampoco concede Rasgos raciales, Familiar Mágico, Vínculo Divino, Pactos, Fuentes mágicas especiales ni Rasgos cuyo acontecimiento de ficción todavía no haya ocurrido. No permite combinar un Significativo con un Menor ni duplicar beneficios para acumular bonificaciones.
+
+**Ejemplos de elección:**
+
+- Una exploradora de cavernas elige Visión en la Oscuridad, si su anatomía y su historia lo justifican.
+- Un explorador elige Sentido Agudo y Trepador Natural, si ambos Rasgos son compatibles y están justificados.
+
+En ambos casos, el personaje conserva sus 3 PR generales y adquiere sus Habilidades mediante los procedimientos normales de creación.
+
+**Para crear tu personaje:** el Don sin Forma no sustituye los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales ni el presupuesto de equipo. La elección se realiza durante la creación y no se modifica libremente después. Consultá las descripciones de los Rasgos Generales para conocer sus efectos, requisitos y límites.
+
+- Estado: pendiente aprobación expresa de la ficha ampliada de Humanos. No se modifica Maestro, anexo, PDF/DOCX ni implementación.
