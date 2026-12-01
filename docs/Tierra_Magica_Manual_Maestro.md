@@ -4865,15 +4865,80 @@ Estos ejemplos cierran el procedimiento de progresión: las compras dependen sim
 
 ## 5. Rasgos y Puntos de Rasgo
 
-Los Rasgos representan propiedades persistentes del personaje que no encajan como entrenamiento ordinario. En creación se dispone de **3 PR**, separados de los PD y **adicionales al paquete racial jugable**. Los PR y los PD no se convierten entre sí. Un Rasgo puede ser Innato, Adquirido, Vincular o Condicional. Los Rasgos negativos no generan PR adicionales.
+Los **Rasgos** representan propiedades persistentes del personaje que no encajan como entrenamiento ordinario. Pueden expresar una anatomía particular, una adaptación, un vínculo sobrenatural o una condición que distingue al personaje de otros de su misma Ascendencia.
+
+Una Habilidad indica qué sabe hacer el personaje; un Rasgo describe una propiedad que posee o una relación que puede tener efectos concretos. Por ejemplo, Anfibio permite respirar aire y agua ordinarios, pero no convierte al personaje en nadador entrenado. Para resolver una travesía bajo el agua todavía debe comprobar las reglas de Movimiento, Natación y los peligros correspondientes.
+
+### Tipos de Rasgo
+
+| Tipo | Qué representa | Ejemplo |
+|---|---|---|
+| Innato | Una propiedad propia de la naturaleza o constitución del personaje. | Sentido Agudo. |
+| Adquirido | Una propiedad incorporada mediante una transformación, acontecimiento o intervención. | Prótesis Mayor. |
+| Vincular | Una relación con una entidad, ser o poder que tiene condiciones propias. | Vínculo Divino o Familiar Mágico. |
+| Condicional | Una propiedad cuyo efecto depende de una condición definida. | Se aplica según la entrada que establezca esa condición. |
+
+El tipo ayuda a interpretar la ficción, pero no concede efectos, costes alternativos ni permiso de adquisición por sí mismo. Un Rasgo Adquirido puede estar disponible en creación si su historia y su entrada lo permiten; uno Vincular puede depender de una condición o un compromiso. La ficha debe reflejar las condiciones concretas de cada entrada.
+
+### Presupuesto de Puntos de Rasgo
+
+En creación estándar de nivel 1 se dispone de **3 PR**, adicionales al paquete racial jugable y separados de los 25 PD. Los Puntos de Rasgo no se convierten en Puntos de Desarrollo ni viceversa. Los Rasgos negativos no generan PR adicionales.
+
+| Clasificación de referencia | Coste ordinario |
+|---|---:|
+| Menor | 1 PR |
+| Significativo | 2 PR |
+| Mayor | 3 PR |
+| Excepcional | 4+ PR |
+
+El coste y la disponibilidad efectivos son los que figuran en la entrada de cada Rasgo. Una opción Excepcional de 4 PR, como Vuelo Natural, no puede adquirirse con los 3 PR ordinarios, aunque sobren PD, existan dificultades narrativas o el personaje renuncie a otras compras.
+
+#### De dónde proviene una propiedad
+
+| Fuente | Cómo se obtiene |
+|---|---|
+| Capacidad del paquete de Ascendencia | Se aplica según la entrada de la Ascendencia jugable, sin descontar PR generales. |
+| Rasgo General | Se adquiere con los PR disponibles y las condiciones de su entrada. |
+| Elección gratuita concedida por capacidad racial | Se aplica exactamente según la capacidad que la concede; no crea puntos intercambiables. |
+| Adquisición posterior o concesión expresa | Requiere una regla o concesión válida que indique cómo se obtiene; no forma parte de la creación estándar. |
+
+No vuelvas a pagar por una propiedad equivalente que la Ascendencia ya concede ni dupliques su beneficio. Un Rasgo General puede ampliar una capacidad racial sólo cuando su propia regla describa expresamente esa mejora. Tener dos propiedades con nombres diferentes no implica que sean acumulables: comprobá sus efectos y límites.
+
+Por ejemplo, un personaje Humano cuyo concepto justifique Don sin Forma puede elegir gratuitamente Sentido Agudo y Trepador Natural, ambos Menores compatibles, y mantener sus **3 PR generales**. Si decide adquirir Vínculo Divino por 2 PR y Afinidad Sobrenatural por 1 PR, consume esos 3 PR y debe cumplir las elecciones y condiciones de cada entrada. Don sin Forma no equivale a recibir otros 2 PR para pagar un Vínculo Divino ni permite duplicar Sentido Agudo. Consultá la compatibilidad específica al final de este capítulo y la entrada de Humano.
+
+### Adquirir y registrar un Rasgo
+
+1. Consultá las propiedades que ya concede la Ascendencia y cualquier elección gratuita aplicable.
+2. Seleccioná una entrada marcada como **Disponible en creación** y comprobá que el concepto, anatomía, vínculo o historia satisfagan las condiciones indicadas.
+3. Elegí el grado cuando corresponda y anotá las decisiones exigidas por esa entrada.
+4. Descontá el coste de los PR generales, salvo que una regla expresa conceda el Rasgo sin consumirlos.
+5. Registrá el efecto operativo y sus límites y actualizá únicamente los valores de ficha que se vean afectados.
+
+Por ejemplo, Resistencia Ambiental Significativa (frío) cuesta 2 PR y Anfibio cuesta 1 PR. Si un personaje reúne las condiciones de ambos, consume sus 3 PR. La primera concede Ventaja en las pruebas de VIG para resistir la exposición al frío definida; la segunda permite respirar aire y agua ordinarios. La combinación no elimina los peligros del agua fría ni entrega inmunidad ambiental.
+
+#### Adquisición después de la creación
+
+Los 3 PR iniciales no se renuevan por alcanzar un nuevo nivel. Los costes en PR del catálogo tampoco establecen automáticamente un precio en PD. Para incorporar un Rasgo posteriormente, aplicá únicamente una regla expresa de acceso y coste o una concesión válida.
+
+Familiar Mágico constituye una excepción cuantificada: cuesta 3 PR durante creación, o 6 PD si se adquiere posteriormente mediante progresión con justificación narrativa de vínculo. Su desarrollo comienza en Vínculo I y utiliza las reglas del capítulo 14. No extrapoles esa relación para calcular el precio de otros Rasgos. Para el presupuesto de desarrollo y el recálculo posterior, consultá el capítulo 4.
 
 ### Regla de autosuficiencia
 
-Una opción de Rasgo presentada como **Disponible en creación** debe indicar coste, elección obligatoria, efecto, límites y apilamiento suficientes para escribirla en la ficha sin inventar una regla adicional.
+Una opción de Rasgo presentada como **Disponible en creación** debe indicar coste, elección obligatoria cuando corresponda, efecto, límites y apilamiento suficientes para escribirla en la ficha sin inventar una regla adicional.
 
-Cuando un Rasgo exige elegir un sentido, peligro, afinidad, deidad, juramento, entidad o forma corporal, esa elección se registra al adquirirlo y no puede cambiarse entre escenas.
+Cuando un Rasgo exige elegir un sentido, peligro, afinidad, deidad, juramento, entidad o forma corporal, esa elección se registra al adquirirlo y no puede cambiarse entre escenas. Un mismo Rasgo no puede adquirirse dos veces salvo que su entrada diga que posee grados. Los grados no deben sumarse cuando la entrada establece que se reemplazan; cualquier desarrollo posterior requiere su propia regla. Un paquete racial y un Rasgo que describan exactamente la misma propiedad no se acumulan.
 
-Un mismo Rasgo no puede adquirirse dos veces salvo que su entrada diga que posee grados. Un paquete racial y un Rasgo que describan exactamente la misma propiedad no se acumulan.
+Para comprobar que la entrada queda resuelta, registrá:
+
+- **Nombre, tipo y procedencia:** Rasgo General, paquete racial u otra fuente expresa.
+- **Coste y grado:** PR realmente gastados durante creación o coste de progresión expresamente establecido cuando corresponda.
+- **Elecciones obligatorias:** sentido concreto, exposición, afinidad, deidad y juramento, entidad, Condición, Precio y Consecuencia, perfil u otra elección que exija la entrada.
+- **Efecto y límites:** valor o permiso concreto, situación de aplicación y aquello que expresamente no concede.
+- **Compatibilidad:** relación con otras propiedades de la ficha y condiciones de apilamiento de la entrada.
+
+Por ejemplo, escribir sólo «Resistencia Ambiental» no basta: falta definir exposición y grado. Registrar «Resistencia Ambiental Menor — frío — 1 PR; +1 a pruebas de VIG para resistir esa exposición, sin inmunidad» identifica la elección, el coste y su efecto operativo. Si otra propiedad también protege del frío, consultá las reglas de apilamiento aplicables antes de combinar los beneficios.
+
+El catálogo siguiente fija las opciones y sus efectos. Si una idea de personaje no tiene una entrada que la habilite, su descripción narrativa no crea por sí sola un nuevo efecto mecánico ni un coste. No confundir la posibilidad de narrar una propiedad con la autorización para utilizarla como capacidad de juego.
 
 ### Catálogo operativo de Rasgos
 
