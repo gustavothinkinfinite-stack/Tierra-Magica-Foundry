@@ -3262,7 +3262,7 @@ El ejemplo construye a **Iria**, una exploradora arcana. No es un arquetipo obli
 
 #### 1. Concepto
 
-Iria es una **Elfa** exploradora de ruinas capaz de defenderse con armas ligeras y utilizar Evocación básica. Aplica el paquete Élfico —Escala Mediana, Movimiento 6, Sentidos Élficos y Resonancia de la Savia— sin gastar PD ni sus 3 PR generales.
+Iria es una **Elfa** exploradora de ruinas capaz de defenderse con armas ligeras y utilizar Evocación básica de Fuente **Alma**. Aplica el paquete Élfico —Escala Mediana, Movimiento 6, Sentidos Élficos y Resonancia de la Savia— sin gastar PD ni sus 3 PR generales.
 
 Para cerrar su identidad estructurada elige:
 - **Ascendencia:** Elfo;
@@ -3272,7 +3272,7 @@ Para cerrar su identidad estructurada elige:
 - **Facetas de Trasfondo:** Mapas y notas de campo; Campamentos y suministros;
 - **Idiomas:** Común de Concordia y Ereliano.
 
-Estas elecciones explican qué conoce por experiencia cotidiana, pero no le conceden rangos de Supervivencia, Naturaleza, Investigación ni otra Habilidad.
+Estas elecciones explican qué conoce por experiencia cotidiana, pero no le conceden rangos de Supervivencia, Naturaleza, Investigación ni otra Habilidad. Sus datos narrativos se ilustran en el Paso 8; no sustituyen ninguna compra de este ejemplo.
 
 #### 2. Atributos
 
@@ -3318,13 +3318,13 @@ Compra:
 | Parada | 2 PD |
 | **Subtotal adicional** | **4 PD** |
 
-Ambas Especializaciones son legales porque sus Habilidades madre están Entrenadas. Parada debe cumplir sus requisitos normales al utilizarse.
+Ambas Especializaciones son legales porque sus Habilidades madre están Entrenadas. Parada cuesta 2 PD y exige una Habilidad de armas Entrenada y un arma apropiada al ejecutarse; Iria satisface el requisito de entrenamiento con Armas Ligeras y puede emplearla cuando lleve preparada su espada corta y el ataque sea parable.
 
 PD acumulados hasta aquí: **18**.
 
 #### 5. Disciplina y Hechizos
 
-Como Canalización está Entrenada, Iria puede comprar una Disciplina.
+Iria elige **Alma** como Fuente de su magia personal. Canalización Entrenada le permite adquirir Evocación y cumple la competencia operativa de sus hechizos Directos de grado Menor y Básico. La Fuente no le entrega hechizos gratuitamente.
 
 | Compra | Coste |
 |---|---:|
@@ -3336,18 +3336,18 @@ Como Canalización está Entrenada, Iria puede comprar una Disciplina.
 
 Total final: **18 + 7 = 25 PD**.
 
-Los 25 PD están completamente utilizados y todas las compras mágicas pertenecen a una Disciplina que Iria posee.
+Los 25 PD están completamente utilizados y los tres hechizos pertenecen a Evocación. Los 7 PD de estas compras son costes de aprendizaje, no Maná de lanzamiento.
 
 #### 6. Rasgos
 
 Iria dispone de 3 PR. Como ejemplo elige:
 
 - Visión en la Oscuridad — 2 PR;
-- Sentido Agudo (vista) — 1 PR.
+- Sentido Agudo (olfato) — 1 PR.
 
 Total: **3 PR**.
 
-Los PR no reducen ni aumentan sus 25 PD.
+Los PR no reducen ni aumentan sus 25 PD. Sentido Agudo (olfato) es independiente de Sentidos Élficos, que se limita a detalles naturales sutiles percibidos mediante vista u oído. Visión en la Oscuridad tampoco está incluida en su paquete racial y no añade un bono a PER.
 
 #### 7. Equipo inicial
 
@@ -3365,14 +3365,13 @@ Iria utiliza Compra libre y registra cada objeto:
 | Catalejo | 1 o |
 | Gancho de escalada | 3 p |
 | Provisiones para 7 días | 2 p |
-| Combustible de iluminación para 5 noches | 2 p |
 | Estuche impermeable de mapas/documentos | 5 p |
 | Materiales de escritura | 2 p |
-| **Total** | **10 o 5 p = 1.050 c** |
+| **Total** | **10 o 3 p = 1.030 c** |
 
-No supera los **2.000 c** de PEI. Los **950 c** de PEI restantes se descartan al cerrar la creación. Después recibe **2 o = 200 c de Reserva líquida**, que sí se anotan como dinero disponible.
+No supera los **2.000 c** de PEI. Los **970 c** de PEI restantes se descartan al cerrar la creación. Después recibe **2 o = 200 c de Reserva líquida**, que sí se anotan como dinero disponible.
 
-La armadura ligera queda equipada. La espada corta es su arma cuerpo a cuerpo principal y la daga queda como arma de respaldo.
+La armadura ligera queda equipada. La espada corta es su arma cuerpo a cuerpo principal y la daga queda como arma de respaldo. Registra una unidad de cada artículo y siete raciones diarias de provisiones. La Compra libre presupone que el catálogo es accesible en la campaña; si no lo es, debe ajustar las compras. No compra combustible sin un dispositivo de iluminación compatible: utiliza Luz Arcana o su Rasgo de Visión en la Oscuridad dentro de sus respectivos límites.
 
 #### 8. Valores derivados y ataques
 
@@ -3380,15 +3379,15 @@ Armas Ligeras está Entrenada, por lo que el rango marcial defensivo de Iria es 
 
 Su ficha final registra:
 
-- Vida máxima **14**;
-- Maná máximo **12**;
+- Vida máxima **14** = 10 + 2 × VIG 2;
+- Maná máximo **12** = 6 + 3 × VOL 2;
 - Defensa **15** = 11 + AGI 3 + Bono Defensivo 1;
 - Defensa de Maniobra **15**;
 - Defensa Corporal **13**;
 - Defensa Mental **13**;
 - Protección **1** por armadura ligera;
 - Iniciativa **2d10 + 2**;
-- Movimiento **6**;
+- Movimiento **6** y Escala **Mediana** por Ascendencia;
 - umbral informativo de Daño Grave **7**;
 - Reserva líquida **2 o**.
 
@@ -3396,13 +3395,16 @@ Ataques y respuestas preparados:
 
 - **Espada corta:** ataque **2d10 + 5** = AGI 3 + Armas Ligeras 2; Daño **5** = base 4 + FUE 1; Pen 0.
 - **Daga:** ataque **2d10 + 5**; Daño **3**; Pen 0.
-- **Proyectil Ígneo:** ataque **2d10 + 4** = INT 2 + Canalización 2 contra Defensa; Daño 6, Pen 2, pagando su Maná.
+- **Luz Arcana:** 2 Maná; crea luz real en un punto u objeto hasta 3 espacios, ilumina aproximadamente 4 espacios durante una Escena. No detecta magia ni revela invisibilidad.
+- **Proyectil Ígneo:** Acción, 3 Maná; ataque **2d10 + 4** = INT 2 + Canalización 2 contra Defensa; alcance Medio, Daño 6, Pen 2.
 - **Parada:** Reacción contra un ataque cuerpo a cuerpo parable; Defensa **17** contra ese ataque.
-- **Barrera Cinética:** Reacción; +2 Defensa contra el ataque declarado según su entrada.
-- **Sentido Agudo (vista):** +1 PER sólo cuando distinguir detalles visuales sutiles sea determinante.
-- **Visión en la Oscuridad:** funciona hasta 6 espacios conforme al Rasgo.
+- **Barrera Cinética:** Reacción, 3 Maná; +2 Defensa normal contra el ataque declarado (17 si parte de Defensa 15), se consume al resolverlo. No puede gastar la misma Reacción en Parada y Barrera Cinética.
+- **Sentido Agudo (olfato):** +1 PER sólo cuando distinguir detalles olfativos sutiles sea determinante.
+- **Sentidos Élficos:** +1 PER únicamente si distinguir detalles naturales sutiles mediante vista u oído es determinante; no cambia Iniciativa ni el Atributo base.
+- **Resonancia de la Savia:** permite advertir alteraciones mágicas significativas que afectan lo vivo en un ámbito razonablemente perceptible; no identifica su causa.
+- **Visión en la Oscuridad:** distingue formas, movimiento, obstáculos y criaturas hasta 6 espacios en oscuridad mundana completa; no distingue colores ni detalles finos sin luz.
 
-Con esto no queda ningún valor de combate básico del ejemplo pendiente de “calcular después”.
+**Ejemplo de resolución:** si Iria usa Proyectil Ígneo contra Defensa 15 y obtiene 6 y 5 en sus dados, el total es 15 (11 + 4) y alcanza la Defensa. Contra Protección 3, Pen 2 deja Protección efectiva 1; el daño final es 5 (6 − 1). Si tenía 12 Maná, le quedan 9 después del lanzamiento, incluso si hubiese fallado una tirada válida. Los valores de Defensa y Protección del objetivo son hipotéticos para enseñar el cálculo.
 
 #### 9. Revisión final
 
@@ -3414,11 +3416,11 @@ Iria es legal porque:
 - no posee más de una Habilidad Experta;
 - tiene como máximo 2 Especializaciones por Habilidad madre;
 - posee Canalización Entrenada antes de adquirir Evocación;
-- sólo adquirió una Disciplina;
+- registró Fuente Alma y sólo adquirió una Disciplina, con tres hechizos de grado compatible;
 - gastó exactamente 3 PR;
-- su equipo cuesta 1.050 c y respeta PEI 2.000 c;
+- su equipo cuesta 1.030 c y respeta PEI 2.000 c; los 970 c restantes se descartan y los 200 c de Reserva quedan separados;
 - registró Ascendencia, Origen, Trasfondo, Facetas e idiomas;
-- sus Rasgos tienen elecciones completas;
+- sus Rasgos tienen elecciones completas y no duplican los beneficios élficos;
 - todos sus valores derivados y ataques preparados están escritos;
 - su paquete Élfico está aplicado por separado de PD y PR, y ninguna parte de su cultura, Origen o Trasfondo añadió un bono mecánico oculto.
 
