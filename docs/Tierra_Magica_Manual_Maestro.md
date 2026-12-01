@@ -1134,6 +1134,16 @@ El acontecimiento fue recordado como la Travesía de los Siete Pasos. Inspiró e
 
 El Pacto no creó una autoridad universal. Los pueblos goblinoides conservaron sus identidades y siguieron desarrollando sociedades independientes, alianzas y rivalidades diversas. Tras la Fractura del Cielo y los cambios de los siglos posteriores, sus tradiciones continuaron transformándose hasta la actual era arcano-industrial.
 
+###### Las Marcas del Camino Cambiante
+
+La Travesía no terminó cuando se recuperaron los últimos pasos. Quienes dependían de aquellos corredores debían decidir cómo conservar y transmitir lo aprendido sin confiar ciegamente en mapas que podían quedar anticuados.
+
+En algunas comunidades se desarrollaron las **Marcas del Camino Cambiante**: señales, tablillas y registros que distinguían los trayectos comprobados de aquellos que sólo se conocían por relatos. Indicaban, según las prácticas locales, qué había cambiado, cuándo se había revisado el paso o para qué cargas era transitable. En los refugios, los viajeros podían comparar versiones y añadir sus observaciones.
+
+No todas las comunidades compartían la información con la misma libertad. Algunas consideraban que advertir de un peligro constituía una responsabilidad hacia cualquier viajero; otras reservaban los itinerarios seguros para sus aliados o cobraban por sus mapas. El valor de una información dependía tanto de su utilidad como de la confianza en quien la proporcionaba.
+
+Tras la Fractura del Cielo, numerosas señales antiguas dejaron de ser fiables. Las comunidades que conservaron esta tradición tuvieron que aprender a revisar sus propios conocimientos. En el presente, su memoria puede inspirar prácticas de cartografía, registro de incidentes y verificación de testimonios, sin constituir una lengua racial ni proporcionar acceso gratuito a rutas. Véase «Las Marcas del Camino Cambiante» en Historia de Tierra Mágica.
+
 ###### Goblins
 
 Los Goblins son humanoides de Escala Pequeña, ágiles en espacios donde criaturas mayores tienen dificultades para desplazarse. En muchas sociedades se los reconoce por su capacidad para adaptarse a situaciones cambiantes.
@@ -1143,6 +1153,16 @@ Sus comunidades pueden encontrarse en aldeas agrícolas, talleres, puertos, mina
 Mientras determinadas tradiciones artesanales enanas valoran especialmente la durabilidad de una obra durante generaciones, algunas tradiciones goblin prefieren diseños que puedan repararse, modificarse y mejorarse rápidamente. Ambos enfoques tienen ventajas y limitaciones, y ninguno caracteriza a todos los integrantes de esos pueblos.
 
 Un Goblin no nace sabiendo construir máquinas, preparar sustancias alquímicas o sabotear mecanismos. Esos conocimientos dependen de su aprendizaje.
+
+###### La vida entre los Goblins
+
+En algunos barrios goblin, un espacio pequeño puede albergar hogares, mercados y talleres unidos por pasajes estrechos, escaleras, estantes y zonas de trabajo compartidas. Las dimensiones del mobiliario y de las viviendas pueden adaptarse a sus habitantes, sin que eso implique vivir necesariamente en túneles o espacios improvisados. En comunidades mixtas, diseñar un lugar accesible a personas de Escalas diferentes exige colaboración.
+
+Una costumbre de ciertos talleres consiste en conservar piezas fallidas junto a los modelos terminados. Un aprendiz puede descubrir por qué se abandonó un diseño, proponer reparar un defecto o recuperar una idea que en su momento no funcionó. Otras familias prefieren transmitir un oficio con procedimientos establecidos y desconfían de cambios que puedan comprometer su sustento.
+
+La curiosidad, la iniciativa y la capacidad de resolver un problema con los recursos disponibles son valores reconocibles en muchas tradiciones goblin; también pueden convertirse en imprudencia, exceso de confianza o preferencia por beneficios inmediatos. No todos sus miembros se sienten cómodos improvisando. Hay Goblins meticulosos, conservadores, estudiosos y personas cuya mayor aspiración es una vida tranquila.
+
+En comunidades rurales, estos valores pueden manifestarse en el cuidado de cultivos, la reparación de herramientas y la adaptación de los hogares a estaciones difíciles. Las historias familiares suelen importar tanto como cualquier innovación.
 
 ###### Hobgoblins
 
@@ -1154,6 +1174,16 @@ La diferencia entre coordinar y someter a otros ha sido objeto de debate en nume
 
 No todos los Hobgoblins valoran la obediencia ni aspiran a dirigir a otros. Un Hobgoblin puede improvisar, dedicarse al arte, desconfiar de las autoridades o preferir una vida independiente. La disciplina organizada es una enseñanza cultural, no una competencia innata.
 
+###### La vida entre los Hobgoblins
+
+En algunas poblaciones hobgoblin, aprender a formar parte de un grupo incluye comprender cómo una responsabilidad afecta a quienes cumplen las demás. En vez de limitarse a las órdenes militares, esta idea puede expresarse en la preparación de una fiesta, el cuidado de enfermos, el funcionamiento de un mercado o el sostenimiento de una caravana.
+
+El Relevo Público, practicado en determinados consejos locales, puede incluir el relato de decisiones que no dieron resultado. Hay comunidades donde se valora que un responsable justifique sus decisiones ante sus vecinos; otras prefieren estructuras jerárquicas y consideran que discutir una orden en momentos críticos pone a todos en peligro.
+
+Las tradiciones hobgoblin pueden enfatizar el compromiso, la preparación y el sentido de responsabilidad colectiva. Esos valores también pueden producir rigidez, preocupación excesiva por el orden o desconfianza hacia quienes rechazan los procedimientos establecidos. Algunos hogares cultivan deliberadamente la improvisación, el juego, las artes y la libertad de cuestionar a quienes enseñan.
+
+Una hobgoblin criada en un puerto puede aprender a coordinar mercancías con personas de lenguas distintas; otro, en una comunidad que desconfía de los gobiernos, puede valorar su independencia por encima de cualquier estructura formal. Sus experiencias no se reducen a la obediencia.
+
 ###### Bugbears
 
 Los Bugbears son Goblinoides corpulentos, situados en el extremo superior de la Escala Mediana en el paquete jugable básico. Su constitución favorece determinados esfuerzos físicos, en especial el transporte de cargas y la manipulación de objetos pesados.
@@ -1161,6 +1191,16 @@ Los Bugbears son Goblinoides corpulentos, situados en el extremo superior de la 
 Las tradiciones históricas de diversas poblaciones bugbear incluyen la caza, la vigilancia, la aproximación discreta y la emboscada. Su combinación de corpulencia y discreción contradice la idea de que toda criatura poderosa debe afrontar los conflictos mediante la fuerza frontal.
 
 No todos los Bugbears son cazadores, combatientes o exploradores. También pueden dedicarse a la enseñanza, la navegación, la construcción, el arte o cualquier otra profesión. Ser Bugbear no concede por sí solo entrenamiento en Sigilo ni resistencia universal.
+
+###### La vida entre los Bugbears
+
+Las tradiciones de algunas comunidades bugbear valoran observar antes de intervenir. Un relato familiar puede recordar a quien esperó el momento de rescatar viajeros atrapados por una crecida, acompañó en silencio a un enfermo o evitó una pelea que habría puesto en peligro a un grupo. La espera deliberada es distinta de la pasividad y no implica ser reservado por naturaleza.
+
+En hogares vinculados a antiguos caminos y refugios, enseñar a orientarse, reconocer señales y cuidar a quienes viajan puede ser importante. Algunas familias mantienen relatos de cacerías y competiciones, mientras otras celebran obras realizadas en común, trabajos portuarios o actividades artísticas. Una persona de constitución corpulenta puede aprender a moverse con discreción, pero esa formación no nace de su tamaño.
+
+En ciudades de arquitectura pensada para cuerpos más pequeños, los Bugbears pueden contribuir a discusiones sobre la adaptación de viviendas, espacios de trabajo y transportes. No todos desean que su fuerza determine las tareas que se les asignan. Una comunidad puede valorar la paciencia y la intervención precisa o, por el contrario, esperar demostraciones públicas de poder y coraje.
+
+Los Bugbears comparten con otros pueblos experiencias de amistad, familia, crianza y aprendizaje. Un joven puede conservar una tradición de exploración sin querer convertirse en cazador. Una artesana corpulenta puede preferir labores minuciosas a transportar cargas. Una familia que desaparece de un mapa puede dejar una historia tan importante como cualquier hazaña.
 
 ###### Sociedad y cultura
 
@@ -1171,6 +1211,16 @@ La expansión arcano-industrial ofrece nuevas oportunidades para quienes estudia
 Como ejemplos de posibles costumbres locales, algunos talleres pueden celebrar la Prueba de Revisión: antes de inaugurar una máquina, invitan a otra persona a señalar su fallo más peligroso. En ciertos consejos puede practicarse el Relevo Público, donde los responsables salientes entregan sus registros, incluidos sus errores. No son instituciones universales ni conceden bonificaciones gratuitas.
 
 El Origen y el Trasfondo de tu personaje determinan su entorno cultural y sus experiencias; su Ascendencia no establece una lengua, profesión o lealtad obligatoria.
+
+###### Relaciones, hogares y disputas en el presente
+
+En Cobravia, talleres goblin y especialistas hobgoblin o bugbear pueden participar en las mismas cadenas de producción, competir por contratos o cuestionar sistemas laborales que consideran injustos. En Verdelinde, personas de los tres pueblos pueden estudiar rutas fluviales o dedicarse a oficios ajenos a la explotación de recursos. Nacariel ofrece un contexto para tradiciones de navegación, mapas y seguros; Risco de Ceniza, un escenario de disputa por información minera y concesiones.
+
+Los Goblinoides conservan lazos religiosos con Varkor y con los pueblos de sus otras Virtudes, sin que ello garantice alianzas con los Orcos. En las sociedades de la Confederación de Kharum y otras regiones, el intercambio entre métodos de mantenimiento, diseño y organización puede generar cooperación y rivalidad. Las relaciones dependen de instituciones y personas, no de una división permanente de Ascendencias.
+
+En ciertos hogares se cuentan las historias de la Brecha, el Conjunto y el Instante a los niños como preguntas: ¿qué alternativa no vimos?, ¿con quién necesitábamos colaborar?, ¿cuándo debimos actuar? Las respuestas pueden ser muy diferentes. Las tres Miradas no son un método sobrenatural de adivinación, ni un argumento para asignar a cada integrante de una familia un papel obligatorio.
+
+Los pactos entre pueblos independientes pueden fallar por algo tan cotidiano como el coste de mantener un refugio, el acceso a un mercado o la propiedad de un registro. Esos conflictos ayudan a representar sociedades con objetivos propios, no tres castas subordinadas a un mismo dirigente.
 
 ###### Varkor y el valor de comprender
 
@@ -14244,6 +14294,18 @@ Tras la recuperación de los corredores, determinadas comunidades establecieron 
 Este conjunto de acuerdos fue recordado como el Pacto de las Tres Miradas. No creó un imperio ni una autoridad universal sobre los tres pueblos. Cada comunidad conservó sus propias instituciones, obligaciones y formas de gobierno.
 
 Con el paso de los siglos, algunos acuerdos perduraron, otros fueron sustituidos y otros desaparecieron. La memoria del Pacto inspiró tradiciones de intercambio de información y cooperación, pero también generó disputas sobre quién debía sostener los refugios y asumir el coste de mantener los caminos.
+
+#### Las Marcas del Camino Cambiante
+
+En los siglos posteriores a la Travesía de los Siete Pasos, algunos participantes del Pacto de las Tres Miradas desarrollaron procedimientos locales para conservar y revisar información sobre los corredores recuperados. Los relatos recuerdan señales de paso, notas sobre obstáculos y registros que permitían distinguir observaciones recientes de noticias transmitidas por viajeros.
+
+Estas prácticas recibieron en ciertas tradiciones el nombre de Marcas del Camino Cambiante. No formaban un único sistema de escritura: cada comunidad podía desarrollar sus convenciones, y los viajeros debían conocerlas o aprenderlas de quienes las utilizaban.
+
+Los acuerdos dieron lugar a disputas. Compartir información sobre un paso podía salvar a viajeros, pero también revelar una ruta utilizada por una comunidad para conservar su independencia. Algunos asentamientos intercambiaban advertencias de peligro sin cobrar; otros protegían mapas y registros por razones comerciales o defensivas. No todas las comunidades cumplían las mismas condiciones.
+
+Después de la Fractura del Cielo, las alteraciones de rutas y territorios volvieron obsoletos numerosos registros. Allí donde persistió la tradición se destacó la necesidad de comprobar información antes de confiar en ella. Durante la era de la Concordia, algunos cartógrafos, administradores de rutas y organizaciones locales recuperaron esa memoria al desarrollar sus propios procedimientos, junto a tradiciones de otros pueblos.
+
+Las Marcas no establecen una red internacional vigente, una lengua universal ni un beneficio racial. La historia de sus diferentes usos ilustra cómo una información puede servir para cooperar, competir o ejercer control, y cómo cambia su valor cuando dejan de cumplirse las condiciones en que fue obtenida.
 
 #### De los antiguos pasos a la era arcano-industrial
 
