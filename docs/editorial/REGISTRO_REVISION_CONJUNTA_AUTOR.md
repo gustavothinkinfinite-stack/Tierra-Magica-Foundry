@@ -2149,3 +2149,101 @@ Los Goblinoides no reciben gratuitamente rangos de Habilidad, Maná, Visión en 
 
 - Aplicación y verificación: reemplazo exclusivo de Goblinoides en §3, historia íntegra en Historia de Tierra Mágica antes de Fractura, entrada cronológica relativa y referencia desde cosmología de Varkor. Anexo conservado, restantes Ascendencias y reglas preservadas. Lectura posterior idéntica; sustituciones inversas reproducen texto anterior. Blob anterior d9880bbba862917cadc464c2bf571effcb8757f5; commit 7263483059290e9b5ec093118ac741a84ace8b81; blob nuevo 74159f1e4fbb5a103373ef21b216f4940f2bf56d.
 - Estado: Goblinoides aprobados e incorporados; 5/12 Ascendencias revisadas con formato ampliado (41,67%). Capítulo I.3 abierto. Siguiente unidad: Terios / Anihombres, desde encabezado en p. 10 de REV-A012 hasta siguiente familia Feéricos; revisar límites exactos del PDF antes de fijar página final, analizar las variantes sin sumar paquetes. Si no hay PDF accesible, usar encabezados exactos sin inventar paginación. No regenerado PDF/DOCX; Foundry sin cambios.
+
+## RJ-012 — Terios / Anihombres (páginas 10–11)
+
+- Fecha: 2026-12-01. Orden manual «avanzar»; aprobación y aplicación automáticas delegadas al Consejo por el autor.
+- Alcance verificado en REV-A012: desde «Terios / Anihombres» de p. 10, tras Goblinoides, hasta el final de «Adaptación Dominante — Vuelo sostenido» en p. 11, inmediatamente antes de «Feéricos». Unidad completa de una Ascendencia.
+- Interrogador Metódico: distinguir linaje, variedad, anatomía, paquete racial, origen y trasfondo; mantener listas abiertas y aclarar respiración separada de locomoción.
+- Investigador Resolutivo: cotejo con §26 Primera Semilla, anexo «Terios / Anihombres — Hijos de la Sangre», canon geográfico sobre Territorio Oriental y cierre B5-I01/I03/I05/I09/I11/I12. Referencia editorial Pathfinder (separación de descripción, elección y rasgos), sin trasplantar reglas ni textos.
+- Creador: entrada narrativa, historia cosmológica y diversidad de comunidades; tabla ilustrativa no exhaustiva y ejemplos de creación que hacen legibles las reglas. No se fija acontecimiento histórico adicional ni civilización universal sin sustento; las escuelas isleñas se mantienen como ejemplo local ya previsto en el anexo.
+- Auditor Adversarial: la abundancia de posibilidades corporales puede producir sinergias no presupuestadas; la apariencia no concede capacidades automáticas, salvo facultades anatómicas explícitamente previstas por canon (branquias registradas). Verificación de trompa sin acciones adicionales, garras sin segundo ataque, vuelo sin otras adaptaciones raciales y sujeto a Carga, nado sin respiración, respiración sin nado. Se preserva el bloque mecánico original literalmente; no se afirma equilibrio empírico.
+- Estratega: adoptar estructura ampliada, integrar lore del anexo y las aclaraciones normativas en la ficha de creación; mantener cosmología e historia generales existentes sin duplicar ni inventar cronología. Decisión editorial aprobada automáticamente; se conserva autoría y reversibilidad.
+- Objeción principal: una enumeración extensa de especies podría aparentar paquetes mecánicos independientes o fijar taxonomía rígida; la tabla es expresamente ilustrativa y no añade prestaciones. La falta de pruebas de juego comparativas de las adaptaciones sigue pendiente de validación técnica.
+
+### Texto definitivo incorporado
+
+##### Terios / Anihombres
+
+*Hijos de la Sangre de Eïra*
+
+Imaginá una navegante con rasgos de nutria, un artesano de manos felinas o una viajera alada que recorre senderos de montaña. Todos pueden ser Terios, también llamados Anihombres: pueblos conscientes que nacen con anatomías de ascendencia animal. Su cuerpo forma parte de su identidad, pero no escribe su destino.
+
+###### Origen e historia
+
+Las tradiciones de la Primera Semilla recuerdan tres grandes expresiones de la Vida de Eïra: la Hoja, vinculada a los Feéricos; la Savia, a los Élficos; y la Sangre, a los Terios. Esta última expresa la diversidad de los cuerpos vivos y su capacidad de habitar ambientes distintos. Las interpretaciones del acontecimiento pueden ser religiosas, literales o simbólicas.
+
+Los Terios no descienden necesariamente de una civilización común ni forman una sola nación. Sus comunidades han desarrollado maneras diferentes de vivir, trabajar y relacionarse con sus territorios. Comparten Edria con otros pueblos y existen sociedades anihombres en el Territorio Oriental, la gran isla situada al este-sudeste de Edria, separada por mar navegable y con pantanos en su sector meridional. El nombre definitivo y la organización política de ese territorio permanecen abiertos.
+
+En las comunidades isleñas pueden encontrarse, por ejemplo, escuelas donde personas de distintos linajes aprenden navegación, artes, medicina y cuidado de humedales. Es una posibilidad cultural, no una institución universal ni una fuente de competencias gratuitas. La tradición de Eïra inspira a muchas comunidades, sin imponer una misma fe.
+
+Un Terio lupino no es un hombre lobo: licantropía, transformación, maldición y pacto son fenómenos diferentes. Tampoco un Terio chacalino es un Ankar, cuyo origen pertenece a Vaelun.
+
+###### Linajes y variedades
+
+Para describir a tu personaje utilizá **Terio → Linaje → Variedad**. El linaje identifica una familia corporal; la variedad precisa su anatomía concreta. La lista de linajes es abierta: no necesitás un paquete racial nuevo para cada animal.
+
+| Linaje ilustrativo | Posibles variedades | Ejemplos de anatomía |
+|---|---|---|
+| Felino | Gato, lince, león | Garras, oídos, patas |
+| Canino | Lobo, zorro, chacal | Hocico, olfato, orejas |
+| Paquidermo | Elefantino | Trompa, constitución robusta |
+| Aviano | Águila, búho, otras aves | Plumas, alas, pico |
+| Acuático | Nutria, formas pisciformes | Extremidades adaptadas al nado; branquias cuando corresponda |
+| Reptiliano | Lagarto, tortuga | Escamas, cola, caparazón cuando corresponda |
+
+Estos ejemplos no son una clasificación cerrada ni otorgan prestaciones por sí mismos. Dos Terios del mismo linaje pueden elegir adaptaciones diferentes si su anatomía las justifica. La forma corporal tampoco determina temperamento, inteligencia, moral, cultura, profesión ni religión.
+
+###### Tu personaje en Tierra Mágica
+
+¿Qué aspecto tiene tu cuerpo? ¿Qué ambientes conocés? ¿Aprendiste a vivir en una comunidad de tu linaje o creciste entre otros pueblos? ¿Tu anatomía te ayuda en ciertos oficios o te obliga a adaptar tu equipo? Estas preguntas sirven para construir tu historia, no para asignarte automáticamente Habilidades.
+
+###### Características raciales
+
+- **Escala:** normalmente Pequeña o Mediana según linaje.
+- **Movimiento:** 6 salvo locomoción específica.
+- Cada Terio elige **1 Adaptación Principal + 1 Adaptación Secundaria**, o **1 Adaptación Dominante**. Una Variedad puede reemplazar una adaptación, nunca añadir una tercera.
+
+**Adaptaciones Secundarias**
+- **Sentido especializado:** +1 PER sólo cuando un sentido anatómico concreto y estrecho sea determinante.
+- **Arma natural:** Daño 3, Penetración 0; no concede ataque adicional.
+- **Protección Natural:** Protección 1; no se suma con armadura.
+- **Adaptación ambiental:** +1 VIG contra una exposición ambiental específica o eliminación de una dificultad física igualmente específica cuando la anatomía la justifique.
+- **Movilidad Adaptada:** ignora una causa muy concreta de terreno difícil asociada a la anatomía.
+
+**Adaptaciones Principales**
+- **Complexión poderosa:** +1 FUE efectiva sólo para Carga y fuerza contra objetos inertes.
+- **Órgano prensil:** puede sujetar y manipular objetos apropiados; no concede Acción, ataque, escudo ni recarga adicionales.
+- **Locomoción Especializada:** Movimiento 6 en un único medio anatómicamente justificado, como nadar o trepar.
+- **Excavador:** puede remover con rapidez tierra, arena o sustrato blando y crear paso con tiempo; no obtiene Movimiento subterráneo normal.
+
+**Adaptación Dominante**
+- **Vuelo sostenido:** anatomía capaz de volar de forma funcional. Consume todo el presupuesto racial de adaptaciones. No funciona bajo Carga Pesada o Excesiva y no concede acciones adicionales.
+
+###### Cómo elegir tus adaptaciones
+
+1. Registrá tu Linaje y Variedad, tu Escala y tu anatomía funcional.
+2. Elegí una Adaptación Principal y una Secundaria, o solamente una Dominante. Identificá en qué órgano, estructura o particularidad del cuerpo se apoya cada elección.
+3. Si una Variedad reemplaza una adaptación, sustituila dentro del mismo presupuesto; no sumes una prestación adicional.
+4. Anotá el ámbito exacto de las adaptaciones elegidas en tu ficha. Una extremidad adicional no crea una Acción adicional.
+
+Para los sentidos especializados, verificá el estímulo, el medio, las barreras y qué información puede proporcionar realmente el órgano. Una advertencia de presencia no significa identificar automáticamente su origen o ubicación exacta (B5-I03).
+
+**Respiración y locomoción.** Nadar no permite respirar bajo el agua. Locomoción Especializada (nado 6) concede únicamente ese movimiento. Las branquias anatómicamente funcionales, registradas y compatibles con tu Linaje y Variedad, permiten respirar agua ordinaria; no conceden nado, respiración aérea sin mecanismo apropiado ni inmunidad a presión, tóxicos o exposición. El Rasgo general **Anfibio (1 PR)** permite respirar aire y agua ordinarios, pero no otorga nado ni hidratación. Las prestaciones idénticas no se acumulan ni se cobran dos veces por la misma función (B5-I05 y B5-I11). Si combinás medios de desplazamiento, aplicá el presupuesto fraccional de Movimiento del cierre normativo (B5-I01), no dos reservas completas.
+
+###### Ejemplos de utilización
+
+- Una Terio elefantina registra Órgano prensil (trompa) y Sentido especializado (olfato). Puede manipular objetos apropiados con la trompa, pero no obtiene una Acción adicional ni un ataque extra.
+- Un Terio felino elige Locomoción Especializada (trepa) y Arma natural (garras). Cuando ataca con las garras aplica Daño 3 y Penetración 0; no realiza un segundo ataque gratuito.
+- Una Terio aviana elige Vuelo sostenido. Consume todo su presupuesto de adaptaciones, por lo que no puede sumar una protección o arma natural racial adicional. No puede utilizar ese vuelo bajo Carga Pesada o Excesiva.
+- Un Terio de variedad pisciforme con branquias funcionales registradas puede respirar agua ordinaria. Si además quiere Movimiento 6 al nadar, debe elegir Locomoción Especializada (nado) dentro de su presupuesto.
+
+###### Límites y restricciones
+
+La anatomía no elimina las necesidades de sustento, descanso, hidratación ni las reglas de exposición, Fatiga, Vida, Incapacitación, Trauma o curación. El equipo debe ser compatible con el cuerpo. Protección Natural no se suma con armadura. Los sentidos, órganos y extremidades no conceden automáticamente Habilidades, equipo, inmunidades, Maná, Acciones, Reacciones ni ataques adicionales. Aplicá los límites normativos de cada facultad y las reglas generales.
+
+**Para crear tu personaje:** registrá Terio como tu Ascendencia, junto con el Linaje, la Variedad y las adaptaciones elegidas. Elegí tu Origen y Trasfondo independientemente. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales y otros beneficios requieren sus costes y condiciones habituales.
+
+- Aplicación y verificación: sustitución exclusiva de la sección Terios en §3; bloque mecánico previo íntegro; resto del manual, historia, cosmología y anexo sin cambios. Lectura posterior idéntica. Blob anterior 74159f1e4fbb5a103373ef21b216f4940f2bf56d; commit definitivo 3e500a8c3b35925ae22e2c051e85fa19b9794e25; blob nuevo 892e56f4943146b2b78e798cda860391576ed8d3.
+- Estado: Terios aprobados e incorporados; 6/12 Ascendencias revisadas en formato ampliado (50%). Capítulo I.3 abierto. Próxima unidad: Feéricos, desde encabezado en p. 11 de REV-A012 hasta antes de Ankar; verificar límite final en PDF. No regenerado PDF/DOCX; Foundry sin cambios.
+
