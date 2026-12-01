@@ -4214,3 +4214,38 @@ Si una capacidad racial concede una elección gratuita, aplicá sus condiciones 
 
 
 - Estado: RJ-022 cerrada; Ascendencias 12/12 en ambas pasadas y auditoría cerrada. Próxima unidad: «Paso 5 — Familiar, si corresponde» hasta el siguiente encabezado de creación. Anexo, Foundry y exportaciones intactos.
+
+## RJ-023 — Familiar, si corresponde
+
+- Fecha: 2026-12-01; delegación vigente. Límites únicos: «Paso 5 — Familiar, si corresponde» hasta antes de «Paso 6 — Equipo inicial, PEI y Reserva». PDF REV-A012, Pathfinder y documentos individuales del Consejo no consultados; sin paginación inventada.
+- Interrogador: separar identidad, perfil y grado de vínculo. Investigador: contraste con capítulo 14, origen histórico, cristales, saturación juvenil, comunicación y modos. Creador: cuatro ejemplos hipotéticos y escena de exploración. Auditor: evitar capacidades por apariencia, telepatía perfecta y acciones gratuitas. Estratega: referencia al capítulo 14 sin duplicar desarrollo. Contraargumento: ejemplos de especie podrían confundirse con perfiles nuevos; se declaran hipotéticos y sin efectos nuevos. Comprobaciones aritméticas: 5+6+4=15; 11+2=13; 11+3=14; 3+1=4. Sin pruebas empíricas ni cambios de reglas. Inserción única, resto intacto.
+- Blob previo c87a7b647fc33d9a2c445a1747a59f0b1f14219c; commit e7b6b538b8ac744542208cec58070b9e86883eb7; blob nuevo 74cfd450910db158591984e061725c386ef1d990; lectura posterior idéntica.
+- Texto incorporado:
+
+#### Dar identidad al Familiar
+
+Antes de elegir sus números, imaginá cómo se encontraron y qué sostiene su relación. Los primeros vínculos están documentados desde la Edad de los Pactos; los Cristales de Resonancia se identificaron después de la Fractura del Cielo. No son huevos ni fabrican criaturas. La Saturación Mágica juvenil es una posible circunstancia del encuentro, no un requisito universal ni una reserva adicional de Maná. Consultá el capítulo 14, **Familiares, vínculos e invocaciones**, para conocer estos antecedentes.
+
+Un Familiar puede acompañarte por afecto, curiosidad o un propósito compartido. Elegí algo que le importe independientemente de tu personaje y una situación en la que podría discrepar con él. Su apariencia no otorga capacidades que el perfil no contemple.
+
+| Perfil | Ejemplo narrativo hipotético | Elección que debe registrarse |
+|---|---|---|
+| Compañero | Una pequeña criatura feérica que busca compañía y se inquieta ante discusiones. | Temperamento y prioridad. |
+| Explorador | Una criatura alada curiosa que prefiere observar desde lugares elevados. | Locomoción Volador: terrestre 4, vuelo 6. |
+| Guardián | Un animal compacto que procura mantenerse cerca de su compañero. | Temperamento y prioridad; Protección 1 del perfil. |
+| Místico | Un espíritu que se interesa por manifestaciones de fuego sobrenatural. | Resonancia: fuego sobrenatural. |
+
+Son ejemplos de interpretación, no especies nuevas del catálogo. Todos los perfiles requieren registrar la naturaleza, el temperamento y las demás elecciones del Paso 5.
+
+#### Ejemplo de uso durante una aventura
+
+Una exploradora con un Familiar Volador le pide que vigile desde un lugar elevado. La orden simple puede mantenerse mientras las circunstancias lo permitan. Si advierte algo, el Familiar sólo transmite emociones y conceptos simples dentro del alcance ordinario del vínculo: no entrega una imagen exacta ni coordenadas. Si necesita resolver una percepción incierta, usa 2d10 + 4; con dados de 5 y 6 obtiene 15, que se compara con la dificultad correspondiente.
+
+Si la exploradora quiere coordinar un ataque del Familiar, esa intervención significativa utiliza normalmente su Reacción mediante Acción Vinculada. Una nueva orden táctica compleja consume su Acción. La orden de vigilar no autoriza ataques gratuitos repetidos. Si ya gastó su Reacción, no puede utilizarla nuevamente para coordinar otra intervención.
+
+Un Guardián con VOL +2 y RES +3 tiene Defensa Mental 13 y Defensa Corporal 14. Un Místico con PER +3 usa +4 únicamente para advertir manifestaciones directamente perceptibles de su categoría de Resonancia; fuera de ella conserva +3. Advertir no equivale a identificar. Ninguno obtiene Maná o hechizos por elegir su perfil.
+
+Al terminar, comprobá que el coste de creación sea 3 PR, que exista un solo perfil inicial y que las elecciones especiales estén anotadas. El vínculo comienza en grado I y modo Autónomo; los desarrollos posteriores se consultan en el capítulo 14.
+
+
+- Estado: RJ-023 cerrada; Ascendencias 12/12 ambas pasadas y auditoría cerrada. Próxima unidad: «Paso 6 — Equipo inicial, PEI y Reserva» hasta antes de «Paso 7 — Valores derivados». Anexo, Foundry y exportaciones intactos.
