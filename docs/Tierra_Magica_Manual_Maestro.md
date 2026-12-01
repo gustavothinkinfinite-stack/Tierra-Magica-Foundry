@@ -561,13 +561,110 @@ En ambos casos, el personaje conserva sus 3 PR generales y adquiere sus Habilida
 
 ##### Enanos
 
-**Trasfondo.** Los Enanos son los **Hijos de la Piedra**, la creación más deliberada atribuida a Khorun durante la Primera Forja. Los mitos dicen que el Primer Forjador formó sus huesos con piedra, fortaleció su sangre con metal, les dio voluntad con el fuego profundo y después les entregó herramientas. Por eso la creación material ocupa un lugar central en muchas sociedades enanas, aunque no determina la profesión individual. Las tradiciones distinguen Enanos de Montaña, Profundos, de Forja y Errantes; son historias y culturas distintas, no castas mecánicas obligatorias.
+**Hijos de la Piedra**
 
-- **Escala:** Pequeña.
-- **Movimiento:** 5.
-- **Cuerpo de Piedra:** para Carga y para resistir Empujar, Derribar o desplazamiento físico impuesto, el Enano se trata como de Escala Mediana. Esta mejora no se aplica a ataque, daño, alcance, Defensa, espacio ocupado ni equipo sobredimensionado.
-- **Sangre de Metal:** +1 a pruebas de VIG para resistir toxinas, enfermedades y agotamiento ambiental apropiado. Si uno de esos efectos ataca expresamente Defensa Corporal, obtiene +1 Defensa Corporal contra ese efecto. No protege de heridas, hambre, sueño insuficiente ni daño general.
-- Forja, minería, Ingeniería y Artesanía son conocimientos adquiridos, no competencias raciales gratuitas.
+*«Lo que tiene forma puede ser transformado. Lo que resiste, perdura.»* — Máxima atribuida a las tradiciones de Khorun.
+
+Para muchos Enanos, la verdadera grandeza de una obra no se mide por su tamaño ni por la riqueza de quien la encargó, sino por aquello que todavía será capaz de ofrecer cuando sus creadores ya no estén.
+
+Desde las fortalezas excavadas en el Espinazo del Mundo hasta los talleres y puertos de ciudades lejanas, los Hijos de la Piedra han encontrado innumerables maneras de transformar aquello que los rodea.
+
+###### El Primer Golpe
+
+Khorun, el Primer Forjador, encarna la Materia y la Forma. Las antiguas tradiciones cuentan que descendió hasta las profundidades del mundo, donde encontró el fuego primordial. Con la primera piedra levantó un yunque y sobre él descargó su martillo.
+
+El sonido del Primer Golpe atravesó la creación. Las montañas se elevaron, las cavernas se abrieron y los volcanes comenzaron a respirar. Por primera vez, una parte de la materia despertó y adquirió conciencia.
+
+Los relatos de la Primera Forja reconocen tres imágenes de aquel acontecimiento: la Piedra, de la que surgieron los Enanos; la Montaña, de la que nacieron los Gigantes; y la Chispa, origen de los Elementales.
+
+Los mitos cuentan que Khorun formó los huesos de los Enanos con piedra, fortaleció su sangre con metal y les concedió voluntad mediante el fuego profundo. Finalmente, les entregó herramientas.
+
+El Primer Golpe pertenece a la cosmología de Tierra Mágica. Los detalles de su representación y de la creación de los primeros Enanos admiten interpretaciones religiosas y simbólicas; no describen necesariamente su anatomía literal.
+
+###### Apariencia y naturaleza
+
+Los Enanos son humanoides de Escala Pequeña, de complexión habitualmente robusta. Su constitución les permite soportar determinados esfuerzos y resistir algunos peligros mejor de lo que su tamaño podría sugerir.
+
+Sus huesos y su sangre no están compuestos literalmente de piedra y metal por el mero hecho de pertenecer a esta ascendencia. No poseen armadura mineral natural ni producen materiales aprovechables por nacimiento.
+
+Como otros pueblos, necesitan alimento, agua, aire, descanso y cuidados. La resistencia propia de su ascendencia no los hace inmunes al dolor, las heridas ni el agotamiento.
+
+###### Sociedad y cultura
+
+En numerosas comunidades enanas, construir algo significa asumir la responsabilidad de conservarlo. Un puente requiere inspecciones; una galería, ventilación; una máquina, mantenimiento. Recordar un error puede ser tan importante como celebrar una obra terminada.
+
+El conocimiento de un oficio se transmite mediante aprendizaje y experiencia. Aunque la forja, la minería y la ingeniería ocupan un lugar destacado en muchas tradiciones enanas, también existen médicos, navegantes, comerciantes, cronistas, artistas y soldados.
+
+No existe una cultura enana universal. El lugar donde creció tu personaje y las personas con quienes convivió pueden ser tan importantes para su identidad como su ascendencia.
+
+###### Cuatro tradiciones, un mismo pueblo
+
+**Enanos de Montaña.** Sus comunidades están vinculadas a pasos montañosos, refugios y rutas comerciales. La seguridad de los caminos, la comunicación entre asentamientos y el acceso a recursos pueden ocupar un lugar destacado en su vida colectiva.
+
+**Enanos Profundos.** Sus tradiciones surgieron en asentamientos y galerías habitadas bajo tierra. La circulación del aire, el agua, la estabilidad de las excavaciones y la preservación de lo que existe bajo la superficie plantean desafíos particulares.
+
+**Enanos de Forja.** Sus comunidades se relacionan con escuelas de oficios, talleres y centros de producción. La transmisión del conocimiento convive con debates sobre maquinaria, patentes, innovación y seguridad de los trabajadores.
+
+**Enanos Errantes.** Sus hogares y vínculos se extienden por rutas, puertos y estaciones. Pueden mantener la memoria de sus comunidades de origen mientras participan de las culturas de los lugares donde se establecen.
+
+Estas denominaciones expresan historias, ambientes y costumbres. No son castas hereditarias, profesiones obligatorias ni variantes mecánicas distintas. Un Enano puede compartir varias tradiciones o no identificarse con ninguna.
+
+###### Khorun y la obra que perdura
+
+Para muchos seguidores de Khorun, transformar la materia mediante voluntad, trabajo y conocimiento es una manera de continuar la obra del Primer Forjador.
+
+Khorun no es únicamente el dios de los Enanos. Su principio abarca la estructura de la materia y su transformación. Venerarlo es una elección religiosa, no una obligación heredada; un Enano puede seguir a otra divinidad o a ninguna.
+
+Como ejemplo de una posible costumbre local, algunas Juntas del Paso podrían celebrar un Recuento de Deshielo, durante el cual se revisan los refugios y se recuerdan errores de infraestructura. No se trata de una festividad universal ni de una institución canónica obligatoria, y no concede beneficios mecánicos.
+
+###### Las Holdas de Kharum
+
+En el Espinazo del Mundo se encuentra Kharum, una confederación de ciudades-fortaleza conocidas como Holdas. Cada Holda gobierna sus minas y túneles, mientras que el Consejo de Martillos coordina la defensa, los estándares de ingeniería y el comercio exterior.
+
+Kar-Dur, situada en una garganta montañosa, conecta sus barrios con fundiciones, talleres y ferrocarriles subterráneos. Kharum produce acero, maquinaria pesada, piezas de precisión y carbón de alta calidad.
+
+En 612 C., durante la Segunda Forja, el crecimiento industrial y las excavaciones plantean conflictos entre talleres y fábricas, entre la búsqueda de recursos y la seguridad de quienes trabajan bajo tierra. La expansión minera también ha despertado criaturas y revelado sellos y complejos de los antiguos Fundadores.
+
+No todos los Enanos viven en Kharum. Un Enano criado en Valdoria, Erelia o Nacariel puede compartir las costumbres y los idiomas de esas regiones. Su Origen, no su Ascendencia, determina las familiaridades culturales y los idiomas iniciales según las reglas de creación.
+
+###### Interpretar a un Enano
+
+Tu personaje puede ser una guardiana de los pasos montañosos, un navegante que nunca ha descendido a una mina, una investigadora que estudia los restos de los Fundadores o un artesano decidido a construir algo que nadie ha intentado antes.
+
+Puede sentirse orgulloso de sus tradiciones, cuestionarlas o buscar una vida completamente diferente. No necesita ser herrero, guerrero ni devoto de Khorun para pertenecer a los Hijos de la Piedra.
+
+**Semilla de aventura:** una grieta nueva amenaza una vía férrea. El mapa antiguo recomienda no perforar detrás del muro, pero la única persona que conoce el motivo está desaparecida.
+
+###### Características raciales
+
+| Característica | Valor |
+|---|---|
+| Escala | Pequeña |
+| Movimiento | 5 |
+
+###### Capacidades especiales
+
+**Cuerpo de Piedra.** Para calcular la Carga y resistir Empujar, Derribar o desplazamiento físico impuesto, tratá al Enano como de Escala Mediana. Su Escala real sigue siendo Pequeña.
+
+Contra Derribar, obtené además +1 circunstancial a Defensa de Maniobra. Esta bonificación se aplica exclusivamente al resistir esa maniobra y no se acumula con mejoras equivalentes.
+
+**Sangre de Metal.** Obtenés +1 a las pruebas de Vigor (VIG) para resistir toxinas, enfermedades y agotamiento ambiental apropiado. Si uno de esos efectos ataca expresamente la Defensa Corporal, obtenés +1 a esa Defensa contra ese efecto. No se suman ambos modificadores a una misma resolución sin sus propios disparadores.
+
+###### Ejemplos de utilización
+
+- Una criatura Pequeña consigue Empujar con margen Claro y normalmente desplazaría a su objetivo 2 espacios. Contra un Enano, que resiste como Mediano, el desplazamiento se reduce a 1 espacio, si el terreno permite moverlo.
+- Si alguien intenta Derribar al Enano, Cuerpo de Piedra concede +1 circunstancial a su Defensa de Maniobra.
+- Al resistir una toxina mediante una prueba de VIG, el Enano aplica el +1 de Sangre de Metal.
+
+###### Límites y restricciones
+
+Cuerpo de Piedra no aumenta Ataque, daño, alcance, Defensa general, espacio ocupado ni acceso a equipo sobredimensionado. No convierte al Enano en Mediano cuando él mismo intenta Empujar. Su +1 específico no se extiende a Empujar, Agarrar, Desarmar u otras interacciones.
+
+Sangre de Metal no protege de heridas, hambre, sueño insuficiente ni daño general. Tampoco evita el agotamiento de una marcha por simple esfuerzo. Un Enano puede sufrir Fatiga, Sangrado, Trauma y los demás estados ordinarios. En estado Exhausto, su Movimiento ordinario se reduce de 5 a 3, salvo reglas aplicables de otros efectos.
+
+La ascendencia no concede Visión en la Oscuridad ni rangos gratuitos de Habilidades. Forja, minería, Ingeniería y Artesanía son conocimientos que debe adquirir normalmente.
+
+**Para crear tu personaje:** elegí una Ascendencia, un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Una guardiana de pasos puede adquirir Supervivencia y una Habilidad de arma; un cronista con Origen Kharumita puede registrar Común de Concordia, Kharumita y una Faceta cultural válida. Ninguno obtiene conocimientos profesionales, Recursos, Fuentes o dispositivos gratuitos por su ascendencia.
 
 ##### Élficos
 
