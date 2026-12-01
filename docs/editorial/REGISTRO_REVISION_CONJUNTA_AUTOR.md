@@ -2440,3 +2440,100 @@ La herencia Ankar no concede Fuente, Maná, hechizos, Vínculo Divino, conocimie
 - Aplicación y verificación: reemplazo exclusivo de Ankar en §3; bloque mecánico original íntegro; historia general, cosmología, anexo y demás Ascendencias preservados; lectura posterior idéntica y sustitución inversa reproduce la versión anterior. Blob anterior 140ee91898a86a42f01bc164ae9691c9338d9366; commit da7ac364794869060eee4be048534ea62a491e34; blob nuevo 1c5edb537de54b8529a9df385bfc6b24f02ebe10.
 - Estado: Ankar aprobados e incorporados; 8/12 Ascendencias revisadas en formato ampliado (66,67%). Capítulo I.3 abierto. Siguiente unidad: Cristálidos, desde encabezado de p. 12 de REV-A012 hasta antes de Verdantes; verificar límite final en el PDF. No regenerado PDF/DOCX; Foundry sin cambios.
 
+## RJ-015 — Cristálidos (página 12)
+
+- Fecha: 2026-12-01. Orden manual «avanzar»; aprobación automática conforme a delegación del autor.
+- Alcance verificado en REV-A012: desde «Cristálidos» de p. 12 hasta el final de «Conductor Vivo», antes de «Verdantes» en p. 13. Unidad completa.
+- Interrogador Metódico: separar origen cosmológico, variantes fisiológicas, afinidad sensorial, capacidad de conducción, recursos y profesión. Distinguir Matriz Mixta jugable de fisiologías cristalinas avanzadas.
+- Investigador Resolutivo: cotejo con §27 Khorun y Primera Forja, anexo «Cristálidos — Hijos de la Materia Resonante», cierre B5-I03/I08/I10/I11/I12. Referencia editorial Pathfinder para estructura y ejemplos de rasgos; sin trasladar reglas ni texto externo.
+- Creador: entrada narrativa, desarrollo de su relación histórica con investigación y tecnología arcana, mudanza de faceta, Mesas de Calibración, Casas de Faceta y Círculos de Desacople (ejemplos locales del anexo). Se mantiene abierta la evolución fisiológica precisa; no se fijan fechas, ciudades ni acontecimientos nuevos sin sustento.
+- Auditor Adversarial: Resonancia exige contacto y no identifica cantidad, Fuente, diseño o desactivación; Matriz Mixta no concede Protección ni elimina fisiología general. Conductor requiere diseño compatible, operador, recursos, costes, Energía/Caudal, consentimiento y mantenimiento conforme B5-I08. Casos: dispositivo incompatible no habilitado; retirada previa sin coste, posterior sin reembolso automático; 0 Vida sin aportes voluntarios nuevos conforme B5-I10. No se generan recursos ni inmunidades. Sin certificación de equilibrio empírico.
+- Estratega: integrar historia y cultura con procedimiento de uso legible. Preservar literalmente los rasgos mecánicos y explicitar reglas vigentes de B5, sin crear nueva economía energética.
+- Objeción principal: tratar el cuerpo cristalino como batería o armadura convertiría una capacidad narrativa en un recurso ilimitado o ventajas gratuitas. Se distingue conducción, detección y generación, y se deja fisiología avanzada para diseño independiente.
+
+### Texto definitivo incorporado
+
+##### Cristálidos
+
+*Hijos de la Materia Resonante*
+
+Una viajera pasa los dedos sobre la carcasa de una antigua máquina. Las facetas minerales de sus manos le permiten reconocer que todavía contiene energía mágica, aunque no sabe qué la alimenta ni para qué fue construida. Esa viajera es una Cristálida: su cuerpo puede relacionarse con determinadas corrientes arcanas, pero comprenderlas exige conocimiento y experiencia.
+
+###### Origen e historia
+
+Los Cristálidos figuran entre los pueblos posteriores vinculados a la Primera Forja de Khorun, Primordial de la Materia y la Forma. Sus antepasados aparecieron en regiones con concentraciones extraordinarias de minerales arcanos. Su naturaleza combina, de distintas maneras, la estructura mineral y la vida consciente.
+
+Los relatos de la Primera Forja recuerdan el Primer Golpe, asociado al despertar de la materia consciente. Los Cristálidos no constituyen una cuarta manifestación primordial independiente de la Piedra, la Montaña y la Chispa. Tampoco son Elementales, artefactos animados ni criaturas fabricadas por el mero hecho de poseer cristales corporales. Los detalles de su aparición y desarrollo fisiológico permanecen abiertos.
+
+Con el paso de las generaciones, sus comunidades encontraron diferentes formas de convivir con otros pueblos y con los ambientes minerales de los que procedían. La expansión de las investigaciones arcanas y el desarrollo de máquinas capaces de almacenar y conducir energía dieron especial relevancia a ciertas facultades de los Cristálidos. En la era arcano-industrial, la posibilidad de utilizar conductores vivos plantea una pregunta que divide a investigadores, trabajadores y comunidades: ¿cómo colaborar con una máquina sin que una persona se convierta en propiedad de quienes la operan?
+
+Muchos Cristálidos reconocen en Khorun una figura importante de sus relatos fundacionales. Otros siguen religiones diferentes o ninguna. Su relación con la materia y la energía no determina sus creencias.
+
+###### Fisiología y variantes
+
+Los Cristálidos presentan numerosos colores, vetas, facetas y estructuras minerales. Algunas anatomías combinan tejidos vivos y formaciones cristalinas integradas; otras son completamente cristalinas. El color o la forma de esas estructuras no determina la personalidad, la moral ni la aptitud mágica.
+
+- **Matriz Mixta:** combina estructuras cristalinas y procesos vitales que permiten utilizar las reglas fisiológicas generales. Es la variante jugable del Manual Básico.
+- **Fisiologías completamente cristalinas:** existen en Tierra Mágica, pero sus reglas avanzadas no forman parte del paquete jugable inicial. No podés atribuirles prestaciones mecánicas por analogía con la Matriz Mixta.
+
+Las estructuras cristalinas pueden mostrar cicatrices, vetas desarrolladas con el tiempo o superficies pulidas por el trabajo. En algunas familias se llama *mudanza de faceta* a cambios minerales significativos del cuerpo y se los recuerda como parte de la historia personal. No implica una metamorfosis instantánea, curación ni memoria sobrenatural.
+
+###### Comunidades y tradiciones
+
+Los Cristálidos participan de sociedades diversas, tanto rurales como urbanas. Entre sus posibles instituciones locales se encuentran:
+
+- **Mesas de Calibración:** reuniones de especialistas que registran accidentes y estudian interfaces arcanas seguras.
+- **Casas de Faceta:** espacios que preservan historias y genealogías mediante archivos ordinarios.
+- **Círculos de Desacople:** asociaciones que defienden el consentimiento de quienes colaboran como conductores vivos.
+
+Estas instituciones pueden incluir personas de cualquier Ascendencia. No son organizaciones universales ni conceden formación, permisos de fabricación, equipo o ventajas raciales por pertenencia.
+
+###### Tu personaje en Tierra Mágica
+
+¿Qué forma tienen tus facetas? ¿Cómo se cuidan en tu comunidad? ¿Te interesa la investigación arcana o preferís una actividad completamente distinta? ¿Aceptarías participar en un dispositivo que requiere un conductor vivo, y bajo qué condiciones?
+
+Un Cristálido puede ser agricultor, comerciante, navegante, docente, artista, médico, ingeniero o aventurero. Su cuerpo no determina su profesión. La capacidad de conducir energía no constituye una obligación de hacerlo.
+
+###### Características raciales
+
+El paquete siguiente corresponde exclusivamente al **Cristálido de Matriz Mixta**.
+
+- **Escala:** Mediana.
+- **Movimiento:** 6.
+- **Matriz Mixta:** posee estructuras cristalinas integradas pero suficientes procesos vitales para utilizar normalmente Fatiga, descanso, sustento, Medicina y peligros fisiológicos generales.
+- **Resonancia Arcana:** mediante contacto directo puede reconocer si un objeto, cristal, mineral, estructura o dispositivo contiene, recibe, conduce, descarga energía mágica o está inerte. No determina cantidad, Fuente, hechizo, constructor, propósito ni método para desactivarlo.
+- **Conductor Vivo:** puede actuar voluntariamente como puente conductor cuando un dispositivo, ritual, proyecto o fenómeno compatible esté diseñado para admitirlo. Esto no genera Maná, no crea Reserva o Caudal, no sustituye materiales, Fuente, Método, Arcana, Ingeniería o Canalización y no concede inmunidad a sobrecarga.
+
+###### Utilizar Resonancia Arcana
+
+Para emplear esta facultad necesitás contacto directo con el objeto, cristal, mineral, estructura o dispositivo pertinente. Podés reconocer los estados energéticos descritos por el rasgo; no podés medir la cantidad de energía, descubrir a distancia otros objetos ni identificar automáticamente hechizos, riesgos o mecanismos de funcionamiento. Detectar energía no significa que tocar un dispositivo sea seguro ni sustituye una prueba de investigación o las Habilidades apropiadas (B5-I03).
+
+###### Utilizar Conductor Vivo
+
+Esta facultad permite que tu cuerpo participe como puente en un procedimiento expresamente compatible; no es una Forma de magia, una Fuente ni una reserva adicional de energía.
+
+Antes de utilizarla, verificá las condiciones establecidas en el cierre normativo B5-I08:
+
+1. El dispositivo, ritual, proyecto o fenómeno debe estar diseñado para admitir un conductor vivo.
+2. Su especificación debe determinar el operador, la Acción requerida, los recursos y su propietario, los costes, los límites de Energía y Caudal, la ventana de consentimiento, las condiciones de mantenimiento y corte, y la sobrecarga cuando corresponda. Si falta un requisito imprescindible, no podés improvisar la operación mediante este rasgo.
+3. El conductor debe consentir antes de declarar. Luego se sigue el flujo universal: declarar, pagar, comprobar requisitos, Reacciones, prueba y efecto.
+4. Retirar el consentimiento antes de declarar no consume recursos. Si se retira después del pago, no hay reembolso salvo regla expresa y cesan las aportaciones voluntarias futuras. Cada intervalo sostenido requiere consentimiento y los recursos correspondientes.
+
+Conductor Vivo no elimina las consecuencias de una sobrecarga ni sustituye la formación del operador. Si alcanzás 0 Vida, se aplican Incapacitado y Trauma y no podés iniciar nuevas aportaciones voluntarias. Un dispositivo autónomo o efecto Sostenido sólo continúa según sus propias reglas y recursos (B5-I10).
+
+###### Ejemplos de utilización
+
+- **La máquina silenciosa:** tocás una carcasa y reconocés que aún contiene energía mágica. No sabés cuánta, cuál es su Fuente o cómo desactivarla. Para averiguarlo, el grupo necesita investigar.
+- **La interfaz compatible:** un ingeniero dispone de un dispositivo con especificaciones para conductor vivo, recursos y operador. Aceptás participar antes de la declaración correspondiente. Tus facultades no reemplazan los costes ni las pruebas del dispositivo.
+- **La conexión improvisada:** un compañero pretende utilizarte para alimentar una máquina que no contempla una interfaz compatible. Conductor Vivo no habilita esa operación ni proporciona energía gratuita.
+- **La retirada:** consentiste y ya se pagaron los costes de una operación sostenida. Si retirás tu consentimiento, los aportes voluntarios futuros cesan y los recursos gastados no se devuelven automáticamente.
+
+###### Límites y restricciones
+
+Matriz Mixta no concede Protección natural, inmunidad a toxinas, resistencia a Trauma ni reparación automática mediante herramientas. Utilizá las reglas generales de sustento, descanso, Fatiga, exposición, Medicina, Vida, curación e Incapacitación. Poseer estructuras cristalinas no otorga equipos, materiales de fabricación, Habilidades, hechizos, Fuente, Maná ni Acciones adicionales. La afinidad corporal no convierte al Cristálido en acumulador de energía.
+
+**Para crear tu personaje:** registrá Cristálido de Matriz Mixta como tu Ascendencia y describí tu anatomía. Elegí Origen y Trasfondo según tu historia personal. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales, competencias y facultades mágicas requieren sus costes y condiciones habituales.
+
+- Aplicación y verificación: sustitución exclusiva de Cristálidos en §3, bloque mecánico original íntegro; historia general, cosmología, anexo y restantes Ascendencias sin cambios. Lectura posterior idéntica; sustitución inversa reproduce la versión anterior. Blob anterior 1c5edb537de54b8529a9df385bfc6b24f02ebe10; commit 2943ccbb30134192df9b7ab25d788ba83e665997; blob nuevo 987a1a60adcf1c478569d19fa212a69a27dd8f33.
+- Estado: Cristálidos aprobados e incorporados; 9/12 Ascendencias revisadas en formato ampliado (75%). Capítulo I.3 abierto. Siguiente unidad: Verdantes, desde encabezado de p. 13 REV-A012 hasta antes de Micelios; verificar límite final en PDF. No regenerado PDF/DOCX; Foundry sin cambios.
+
