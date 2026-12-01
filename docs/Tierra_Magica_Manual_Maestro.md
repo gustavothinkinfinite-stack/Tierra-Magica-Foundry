@@ -1302,6 +1302,46 @@ En las comunidades isleñas pueden encontrarse, por ejemplo, escuelas donde pers
 
 Un Terio lupino no es un hombre lobo: licantropía, transformación, maldición y pacto son fenómenos diferentes. Tampoco un Terio chacalino es un Ankar, cuyo origen pertenece a Vaelun.
 
+###### La memoria de los cuerpos
+
+Entre los relatos terios de la Primera Semilla existe una imagen recurrente: la vida no aprendió a recorrer el mundo de una única manera. Un pie firme en tierra, una aleta bajo el agua y una mano capaz de sostener una herramienta son respuestas diferentes a un mundo que cambia. Quienes veneran a Eïra reconocen en esa diversidad una expresión de su Sangre; otros transmiten el relato como una enseñanza sobre la convivencia entre cuerpos distintos.
+
+No existe una patria ancestral que reúna a todos los Anihombres. Mucho antes de que se establecieran las actuales rutas de intercambio, sus comunidades ya habían desarrollado tradiciones propias en lugares donde podían construir hogares, obtener alimento y transmitir sus conocimientos. Algunas mantuvieron una continuidad familiar durante muchas generaciones; otras nacieron del encuentro de grupos que apenas compartían una lengua. La semejanza física nunca fue suficiente para asegurar una alianza, así como la diferencia anatómica nunca impidió construir una familia o una comunidad.
+
+Tras la Fractura del Cielo, ciertas poblaciones perdieron los ambientes de los que dependían sus oficios y debieron aprender nuevas formas de subsistencia. Un pueblo acostumbrado a comerciar por agua podía encontrarse lejos de un cauce útil; otro, cuyos edificios habían sido diseñados para cuerpos grandes, podía verse obligado a vivir en refugios pequeños. La reconstrucción exigió que artesanos, familias y autoridades replantearan cómo se construían las viviendas y quién podía acceder a los recursos comunes. No todos llegaron a las mismas soluciones.
+
+###### La Contienda de las Compuertas
+
+Una de las memorias históricas conservadas en el Territorio Oriental se remonta a las generaciones de recomposición posteriores a la Fractura. En algunas comunidades vinculadas a los humedales meridionales, canales, diques y compuertas permitían regular las inundaciones, abastecer cultivos y transportar mercancías. Las familias responsables de determinadas obras comenzaron a reclamar autoridad sobre su uso y sobre el trabajo necesario para conservarlas.
+
+La disputa estalló cuando los derechos heredados sobre estas instalaciones entraron en conflicto con las necesidades de otras comunidades: cerrar un paso protegía las cosechas de una margen, pero podía arruinar los embarcaderos de la otra. Una obra construida para impedir una inundación incluso podía interrumpir la circulación por agua de quienes dependían de ese acceso.
+
+Los relatos recuerdan enfrentamientos entre guardias, trabajadores y habitantes de distintos linajes, así como períodos en que se rechazó la reparación de infraestructuras controladas por familias rivales. No fue una guerra entre Terios acuáticos y terrestres: hubo parientes, vecinos y aliados de anatomías muy diferentes en ambos lados. La contienda hizo visible que el dominio de una obra podía ser tan importante como el dominio de la tierra.
+
+En algunos lugares se establecieron responsabilidades de mantenimiento compartidas, turnos de apertura y procedimientos para escuchar a quienes vivían tanto aguas arriba como aguas abajo. En otros, las autoridades conservaron sus privilegios y limitaron el acceso. No hubo un acuerdo insular único. La historia de estas decisiones sigue siendo motivo de discusión entre quienes defienden la autoridad hereditaria y quienes sostienen que el agua no debería depender de la voluntad exclusiva de una casa.
+
+Distintas comunidades del Territorio Oriental transmiten episodios de la Contienda de las Compuertas por medio de relatos familiares, representaciones y enseñanzas de oficios. Un personaje puede haber aprendido que la autoridad se justifica por el cuidado de aquello que administra, o haber crecido convencido de que sólo una casa fuerte puede garantizar que sobrevivan sus dependientes. Incluso puede desconfiar de ambas versiones.
+
+###### El Territorio Oriental y las comunidades de Edria
+
+En ciertas sociedades de la gran isla oriental, la pertenencia a una casa tiene importancia política y social. Una casa puede reunir familias emparentadas, personas acogidas, servidores y aprendices bajo obligaciones de protección y servicio. Algunas poseen tierras o administran talleres y rutas; otras sostienen su prestigio mediante la enseñanza, la custodia de archivos o la conservación de obras colectivas.
+
+La ceremonia, la cortesía y el cumplimiento de la palabra pueden adquirir allí un valor especial. Recibir a un visitante exige conocer su procedencia, sus necesidades y la responsabilidad que asume quien lo invita. Una presentación formal puede indicar a quién representa una persona sin revelar necesariamente sus opiniones. Un artesano puede sentirse orgulloso de transmitir una técnica recibida de sus maestros, mientras que su aprendiz desea cambiarla por completo. La tensión entre continuidad, deber y libertad individual ofrece tantas historias como las rivalidades entre casas.
+
+No toda la isla está organizada con arreglo a esas tradiciones. Hay comunidades donde el prestigio depende de la experiencia antes que del parentesco, familias que no pertenecen a una casa dominante y habitantes que se desplazan entre sociedades para encontrar mejores oportunidades. Las relaciones de dependencia pueden brindar protección o convertirse en instrumentos de abuso; ni el honor proclamado ni la riqueza garantizan la justicia de una autoridad.
+
+En Edria, las experiencias son igualmente diversas. Una familia terio que vive desde hace generaciones entre Humanos, Enanos o Goblinoides puede compartir su calendario, expresiones lingüísticas, recetas y celebraciones. Otra puede mantener costumbres familiares de la isla y enseñarlas a sus descendientes, aunque estos nunca hayan cruzado el mar. Los intercambios marítimos permiten que técnicas y relatos circulen sin convertir Edria y el Territorio Oriental en una sola cultura.
+
+###### La vida entre linajes
+
+En una comunidad de cuerpos muy diferentes, muchas preguntas cotidianas se resuelven mediante pequeños actos de ingenio. ¿A qué altura debe estar una mesa? ¿Qué puerta resulta cómoda para una persona de hombros anchos? ¿Cómo se confecciona un abrigo para alguien con plumas o cola? ¿Dónde coloca sus herramientas una persona cuya forma de sujetarlas no coincide con la de su maestro?
+
+Algunas poblaciones han desarrollado viviendas con accesos de dimensiones diferentes, patios de trabajo que admiten varias alturas, asientos ajustables y zonas de lavado adecuadas para distintos cuerpos. En ambientes acuáticos, escalones, rampas y embarcaderos permiten encontrarse a personas que se desplazan por medios diferentes. Estas soluciones requieren recursos, mantenimiento y aprendizaje. No aparecen de manera automática en todo asentamiento ni todas las anatomías pueden utilizar cualquier construcción.
+
+También existen dificultades menos visibles. Una conversación ruidosa puede resultar incómoda para alguien de oído sensible; un perfume apreciado por una familia puede ser insoportable para otro visitante. En algunos hogares se considera una muestra de buena educación preguntar antes de tocar plumas, cuernos, orejas, colas o trompas. En otros, ciertos gestos de proximidad tienen significado familiar o ceremonial. Quien viaja aprende que una costumbre de bienvenida puede ser una descortesía en otra comunidad.
+
+La mesa tampoco es idéntica en todos los hogares. Las tradiciones culinarias aprovechan los recursos locales, las necesidades de quienes comen y las técnicas que la familia ha conservado. Algunas celebraciones reúnen preparaciones muy distintas en un mismo espacio. Una receta que recuerda a la infancia puede ser tan importante para un personaje como un símbolo religioso o una pieza de armadura heredada.
+
 ###### Linajes y variedades
 
 Para describir a tu personaje utilizá **Terio → Linaje → Variedad**. El linaje identifica una familia corporal; la variedad precisa su anatomía concreta. La lista de linajes es abierta: no necesitás un paquete racial nuevo para cada animal.
@@ -1316,6 +1356,36 @@ Para describir a tu personaje utilizá **Terio → Linaje → Variedad**. El lin
 | Reptiliano | Lagarto, tortuga | Escamas, cola, caparazón cuando corresponda |
 
 Estos ejemplos no son una clasificación cerrada ni otorgan prestaciones por sí mismos. Dos Terios del mismo linaje pueden elegir adaptaciones diferentes si su anatomía las justifica. La forma corporal tampoco determina temperamento, inteligencia, moral, cultura, profesión ni religión.
+
+###### Los linajes como experiencia de vida
+
+Las anatomías terias influyen en el modo de relacionarse con el espacio y con los objetos, pero su variedad no equivale a una lista de pueblos cerrados. Los siguientes ejemplos describen posibilidades de vida: no son culturas obligatorias ni sustituyen la elección de Origen y Trasfondo.
+
+- **Felinos:** una comunidad que trabaja con herramientas de precisión podría conservar técnicas de fabricación de mangos compatibles con manos provistas de garras. Otra podría apreciar la danza, la pintura o el juego colectivo como parte de sus reuniones familiares. Un Terio felino puede ser reservado o expansivo, nadador por aprendizaje o alguien que jamás ha visto el mar.
+- **Caninos:** en algunas familias se conservan prácticas para identificar procedencias y materiales mediante varios sentidos y contrastar sus observaciones con las de otros testigos. Otras familias se dedican desde hace generaciones a la elaboración de tejidos, la enseñanza o la administración. Sus vínculos de parentesco pueden ser estrechos o conflictivos; la apariencia de lobo no obliga a obedecer a un líder.
+- **Paquidermos y elefantinos:** en comunidades donde la diferencia de tamaño es frecuente, la producción de muebles, implementos y vestiduras adecuados puede constituir un oficio prestigioso. Una persona elefantina con trompa funcional aprende a utilizarla como parte de su vida cotidiana, sin que ello la convierta necesariamente en cargador, constructor o combatiente.
+- **Avianos:** algunas familias habitan viviendas con espacios que permiten cuidar el plumaje o extender las alas sin dañar los objetos domésticos. Otras elaboran hermosos ornamentos de materiales no animales para sus ceremonias. Un cuerpo aviano no implica necesariamente capacidad de vuelo; un Terio sin vuelo puede pertenecer a una tradición de navegantes, comerciantes o estudiosos.
+- **Acuáticos:** en poblaciones donde la vida se organiza alrededor del agua, algunas familias transmiten técnicas para mantener embarcaderos, conservar alimentos o reconocer cambios del entorno. Otras residen tierra adentro y recurren a instalaciones adaptadas a sus cuerpos. No todos respiran bajo el agua, ni una apariencia pisciforme asegura que alguien domine el oficio de navegante.
+- **Reptilianos:** la diversidad de escamas, colas o caparazones ha inspirado técnicas locales de confección de prendas y asientos. En ciertas comunidades son importantes los cuidados familiares vinculados al clima y al alojamiento; en otras, esas tareas no presentan diferencias culturales destacadas. Ninguno de estos rasgos corporales determina la sensibilidad, las emociones o la forma de expresar afecto.
+
+###### Familia, arte y formas de pertenecer
+
+La transmisión de conocimientos ocurre tanto dentro de hogares como en talleres, escuelas y grupos de amistad. Un joven Terio puede encontrar una tradición de su propio linaje en la familia y otra muy distinta entre quienes le enseñan su oficio. Un maestro no necesita compartir su anatomía para enseñarle a construir, escribir, curar o componer música; quizá ambos deban adaptar el método de trabajo y aprender el uno del otro.
+
+La pertenencia a una casa, comunidad u oficio puede expresarse mediante una marca en la ropa, un dibujo sobre madera, una melodía o un conjunto de gestos. En algunas tradiciones isleñas, una representación ceremonial recuerda a quienes fundaron un taller o mantuvieron una obra comunal durante una crisis. Otras prefieren conservar los errores de sus antepasados junto a sus logros, para que el aprendizaje no se convierta en obediencia ciega.
+
+Entre los devotos de Eïra, el cuidado de la diversidad viva puede expresarse mediante jardines, restauración de humedales, refugios para viajeros o la transmisión de historias sobre el origen de los cuerpos. Hay también Terios que veneran otras divinidades o que no interpretan su historia mediante la religión. La Sangre de Eïra es un elemento de sus relatos de origen, no una obligación de fe.
+
+Los Anihombres pueden experimentar prejuicios por su apariencia, tanto entre otros pueblos como dentro de sus propias sociedades. Un cuerpo extraordinario despierta curiosidad y a veces provoca que se atribuyan a su portador capacidades o inclinaciones que no posee. El conflicto narrativo no tiene por qué limitarse a ese rechazo: también existen amistades, matrimonios, rivalidades artísticas, disputas comerciales y diferencias generacionales que nada tienen que ver con su anatomía.
+
+###### Historias para comenzar una aventura
+
+- Una aprendiz de una casa oriental debe decidir si transmite la versión familiar de la Contienda de las Compuertas o divulga documentos que contradicen a sus mayores.
+- Un artesano de Edria busca a una persona capaz de reconstruir un instrumento concebido para una anatomía diferente de la suya. El viaje puede descubrir técnicas olvidadas o una deuda de gratitud entre familias.
+- Dos comunidades necesitan usar una infraestructura antigua, pero sus necesidades son incompatibles durante una estación. Los personajes pueden negociar una salida, investigar el origen del problema o impedir que una disputa termine en violencia.
+- Una viajera recibió el encargo de llevar una obra de arte familiar a un lugar que sólo conoce por relatos. Al llegar, descubre que allí se recuerda la historia de su familia de una manera inesperada.
+
+Todos estos orígenes son recursos para la interpretación. Ninguno modifica las adaptaciones raciales ni concede recursos, conocimientos o posiciones sociales gratuitas.
 
 ###### Tu personaje en Tierra Mágica
 
@@ -14354,6 +14424,20 @@ Las primeras generaciones posteriores a la Fractura estuvieron dominadas por la 
 La aparición de nuevos depósitos de cristal modificó el valor estratégico de regiones enteras. Sin embargo, la extracción temprana era peligrosa y poco comprendida. Muchos depósitos fueron tratados primero como lugares sagrados, amenazas o curiosidades antes de convertirse en recursos económicos.
 
 Los Cristales de Resonancia comenzaron a reconocerse durante este amplio proceso. No originaron los Vínculos Familiares, que ya existían, pero permitieron que algunas comunidades desarrollaran procedimientos más seguros para localizar y estabilizar vínculos compatibles.
+
+### La Contienda de las Compuertas
+
+Durante las generaciones de recomposición posteriores a la Fractura del Cielo, aproximadamente entre -900 y -700 C., algunas comunidades de los humedales meridionales del Territorio Oriental afrontaron el deterioro y la reorganización de sus sistemas de canales, diques y compuertas. La posibilidad de cultivar, mantener embarcaderos y desplazarse por el agua dependía de un conjunto de obras cuyo uso afectaba a más de una localidad.
+
+Ciertas familias responsables de obras hidráulicas consolidaron derechos hereditarios sobre su administración. Reclamaron trabajo, contribuciones y autoridad para decidir cuándo cerrar o abrir los pasos. Otras comunidades cuestionaron que estos derechos permitieran alterar sin consulta las condiciones de vida de sus vecinos. La tensión creció conforme una decisión legítima para una margen podía perjudicar a la otra.
+
+Los episodios transmitidos bajo el nombre de Contienda de las Compuertas incluyen bloqueos, enfrentamientos locales, interrupciones de labores de reparación y negociaciones entre familias, trabajadores y habitantes afectados. No se reconoce una única batalla decisiva ni un bando constituido por un linaje corporal. Las alianzas dependían de necesidades, vínculos, intereses y acuerdos.
+
+En algunos lugares, la experiencia condujo a establecer obligaciones de conservación compartidas, turnos de apertura y formas locales de resolver disputas entre quienes dependían de un mismo curso de agua. En otros, las familias administradoras reforzaron sus derechos, y las condiciones de acceso siguieron siendo desiguales. Los resultados no se extendieron de manera uniforme al resto de la isla.
+
+La memoria de la Contienda persistió como una discusión acerca de la relación entre autoridad, responsabilidad y acceso a recursos necesarios. Algunas tradiciones familiares reivindican la continuidad de las casas que asumieron el mantenimiento de las obras; otras subrayan la participación de quienes aportaron trabajo sin ser reconocidos como titulares. Ambas pueden ofrecer relatos incompatibles de un mismo episodio. Su transmisión a través de escuelas de oficio, archivos y relatos orales varía por localidad.
+
+Este proceso histórico se limita a sociedades locales del Territorio Oriental. No establece una autoridad insular, fronteras, ciudades, una dinastía común ni derechos políticos vigentes para todos los Anihombres. Tampoco concede adaptaciones o prestaciones raciales adicionales.
 
 ### Las Cartas de Hogar
 
