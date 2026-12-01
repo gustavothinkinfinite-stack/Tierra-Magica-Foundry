@@ -29,3 +29,20 @@ El autor conserva autoridad final. Ningún cambio de regla, canon o redacción o
 | — | — | — | Ninguna decisión sustantiva registrada en esta apertura | No procede | Pendiente de iniciar |
 
 Al reanudar, volver a verificar las fuentes, recuperar decisiones y cuestiones pendientes, y continuar desde la última unidad registrada sin repetir trabajo validado.
+
+## Unidad RJ-001 — Bloque 1, capítulo I.1: Qué es Tierra Mágica
+- Fuente vigente cotejada: Manual Maestro, líneas 87–103, blob `00f6bf608dbb45ff3a6d5a27347eab9b19d6fd4f`. Dependencias: I.2, I.3, I.4, I.5, combate y glosario. Registro de producción sigue hasta REV-A013; cuestiones previas conservadas.
+- Estado: analizado y presentado al autor; pendiente de decisión, no cerrado.
+- TM-I01-001 (baja, editorial): introducción presupone familiaridad con el rol y usa PD/PR sin desarrollar las siglas; no explicita la ausencia de clases obligatorias confirmada en I.3. No se halló contradicción mecánica confirmada en esta unidad. Los objetivos de progresión controlada y rango usual de modificadores deberán comprobarse cuando se revisen reglas dependientes; no constituyen prueba de balance.
+- Alternativa A: conservar original. B (recomendada): conservar texto y principios, añadir explicación de juego y creación libre, desarrollar siglas conforme a glosario. Contraargumento: extender introducción y repetir parcialmente I.3. No se propone cambio mecánico.
+- Texto propuesto para insertar tras primer párrafo (no aprobado):
+
+> En una partida, los jugadores interpretan a sus personajes y deciden cómo actúan ante los desafíos, mientras el Director de Juego presenta el mundo, interpreta a sus habitantes y resuelve las consecuencias de las acciones de acuerdo con las reglas.
+>
+> Tierra Mágica no exige elegir una clase de personaje. Su identidad y sus capacidades se construyen mediante las decisiones de creación y desarrollo, lo que permite combinar distintas competencias según los requisitos del sistema.
+
+- Sustituir únicamente el principio que contiene PD/PR por (no aprobado):
+
+> El dinero compra recursos del mundo; los Puntos de Desarrollo (PD) y los Puntos de Rasgo (PR) representan desarrollo del personaje según sus reglas propias.
+
+- Decisión del autor: pendiente. Ningún cambio en Maestro, documento editable o PDF. Siguiente paso: registrar decisión expresa sobre TM-I01-001 y solicitar cierre del capítulo antes de I.2.
