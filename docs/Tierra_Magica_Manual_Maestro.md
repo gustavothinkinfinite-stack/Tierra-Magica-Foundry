@@ -3198,21 +3198,63 @@ Añadí los detalles de magia, creencias y Familiar cuando correspondan. Conserv
 
 ### Paso 9 — Lista de comprobación final
 
-Antes de dar por terminado el personaje:
+Antes de comenzar la primera aventura, revisá tu ficha completa. Esta lista resume las reglas de creación anteriores: **no añade requisitos, compras ni restricciones nuevas**. En caso de duda, consultá la regla completa del paso correspondiente.
 
-- Los siete Atributos comenzaron en 1 y sólo recibieron 6 aumentos.
-- Ningún Atributo supera 3 por creación ordinaria.
-- Se gastaron como máximo 25 PD.
-- Hay como máximo una Habilidad en Experto.
-- Técnicas, Disciplinas y Hechizos cumplen sus costes y requisitos.
-- Se gastaron como máximo 3 PR.
-- Los Rasgos negativos no financiaron PR adicionales.
-- Existe exactamente una Ascendencia, un Origen y un Trasfondo; sus Facetas e idiomas están anotados.
-- El paquete racial jugable está registrado y no se duplicó con Rasgos generales; cultura, Origen y Trasfondo no añadieron rangos o bonos ocultos.
-- El equipo adquirido por Compra libre no supera PEI 20 o, respeta disponibilidad y acceso, y la Reserva líquida de 2 o permanece separada.
-- Vida, Maná y Defensas fueron recalculados después de equipo y Rasgos.
-- Familiar, magia y equipo no generan Acciones, Reacciones, Maná o bonos no escritos.
-- Todo lo que produzca un efecto mecánico aparece expresamente en la ficha.
+Marcá cada comprobación al verificarla. Si una categoría es opcional y no la elegiste, como la magia o el Familiar Mágico, considerá sus controles específicos no aplicables.
+
+#### 1. Identidad y Ascendencia (pasos 1 y 8)
+
+- [ ] Registraste exactamente una Ascendencia, un Origen y un Trasfondo, con la variante mecánica y las elecciones internas obligatorias de la Ascendencia.
+- [ ] Elegiste una Faceta de Origen y dos de Trasfondo. Si una Faceta de Trasfondo fue reemplazada por Lengua de trabajo, anotaste una lengua regional adicional distinta de las conocidas; no la elegiste dos veces.
+- [ ] Anotaste Común de Concordia y la lengua regional del Origen, además de la Lengua de trabajo si corresponde.
+- [ ] Aplicaste el paquete racial sin descontarlo de los presupuestos generales de PD y PR. No duplicaste sus propiedades con Rasgos generales salvo ampliación expresamente autorizada por la regla.
+- [ ] Cultura, Origen, Trasfondo y datos narrativos no añadieron rangos, bonos, equipo o recursos automáticos fuera de sus reglas.
+- [ ] Anotaste nombre, descripción física, trayectoria, motivación y vínculos relevantes; agregaste los datos de magia, creencias y Familiar cuando corresponden.
+
+#### 2. Atributos y Puntos de Desarrollo (pasos 2 y 3)
+
+- [ ] Los siete Atributos comenzaron en 1 y se distribuyeron exactamente seis aumentos: suma ordinaria 13. Cada valor inicial ordinario está entre 1 y 3, antes de cualquier efecto extraordinario expresamente reglado.
+- [ ] Sumaste los costes acumulados de los rangos finales de Habilidades y los costes de Especializaciones, Técnicas, Disciplinas y Hechizos: el gasto no supera 25 PD.
+- [ ] Hay como máximo una Habilidad en Experto; ninguna está en Maestro o Gran Maestro.
+- [ ] Cada Especialización cuesta 1 PD, cumple el requisito de rango base Entrenado o superior de su Habilidad madre y respeta el máximo inicial de dos por Habilidad madre.
+- [ ] Todas las Técnicas cumplen su coste y requisitos propios; un bono situacional no sustituye un rango base exigido.
+- [ ] Si el personaje utiliza magia, sus elecciones de Fuente, Disciplinas y Hechizos están registradas conforme a sus reglas. Cada Disciplina exige Canalización Entrenada, se contabiliza su coste y hay como máximo tres Disciplinas iniciales. Cada Hechizo tiene su Disciplina adquirida y cumple sus requisitos y coste correspondientes.
+
+#### 3. Rasgos y Familiar (pasos 4 y 5)
+
+- [ ] Los Rasgos generales adquiridos están disponibles en creación y su coste total no supera 3 PR. Los Rasgos negativos no aportaron PR; no convertiste PD en PR ni viceversa.
+- [ ] Registraste las elecciones exigidas por cada Rasgo y las condiciones de aplicación de sus efectos. Una propiedad racial ya presente no se compra otra vez para acumularla.
+- [ ] Si adquiriste Familiar Mágico, contabilizaste sus 3 PR; elegiste un único Perfil Inicial, anotaste sus estadísticas, su Locomoción si es Explorador o su Resonancia si es Místico, cuando corresponda.
+- [ ] El Familiar comienza en Vínculo I — Compañero y modo Autónomo, con nombre, naturaleza, apariencia, temperamento, deseo o prioridad y comunicación ordinaria registrados. No le asignaste Maná o capacidades por su apariencia ni Acciones o Reacciones gratuitas para su propietario.
+
+#### 4. Equipo y recursos (paso 6)
+
+- [ ] La Compra libre utiliza precios terminados exactos del catálogo. El coste total no supera PEI 20 o (2.000 c); no usaste descuentos de fabricación ni listas recomendadas como segunda economía.
+- [ ] Verificaste disponibilidad, acceso, Fuerza mínima, Escala, anatomía y requisitos de cada objeto cuando corresponde. El precio por sí solo no garantiza acceso o uso.
+- [ ] Registraste las cantidades físicas, la munición, los consumibles y el equipo preparado o equipado.
+- [ ] Descartaste el PEI sobrante. La Reserva líquida de 2 o (200 c) se registra por separado una sola vez; no se suma al PEI ni se repite al revisar la ficha.
+
+#### 5. Valores derivados y capacidades en uso (paso 7)
+
+- [ ] Recalculaste Vida y Maná máximos, las cuatro Defensas, el bono de Iniciativa, Movimiento, Escala y umbral informativo de Daño Grave. Diferenciaste valores máximos y actuales cuando corresponde.
+- [ ] El Bono Defensivo procede del mayor rango base entre las cuatro Habilidades de armas; no sumaste varios bonos defensivos.
+- [ ] Diferenciaste Defensa de Protección y registraste aparte las condiciones de modificadores situacionales, incluidos los de equipo y Rasgos.
+- [ ] Tus ataques, Técnicas, Hechizos y demás capacidades pueden consultarse con sus valores, requisitos, costes y condiciones. Todo efecto mecánico está expresamente registrado y ninguno concede Acciones, Reacciones, Maná o bonos no escritos.
+
+#### Qué hacer si una comprobación falla
+
+No es necesario reconstruir todo el personaje. Volvé al paso que originó el error, corregí esa elección o su coste y revisá los pasos dependientes. Por ejemplo, al reducir una Habilidad para respetar el presupuesto profesional, comprobá de nuevo sus Especializaciones, Técnicas y, si corresponde, Disciplinas y valores defensivos.
+
+| Situación | Corrección |
+|---|---|
+| Siete Atributos suman 13, pero uno vale 4 sin una excepción expresa. | Redistribuí los seis aumentos dentro del límite ordinario. |
+| El gasto profesional es de 25 PD, pero existen dos Habilidades Expertas. | Modificá los rangos y volvé a comprobar costes y requisitos. |
+| Una Especialización está anotada con su Habilidad madre en Aprendiz. | Retirala o adquirí el rango exigido dentro del presupuesto. |
+| Un Familiar Mágico de 3 PR acompaña a Rasgos generales que cuestan otro PR. | Ajustá las compras a los 3 PR disponibles. |
+| El equipo cuesta 2.001 c, aunque quedan 200 c de Reserva. | Ajustá la Compra libre dentro del PEI; mantené separada la Reserva. |
+| El Trasfondo dice que el personaje fue guardia, pero el inventario incluye equipo no adquirido. | Registrá únicamente los recursos obtenidos por las reglas o una concesión explícita de campaña. |
+
+Una ficha está lista para jugar cuando las comprobaciones aplicables se cumplen y sus elecciones y valores pueden consultarse sin reconstruirlos durante la sesión. Los ejemplos completos que siguen ilustran cómo presentar dos personajes con competencias y trayectorias diferentes.
 
 ### Ejemplo completo de creación de nivel 1
 
