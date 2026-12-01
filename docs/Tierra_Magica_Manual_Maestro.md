@@ -5817,7 +5817,37 @@ Comprobá siempre qué recurso sigue disponible y cuándo termina el efecto. El 
 
 Las categorías de Escala son **Diminuta, Pequeña, Mediana, Grande, Enorme y Colosal**. No conceden bonos genéricos a ataque, Defensa o daño. Como referencia espacial: Diminuta ocupa menos de un espacio; Pequeña y Mediana uno; Grande 2x2; Enorme 3x3; Colosal 4x4 o más.
 
+### Escala real y espacio ocupado
+
+| Escala | Ocupación espacial de referencia |
+|---|---|
+| Diminuta | Menos de un espacio |
+| Pequeña | 1 espacio |
+| Mediana | 1 espacio |
+| Grande | 2 × 2 espacios |
+| Enorme | 3 × 3 espacios |
+| Colosal | 4 × 4 espacios o más |
+
+La Escala describe la dimensión física de la criatura y ayuda a interpretar sus interacciones. Dos criaturas pueden ocupar un espacio y tener Escalas distintas: Pequeña y Mediana no son categorías equivalentes por utilizar la misma cuadrícula. La ocupación es una referencia espacial, no una fórmula universal de alcance, peso, Vida o Carga.
+
+Por ejemplo, el Enano posee Escala real Pequeña aunque una capacidad le permita actuar como Mediano para una finalidad determinada. No amplía el espacio que ocupa ni cambia los requisitos físicos de su equipo por esa modificación. Un cuerpo de dimensiones extraordinarias tampoco obtiene automáticamente un bono a Defensa, ataque o daño por ser mayor.
+
+### Diferencia de Escala e interacción física
+
 Una diferencia de una categoría permite normalmente interacción física directa, aunque puede reducir cuánto puede desplazarse o controlar al objetivo. Con dos categorías de diferencia, la criatura menor normalmente no puede imponer fuerza corporal directa a la mayor sin palanca, posición, Potencia Sobrenatural o capacidad apropiada. Con tres o más, la fuerza corporal convencional suele ser insuficiente.
+
+| Diferencia respecto de un objetivo mayor | Interpretación de la fuerza corporal ordinaria de la criatura menor |
+|---|---|
+| Misma Escala | La Escala no introduce por sí sola una diferencia limitante. |
+| Una categoría | Normalmente permite interacción directa; consultá la limitación específica de la maniobra. |
+| Dos categorías | Normalmente no puede imponer fuerza corporal directa sin un medio apropiado, como palanca o Potencia Sobrenatural. |
+| Tres o más | La fuerza corporal convencional suele ser insuficiente; hace falta una justificación y capacidad realmente apropiadas. |
+
+Esta tabla no concede un éxito automático al atacante de mayor Escala ni establece modificadores universales a la tirada. Primero comprobá si su método es físicamente viable: apoyo, anatomía, acceso, posición y medio empleado. Luego aplicá las reglas de interacción de la maniobra elegida.
+
+**Ejemplo.** Una criatura Mediana intenta derribar a una Grande aplicando un método físicamente razonable; la diferencia de una categoría no impide normalmente el intento. Una criatura Pequeña que intenta levantar o arrastrar por fuerza corporal ordinaria a esa misma Grande enfrenta dos categorías de diferencia. Una tirada favorable no sustituye los medios físicos que hagan posible la acción. La Potencia Sobrenatural, cuando esté expresamente concedida y sea compatible, modifica la interacción funcional según el apartado final de este capítulo, sin cambiar la Escala real.
+
+### Defensa de Maniobra y elección del método
 
 La **Defensa de Maniobra** es:
 
@@ -5831,6 +5861,20 @@ El atacante usa el Atributo y Habilidad que correspondan al método declarado. C
 - barrido, zancadilla o control corporal preciso: **AGI + Acrobacia** cuando la ficción lo justifique;
 - Desarmar con el arma propia: **FUE o AGI + Habilidad de arma pertinente**;
 - otra combinación sólo cuando el método la sostenga claramente.
+
+El Bono Defensivo aplicable proviene del rango base más alto entre las cuatro Habilidades de armas, conforme al Paso 7 de creación. No se utiliza el bono completo de ese rango como si fuera el Bono Defensivo ni se suman varias Habilidades de armas. La Protección de una armadura reduce daño cuando corresponde; no añade por sí sola Defensa de Maniobra.
+
+**Ejemplo de cálculo.** Iria tiene AGI 3 y Armas Ligeras Entrenada, que concede Bono Defensivo +1. Su Defensa de Maniobra ordinaria es 11 + 3 + 1 = **15**. Un atacante que intente derribarla con FUE 3 y Atletismo Entrenado (+2) utiliza 2d10 + 3 + 2 contra 15, si el método es válido. Con dados que sumen 10 alcanza un total de 15. No se añade el Bono Defensivo del atacante a esa tirada.
+
+| Intención | Combinación de referencia si el método es viable |
+|---|---|
+| Quitar el apoyo de una criatura por fuerza directa | FUE + Atletismo. |
+| Realizar un barrido o una zancadilla precisa | AGI + Acrobacia. |
+| Empujar físicamente un objetivo | FUE + Atletismo. |
+| Sujetarlo mediante una presa | FUE + Atletismo. |
+| Desviar o arrancar un arma | FUE o AGI + Habilidad de arma pertinente; Atletismo para separación física cuando corresponda. |
+
+Las combinaciones no son opciones intercambiables sólo para obtener el mayor bono. Declarar un método diferente requiere que la nueva aproximación sea viable. Si se falla, no se repite la misma acción con otra Habilidad sin un cambio significativo conforme a las reglas de resolución. La maniobra consume la Acción y no concede daño por sí sola salvo una regla expresa, una capacidad o una consecuencia pertinente del entorno.
 
 ### Derribar
 
@@ -5850,6 +5894,24 @@ Una criatura Derribada:
 - no pierde automáticamente su Defensa ni concede Ventaja universal a todos los ataques.
 
 Una criatura no puede acumular varias instancias de Derribado.
+
+#### Ejemplos de Derribar
+
+**Fuerza directa.** El atacante del ejemplo anterior logra un total de 15 contra la Defensa de Maniobra 15 de Iria. Si se encuentra en una posición válida y la maniobra no está impedida por otra condición, Iria queda Derribada. El éxito no le reduce Vida ni concede un desplazamiento adicional por sí mismo.
+
+**Control corporal.** Otro personaje con AGI 3 y Acrobacia Entrenada (+2) intenta una zancadilla contra una criatura compatible de Defensa de Maniobra 14. Con dados que sumen 9 obtiene 14 y tiene éxito. Elige ese método por la oportunidad física de quitarle el apoyo, no porque pueda sumar Acrobacia y Atletismo a la vez.
+
+**Recuperar la posición.** Iria, con Movimiento 6 y sin otros efectos que lo modifiquen, comienza su turno Derribada. Puede gastar 2 puntos para levantarse y conservar 4 de Movimiento para desplazamiento ordinario si la situación lo permite. Si decide seguir en el suelo, recorrer 2 espacios consume 4 puntos y le quedan 2. No puede Correr mientras continúe Derribada. Las pruebas físicas que necesitan postura estable sufren Desventaja mientras persista esa condición; no se aplica Desventaja universal a otras pruebas ni Ventaja automática a todos sus adversarios.
+
+#### Escala efectiva para resistir Derribar
+
+El cierre normativo B5-I02 establece que una capacidad expresa que eleve la Escala efectiva **para resistir Derribar** concede además +1 circunstancial a Defensa de Maniobra exclusivamente contra esa maniobra, una sola vez por mejora equivalente. Aplicá la capacidad según sus condiciones, sin cambiar la Escala real.
+
+Por ejemplo, un Enano de AGI 2 y rango marcial Entrenado tiene Defensa de Maniobra ordinaria 14. Cuerpo de Piedra le permite resistir Derribar como Mediano y eleva su Defensa de Maniobra contra ese intento a **15**. Un total de ataque de 14 que alcanzaría el valor ordinario falla contra ese valor específico. No se aplica ese +1 a Empujar, Agarrar, Desarmar ni ataques ordinarios; para Empujar se utiliza la diferencia funcional de Escala conforme a su regla.
+
+Una Dríade o Verdante que haya gastado una Acción en Enraizar y conserve el contacto con suelo apto recibe el mismo beneficio específico previsto para su capacidad. Si el soporte desaparece antes del ataque, no hay anclaje. Si desaparece como efecto de esa misma resolución, se conserva el estado de soporte inicial para resistir y después se deshace el anclaje o se aplican Caídas cuando proceda. Liberarse voluntariamente consume 1 punto de Movimiento, y una criatura Incapacitada no puede liberarse voluntariamente.
+
+**Comprobación final.** Para cada intento de Derribar, confirmá la posibilidad física y Escala aplicable, declara el método, consume la Acción, verifica la Defensa de Maniobra específica y resuelve el efecto. Un personaje ya Derribado no acumula otra instancia de la condición. Una capacidad o Técnica puede modificar la maniobra únicamente dentro de sus propios requisitos y efectos.
 
 ### Empujar
 
