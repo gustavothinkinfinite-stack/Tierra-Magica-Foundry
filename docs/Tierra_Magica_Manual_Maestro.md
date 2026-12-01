@@ -276,47 +276,94 @@ Iria, la exploradora que conoceremos en el capítulo de creación de personajes,
 
 Acompañaremos sus decisiones para comprender cuándo se realiza una prueba, cómo intervienen la Ayuda, la Ventaja y las Especializaciones, qué representa el margen y cuándo puede repetirse un intento.
 
-Primero consulta un mapa propio para confirmar una ruta que conoce y dispone de tiempo suficiente. No existe incertidumbre significativa: el Director no pide tirada.
+#### Primera escena: encontrar el camino
 
-Más adelante una crecida ha borrado el paso habitual. Cruzar sigue siendo posible, pero elegir una línea segura bajo presión tiene una consecuencia real si falla. Antes de tirar, el Director fija **DF 14 — Demandante**.
+Iria consulta su mapa para confirmar una ruta conocida. Tiene tiempo suficiente y no hay incertidumbre significativa.
 
-Iria declara que observa corriente, profundidad, vegetación arrastrada y puntos de apoyo. Usa **PER 2 + Supervivencia Entrenada (+2)**. Su Especialización **Bosque** es coherente con la escena y confirma experiencia concreta, pero **no añade por sí sola un bono numérico**.
+**Jugadora de Iria:** Consulto el mapa y compruebo que seguimos el camino correcto.
 
-Otro viajero con competencia apropiada revisa desde la orilla opuesta la estabilidad de los apoyos y puede contribuir de forma significativa. Esa Ayuda concede **Ventaja**.
+**Director de Juego:** Reconocés la ruta. No hace falta tirar: tenés la información y el tiempo necesarios.
 
-Iria tira 3d10 y obtiene **9, 8 y 3**. Conserva 9 y 8:
+Más adelante, una crecida ha cubierto el paso habitual. Todavía es posible cruzar, pero encontrar una ruta segura bajo presión exige una prueba. Si el grupo no la encuentra, perderá tiempo buscando otro paso.
+
+**Director de Juego:** El agua ha cubierto el sendero. La Dificultad para encontrar una ruta segura es 14 (Demandante). ¿Qué hacés?
+
+**Jugadora de Iria:** Observo la corriente, la profundidad, la vegetación arrastrada y los posibles puntos de apoyo.
+
+Iria utiliza Percepción (PER 2) y Supervivencia Entrenada (+2). Su Especialización Bosque representa experiencia concreta en ese entorno, pero no añade por sí sola un bono numérico a la prueba.
+
+Otro viajero con competencia apropiada examina desde un punto seguro la estabilidad de los apoyos y aporta información útil. Su Ayuda concede Ventaja a Iria.
+
+Iria tira tres dados de diez caras y obtiene 9, 8 y 3. Conserva los dos más altos:
 
 **9 + 8 + PER 2 + Supervivencia 2 = 21.**
 
-Supera DF 14 por margen 7: es un **éxito Claro**. El grupo encuentra una línea segura y la cruza con una ventaja razonable de tiempo y precisión. El margen no revela un secreto inexistente ni concede información ajena a la acción.
+El total supera DF 14 por un margen de 7: éxito Claro.
 
-En la ruina situada al otro lado, Iria intenta interpretar una marca arcana dañada. El Director establece **DF 16 — Difícil**. Iria usa **INT 2 + Arcana Aprendiz (+1)**, obtiene 12 en los dados y totaliza **15**: falla.
+**Director de Juego:** Encontrás una línea segura entre los apoyos firmes. El grupo puede cruzar por ella y ahorrar tiempo gracias a tu precisión.
 
-No puede repetir inmediatamente la misma pregunta con Arcana, Investigación u otra Habilidad sólo para buscar un resultado mejor. Más tarde el grupo encuentra una inscripción relacionada. Esa **información nueva** cambia la situación; si la marca sigue siendo relevante, una nueva prueba puede estar justificada.
+El grado de éxito no concede información ajena a la acción ni elimina peligros que no se hayan resuelto. En este caso, el paso encontrado permite cruzar sin otra incertidumbre significativa.
+
+#### Segunda escena: el misterio de las ruinas
+
+Al otro lado, Iria descubre una marca arcana dañada sobre una ruina.
+
+**Jugadora de Iria:** Intento reconocer la marca. ¿Puedo saber qué significa?
+
+**Director de Juego:** Es difícil distinguir los trazos. Realizá una prueba de Intelecto y Arcana contra DF 16 (Difícil).
+
+Iria utiliza Intelecto (INT 2) y Arcana Aprendiz (+1). Los dados suman 12.
+
+**12 + INT 2 + Arcana 1 = 15.**
+
+El total no alcanza DF 16: fallo.
+
+**Director de Juego:** No conseguís identificarla con la información disponible.
+
+Iria no puede repetir inmediatamente la misma pregunta utilizando Arcana, Investigación u otra Habilidad sólo para buscar un resultado mejor.
+
+Más tarde, el grupo encuentra una inscripción relacionada. Esa nueva información cambia la situación; si la marca sigue siendo relevante, una nueva prueba puede estar justificada.
 
 ### Ejemplo breve: prueba enfrentada social
 
-Un informante intenta sostener una coartada mientras una investigadora observa su conducta. No existe una Defensa pasiva adecuada y ambos compiten directamente, por lo que se usa una prueba enfrentada.
+Un informante intenta sostener una coartada mientras una investigadora observa su conducta. No existe una Defensa pasiva adecuada y ambos compiten directamente, por lo que se realiza una prueba enfrentada.
 
-- el informante usa **PRE 2 + Engaño Entrenado (+2)** y obtiene total **17**;
-- la investigadora usa **PER 2 + Empatía Entrenada (+2)** y también obtiene total **17**.
+| | Informante | Investigadora |
+|---|---:|---:|
+| Atributo | Presencia (PRE) 2 | Percepción (PER) 2 |
+| Habilidad | Engaño Entrenado (+2) | Empatía Entrenada (+2) |
+| Suma de los dados | 13 | 13 |
+| Resultado total | 17 | 17 |
+| Atributo + Habilidad | 4 | 4 |
 
-Hay empate. Los bonos relevantes también son iguales (+4 frente a +4), por lo que prevalece el **statu quo**: la investigadora no obtiene de esa lectura conductual una razón suficiente para desmontar la coartada.
+Como ambos obtienen el mismo total, se compara exclusivamente la suma de Atributo y Habilidad, sin dados ni otros modificadores.
 
-Esto no obliga a creer una afirmación imposible ni convierte Empatía en detector de mentiras. Sólo resuelve qué consigue esa confrontación concreta con la información disponible.
+En este caso, ambos tienen +4, por lo que el empate persiste y se mantiene la situación anterior: la investigadora no obtiene de esa lectura conductual una razón suficiente para desmontar la coartada.
+
+Esto no la obliga a creer al informante ni convierte Empatía en un detector de mentiras. Sólo determina qué consigue en esa confrontación concreta con la información disponible.
 
 ## 3. Creación de personaje paso a paso
 
-La creación de personaje debe poder completarse leyendo únicamente este Manual. La base común es **25 PD + 3 PR + PEI 20 o + Reserva líquida 2 o**, siete Atributos y una identidad narrativa libre de clases obligatorias.
+### Antes de comenzar
+
+**¿A quién querés interpretar?** Quizás a una exploradora de ruinas, un artesano que combina magia e ingeniería, o alguien que encuentra su lugar en el mundo a través de sus aventuras.
+
+En Tierra Mágica no necesitás elegir una clase obligatoria. Primero imaginá a tu personaje: quién es, de dónde viene, qué sabe hacer y qué desea conseguir.
+
+A lo largo de este capítulo encontrarás las reglas para transformar esa idea en un personaje listo para jugar.
 
 ### Resumen del proceso
 
-Un personaje de nivel 1 se construye con **cuatro economías separadas**:
+Al crear un personaje de nivel 1, disponés de cuatro recursos de creación separados. Cada uno cumple una función diferente:
 
-- **6 aumentos gratuitos de Atributo**: sólo para repartir los siete Atributos iniciales;
-- **25 PD**: Habilidades, Especializaciones, Técnicas, Disciplinas y Hechizos;
-- **3 PR**: Rasgos de creación;
-- **PEI 20 o = 2.000 c**: equipo inicial; al cerrar la preparación se recibe además una **Reserva líquida de 2 o = 200 c**.
+| Recurso | Cantidad inicial | Para qué se utiliza |
+|---|---:|---|
+| Aumentos de Atributo | 6 | Repartir entre los siete Atributos iniciales. |
+| Puntos de Desarrollo (PD) | 25 | Adquirir Habilidades, Especializaciones, Técnicas, Disciplinas y Hechizos. |
+| Puntos de Rasgo (PR) | 3 | Adquirir Rasgos de creación. |
+| Presupuesto de Equipo Inicial (PEI) | 20 o (equivalente a 2.000 cobres) | Preparar el equipo inicial. |
+
+Además, cuando termina la preparación del equipo, el personaje recibe una Reserva líquida de 2 monedas de oro (200 cobres). A diferencia del PEI, esta reserva sí es dinero disponible para utilizar durante el juego.
 
 No se convierten unas en otras. El **paquete racial jugable** se equilibra aparte y no consume los 25 PD ni los 3 PR generales del personaje.
 
