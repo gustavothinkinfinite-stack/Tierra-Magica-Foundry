@@ -4295,3 +4295,98 @@ Al terminar, anotá por separado inventario, equipo preparado, cantidades y dine
 
 
 - Estado: RJ-024 cerrada; Ascendencias 12/12 ambas pasadas y auditoría cerrada. Próxima unidad RJ-025: «Paso 7 — Valores derivados» hasta el siguiente encabezado de creación. Anexo, Foundry y exportaciones intactos.
+
+## RJ-025 — Valores derivados (página 25 de REV-A012)
+
+- Fecha: 2026-12-01; orden Avanzar con Origen y Trasfondo, ya resuelta en RJ-019. Se comprobó el estado registrado hasta RJ-024 y se ejecutó la unidad pendiente, conforme delegación vigente. Origen/Trasfondo en REV-A012 ocupa pp. 16–19 hasta antes de Paso 2; no se reabre. Unidad RJ-025: desde «Paso 7 — Valores derivados» hasta antes de «Paso 8 — Identidad y datos narrativos», ambos en p. 25. Cotejo directo con PDF y criterios del Consejo disponibles.
+- Interrogador: distinguir valor ordinario, modificador situacional, máximo y valor actual; no reabrir costes ni introducir nuevas fórmulas. Investigador: cotejo con Paso 2, cuatro Habilidades de armas, B5, defensas y Desprevenido de Combate, Escala y paquetes Enano/Ankar. Creador: guía de cálculo, dos ejemplos resueltos y tabla de errores. Auditor: comprobar aritmética de perfiles (13 puntos, Atributos 1–3, máximos, Defensas, bono, umbral e Iniciativa), uso no acumulativo del mayor rango base, protección diferenciada, modificadores condicionales y pérdida del Bono Defensivo y escudo frontal en Desprevenido; verificación aritmética superada en ambos perfiles. Estratega: hacer el paso utilizable a mano, explicar las fórmulas sin convertir el libro en dependencia de Foundry. Contraargumento: demasiados ejemplos podrían interrumpir la creación; se eligen dos perfiles contrastantes, no se vuelven a explicar todas las reglas de combate.
+- Decisión: aprobación autónoma de corrección exclusivamente editorial y dos ejemplos hipotéticos; no se modifica ninguna fórmula, tabla de rangos, paquete racial, presupuesto o regla de balance. Extensión aproximada de 252 a 1154 palabras. 
+- Texto definitivo:
+
+### Paso 7 — Valores derivados
+
+Al elegir Atributos, adquirir Habilidades y preparar tu equipo, ya reuniste los datos necesarios para calcular los números que vas a consultar durante la partida. Los valores derivados se obtienen de esas elecciones: **no se compran con PD o PR** ni constituyen nuevos presupuestos de creación.
+
+Anotá Vida y Maná máximos, las cuatro Defensas, el bono de Iniciativa, el Movimiento y la Escala. Separá los valores ordinarios de las modificaciones que sólo se aplican en una situación concreta. Cuando tengas dudas sobre qué Defensa corresponde a una acción, consultá las reglas del efecto y el capítulo de combate.
+
+Calculá:
+
+| Valor | Fórmula / referencia |
+|---|---|
+| **Vida** | 10 + 2 × VIG |
+| **Maná** | 6 + 3 × VOL |
+| **Defensa** | 11 + AGI + Bono Defensivo aplicable + equipo/modificadores |
+| **Defensa Corporal** | 11 + VIG |
+| **Defensa Mental** | 11 + VOL |
+| **Defensa de Maniobra** | 11 + AGI + Bono Defensivo aplicable |
+| **Iniciativa** | 2d10 + PER + modificadores |
+| **Movimiento** | 6 como referencia para humanoide Mediano, salvo regla corporal concreta |
+| **Escala** | Mediana como referencia humana; otra Escala sólo cuando la ficción y reglas del personaje lo establezcan |
+
+El **Bono Defensivo** se deriva del rango base más alto entre **Armas Ligeras, Armas Marciales, Armas Pesadas y Armas a Distancia**. No se compra por separado.
+
+| Rango marcial defensivo | Bono Defensivo |
+|---|---:|
+| Sin Entrenar / Aprendiz | +0 |
+| Entrenado | +1 |
+| Experto | +2 |
+| Maestro | +3 |
+| Gran Maestro | +4 |
+
+Ese rango se obtiene a partir de las cuatro Habilidades de armas indicadas; la ficha puede calcularlo automáticamente, pero la tabla anterior es suficiente para hacerlo a mano. Estar **Desprevenido** puede hacer perder el Bono Defensivo según las reglas de combate; no cambia permanentemente el rango.
+
+El **umbral informativo de Daño Grave** es 5 + VIG, equivalente a la mitad de la Vida máxima ordinaria. Alcanzarlo no crea automáticamente una Herida Grave: obliga a evaluar si el impacto y la ficción justifican una lesión concreta.
+
+#### Cómo calcular y anotarlos
+
+1. Calculá **Vida máxima y Maná máximo** a partir de VIG y VOL. Durante la partida registrá por separado los valores actuales: gastar Maná o perder Vida no reduce por sí mismo sus máximos.
+2. Buscá el rango base más alto entre las cuatro Habilidades marciales enumeradas en este paso. Convertí ese rango en el Bono Defensivo mediante la tabla anterior. Si dos Habilidades comparten el rango máximo, utilizá el bono una sola vez.
+3. Calculá las cuatro Defensas ordinarias. Registrá por separado los modificadores de equipo, Rasgos, estados y circunstancias; aplicalos sólo a la Defensa y a la situación que indique su regla.
+4. Anotá el bono de Iniciativa, que normalmente parte de PER. Los 2d10 se tiran al determinar la Iniciativa durante la partida: no se fijan mediante una tirada durante la creación.
+5. Tomá Movimiento y Escala del paquete de Ascendencia elegido, incluidas sus variantes y adaptaciones regladas cuando correspondan. No sustituyas valores explícitos por la referencia humana. Si el personaje tiene distintos medios de movimiento, anotá cada uno y aplicá las reglas de desplazamiento entre medios (B5-I01).
+6. Calculá el umbral informativo de Daño Grave. No es una reserva adicional de Vida ni un número contra el que se hace una tirada.
+
+La **Defensa** representa la dificultad para impactarte cuando se resuelve un ataque contra ella. La **Protección**, en cambio, interviene al resolver el daño después de un impacto; no se añade a la Defensa por el mero hecho de llevar armadura. El equipo puede modificar valores concretos si sus propias reglas lo establecen.
+
+#### Dos ejemplos de cálculo
+
+Estos ejemplos retoman las distribuciones de Atributos del Paso 2 y añaden elecciones concretas de Ascendencia y rango marcial. No representan fichas completas ni conceden competencias gratuitas.
+
+| Dato | Guardiana enana | Investigador Ankar |
+|---|---:|---:|
+| FUE / AGI / VIG / INT / PER / VOL / PRE | 3 / 2 / 3 / 1 / 2 / 1 / 1 | 1 / 1 / 2 / 3 / 2 / 3 / 1 |
+| Mayor rango base de armas | Entrenado | Aprendiz |
+| Bono Defensivo | +1 | +0 |
+| Vida máxima | 16 | 14 |
+| Maná máximo | 9 | 15 |
+| Defensa ordinaria (sin modificadores) | 14 | 12 |
+| Defensa Corporal | 14 | 13 |
+| Defensa Mental ordinaria | 12 | 14 |
+| Defensa de Maniobra ordinaria | 14 | 12 |
+| Bono de Iniciativa (sin modificadores) | +2 | +2 |
+| Movimiento | 5 | 6 |
+| Escala real | Pequeña | Mediana |
+| Umbral informativo de Daño Grave | 8 | 7 |
+
+La guardiana calcula Defensa como 11 + AGI 2 + Bono Defensivo 1 = 14. Si utiliza un escudo estándar y se cumplen las condiciones de su defensa pasiva frontal, aplica el +1 correspondiente contra esa amenaza. Si está Desprevenida frente a ese ataque, pierde el Bono Defensivo y la defensa pasiva frontal aplicable: conserva AGI y, en ausencia de otros modificadores, su Defensa es 13. Su Cuerpo de Piedra no la vuelve Mediana para todos los efectos.
+
+El investigador tiene Defensa Mental ordinaria 14. Su Custodia del Alma concede +1 cuando el efecto pertenece a los supuestos especificados por el rasgo; no se suma contra todo ataque mental. Anotá ese +1 como aplicación condicional, no como aumento permanente de Defensa Mental.
+
+Ambos obtienen Maná máximo mediante la fórmula general. Disponer de ese recurso no concede por sí mismo Fuente, Disciplina, Canalización ni Hechizos.
+
+#### Comprobación antes de continuar
+
+| Error frecuente | Cómo resolverlo |
+|---|---|
+| Sumar el Bono Defensivo de cada Habilidad de armas. | Usar sólo el rango base más alto y su bono correspondiente. |
+| Confundir el bono de ataque de una Habilidad con su Bono Defensivo. | Consultar la tabla de conversión de este paso. |
+| Añadir Protección directamente a Defensa. | Aplicar cada magnitud en su procedimiento, según las reglas del equipo y del ataque. |
+| Registrar un modificador racial situacional como valor permanente. | Mantener el valor ordinario y anotar la condición de aplicación aparte. |
+| Dar por sentado Movimiento 6 y Escala Mediana para todos. | Consultar la Ascendencia exacta y sus elecciones internas. |
+| Considerar el umbral de Daño Grave una Herida Grave automática. | Evaluar el daño final, la naturaleza del impacto y la ficción conforme al capítulo de combate. |
+
+Cuando completes este paso, conservá las elecciones que originan cada valor. Así podrás recalcularlo si cambian tus Atributos, el entrenamiento, el equipo o las circunstancias durante la partida, sin volver a gastar los presupuestos iniciales.
+
+- Verificación: sustitución inversa reproduce versión previa; resto del Maestro intacto; fórmulas y dos perfiles comprobados; lectura íntegra posterior igual a lo preparado. Blob previo b28c86e78a4d9d958051178a13ea81619a4bd5d9; commit d6c04f5690b66a737e7aebd504eea8b3aef1d4ed; blob nuevo a651f82ea05fbb8e66135b461afed8d537a32392.
+- Estado: RJ-025 cerrada; todas las Ascendencias, Origen/Trasfondo, Atributos, PD, PR, Familiar, Equipo inicial y Valores derivados revisados en Maestro. Próxima unidad RJ-026 «Paso 8 — Identidad y datos narrativos» hasta «Paso 9 — Lista de comprobación final»; verificar p. 25 y límite final PDF. I.3 abierto. PDF/DOCX y Foundry no modificados.
+
