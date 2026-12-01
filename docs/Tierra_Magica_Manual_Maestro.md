@@ -449,11 +449,73 @@ Las siguientes doce familias reúnen las opciones de Ascendencia disponibles par
 
 **Hijos del Camino**
 
-Las tradiciones de Aster recuerdan a los Humanos como los Hijos del Camino, nacidos de la Primera Elección. Según estos relatos, Aster creó una sola Humanidad y se negó a imponerle una función primordial estrecha. Sus descendientes no heredaron un único destino, sino la posibilidad de elegir su camino.
+*«Ningún camino existe hasta que alguien decide recorrerlo.»* — Máxima atribuida a las tradiciones de Aster.
 
-No existen subrazas humanas divinas originales. La diversidad de la Humanidad nació de las migraciones, los climas, las culturas, las mezclas poblacionales, la magia, la religión, las guerras, el aislamiento, la alimentación, la historia y la adaptación.
+Los Humanos son herederos de la Primera Elección. Su historia no está ligada a un único destino, sino a las posibilidades que se abren ante cada decisión. Desde quienes recorren territorios desconocidos hasta quienes dedican su vida a construir, enseñar o cuidar de otros, todos pueden dejar una huella en el mundo.
 
-El **Don sin Forma** expresa esta amplitud de posibilidades, no superioridad sobre otros pueblos. Un Humano puede seguir casi cualquier profesión, culto o disciplina, pero no recibe por ese motivo fuerza, longevidad, sentidos o resistencia sobrenaturales.
+###### La Primera Elección
+
+Aster, Señor de las Mil Sendas, encarna la Elección. Las antiguas tradiciones cuentan que reunió barro, agua, minerales, fibras vegetales y sangre de criaturas vivientes para dar forma al primer Humano.
+
+Cuando las demás deidades preguntaron qué don concedería a su creación, Aster respondió: «Ninguno».
+
+Al despertar al primer Humano, no le asignó una misión. En lugar de señalarle un destino, le preguntó qué quería hacer.
+
+El Humano contempló el horizonte.
+
+—Quiero saber qué hay allí.
+
+—Ve y descúbrelo —respondió Aster.
+
+Aquel acontecimiento es conocido como la Primera Elección. Los detalles del relato pueden entenderse de manera literal o simbólica. Su significado es que la Humanidad nació sin una especialización primordial dominante, no que los demás pueblos carezcan de libertad para elegir.
+
+###### Una Humanidad, innumerables historias
+
+Aster creó una sola Humanidad. No existen subrazas humanas divinas originales. Con el transcurso de las generaciones, migraciones, climas, culturas, mezclas poblacionales, magia, religión, guerras, aislamiento, alimentación, historia y adaptación dieron origen a una gran diversidad de pueblos y costumbres.
+
+Los Humanos participan, junto con otras ascendencias, de la construcción de la civilización arcano-industrial de Tierra Mágica. Sus vidas pueden transcurrir entre aldeas, universidades, talleres, puertos, ferrocarriles o grandes ciudades, sin que ninguna de esas formas de vida les pertenezca en exclusiva.
+
+###### Apariencia y naturaleza
+
+Los Humanos poseen una anatomía humanoide ordinaria, con gran diversidad de estaturas, complexiones, rasgos faciales, cabellos y tonalidades de piel. Necesitan alimento, agua, aire y descanso. Comparados con determinados pueblos longevos, sus vidas son relativamente breves.
+
+El Don sin Forma expresa su amplitud de posibilidades, no una superioridad biológica. Su nacimiento no les proporciona por sí solo fuerza extraordinaria, longevidad, sentidos sobrenaturales ni resistencia especial.
+
+###### Sociedad y cultura
+
+No existe una cultura humana universal. Dos Humanos de regiones distantes pueden compartir menos costumbres que un Humano y un Enano que crecieron juntos. En Valdoria, Erelia, Kharum o las ciudades portuarias, la identidad de una persona está marcada por su entorno, sus relaciones y sus propias decisiones.
+
+La Ascendencia describe de qué pueblo procede tu personaje; el Origen, su entorno cultural; el Trasfondo, sus experiencias; y las Habilidades, aquello que aprendió a hacer. Su nacimiento no determina su profesión, lengua, religión ni moralidad.
+
+###### Aster y las Cinco Sendas
+
+Las tradiciones asterianas representan la Elección mediante cinco grandes imágenes:
+
+- **El Camino:** explorar, descubrir y abrir nuevas rutas.
+- **La Mano:** crear, construir y reparar.
+- **La Voz:** enseñar, negociar y organizar voluntades.
+- **La Mirada:** observar, investigar y comprender.
+- **La Huella:** transmitir conocimiento, memoria y obras a las generaciones futuras.
+
+Estas Sendas no son castas, profesiones ni poderes especiales. Una persona puede seguir varias, cambiar de rumbo o no identificarse con ninguna. Tampoco todos los Humanos veneran a Aster.
+
+Como ejemplos de posibles costumbres locales, algunas comunidades pueden mantener Casas de Relevo para continuar obras inconclusas, Círculos de Horizonte para registrar descubrimientos y preguntas pendientes, Mesas de Segunda Firma para revisar acuerdos heredados o Talleres de Preguntas donde se estudian los errores del pasado. No son instituciones universales ni conceden beneficios mecánicos por nacimiento.
+
+###### La urgencia y el legado
+
+Una tradición cuenta que Aster contempló la muerte de un Humano que había dejado una obra sin terminar. Por un instante creyó haber creado un pueblo condenado a abandonar todo aquello que comenzaba. Entonces otro Humano recogió las herramientas del fallecido, consultó sus notas y continuó su trabajo.
+
+De ese relato nace la idea del Legado: una vida puede terminar mientras aquello que transmite perdura. Una familia, una ciudad, una obra o un descubrimiento pueden atravesar generaciones. También pueden hacerlo una injusticia, una deuda o una guerra.
+
+La posibilidad de elegir no garantiza que las decisiones sean buenas. La libertad implica responsabilidad por sus consecuencias.
+
+###### Interpretar a un Humano
+
+Tu personaje puede ser una exploradora que desea conocer lugares que nadie de su comunidad ha visitado, un aprendiz empeñado en continuar el trabajo de su maestra, una mediadora que intenta reconciliar comunidades enfrentadas o alguien que ha decidido abandonar las expectativas de su familia.
+
+También puede buscar fortuna, poder, conocimiento, redención o simplemente un lugar al que pertenecer. No necesita ser ambicioso, aventurero ni religioso para expresar su identidad.
+
+**Semilla de aventura:** heredaste el mapa de alguien que nunca regresó. La última anotación indica a quién pedir permiso antes de entrar.
 
 ###### Características raciales
 
@@ -494,6 +556,8 @@ La clasificación se utiliza para las opciones gratuitas de Don sin Forma. No mo
 - Un explorador elige Sentido Agudo y Trepador Natural, si ambos Rasgos son compatibles y están justificados.
 
 En ambos casos, el personaje conserva sus 3 PR generales y adquiere sus Habilidades mediante los procedimientos normales de creación.
+
+**Para crear tu personaje:** el Don sin Forma no sustituye los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales ni el presupuesto de equipo. La elección se realiza durante la creación y no se modifica libremente después. Consultá las descripciones de los Rasgos Generales para conocer sus efectos, requisitos y límites.
 
 ##### Enanos
 
