@@ -1152,31 +1152,89 @@ La anatomía no elimina las necesidades de sustento, descanso, hidratación ni l
 
 ##### Feéricos
 
-**Trasfondo.** Los Feéricos son los **Hijos de la Hoja** de Eïra y constituyen una gran familia, no una sola especie. En ellos la separación entre cuerpo, magia y naturaleza nunca llegó a ser completa. El canon incluye Hadas, Sátiros, Dríades, Trents, Náyades, Nereidas, Silfos, duendes del bosque, linajes centáuricos, espíritus florales y ramas estacionales. No todo espíritu natural es Feérico y no todo Feérico es un espíritu; pertenecer a esta familia tampoco obliga a venerar a Eïra ni concede magia entrenada.
+*Hijos de la Hoja de Eïra*
 
-**Naturaleza Feérica** es un descriptor sobrenatural compartido: determinados hechizos, rituales, barreras o fenómenos pueden reconocer a una criatura como Feérica. No concede por sí mismo Maná, Fuente, Disciplina, resistencia mágica ni Vínculo con Eïra.
+Una mensajera alada que conoce cada balcón de una ciudad, un músico de cuernos curvos que atraviesa las montañas, una Dríade que reclama la protección de un árbol y un Silfo que trabaja en un puerto pueden pertenecer a una misma gran familia: los Feéricos.
 
-**Hada.** Feéricos pequeños, frecuentemente alados y asociados históricamente a una relación intensa con la magia natural. El paquete básico representa su movilidad corporal sin convertir esa afinidad en hechizos gratuitos.
+Entre ellos, la separación entre cuerpo, magia y naturaleza nunca llegó a ser completa. Sin embargo, sus formas de vida son tan diversas como sus cuerpos.
+
+###### Origen e historia
+
+Los relatos de la Primera Semilla hablan de la Hoja, la Savia y la Sangre como tres expresiones de la Vida consciente de Eïra. De la Hoja surgieron los Feéricos; de la Savia, los Élficos; y de la Sangre, los Terios. Para las tradiciones feéricas, la Hoja representa la vida en relación con el entorno, no una obligación de vivir en bosques ni de proteger toda criatura.
+
+Los Feéricos nunca constituyeron necesariamente una sola civilización. Sus múltiples ramas encontraron maneras distintas de habitar el mundo: algunas desarrollaron comunidades alrededor de arboledas y cursos de agua; otras establecieron sus hogares en montañas, costas y asentamientos compartidos con otros pueblos. Los relatos sobre sus orígenes admiten interpretaciones religiosas y simbólicas, sin exigir que toda comunidad comparta una misma versión.
+
+La Fractura del Cielo alteró territorios y corrientes mágicas. Para las comunidades vinculadas a lugares naturales, la pérdida o transformación de esos lugares planteó problemas de supervivencia, migración y convivencia. En la era arcano-industrial, construir puentes, talleres y vías de transporte cerca de una arboleda vinculada puede suscitar conflictos entre necesidades legítimas. Algunas comunidades recurren a consejos locales de mediación, donde pueden participar personas de cualquier ascendencia. Son ejemplos de organización, no autoridades universales.
+
+Muchas tradiciones vinculadas a Eïra celebran el Primer Brote, la Plenitud y el Retorno a la Tierra, festividades relacionadas con los ciclos de vida. No todos los Feéricos participan de ellas. Su origen no determina su fe, su forma de gobierno, su profesión ni su conducta.
+
+###### Ramas y diversidad
+
+El nombre Feérico reúne Hadas, Sátiros, Dríades, Silfos, Trents, Náyades, Nereidas, duendes del bosque, linajes centáuricos, espíritus florales y ramas estacionales. No todo espíritu natural es Feérico ni todo Feérico es un espíritu.
+
+Este Manual ofrece cuatro variantes iniciales jugables: **Hada, Sátiro, Dríade y Silfo**. Las demás pertenecen al mundo de Tierra Mágica, pero no cuentan todavía con paquetes raciales iniciales definidos en este apartado. Un Trent no es una Dríade gigante, una Dríade no es un Verdante y un Silfo no es un Elemental de Aire de Khorun.
+
+###### Tu personaje en Tierra Mágica
+
+¿Tu relación con el entorno influyó en tu oficio? ¿Creciste en una ciudad o en una comunidad aislada? ¿Qué lugar, persona o tradición te resulta importante? ¿Cómo te relacionás con los cambios que trae la industria y la magia?
+
+Un Feérico puede ser ingeniero, médico, explorador, comerciante, artista o cualquier otro personaje que permita su formación. La ascendencia no te obliga a ser un guardián de la naturaleza.
+
+###### Características raciales
+
+Elegí una sola de las cuatro variantes jugables. No combines sus paquetes raciales.
+
+**Naturaleza Feérica.** Es un descriptor sobrenatural compartido: determinados hechizos, rituales, barreras o fenómenos pueden reconocer a una criatura como Feérica cuando así lo especifique su texto. No concede por sí mismo Maná, Fuente, Disciplina, resistencia mágica, hechizos ni Vínculo con Eïra.
+
+###### Hada
+
+Las Hadas son Feéricos pequeños, frecuentemente alados, asociados en muchas tradiciones a la magia natural. En sus entornos, los apoyos, las plataformas y las rutas elevadas pueden cobrar especial importancia. Una Hada que vive entre edificios puede conocer sus azoteas mejor que los senderos de un bosque. Aprender magia continúa requiriendo formación.
+
 - **Escala:** Pequeña.
 - **Movimiento terrestre:** 5.
 - **Movimiento aéreo inicial:** 6. Debe comenzar y terminar cada turno apoyada en una superficie capaz de sostenerla o permitirle posarse. Puede cruzar huecos y desniveles, pero no permanecer suspendida al terminar el turno. Carga Pesada o Excesiva impide usar este Movimiento aéreo.
 
-**Sátiro.** Feéricos de rasgos caprinos presentes en múltiples tradiciones ligadas a bosques, música, emociones, fertilidad o celebración. Esas asociaciones son culturales y míticas: no determinan personalidad ni competencia social.
+**Ejemplo:** podés cruzar un hueco hasta un balcón que te permita posarte, pero no terminar tu turno suspendida sobre el vacío. Si combinás desplazamiento terrestre y aéreo, usá el presupuesto fraccional de Movimiento (B5-I01): recorrer 2 espacios en tierra y 3 por el aire consume 2/5 + 3/6 = 9/10 del presupuesto, en ausencia de sobrecostes.
+
+###### Sátiro
+
+Los Sátiros presentan rasgos caprinos. Algunas comunidades mantienen tradiciones de música, celebraciones y vida en regiones de relieve irregular; otras prosperan en talleres, caravanas y ciudades. Ninguna de esas tradiciones determina tu personalidad ni concede competencias artísticas o sociales.
+
 - **Escala:** Mediana.
 - **Movimiento:** 6.
 - **Paso de Cabra:** raíces, roca irregular, pendientes naturales pronunciadas y desniveles menores no aumentan el coste de Movimiento cuando sean físicamente transitables. No concede trepa vertical, salto imposible ni equilibrio automático.
 - **Cuernos:** arma natural, Daño 3, Penetración 0.
 
-**Dríade.** Feéricos vinculados originalmente a árboles concretos y, en algunos linajes, a arboledas o bosques enteros. Su relación arbórea es distinta de la biología autónoma de los Verdantes.
+**Ejemplo:** podés avanzar por una pendiente natural irregular físicamente transitable sin el sobrecoste que Paso de Cabra elimina; no por ello podés escalar una pared vertical. Atacar con los cuernos utiliza el ataque normal, sin Acción ni ataque adicional.
+
+###### Dríade
+
+Las Dríades mantienen vínculos con árboles concretos, arboledas o bosques particulares. El lugar vinculado puede representar hogar, memoria o responsabilidad, sin convertirlas en propietarias automáticas de esa vegetación. Su vínculo arbóreo es distinto de la biología autónoma de los Verdantes.
+
 - **Escala:** Mediana.
 - **Movimiento:** 6.
 - **Vínculo Arbóreo:** mediante contacto con vegetación significativa perteneciente a su vínculo puede conocer su estado general: saludable, dañada, enferma, ardiendo, muriendo o afectada por magia evidente. No concede sentidos remotos, diálogo, ubicación, historia ni identificación del efecto.
 - **Enraizar:** Acción sobre suelo apropiado; mientras permanece enraizada se considera +1 categoría de Escala efectiva sólo para resistir Empujar, Derribar y desplazamiento físico impuesto. Liberarse cuesta 1 punto de Movimiento.
 
-**Silfo.** Feéricos vinculados a vientos, alturas y tormentas. Esa relación natural no equivale por sí sola a dominar Evocación, volar indefinidamente ni poseer una Fuente mágica.
+**Aclaración de Enraizar (B5-I02):** mientras el anclaje sea válido sobre suelo apropiado, obtenés además +1 circunstancial a Defensa de Maniobra únicamente contra Derribar. No se aplica a Empujar, Agarrar ni Desarmar, ni aumenta tu Defensa general. En Empujar se calcula normalmente la distancia por diferencia de Escala. Si perdés el soporte, aplicá el orden de resolución del cierre normativo; no podés liberarte voluntariamente estando Incapacitado. Enraizar no recupera Vida ni Maná.
+
+**Ejemplo:** al tocar un árbol perteneciente a tu vínculo, podés reconocer que está enfermo, pero el rasgo no te revela la causa exacta, el culpable ni la cura. Enraizar antes de resistir Derribar mejora tu defensa en los términos indicados; no impide automáticamente que la maniobra tenga éxito.
+
+###### Silfo
+
+Los Silfos están vinculados a vientos, alturas y tormentas. Algunas de sus comunidades desarrollan conocimientos relacionados con la navegación, la observación del tiempo y el tránsito por regiones expuestas. Estas son tradiciones de aprendizaje, no capacidades gratuitas para manipular el clima.
+
 - **Escala:** Mediana.
 - **Movimiento:** 6.
 - **Cuerpo del Viento:** ignora penalizaciones de desplazamiento causadas únicamente por viento mundano ordinario y se considera +1 categoría de Escala efectiva sólo para resistir Empujar causado por viento. No concede vuelo sostenido ni inmunidad a tormentas o magia.
+
+**Ejemplo:** una ráfaga mundana ordinaria que dificulta el desplazamiento no te impone esa penalización. Si el viento provoca Empujar, aplicás la Escala efectiva indicada; no obtenés el +1 contra Derribar. Una tormenta peligrosa, un efecto mágico o una caída siguen sujetos a sus reglas.
+
+###### Límites y restricciones
+
+Los rasgos raciales no conceden inmunidad general a la exposición, el hambre, Fatiga, daño, Trauma o Incapacitación. La afinidad con el entorno no otorga Habilidades, magia entrenada, Vínculos, equipo ni Acciones gratuitas. A 0 Vida rigen las reglas generales de Incapacitado y Trauma; las facultades pasivas sólo se mantienen mientras se cumplan sus requisitos físicos (B5-I10).
+
+**Para crear tu personaje:** registrá Feérico como tu Ascendencia y elegí una de las cuatro variantes. Seleccioná un Origen y un Trasfondo por tu propia historia. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales y otros beneficios requieren sus costes y condiciones habituales.
 
 ##### Ankar
 
