@@ -2542,6 +2542,23 @@ Todo Origen concede **Común de Concordia + la lengua regional indicada**. Adem�
 
 Las lenguas regionales anteriores son suficientes para la creación estándar. Ningún pueblo posee automáticamente una “lengua racial”: un Enano criado en Valdoria puede hablar Valdoriano y un Humano criado en Kharum puede hablar Kharumita.
 
+##### Vivir en un Origen
+
+El Origen describe la comunidad que te enseñó a desenvolverte, no tu sangre ni necesariamente tu lugar de nacimiento. Los siguientes retratos son posibilidades de crianza, no obligaciones de carácter ni nuevas Facetas.
+
+- **Valdoriano.** Crecer entre fueros, autoridades locales y obligaciones cívicas puede enseñar a distinguir una petición legítima de una orden discutible. Un joven de milicia y una aprendiz de escribanía pueden compartir lengua y discrepar sobre quién merece obediencia.
+- **Broncino.** Los talleres, mercados y turnos de trabajo acercan a familias de oficios distintos. Una deuda, un encargo incumplido o la solidaridad entre compañeros pueden pesar tanto como el beneficio de un negocio.
+- **Lysendrino.** La convivencia con academias, archivos y debates técnicos ofrece modelos de prestigio basados en el conocimiento. También permite historias de personas excluidas de esos círculos o cansadas de sus rivalidades.
+- **Ereliano.** Los ríos, bosques y decisiones locales vinculan el sustento con el territorio. Un personaje puede defender la autonomía de su comunidad o buscar acuerdos con quienes explotan recursos de otra manera.
+- **Solenario.** La hospitalidad, las caravanas y los santuarios ponen en contacto a viajeros y residentes. Acoger a un desconocido, cumplir un compromiso o decidir cuándo negarse a prestar ayuda son conflictos posibles.
+- **Kharumita.** La continuidad de los talleres y las obras compartidas puede dar importancia a quién construyó algo y quién responderá por su mantenimiento. Un aprendiz puede respetar la tradición familiar sin querer heredar su oficio.
+- **Libre de Nacariel.** El tránsito de mercancías, los seguros y los acuerdos portuarios hacen visible la dependencia entre desconocidos. Un residente puede valorar la independencia comercial o cuestionar quién soporta los riesgos de una travesía.
+- **Vigilia Alta.** Las rutas aéreas, la observación y las islas flotantes ofrecen una crianza donde viajar y estudiar el cielo son experiencias cercanas, aunque no universales. Un residente puede conocer la rutina de un embarque sin saber pilotar.
+- **Risco de Ceniza.** Las concesiones mineras y los peligros de frontera ofrecen historias de familias que negocian sustento, seguridad y permanencia. No todos sus habitantes trabajan en minas ni conocen los secretos de la minería arcana.
+- **Puerto Umbral.** Las expediciones oceánicas, guardias y rutas de frontera reúnen proyectos legítimos y actividades clandestinas. Un personaje puede haber aprendido a desconfiar de ciertos intermediarios sin ser contrabandista.
+
+Preguntate quién te crió, qué costumbre conservás y qué expectativa de tu comunidad decidiste rechazar. Consultá la descripción del mundo y la Historia de Tierra Mágica para situar tu comunidad concreta.
+
 ##### Idiomas iniciales
 
 Todo PJ de nivel 1 conoce:
@@ -2585,6 +2602,35 @@ Elige exactamente un Trasfondo y después **dos Facetas** de su fila. Una de esa
 | **Vida de Frontera** | asentamientos con recursos escasos y amenazas cercanas | reparaciones improvisadas; puestos y alarmas; intercambio entre comunidades |
 
 **Lengua de trabajo:** si reemplaza una Faceta, elige una lengua regional adicional distinta de las ya conocidas. No puede elegirse dos veces.
+
+##### Una vida anterior a la aventura
+
+El Trasfondo representa personas, responsabilidades y experiencias, no una clase ni un certificado de competencia. Estos ejemplos ayudan a imaginar qué dejaste atrás y por qué decidiste partir.
+
+- **Vida de Taller:** aprendiste a preparar materiales y atender encargos; quizá una obra inconclusa te une todavía a tu maestro.
+- **Trabajo Industrial:** conociste turnos, coordinación y rutinas de planta; un desacuerdo sobre seguridad puede explicar tu partida.
+- **Minería y Prospección:** conviviste con cuadrillas y campamentos; una concesión disputada puede haber dividido a tus compañeros.
+- **Comercio y Mercado:** aprendiste a organizar abastecimiento y tratar con proveedores; quizá todavía debés una entrega.
+- **Vida de Mar:** compartiste guardias y tareas de cubierta; un antiguo compañero puede buscarte en otro puerto.
+- **Servicio Militar o Guardia:** conociste órdenes y responsabilidades colectivas; una decisión de mando pudo cambiar tu relación con el servicio.
+- **Expedición y Cartografía:** registraste caminos y organizaste suministros; una ruta incompleta puede motivar tu próxima aventura.
+- **Vida Académica:** participaste en estudios, archivos o laboratorios; una controversia puede haber separado a tu grupo de trabajo.
+- **Servicio Sanitario:** conociste la admisión, los suministros y las necesidades de pacientes; quizá buscás recursos para quienes quedaron atrás.
+- **Administración y Escribanía:** trabajaste con documentos y procedimientos; un expediente olvidado puede conectar tu pasado con la campaña.
+- **Contratista de Rutas Libres:** conociste encargos y obligaciones de misión; un contrato pendiente puede complicar tu independencia.
+- **Vida Caravanera:** compartiste viajes, descansos y abastecimiento; una separación del convoy puede explicar tu nuevo rumbo.
+- **Peregrinación y Hospedería:** atendiste viajeros y aprendiste rutinas de acogida; una promesa personal puede orientar tu viaje.
+- **Vida de Frontera:** colaboraste con comunidades de recursos limitados; quizá partiste para conseguir ayuda o buscar otro hogar.
+
+##### Ejemplos de identidad completa
+
+| Ascendencia | Origen y Faceta | Trasfondo y dos Facetas | Idiomas |
+|---|---|---|---|
+| Enano | Valdoriano; fueros y administración | Vida de Taller; herramientas y mantenimiento; gremios y encargos | Común de Concordia, Valdoriano |
+| Goblin | Libre de Nacariel; contratos portuarios | Vida de Mar; cubierta y guardias; Lengua de trabajo (Solenario) | Común de Concordia, Nacarielense, Solenario |
+| Coralio | Ereliano; ríos y bosques | Expedición y Cartografía; mapas y notas de campo; campamentos y suministros | Común de Concordia, Ereliano |
+
+El Enano puede conocer un procedimiento público habitual sin tirar; interpretar un fuero antiguo controvertido requiere la Habilidad apropiada. El Goblin reconoce las rutinas de cubierta, pero pilotar una embarcación en una tormenta sigue sujeto a las reglas de Pilotaje. El Coralio puede ordenar suministros en un campamento tranquilo, pero orientarse en territorio desconocido bajo amenaza exige resolver la incertidumbre según las reglas normales. Ninguno recibe rangos, equipo ni contactos garantizados por estos ejemplos.
 
 ##### Cómo anotarlo en la ficha
 
