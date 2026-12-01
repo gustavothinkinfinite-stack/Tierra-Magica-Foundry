@@ -3687,7 +3687,21 @@ La estructura normal es:
 
 **2d10 + Atributo pertinente + Habilidad + modificadores >= DF**
 
-o una prueba enfrentada cuando dos actores compiten directamente y no existe una Defensa pasiva apropiada.
+o una prueba enfrentada cuando dos actores compiten directamente y no existe una Defensa pasiva apropiada. La Habilidad aporta el bono de su rango base, no el coste en PD. Utilizá un solo Atributo y una sola Habilidad principal en una prueba ordinaria; no sumes dos Habilidades porque ambas parezcan pertinentes. Cuando una regla establece una fórmula, oposición o requisito concreto, esa regla prevalece.
+
+#### Elegir la resolución adecuada
+
+Antes de tirar, describí qué querés conseguir y cómo lo intentás. El DJ establece si la acción es posible, qué competencia corresponde, qué oposición existe y qué está en juego. Consultá el capítulo 2 para el procedimiento completo, y los capítulos específicos cuando el intento pertenezca a un subsistema como Combate, Magia o Fabricación.
+
+| Situación | Resolución apropiada |
+|---|---|
+| Leer un mapa conocido, con luz y tiempo suficientes, cuando resulta rutinario para el personaje. | No se requiere tirada. |
+| Interpretar un mapa deteriorado para decidir qué ruta tomar antes de una tormenta. | Prueba contra DF si la tarea es posible y existe incertidumbre relevante. |
+| Alcanzar un objeto al que ninguna herramienta ni capacidad del personaje puede llegar. | No se tira hasta que la acción sea posible. |
+| Dos competidores intentan llegar primero a un mismo punto por una ruta disputada. | Prueba enfrentada cuando no exista Defensa pasiva o regla específica adecuada. |
+| Realizar un ataque ordinario con una espada. | Aplicar las reglas de Combate y la Defensa pertinente. |
+
+Estos ejemplos son ilustrativos; no fijan una DF ni una Habilidad universal para toda situación parecida.
 
 #### Cuándo tirar
 
@@ -3712,7 +3726,7 @@ Una criatura Sin Entrenar puede intentar usos ordinarios de una Habilidad cuando
 - exige una licencia, procedimiento, lenguaje técnico o método que el personaje no conoce;
 - el intento sería físicamente posible pero no inteligible sin formación previa.
 
-No se reemplaza una carencia de formación con una tirada extremadamente alta. Una tirada no concede conocimiento que el personaje no posee.
+No se reemplaza una carencia de formación con una tirada extremadamente alta. Una tirada no concede conocimiento que el personaje no posee. Distinguir que una persona está herida puede ser una observación ordinaria; llevar a cabo una cirugía especializada requiere la formación, el instrumental y las demás condiciones aplicables. Un personaje con un modificador circunstancial elevado conserva su rango Sin Entrenar si no adquirió esa Habilidad mediante PD. Los requisitos de rango se verifican contra el rango base.
 
 #### Elegir Atributo
 
@@ -3731,6 +3745,8 @@ Ejemplos:
 
 El método se declara antes de tirar. No se cambia de Atributo después de ver un mal resultado.
 
+**Ejemplo:** Iria, con INT 2 y Supervivencia Entrenada (+2), planea una ruta a partir de mapas disponibles. Ante una DF 14 hipotética, obtiene 6 y 5: su total es 15 y alcanza la dificultad. Si en cambio necesita detectar una huella sutil sobre el terreno, describe ese método antes de tirar y puede utilizar PER + Supervivencia cuando sea pertinente. Si interviene Sentidos Élficos, sólo se aplica bajo su condición específica. No añade INT y PER a la misma resolución ni cambia retrospectivamente de método para mejorar el resultado.
+
 #### Grados de resultado
 
 Cuando importe la calidad del éxito:
@@ -3739,13 +3755,21 @@ Cuando importe la calidad del éxito:
 - **Claro, margen 5–9:** consigue el objetivo con una ventaja de calidad, tiempo, precisión o información que ya estaba disponible en la situación;
 - **Dominante, margen 10+:** obtiene el mejor resultado razonable que esa acción podía producir.
 
-Estos grados no crean capacidades nuevas, información inexistente, daño gratuito ni efectos que pertenecen a otra regla.
+Estos grados no crean capacidades nuevas, información inexistente, daño gratuito ni efectos que pertenecen a otra regla. En pruebas contra DF, calculá el margen sólo después de determinar el éxito. Por ejemplo, contra DF 14 los totales 14, 19 y 24 representan respectivamente Ajustado, Claro y Dominante; 13 es un fallo. Los resultados extraordinarios de Hazaña y Pifia se reconocen por los dados conservados y no invierten por sí mismos el éxito o fallo, conforme al capítulo 2.
+
+#### Oposición, Ayuda y repetición
+
+Si la acción tiene una Defensa pasiva aplicable, utilizala conforme a la regla correspondiente. Si es una prueba enfrentada, compará los totales de ambos participantes; ante igualdad, compará sus sumas de Atributo y bono de Habilidad, sin dados ni modificadores circunstanciales. Si persiste el empate, se conserva la situación anterior o prevalece el defensor, según corresponda.
+
+Por ejemplo, dos adversarios obtienen un total de 17. Uno utiliza Atributo 2 y Habilidad Entrenada (+2), mientras el otro utiliza Atributo 3 y Habilidad Entrenada (+2). El segundo gana el desempate: 5 frente a 4. Esta regla no transforma una prueba contra Defensa fija en una prueba enfrentada.
+
+La Ayuda significativa con competencia o método apropiado normalmente concede Ventaja, no la suma del bono del ayudante. Varias Ventajas equivalentes no se acumulan; una Ventaja y una Desventaja se cancelan según el motor general. No se consigue una nueva tirada simplemente por cambiar el nombre de una Habilidad después de fallar. Sólo un cambio significativo de método, tiempo, información, herramientas, posición, ayuda o riesgo puede justificarla; los subsistemas pueden establecer condiciones más restrictivas.
 
 #### Herramientas y tiempo
 
 Una Habilidad no sustituye herramientas, materiales, acceso o tiempo.
 
-Una cerradura puede requerir ganzúas; una cirugía necesita instrumental; fabricar una pieza requiere material; analizar un archivo exige acceso al archivo. La ausencia de algo esencial puede hacer la acción imposible en vez de imponer simplemente una DF mayor.
+Una cerradura puede requerir ganzúas; una cirugía necesita instrumental; fabricar una pieza requiere material; analizar un archivo exige acceso al archivo. La ausencia de algo esencial puede hacer la acción imposible en vez de imponer simplemente una DF mayor. Una ayuda competente no crea materiales ni reemplaza herramientas obligatorias. Los costes, tiempos y requisitos expresos de una tarea se mantienen incluso cuando el personaje tiene una Habilidad elevada.
 
 #### Especializaciones
 
@@ -3758,7 +3782,7 @@ Por sí sola **no concede un bono numérico universal**. Puede:
 - permitir tratar como rutinaria una tarea que sería incierta para alguien sin ese foco, cuando la ficción lo justifique;
 - recibir un modificador sólo cuando otra regla, objeto o efecto lo conceda expresamente.
 
-No se suma automáticamente +1, Ventaja ni un segundo bono por poseerla.
+No se suma automáticamente +1, Ventaja ni un segundo bono por poseerla. Por ejemplo, Darek tiene Supervivencia Entrenada y Especialización Montaña: su bono de Habilidad sigue siendo +2. Su experiencia en montaña puede permitir reconocer una ruta rutinaria cuando la situación lo autoriza, pero no garantiza superar una tormenta o encontrar un paso inexistente.
 
 #### Habilidades sociales y agencia
 
@@ -3775,6 +3799,8 @@ Una prueba social puede modificar disposición, obtener cooperación plausible, 
 
 La posición inicial, los intereses, la evidencia y las consecuencias creíbles importan antes de tirar.
 
+Por ejemplo, convencer a un vigilante de comprobar un permiso auténtico puede ser posible; conseguir que entregue las llaves de una instalación que está obligado a proteger podría exigir una razón mucho más sólida. Una prueba exitosa no convierte por sí sola a ese vigilante en un subordinado permanente.
+
 #### Habilidades de conocimiento
 
 Historia, Religión, Naturaleza, Medicina, Arcana, Ingeniería y otras Habilidades de conocimiento sólo revelan información que:
@@ -3783,7 +3809,11 @@ Historia, Religión, Naturaleza, Medicina, Arcana, Ingeniería y otras Habilidad
 - puede inferirse de las pruebas disponibles;
 - pertenece razonablemente al campo del personaje.
 
-Un Dominante no vuelve omnisciente al personaje.
+Un Dominante no vuelve omnisciente al personaje. Un investigador puede advertir que dos registros disponibles se contradicen; sin acceso a otro documento o testimonio, conocer quién los alteró puede seguir siendo imposible. La calidad del éxito mejora lo que ese intento podía descubrir, no genera evidencias que no existen.
+
+#### Referencia para el DJ y los jugadores
+
+Antes de resolver una Habilidad, comprobá: objetivo y método declarados; posibilidad y requisitos; Atributo y Habilidad principal; oposición o DF; costes, herramientas y circunstancias; resultado y consecuencias. Cuando dos Habilidades parezcan aplicables, diferenciá qué tarea resuelve cada una en lugar de sumar sus bonos o repetir gratuitamente el mismo intento. La guía siguiente desarrolla los usos, límites y fronteras de las 26 Habilidades.
 
 ### Guía práctica de las 26 Habilidades
 
