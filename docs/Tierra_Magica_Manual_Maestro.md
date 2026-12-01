@@ -5723,6 +5723,10 @@ Un camino puede concentrar:
 
 La diferencia es que estos riesgos proceden principalmente de **personas, infraestructura y lugares conocidos**, mientras que el campo traviesa añade además orientación y peligros ambientales.
 
+**Aplicación en juego.** Una ruta comercial conocida puede recorrerse sin Prueba de Viaje si la navegación y el terreno son rutinarios, pero un puesto fronterizo puede detener al grupo y exigir documentación, pago de un peaje establecido o resolver una situación social. No se inventa una tarifa universal para todos los caminos. Si aparece una amenaza concreta, se resuelve mediante el procedimiento apropiado; el tránsito por carretera no concede inmunidad ni obliga a generar un combate.
+
+Antes de elegir entre camino y campo traviesa, compará no sólo kilómetros y progreso previsto, sino también qué sabe el grupo de los puntos de paso, el destino, los recursos y las amenazas. Una ruta puede ser ventajosa para una caravana y desfavorable para viajeros que desean evitar un control.
+
 #### Ejemplo de viaje
 
 Un grupo necesita recorrer **70 km** hasta una ciudad.
@@ -5744,6 +5748,28 @@ El grupo descubre un supuesto atajo de **36 km a través de bosque difícil**.
 
 El atajo es más corto en kilómetros, pero exige prueba de Viaje **PER + Supervivencia contra DF 14**, ofrece menos acceso a refugio y puede ser intransitable para la carreta. Por eso “fuera del camino” no significa automáticamente “más rápido”.
 
+##### Desarrollo de la expedición por el bosque
+
+Supongamos que cuatro viajeros a pie eligen el atajo de 36 km de bosque difícil. La ruta es físicamente viable, pero la navegación presenta incertidumbre. Declaran ritmo Normal; la referencia es 12 km por jornada de ocho horas de desplazamiento y la DF de Viaje es 14. Iria actúa como guía, con PER 2 y Supervivencia Entrenada (+2). Cada participante necesita una ración ordinaria diaria y el grupo parte con dos lotes de Provisiones para 7 días (14 raciones). Conocen fuentes de agua utilizables y llevan equipo apropiado para acampar; deben comprobar su acceso durante el recorrido.
+
+| Jornada | Decisiones y resolución ilustrativa | Progreso | Restan hasta destino | Raciones al cerrar |
+|---|---|---:|---:|---:|
+| 1 | El grupo se detiene 2 horas para forrajear. Viaje Claro; forraje Claro (2 raciones). | 9 km | 27 km | 12 |
+| 2 | Viaje fallido; un desvío ocasiona pérdida del 25% del progreso previsto. | 9 km | 18 km | 8 |
+| 3 | Viaje Ajustado, sin demoras adicionales. | 12 km | 6 km | 4 |
+| 4 | Viaje Ajustado; alcanza el destino después de los 6 km pendientes. | 6 km | 0 km | 0 |
+
+**Resolución paso a paso:**
+
+- Jornada 1: las dos horas de forraje reducen la previsión de 12 a 9 km (12 × 0,75). Iria obtiene 8 y 7 en la Prueba de Viaje: total 19, margen 5, Claro. Mantiene la ruta y reconoce un lugar apto para acampar. La prueba distinta de forraje en disponibilidad Ordinaria (DF 13) obtiene 8 y 6: total 18, Claro, dos raciones útiles. El saldo es 14 + 2 − 4 = 12.
+- Jornada 2: sus dados de Viaje suman 9; total 13, fallo por 1. El Director elige una única consecuencia: pérdida aproximada de 25% del progreso por el desvío. Avanzan 9 km, sin descontar otra pérdida por el mismo hecho.
+- Jornada 3: dados que suman 10, total 14, Ajustado; mantienen los 12 km previstos. No repiten la prueba del día anterior para intentar eliminar su consecuencia.
+- Jornada 4: dados que suman 11, total 15, Ajustado; recorren los 6 km faltantes. Para esta expedición se han presupuestado y utilizado las cuatro raciones de ese día, incluida la llegada, sin establecer una nueva regla de prorrateo para jornadas parciales.
+
+Verificá la suma: 9 + 9 + 12 + 6 = 36 km y 14 + 2 − 16 = 0 raciones. El grupo llega un día más tarde de lo previsto por el cálculo inicial de tres jornadas. Si no hubiera conseguido las dos raciones del forraje, su reserva habría resultado insuficiente para el consumo presupuestado de cuatro días; podría haber necesitado reabastecerse o cambiar el plan.
+
+En este ejemplo se presupone que las raciones locales se aprovechan a tiempo, las fuentes de agua son adecuadas, las monturas no intervienen y cada noche permite un descanso real. No se realizan pruebas automáticas de esfuerzo por ritmo Normal, aunque un peligro concreto podría exigirlas. La previsión no reemplaza las condiciones de la expedición: si aparecen otras demoras, una fuente inutilizable o un obstáculo infranqueable, se revisa el plan.
+
 ### Guardia, Preparar y Retrasar
 
 **Guardia** es universal: Acción, +2 Defensa hasta el inicio del siguiente turno propio y conserva la Reacción.
@@ -5751,6 +5777,41 @@ El atajo es más corto en kilómetros, pero exige prueba de Viaje **PER + Superv
 **Preparar** consume la Acción para declarar una respuesta y un disparador observable. Cuando el disparador ocurre, se utiliza la Reacción para resolver la respuesta. Preparar un ataque requiere una capacidad que lo habilite, como Tirador Preparado. La preparación expira al inicio del siguiente turno propio. Una respuesta reactiva no dispara otra respuesta ofensiva reactiva salvo regla expresa.
 
 **Retrasar** desplaza el turno a un momento posterior de la ronda. La criatura conserva esa nueva posición de iniciativa y nunca obtiene dos turnos por retrasar.
+
+#### Guardia: protegerse antes de ser atacado
+
+Una criatura puede optar por Guardia si necesita resistir amenazas en lugar de utilizar la Acción en un ataque u otra actividad. Iria tiene Defensa ordinaria 15. Si emplea Guardia, su Defensa pasa a **17** por la duración indicada. Conserva su Reacción si todavía disponía de ella y puede utilizarla para una respuesta válida, como Parada; los modificadores combinados deben respetar las reglas de apilamiento. Guardia no concede otra Reacción ni aumenta automáticamente Protección, Defensa Corporal, Mental o de Maniobra.
+
+Si Iria ya había gastado su Reacción después del comienzo de su turno, Guardia no la recupera. El beneficio de Guardia termina al inicio del siguiente turno propio, no simplemente al final de la ronda.
+
+#### Preparar: elegir un disparador y esperar
+
+Una arquera que posee Tirador Preparado, con arma lista y munición disponible, gasta su Acción para preparar un disparo con un disparador observable: «cuando un enemigo visible salga del arco de entrada y quede a alcance válido de mi arma». Si el enemigo cumple esa condición antes de que comience su siguiente turno y ella conserva la Reacción, puede gastar esa Reacción para resolver el disparo según los requisitos normales. No obtiene un impacto automático ni un disparo adicional gratuito.
+
+Si ningún objetivo satisface el disparador antes del inicio de su siguiente turno, la preparación expira; no recupera la Acción anterior. Si gastó la Reacción en otra respuesta, no puede resolver el disparo preparado con una Reacción que ya no tiene. Una criatura que carece de una capacidad habilitante no puede preparar un ataque mediante esta opción universal. La declaración y el disparador no sustituyen alcance, línea, munición ni demás requisitos.
+
+#### Retrasar: cambiar el orden de iniciativa
+
+Por ejemplo, el orden de una ronda es Iria, Darek, Rival A y Rival B. Iria decide Retrasar su turno para actuar después de Rival A y antes de Rival B. El orden resultante es:
+
+| Orden inicial | Tras Retrasar |
+|---|---|
+| Iria | Darek |
+| Darek | Rival A |
+| Rival A | Iria |
+| Rival B | Rival B |
+
+Iria realiza su único turno de esa ronda en la nueva posición y conserva ese orden para las rondas posteriores, salvo otro efecto válido. No realiza primero un turno en la posición original y luego otro en la nueva, ni guarda una Acción adicional. Los recursos y efectos vinculados al inicio del turno propio se comprueban conforme a ese turno y a sus reglas específicas.
+
+#### Elegir la opción adecuada
+
+| Si querés… | Opción |
+|---|---|
+| Mejorar la Defensa durante el intervalo siguiente | Guardia: consume Acción y conserva la Reacción que esté disponible. |
+| Reservar una respuesta concreta a un disparador | Preparar: consume Acción, y Reacción al resolverla si el disparador ocurre. |
+| Actuar más adelante en la ronda | Retrasar: cambia la posición de iniciativa, sin duplicar turno ni Acción. |
+
+Comprobá siempre qué recurso sigue disponible y cuándo termina el efecto. El capítulo 8 desarrolla la secuencia de combate, los disparadores y sus interacciones; el capítulo 7 explica Escala y maniobras.
 
 ## 7. Escala y maniobras
 
