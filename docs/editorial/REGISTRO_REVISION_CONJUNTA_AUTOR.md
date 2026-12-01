@@ -54,3 +54,77 @@ Al reanudar, volver a verificar las fuentes, recuperar decisiones y cuestiones p
 - Primera hoja de referencia verificada visualmente: página PDF/folio 4, empieza «PARTE I — REGLAS VIGENTES Y GUÍA DE JUEGO», «1. Qué es Tierra Mágica», y acaba en la fila DF 22, Heroica, de la tabla de Dificultades (I.2). La última fila DF 24+, Sobrenatural, continúa en p.5; no perderla ni validar tabla incompleta.
 - Libro comparativo proporcionado por el autor: Pathfinder 2.ª edición, Reglas básicas, Devir Iberia, PDF en Drive id 19bisO-CAYWKaEYK_LFc_-FfveceH2K2T. Consultado el archivo; se observó apertura narrativa ilustrada (folio 6/PDF 7), definición de rol, flujo, jugadores y dados (folio 7/PDF 8), director, convivencia y herramientas (folio 8/PDF 9), ejemplo de juego (PDF 15–16) y orientación de lectura (PDF 17). Referencia metodológica, no norma, canon ni texto para copiar.
 - TM-I01-001: autor coincide con diagnóstico y amplía objetivo editorial; no ratificó literalmente los párrafos propuestos. Replantear dentro de la revisión de p.4 antes de modificar. No se modificó texto, mecánica, canon ni maquetación en esta sesión. Próxima unidad: p.4, empezar por I.1 y diferenciar decisiones introductorias de las de I.2, respetando límite de lectura y continuidad de tabla.
+
+## RJ-001 — Página 4: estructura aprobada y propuesta de redacción
+- El autor aprobó expresamente el orden pedagógico propuesto: apertura narrativa, identidad, explicación del rol, participantes, creación libre, principios accesibles, dados y regla fundamental. Aprobación de estructura, no de una redacción que todavía no había visto.
+- La escena inicial es un ejemplo ficticio ilustrativo, sin fijar topónimos, personajes ni nuevos hechos canónicos. La tabla se conserva completa (última fila corresponde a p.5 de referencia, incluida sólo para evitar fragmentarla). Los diez principios, fórmula, umbrales y condiciones de tirada se conservan; ejemplo aritmético 15 >= 14 verificado. Se mantiene la numeración I.1/I.2. No se certifica balance mecánico en esta unidad.
+- Texto propuesto para lectura y aprobación, no aplicado al Maestro ni al editable:
+
+## 1. Qué es Tierra Mágica
+
+### Una aventura por comenzar
+
+El vapor escapa de una vieja máquina mientras una tormenta amenaza con apagar las luces del camino. Al otro lado de un puente deteriorado, alguien pide auxilio. Una exploradora examina los apoyos de madera, un compañero prepara sus herramientas y otra aventurera considera utilizar su magia. Tienen poco tiempo. ¿Cruzan de inmediato, buscan otro camino o trabajan juntos para asegurar el paso?
+
+En Tierra Mágica, esa decisión está en tus manos.
+
+Tierra Mágica es un juego de rol ambientado en un mundo de fantasía medieval arcano-industrial, donde la magia convive con la tecnología de vapor, la ingeniería arcana, las armas tradicionales y las criaturas fantásticas. Es un mundo de dioses, pactos y familiares mágicos, donde el conocimiento, la preparación y las decisiones pueden cambiar el destino de una aventura.
+
+### ¿Qué es un juego de rol?
+
+Un juego de rol es una experiencia compartida en la que un grupo de personas crea una historia a través de las decisiones de sus personajes. No necesitás saber actuar ni memorizar todas las reglas para comenzar: basta con imaginar la situación, decidir qué intenta hacer tu personaje y participar junto a los demás.
+
+Los jugadores interpretan a sus personajes y deciden cómo actúan. El Director de Juego (DJ) presenta el mundo, describe las situaciones, interpreta a sus habitantes y resuelve las consecuencias de las acciones siguiendo las reglas. Entre todos construyen una aventura cuyo desenlace no está escrito de antemano.
+
+Cuando el resultado de una acción es incierto y tiene importancia, las reglas y los dados ayudan a resolverlo.
+
+### Tu personaje, tu camino
+
+En Tierra Mágica no estás obligado a elegir una clase de personaje. Podés construir su identidad y desarrollar distintas capacidades según su historia, tus decisiones y los requisitos de las reglas. Un personaje puede aprender a combatir, investigar, fabricar objetos o utilizar la magia, combinando competencias a medida que se desarrolla.
+
+El juego busca que los personajes puedan convertirse en héroes sin que cada nuevo nivel les otorgue automáticamente una bonificación a todas sus capacidades. La experiencia amplía sus opciones y conocimientos, pero incluso un veterano debe respetar los peligros reales del mundo. Su Defensa, Protección, posición, Reacciones y preparación pueden ser decisivas.
+
+### Principios del juego
+
+- Coherencia antes que complicación: las reglas buscan representar situaciones de manera consistente, sin intentar simular cada detalle de la realidad.
+- Tirar cuando importa: los dados intervienen cuando existe incertidumbre significativa, no para cada acción cotidiana.
+- La situación determina qué es posible y qué competencia necesita el personaje.
+- La táctica empieza antes de tirar: las decisiones sobre posición, preparación y método influyen en el resultado.
+- Las bonificaciones y penalizaciones circunstanciales se mantienen contenidas; normalmente su total queda entre -3 y +3.
+- Ventaja y Desventaja representan circunstancias importantes sin acumular bonificaciones indefinidamente.
+- Subir de nivel no concede una bonificación universal.
+- El dinero permite adquirir recursos del mundo; los Puntos de Desarrollo (PD) y los Puntos de Rasgo (PR) representan el desarrollo del personaje y se utilizan según sus propias reglas.
+- Una tirada elevada no concede conocimientos, competencias ni posibilidades físicas que el personaje no posee.
+- Siempre que sea razonable se emplea el mismo procedimiento de resolución, evitando recursos secundarios innecesarios.
+
+## 2. Regla fundamental
+
+### Los dados y las pruebas
+
+Para resolver muchas situaciones se utilizan dos dados de diez caras (2d10). Cada dado tiene resultados del 1 al 10; al sumar ambos, se obtiene un valor entre 2 y 20.
+
+A ese resultado se añaden el Atributo, que representa una capacidad propia del personaje, la Habilidad pertinente, que representa su competencia, y los modificadores que correspondan a la situación. El resultado se compara con la Dificultad (DF) establecida para la prueba.
+
+**2d10 + Atributo + Habilidad + modificadores >= DF**
+
+Si el total alcanza o supera la Dificultad, la acción tiene éxito. Si queda por debajo, falla.
+
+Por ejemplo, una aventurera necesita encontrar un paso seguro bajo presión. El Director de Juego establece DF 14. La jugadora obtiene 6 y 5 en los dados, suma un Atributo de 2 y una Habilidad de +2, sin otros modificadores: 6 + 5 + 2 + 2 = 15. Como 15 supera 14, tiene éxito.
+
+No todas las acciones requieren una prueba. Un personaje competente puede realizar una tarea rutinaria sin tirar cuando dispone del tiempo, las herramientas y las condiciones adecuadas. Tampoco se tira para convertir en posible algo que la situación establece como imposible.
+
+### Dificultades
+
+| DF | Referencia |
+|---:|---|
+| 8 | Muy favorable bajo presión |
+| 10 | Sencilla |
+| 12 | Moderada |
+| 14 | Demandante |
+| 16 | Difícil |
+| 18 | Muy difícil |
+| 20 | Extraordinaria |
+| 22 | Heroica |
+| 24+ | Sobrenatural |
+
+- Estado: pendiente de aprobación expresa del texto completo y cierre de I.1; p.4 no cerrada. No cambiar reglas ni avanzar a p.5 sin decisión correspondiente.
