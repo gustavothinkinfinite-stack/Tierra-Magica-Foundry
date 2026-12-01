@@ -5017,12 +5017,20 @@ El personaje posee **un par adicional de miembros manipuladores funcionales**. P
 
 **Límites:** no aumenta VIG, FUE, Escala, Defensa Corporal, umbral de Daño Grave ni Carga. No se acumula con **Masivo**; si una fuente posterior concede ambos, se usa sólo el mayor aumento de Vida.
 
+**Aplicación en juego.** Un personaje de VIG 2 tiene Vida máxima ordinaria 10 + 2 × 2 = 14. Si adquiere Corpulento durante creación por 2 PR, su Vida máxima es **18** y conserva 1 PR general para otra elección compatible. Su Defensa Corporal ordinaria continúa en 13 y el umbral informativo de Daño Grave en 7 (5 + VIG).
+
+**Frontera y compatibilidad.** La capacidad de soportar más daño no equivale a mayor fuerza, resistencia a todas las amenazas o Protección: un impacto se resuelve con las reglas normales. Su constitución tampoco cambia su Escala ni le permite transportar más peso por sí sola. Si obtiene un aumento de máximo mediante una fuente posterior expresamente autorizada, no recupera automáticamente Vida actual.
+
 #### Masivo — 3 PR
 **Tipo:** Innato. **Disponible en creación.**
 
 **Efecto:** Vida máxima **+8**.
 
 **Límites:** no aumenta VIG, FUE, Escala, Defensa Corporal, umbral de Daño Grave ni Carga. No se acumula con **Corpulento**.
+
+**Aplicación en juego.** En una alternativa independiente, un personaje de VIG 2 elige Masivo por 3 PR: su Vida máxima pasa de 14 a **22**, sin PR generales disponibles para otra compra. Su Defensa Corporal ordinaria es 13 y su umbral informativo de Daño Grave sigue siendo 7, no 11. El aspecto de su cuerpo no cambia la Escala elegida en el paquete de Ascendencia.
+
+**Frontera y compatibilidad.** Si una fuente posterior válida llegara a conceder simultáneamente Corpulento y Masivo, el aumento total de Vida por estas dos propiedades sería +8, no +12. Esto no establece un precio ni un procedimiento para cambiar de un Rasgo al otro. Tampoco permite ignorar una Herida Grave o las consecuencias de llegar a 0 Vida: se aplican las reglas correspondientes.
 
 #### Vínculo Divino — 2 PR
 **Tipo:** Vincular. **Disponible en creación.**
@@ -5033,12 +5041,22 @@ Al adquirirlo registra **una deidad o poder divino reconocido** y **un juramento
 
 **Límites:** no concede Habilidades, Disciplina, Hechizos, Maná, milagros, inmunidades ni autoridad religiosa. El juramento debe estar escrito. Una violación deliberada y grave del propio juramento puede **Suspender** el Vínculo: mientras esté Suspendido no puede emplearse como Fuente Divina. Restaurarlo exige una reparación narrativa coherente; no existe una penalización numérica adicional automática.
 
+**Aplicación en juego.** Una devota de Vaelun registra un juramento personal: «No profanaré sepulturas ni reclamaré como propiedad aquello que deba completar su tránsito». Es un ejemplo de compromiso coherente con los principios del Tránsito, no un juramento obligatorio para todos sus fieles. Gasta 2 PR y conserva 1 PR general. Para lanzar un Hechizo mediante esa Fuente debe haber adquirido la Disciplina y el Hechizo, cumplir su competencia operativa y pagar el Maná y demás costes pertinentes, conforme a los capítulos 4 y 11.
+
+**Frontera y compatibilidad.** Si la devota profana deliberada y gravemente una sepultura contrariando su juramento, puede suspenderse su Vínculo, con la consecuencia establecida: no puede utilizarlo como Fuente Divina mientras permanezca Suspendido. La reparación debe responder a lo ocurrido; no se impone automáticamente pérdida de PD, de rangos, de Maná máximo ni una sanción numérica adicional. Venerar a Vaelun, contar con una posición sacerdotal o conocer Religión no sustituye por sí solo este requisito de Fuente.
+
 #### Familiar Mágico — 3 PR
 **Tipo:** Vincular. **Disponible en creación.**
 
 Crea un Familiar con **Vínculo I** utilizando uno de los cuatro Perfiles Iniciales cerrados del Paso 5: Compañero, Explorador, Guardián o Místico. El perfil determina sus números y el capítulo **14. Familiares, vínculos e invocaciones** regula autonomía, Acción Vinculada, comunicación y desarrollo.
 
 El Rasgo no concede al personaje Maná, Acción, Reacción, ataque o reserva adicional. El Familiar es una entidad real con voluntad propia. Adquirirlo después de creación cuesta **6 PD** mediante progresión y requiere una justificación narrativa de vínculo.
+
+**Aplicación en juego.** Un personaje elige un Familiar de Perfil Inicial Guardián, de Escala Pequeña, Movimiento 5, Vida 12, Defensa 12, Protección 1, Ataque +3, Daño 3, PER +2, RES +3 y VOL +2. Registra Vínculo I, identidad, temperamento y prioridad del Familiar, comunicación ordinaria por emociones y conceptos simples, y modo inicial Autónomo. Consume los 3 PR generales; los números provienen del Paso 5, no de su aspecto.
+
+Si en combate coordina una intervención táctica significativa válida del Familiar mediante Acción Vinculada, consume normalmente la Reacción del personaje. Por ejemplo, un ataque coordinado permitido por las reglas del capítulo 14 se resuelve con 2d10 + 3 contra Defensa y Daño 3 antes de Protección. Cambiar una orden táctica compleja consume la Acción del personaje.
+
+**Frontera y compatibilidad.** Una orden persistente de vigilar o seguir no habilita ataques gratuitos en rondas sucesivas. El Familiar puede actuar de manera autónoma según su naturaleza y situación, no como un segundo PJ bajo control táctico gratuito. Su apariencia no altera el perfil; tampoco posee Maná propio por defecto. Después de creación, los 6 PD y la justificación narrativa de vínculo permiten adquirir este Rasgo, no comprar automáticamente Técnicas de Vínculo ni sus mejoras posteriores.
 
 #### Pacto Externo — 2 PR
 **Tipo:** Vincular. **Disponible en creación en forma base.**
@@ -5048,6 +5066,17 @@ Al adquirirlo registra una **entidad externa concreta o categoría inequívoca**
 **Efecto base:** concede acceso a la **Fuente Externa** asociada al pacto y permite satisfacer requisitos que exijan una Fuente Externa apropiada.
 
 **Límites:** el Rasgo base no concede Habilidades, Disciplina, Hechizos, Maná, daño, Defensa ni un Don adicional gratuito. Si una campaña quiere que el pacto conceda además un poder específico, ese Don debe existir como Rasgo, Técnica, Hechizo o perfil de Pacto con coste explícito. Incumplir la Condición puede suspender el acceso a la Fuente y activar la Consecuencia definida por el propio pacto; la Consecuencia no puede inventarse después de adquirirlo.
+
+**Aplicación en juego.** Considerá un acuerdo individual e ilustrativo de campaña con un Demonio concreto, cuya identidad debe quedar registrada. Las partes acuerdan antes de adquirir el Rasgo:
+
+- **Don base:** acceso a la Fuente Externa del pacto, sin capacidad adicional gratuita.
+- **Condición:** mantener en secreto la ubicación de un refugio de la entidad.
+- **Precio:** entregar al formalizar el pacto el diario original e irremplazable de la expedición del personaje, de valor real para él.
+- **Consecuencia:** si revela deliberadamente la ubicación protegida, el acceso a esa Fuente queda Suspendido según lo acordado.
+
+Estos términos son un ejemplo de acuerdo particular, no un perfil universal de Demonio ni un nuevo Don. El personaje gasta 2 PR por el Rasgo base y conserva 1 PR general. Todavía debe adquirir las capacidades mágicas que desee utilizar con esa Fuente y cumplir sus requisitos.
+
+**Frontera y compatibilidad.** El Precio debe quedar determinado, no tratarse como un coste irrelevante cuando el pacto es significativo. Si se pretende que el Don incluya un ataque, Protección u otra capacidad específica, hay que recurrir a una opción expresamente costeada que la habilite. El incumplimiento se resuelve según los términos registrados, sin añadir sanciones mecánicas retroactivas. Un Pacto con un Demonio tampoco equivale necesariamente a Vínculo Divino con Nereth: las dos Fuentes tienen condiciones de acceso distintas.
 
 #### Prótesis Mayor — 2 PR
 **Tipo:** Adquirido. **Disponible en creación cuando la ficción lo justifica.**
