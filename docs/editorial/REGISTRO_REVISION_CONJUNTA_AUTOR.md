@@ -2964,3 +2964,78 @@ Las Cartas no crearon ciudadanía, títulos universales ni una autoridad contine
 - Aplicación y verificación: dos inserciones narrativas en ficha Humanos y una en historia; texto precedente íntegro, ninguna modificación mecánica, resto del Maestro intacto. Sustitución inversa reproduce blob anterior. Lectura posterior idéntica. Blob anterior b5cfc88c6f52cead5cfc07db6f3f54f0dec9a2dc; commit 56612d5a2b0169aebc60bc47f104537afec2c1bf; blob nuevo da7412fa11177fdcc5f176e983d27e6f3a439519.
 - Estado: primera pasada 12/12; segunda pasada de profundidad narrativa 2/12 (Humanos y Coralios; 16,67%), 10 pendientes y auditoría transversal. Siguiente unidad RJ-L02: Enanos, desde encabezado en p. 9 REV-A012 hasta Élficos; verificar límites exactos. Capítulo I.3 permanece abierto; PDF/DOCX y Foundry sin cambios.
 
+## RJ-L02 — Enanos: segunda pasada de profundidad narrativa (página 9)
+
+- Fecha: 2026-12-01. Aprobación automática conforme a delegación del autor y prioridad de lore.
+- Alcance verificado REV-A012: «Enanos» p. 9 hasta antes de «Élficos» p. 9. Se incorpora un desarrollo histórico adicional en §3, después de «Los siglos de estandarización» y antes de «La apertura de la Línea del Espinazo — 447 C.».
+- Interrogador Metódico: faltaba conectar el mito con la formación de asentamientos, Fractura, vida familiar, tradiciones regionales y conflictos industriales.
+- Investigador Resolutivo: contraste con §27 Khorun, Historia §2 y §3, Kharum, Consejo de Martillos, Kar-Dur, ciudades, Orígenes y tensiones con Lysendra por hallazgos de Fundadores. No se fijan fundaciones, límites, trazados ni fechas no ratificadas.
+- Creador: nuevos Acuerdos de la Segunda Llave, compromisos locales históricos de preparación, acceso de emergencia y mantenimiento durante estandarización c. 150–447 C., con relato tradicional de una compuerta, diferencias entre seguridad y secreto técnico. Desarrollo de Montaña, Profundos, Forja y Errantes; marcas de taller, notas de mantenimiento, hogares y aprendizaje, relación con otras ascendencias y vida contemporánea. Las nuevas costumbres locales son decisiones creativas autorizadas, no rasgos mecánicos.
+- Auditor Adversarial: evitar convertir la Segunda Llave en origen del Consejo de Martillos, tratado continental o derecho de acceso; no atribuir exclusividad enana a ingeniería ni cultura; preservar cuatro tradiciones sin nuevas subrazas mecánicas, y todas las reglas de Cuerpo de Piedra y Sangre de Metal literalmente intactas.
+- Estratega: enlazar historia de la Piedra con una tradición reconocible que defina el significado de la responsabilidad a través de generaciones; ampliar vida social para que el lector pueda interpretar a un Enano fuera del estereotipo de minero o herrero.
+- Objeción principal: la insistencia en obras y seguridad puede reducir Enanos a una profesión. Se agregan familias, memoria, arte y movilidad, tensiones políticas y diversidad de temperamentos, sin imponer carácter universal.
+- Resultados cuantitativos: 1023 → 2098 palabras aproximadas de introducción/lore (+1075, +105,1%), además de la sección histórica independiente. La extensión no es una meta rígida; maquetación pendiente.
+
+### Adiciones a la ficha
+
+###### De los primeros refugios a las Holdas
+
+Durante las edades antiguas, diversos pueblos de la Piedra aprendieron a establecer sus hogares entre montañas, valles y cavidades naturales. Los primeros asentamientos no fueron todos fortalezas ni minas. También existieron aldeas de pastores, comerciantes de paso y comunidades que desarrollaron sus vínculos con la superficie. La Edad de los Pactos dejó tradiciones de cooperación y compromisos con otros pueblos, aunque se desconocen las fechas y fundaciones exactas de las actuales Holdas.
+
+La Fractura del Cielo, hacia -900 C., produjo alteraciones del terreno y de las corrientes mágicas. Allí donde caminos antiguos quedaron inutilizados o depósitos antes inaccesibles comenzaron a manifestarse, las comunidades del Espinazo tuvieron que reconsiderar sus refugios, vías de abastecimiento y relaciones con los asentamientos vecinos. Abrir una nueva galería podía sostener una población o poner en riesgo otra; mantener abiertos los pasos exteriores podía ser tan importante como proteger una mina.
+
+La cooperación no eliminó la rivalidad entre ciudades. La Guerra de las Coronas Rotas y los posteriores acuerdos de la Concordia hicieron visible el valor estratégico de los metales y corredores de montaña. La historia enana conservó experiencias de colaboración, pero también de comunidades que debieron defender su autonomía frente a quienes pretendían decidir sobre sus recursos.
+
+###### Los Acuerdos de la Segunda Llave
+
+Durante los siglos de estandarización de Edria, entre aproximadamente 150 y 447 C., una sucesión de accidentes y disputas sobre el acceso a refugios de emergencia impulsó compromisos de cooperación entre determinadas comunidades montañosas y subterráneas.
+
+Los testimonios recordaban que una instalación perfectamente construida podía fracasar si nadie más sabía abrir una compuerta, reparar un mecanismo o localizar una salida. De aquellas discusiones surgieron los **Acuerdos de la Segunda Llave**, denominación histórica de varios compromisos locales para compartir información de seguridad, preparar personal de relevo y coordinar el acceso a refugios cuando una comunidad no podía responder por sí sola.
+
+No todos aceptaron las mismas condiciones. Compartir información de mantenimiento podía significar revelar conocimientos de fabricación o rutas que una Holda consideraba estratégicas. Algunas autoridades limitaron los acuerdos; otras los ampliaron a trabajadores y viajeros de fuera de Kharum.
+
+En ciertas tradiciones, la Segunda Llave se convirtió en símbolo de una responsabilidad que debe poder continuar aunque su titular desaparezca. Sus acuerdos no constituyen el origen demostrado del Consejo de Martillos ni un derecho de acceso universal a los túneles. Véase «Los Acuerdos de la Segunda Llave» en Historia de Tierra Mágica.
+
+###### La vida que se transmite
+
+En las comunidades de Montaña, los cambios de estación pueden marcar las jornadas de reparación de pasos y los encuentros familiares. Una guardiana de refugio puede recordar los nombres de personas salvadas durante tormentas antes que los de sus antepasados guerreros. El Recuento de Deshielo es una posible expresión local de esa memoria.
+
+Entre los Profundos, el espacio compartido tiene especial significado: una galería de ventilación, una reserva de agua o una salida de emergencia pueden ser asuntos de vecindad, no sólo de especialistas. En algunas comunidades, antes de iniciar una obra, se escucha a quienes la mantendrán y habitarán después de su construcción. Otras conceden mayor autoridad a linajes propietarios o maestros de oficio. Sus diferencias son políticas y culturales, no anatómicas.
+
+Las comunidades de Forja pueden recordar a sus maestros mediante marcas de taller, cuadernos de procedimientos y obras que han sido reparadas por sucesivas generaciones. La firma de una pieza no siempre representa orgullo por haberla inventado: también puede señalar quién asumió responsabilidad por su calidad. La expansión de las fábricas ha creado disputas acerca de qué debe conservarse del aprendizaje tradicional y qué conviene transformar.
+
+Los Errantes pueden mantener vínculos mediante cartas, pequeños objetos familiares, visitas periódicas y alojamientos compartidos a lo largo de sus rutas. Algunos transmiten recuerdos sobre caminos que ya no existen; otros conservan los nombres de las ciudades que los acogieron. Viajar no significa carecer de raíces, ni descansar en un mismo lugar obliga a abandonar la tradición errante.
+
+###### Familias, oficios y pertenencia
+
+La pertenencia a un hogar o taller puede construirse mediante parentesco, amistad, aprendizaje y adopción. Algunas familias conservan archivos de sus obras y compromisos; otras prefieren recordar la historia a través de canciones, relatos, comidas compartidas o reuniones. Un aprendiz puede continuar el trabajo de una maestra de otra Ascendencia; un hijo puede decidir no heredar el oficio familiar. No existe una regla universal de sucesión ni una única forma de organizar la familia.
+
+En comunidades vinculadas a Khorun, una costumbre local consiste en dejar una nota de mantenimiento junto a una obra importante: no sólo quién la construyó, sino qué errores encontró, qué reparaciones prevé y qué aspectos todavía no comprende. Esta práctica expresa humildad ante el paso del tiempo. En otros lugares, los secretos de taller son considerados parte del patrimonio que debe protegerse, lo que genera discusiones sobre seguridad y propiedad.
+
+La perseverancia y el cuidado de las obras son valores apreciados en muchas tradiciones enanas. Pueden manifestarse como paciencia, exigencia y orgullo por un trabajo bien hecho, pero también como resistencia a reconocer un error o abandonar una decisión antigua. No forman un temperamento universal: hay Enanos impulsivos, innovadores, reservados, festivos o dispuestos a romper costumbres.
+
+###### Kharum y sus vecinos en el presente
+
+La apertura de la Línea del Espinazo en 447 C. y la Segunda Forja ampliaron el comercio, la movilidad y la importancia de la ingeniería. En Kar-Dur, una familia puede vivir en barrios conectados por galerías y trenes, mientras otro hogar depende de un refugio de montaña lejos de las grandes instalaciones. Cada Holda conserva decisiones propias; el Consejo de Martillos tiene las funciones de coordinación establecidas, no autoridad ilimitada sobre todos los Enanos del mundo.
+
+Las relaciones exteriores también implican desacuerdos. Kharum intercambia metales, maquinaria y acceso a corredores con regiones que proporcionan alimentos, materias primas, mercados y conocimientos. El interés de Lysendra por estudiar los complejos de los Fundadores encontrados bajo minas activas entra en tensión con las pretensiones de las Holdas sobre los hallazgos y la responsabilidad por los riesgos. Los obreros, estudiosos, autoridades y vecinos pueden defender posturas distintas.
+
+En Cobravia o Nacariel, comunidades de tradición errante y de forja participan de la vida portuaria junto con otros pueblos. En Valdoria y Erelia, familias enanas pueden dedicarse a la agricultura, al comercio o al servicio local. La historia de Kharum es central para muchas tradiciones de la Piedra, pero no representa la totalidad de su experiencia.
+
+### Desarrollo histórico incorporado
+
+### Los Acuerdos de la Segunda Llave
+
+Durante los siglos de estandarización de Edria (c. 150 a 447 C.), varias comunidades de los pasos y galerías del Espinazo del Mundo desarrollaron acuerdos para enfrentar fallos de infraestructura que superaban la capacidad de una localidad. La existencia de rutas, talleres y dispositivos incompatibles podía retrasar tanto la reparación como el acceso a refugios.
+
+Entre los testimonios asociados a estos acuerdos aparece el relato de una compuerta que no pudo abrirse a tiempo porque sus responsables y los trabajadores que conocían el mecanismo quedaron aislados. Las versiones no coinciden sobre el emplazamiento, los daños ni si se trató de un solo accidente o de varios. No se fija por tanto una fecha o localidad precisa.
+
+La respuesta de algunas comunidades consistió en preparar vías alternativas, registrar procedimientos comprensibles para personal de relevo y acordar de antemano quién podía acceder a refugios y suministros durante una emergencia. Los compromisos se conocieron posteriormente como Acuerdos de la Segunda Llave. Participaron personas de varias ascendencias; el nombre adquirió especial relevancia en tradiciones enanas vinculadas con la responsabilidad y continuidad de las obras.
+
+Las discusiones no terminaron con los acuerdos. Algunas autoridades y talleres defendieron que compartir procedimientos podía revelar secretos técnicos o facilitar el acceso no autorizado a instalaciones estratégicas. Otras insistieron en que reservar toda la información a un único grupo agravaba los riesgos para habitantes y trabajadores. De las negociaciones surgieron distintas soluciones locales: documentación reservada a personal preparado, copias custodiadas, relevos y responsabilidades compartidas.
+
+Los Acuerdos no establecieron un tratado continental ni fundaron necesariamente el Consejo de Martillos. Tampoco atribuyen a los Enanos el origen exclusivo de la estandarización. Su memoria constituye una tradición histórica entre otras que ayudaron a valorar la continuidad y compatibilidad de infraestructura. En algunas comunidades sigue inspirando debates sobre seguridad, secretos de fabricación y mantenimiento durante la Segunda Forja. No concede permisos, acceso, recursos ni competencias por Ascendencia.
+
+- Aplicación y verificación: tres inserciones en ficha Enanos y una en historia §3; contenido previo íntegro, bloque mecánico idéntico y resto del Maestro sin cambios. Sustitución inversa reproduce versión anterior. Lectura posterior idéntica. Blob anterior da7412fa11177fdcc5f176e983d27e6f3a439519; commit eb3c20a83b54b5286df723f3c153bdb2e4a119d7; blob nuevo 008616a04981f510ace0b88de3809f3370618d18.
+- Estado: primera pasada 12/12; segunda pasada de profundidad narrativa 3/12 (Humanos, Enanos, Coralios; 25%), 9 pendientes más auditoría transversal. Siguiente unidad RJ-L03: Élficos, desde encabezado p. 9 REV-A012 hasta Orcos; verificar alcance. Preservar Cisma de la Savia aprobado y priorizar vida cotidiana y consecuencias actuales. Capítulo I.3 abierto; PDF/DOCX y Foundry sin cambios.
+
