@@ -5604,6 +5604,14 @@ Si todo el grupo debe detenerse mientras alguien forrajea, esas 2 horas reducen 
 
 Las provisiones humanas no incluyen automáticamente alimento para monturas. Un caballo puede pastar donde exista forraje suficiente; en desierto, invierno duro, ciudad o terreno sin pasto debe conseguirse alimento apropiado por otra vía.
 
+**Planificar las provisiones.** Calculá cuántas personas necesitan raciones ordinarias y cuántas jornadas esperan viajar, incluyendo las demoras previsibles. Registrá las cantidades físicas, no sólo el nombre del objeto de Equipo. Por ejemplo, cuatro viajeros que consumen una ración diaria cada uno necesitan 8 raciones para dos jornadas. Un lote de Provisiones para 7 días representa 7 raciones ordinarias; dos lotes proporcionan 14 y cuestan 4 p en total a su precio ordinario de 2 p por lote. Tras las dos jornadas quedan 6 raciones si no hubo pérdidas, otras necesidades ni reposiciones. Los precios y condiciones de acceso se rigen por el capítulo 9.
+
+**Ejemplo de forraje.** Iria (PER 2, Supervivencia Entrenada +2) busca alimento en una zona de disponibilidad Ordinaria, DF 13. Obtiene 8 y 6 en los dados: total 18, margen 5, resultado Claro. Encuentra 2 raciones útiles para la expedición. Si el grupo de cuatro tenía 6 raciones y consume 4 durante la jornada, termina con 6 + 2 − 4 = **4 raciones** disponibles, suponiendo que las obtenidas se conservan en condiciones apropiadas. Anotá por separado el alimento local que pueda deteriorarse.
+
+Si todo el grupo se detuvo dos horas para esa búsqueda durante una jornada normal a pie por camino mantenido, su progreso previsto pasa de 24 km a aproximadamente 18 km (24 × 0,75). La reducción representa el tiempo perdido; no se aplica además otro descuento idéntico por esas mismas dos horas. Un explorador que forrajea sin retrasar la expedición no reduce automáticamente su distancia, pero debe poder realizar realmente la búsqueda y reunirse con el grupo.
+
+No confundas las DF de disponibilidad de alimento con las DF de Viaje: un territorio con ruta evidente puede tener escaso alimento, y encontrar una ruta segura no crea raciones gratuitas. Tampoco supongas que el alimento apropiado para un viajero lo es para su montura o para toda Ascendencia. Las necesidades específicas de sustento se rigen por el paquete aplicable y B5-I09.
+
 #### Agua
 
 El núcleo no fija litros universales por criatura porque Escala, clima y biología varían.
@@ -5611,6 +5619,12 @@ El núcleo no fija litros universales por criatura porque Escala, clima y biolog
 En regiones con agua accesible, el abastecimiento puede ser rutinario. En desierto, alta montaña, invierno severo o zonas contaminadas, encontrar agua es parte de la prueba de Supervivencia y puede convertirse en el principal límite del viaje.
 
 No disponer de agua suficiente puede producir Fatiga, impedir una marcha rápida o volver imposible continuar. No existe un daño fijo universal por día sin agua.
+
+**Comprobar el abastecimiento.** Antes de salir, considerá qué criaturas necesitan agua, qué recipientes pueden transportarla, qué fuentes utilizables conoce el grupo y si puede alcanzarlas en condiciones razonables. El equipo de almacenamiento no crea agua ni garantiza que una fuente sea apta. Las necesidades dependen del clima, esfuerzo, Escala, biología y condiciones concretas.
+
+Por ejemplo, una caravana encuentra un arroyo en una ruta conocida. Si es accesible y el agua es adecuada, puede abastecerse sin una tirada innecesaria. En cambio, localizar una fuente en un terreno árido puede exigir Supervivencia; si la fuente encontrada está contaminada, reconocer su peligro o hacerla utilizable puede requerir otro método, recursos o conocimientos pertinentes. Hallar agua no equivale a disponer de agua segura y compatible.
+
+**Frontera con capacidades raciales.** Anfibio permite respirar aire y agua ordinarios, pero no satisface por sí solo la hidratación; Locomoción Especializada tampoco lo hace. Los Coralios necesitan hidratación razonable para su respiración racial y los Verdantes necesitan agua, luz y nutrientes. Consultá la Ascendencia correspondiente y B5-I05/I09. No deduzcas un reloj universal de daño o una inmunidad ambiental de una adaptación. Si falta agua suficiente, el Director aplica las consecuencias coherentes de exposición y Fatiga, conforme a los capítulos 6 y 10.
 
 #### Campamento y descanso
 
@@ -5625,6 +5639,19 @@ Un campamento ordinario no exige tirada cuando:
 Supervivencia puede ser necesaria para encontrar refugio, protegerse de clima, ocultar el campamento o hacerlo viable en terreno hostil.
 
 El hecho de detenerse ocho horas no garantiza por sí solo un Descanso Completo si ataques, frío extremo, inundación, vigilancia continua u otra circunstancia impiden descansar realmente.
+
+**Preparar una noche de viaje.** Determiná un lugar realmente utilizable, el equipo disponible y cómo se protege al grupo y a sus monturas. Si la situación es ordinaria y existen recursos apropiados, montar campamento no requiere una prueba. Si hay riesgo relevante, resolvé la incertidumbre concreta: encontrar abrigo con Supervivencia, asegurar una estructura con herramientas adecuadas o establecer vigilancia según las condiciones. Una prueba no sustituye materiales, equipo ni tiempo que realmente falten.
+
+| Situación | Qué comprobar |
+|---|---|
+| Campamento junto a un camino conocido | Emplazamiento apto, provisiones y descansos reales; sin tirada rutinaria. |
+| Campamento en bosque expuesto a una tormenta | Refugio y equipo apropiados, peligros ambientales y eventual Supervivencia. |
+| Campamento con monturas o carreta | Agua, forraje o alimento, espacio, acceso y cuidado del equipo de viaje. |
+| Vigilancia o interrupción | Si las criaturas pudieron descansar efectivamente, no sólo cuánto tiempo pasó. |
+
+**Recuperación en el viaje.** El capítulo 10 distingue Respiro, Descanso y Descanso Completo. Un Respiro no recupera Vida ni Maná automáticamente. Un Descanso válido de aproximadamente una hora recupera VIG+2 Vida y VOL+1 Maná, cada componente una sola vez antes del siguiente Descanso Completo y limitado por máximos y lesiones. En un ejemplo con VIG 2, VOL 2, Vida 8/14, Maná 4/12 y sin lesiones que limiten la recuperación, los valores pasan a Vida 12/14 y Maná 7/12 si ambos componentes siguen disponibles.
+
+Un Descanso Completo efectivo de aproximadamente ocho horas recupera el Maná, devuelve normalmente la Fatiga a Fresco y recupera Vida ordinaria según las lesiones. No cura automáticamente Heridas Graves, Trauma, venenos o maldiciones. Permanecer detenido ocho horas bajo una amenaza continua no basta por sí mismo: verificá las condiciones reales antes de aplicar la recuperación.
 
 #### Monturas
 
@@ -5642,6 +5669,12 @@ Montar una ruta rutinaria no exige Manejo. Se tira Manejo cuando existe incertid
 
 Una montura sobrecargada o con dos jinetes no conserva automáticamente los 40 km/día. Si la carga excede lo razonable para el animal, se utiliza una velocidad menor o la situación puede ser imposible según su capacidad.
 
+**Ejemplo de transporte.** Una expedición a caballo, con un jinete por montura, terreno de sendero firme y condiciones ordinarias, prevé 40 × 0,75 = 30 km en una jornada Normal. Si necesita transportar más personas o equipo, comprobá la capacidad de los animales y el espacio físico; no conserves automáticamente esos 30 km cuando la carga o la ruta impidan mantener ese ritmo.
+
+Un jinete puede llevar su montura por un camino conocido sin tirar Manejo. Ante un cruce peligroso, una tirada de AGI + Manejo puede resolver el control inmediato del animal; PER + Manejo puede ser pertinente cuando la dificultad sea anticipar obstáculos o interpretar su respuesta. El éxito no vuelve transitable un paso imposible. Alimentar al animal, la logística y el esfuerzo de las jornadas Rápidas y forzadas se comprueban por separado de esa maniobra.
+
+Si una montura se agota o queda incapaz de realizar un esfuerzo significativo, el grupo debe detenerse, cambiar sus condiciones de viaje o encontrar otro medio viable. No se supone que la distancia de referencia siga disponible por tener una montura en el inventario.
+
 #### Carretas y carros
 
 Una carreta es eficiente cuando existe infraestructura adecuada y especialmente útil para transportar carga, pero depende mucho más del terreno.
@@ -5657,6 +5690,20 @@ Fuera del camino:
 Cruzar barro, pendientes fuertes, bosques cerrados, vados o puentes dañados puede exigir Manejo, trabajo físico, reparación o una ruta alternativa.
 
 Una avería no aparece sólo porque se haya hecho una tirada baja de viaje; debe corresponder a un riesgo real de la ruta, carga, vehículo o situación.
+
+**Ejemplo de logística de carga.** Una expedición transporta herramientas y provisiones en una carreta por un sendero firme. A ritmo Normal calcula 24 × 0,75 = 18 km diarios. Si propone atajar por un bosque difícil, la referencia de 12 km diarios sólo se aplica si existe un paso físicamente transitable para las ruedas, el equipo de tiro y la carga. Si un puente está dañado, antes de continuar debe valorar su resistencia y cómo cruzar o reparar el paso. No se concede una capacidad universal de carga ni se fija un precio o velocidad nuevos para todos los vehículos.
+
+Manejo permite controlar el vehículo cuando existe incertidumbre; no sustituye una reparación ni proporciona materiales. Ingeniería puede diagnosticar un defecto y la fabricación o reparación se resuelve conforme a Artesanía, equipo y Proyectos cuando corresponda. Una avería exige una causa pertinente, no sólo un resultado bajo sin relación con el estado del vehículo.
+
+**Comprobación logística de una expedición.** Antes de iniciar la jornada y al cerrar el campamento, revisá los recursos pertinentes:
+
+- registro de provisiones consumidas y de las obtenidas realmente, con su conservación;
+- agua y alimento apropiados para viajeros y monturas;
+- equipo disponible, compatibilidad de carga, ruta y medio de transporte;
+- tiempo realmente utilizado en desplazamiento, búsqueda, obstáculos y otras tareas;
+- Fatiga y posibilidad de descanso efectivo.
+
+Una expedición que conserva recursos puede optar por una ruta más larga y viable en lugar de arriesgar una corta que no admite su transporte. La distancia prevista no sustituye estas comprobaciones ni obliga a hacer una tirada por cada elemento.
 
 #### Caminos también tienen peligros
 
