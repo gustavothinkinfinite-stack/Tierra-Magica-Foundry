@@ -5173,9 +5173,59 @@ Con estas comprobaciones podés cerrar las propiedades persistentes de tu person
 
 En su turno una criatura dispone normalmente de **Movimiento + Acción + Reacción**. El Movimiento puede dividirse antes y después de la Acción cuando la situación lo permite. La Reacción se recupera al inicio del turno propio; una Reacción no utilizada se pierde al ser reemplazada por la nueva. Una capacidad que conceda varias Reacciones especifica cuántas pueden utilizarse entre dos turnos propios. La misma Reacción no se repite sobre el mismo disparador salvo regla expresa.
 
+### Los recursos del turno
+
+| Recurso | Qué permite | Límite ordinario |
+|---|---|---|
+| Movimiento | Cambiar de posición o pagar costes de desplazamiento y levantarse cuando corresponda. | Un presupuesto según el Movimiento efectivo. |
+| Acción | Atacar, lanzar un Hechizo de Acción, Correr, usar Guardia u otra actividad que la requiera. | Una Acción en el turno propio, salvo permiso expreso. |
+| Reacción | Responder a un disparador válido mediante una capacidad que lo permita. | Una Reacción entre el inicio de un turno propio y el inicio del siguiente, salvo permiso expreso. |
+
+No confundas disponer de un recurso con cumplir los requisitos de una actividad. Un ataque exige un objetivo y alcance válidos; una Reacción necesita su disparador y capacidad correspondiente. La Defensa base no consume Acción ni Reacción por sí misma.
+
+**Ejemplo de Reacción entre turnos.** Iria dispone de Defensa 15 y conoce Parada. Durante el turno de un rival declara Parada contra un ataque cuerpo a cuerpo parable con su espada apropiada y eleva su Defensa a 17 frente a ese ataque. Gasta su Reacción. Si otro rival la ataca antes del comienzo de su turno siguiente, conserva su Defensa ordinaria aplicable, pero no puede emplear otra Parada ni Barrera Cinética con la Reacción ya gastada. Al comenzar su propio turno recupera la Reacción normal; si no hubiese utilizado la anterior, tampoco acumularía dos. Consultá las reglas de Reacciones de combate del capítulo 8.
+
+### Presupuesto de Movimiento
+
 Un humanoide Mediano tiene como referencia Movimiento 6, aproximadamente 9 metros por turno. AGI no aumenta automáticamente el Movimiento. Correr requiere la Acción y añade otro tramo equivalente al Movimiento base. El terreno difícil cuesta 2 puntos de Movimiento por cada espacio recorrido. Levantarse desde Derribado cuesta normalmente 2 puntos.
 
+#### Dividir el desplazamiento
+
+Podés distribuir el Movimiento antes y después de una Acción, pero dividirlo no genera nuevas reservas. Con Movimiento 6 y terreno ordinario, un personaje puede avanzar 2 espacios, atacar a un objetivo válido con su Acción y recorrer otros 4 espacios de su presupuesto si la situación lo permite. Termina con 0 puntos de Movimiento disponibles, sin una segunda Acción por haberse desplazado.
+
+Registrá puntos consumidos, no sólo número de espacios. Los costes aplicables dependen del terreno y de la capacidad empleada:
+
+| Secuencia de ejemplo (Movimiento 6) | Coste total | Saldo |
+|---|---:|---:|
+| 2 espacios ordinarios + 2 espacios de terreno difícil | 2 + 4 = 6 | 0 |
+| Levantarse de Derribado + 2 espacios de terreno difícil | 2 + 4 = 6 | 0 |
+| 3 espacios ordinarios antes de la Acción + 2 después | 3 + 2 = 5 | 1 |
+
+Los ejemplos presuponen pasos físicamente posibles y no interrumpidos. Si un personaje no tiene puntos suficientes para pagar el coste del tramo, no puede recorrerlo con ese presupuesto. Una capacidad que elimine un sobrecoste concreto no aumenta automáticamente el Movimiento base ni elimina otras dificultades.
+
+#### Combinar medios de desplazamiento
+
+El cierre normativo B5-I01 establece un presupuesto compartido cuando un personaje dispone de velocidades distintas. Para cada tramo, dividí los puntos gastados en ese medio por su Movimiento efectivo en ese medio, incluyendo antes los sobrecostes. Sumá las fracciones exactas; el total del Movimiento ordinario no puede exceder 1. No redondees cada tramo por separado.
+
+Un Coralio con Movimiento terrestre 5 y acuático 6 puede recorrer 2 espacios ordinarios en tierra y 3 en agua si las condiciones lo permiten:
+
+- tierra: 2/5;
+- agua: 3/6;
+- total: 2/5 + 3/6 = **9/10**, legal.
+
+Si pretendiera recorrer 3 espacios en tierra y 3 en agua, el coste sería 3/5 + 3/6 = **11/10**, superior a un presupuesto: no es posible con ese Movimiento ordinario. Respiración, requisitos de locomoción, restricciones de Carga y condiciones físicas se comprueban por separado.
+
+Correr consume la Acción y añade el tramo que establece su regla; no reinicia una velocidad ya utilizada por cambiar de medio. Si una Reacción válida interrumpe un desplazamiento, no se recuperan los puntos ya gastados. La criatura no termina en la casilla ocupada por otra; aplicá las reglas específicas de la capacidad cuando corresponda.
+
+### Distancia, cobertura y posición
+
 Las bandas narrativas de distancia son Contacto, Cerca, Media, Lejos y Extrema. Cuando se usa cuadrícula, la geometría concreta prevalece. La cobertura parcial concede normalmente +2 Defensa; una cobertura total impide ser objetivo directo si no existe una línea válida. Tierra Mágica no concede un bono universal por rodear a un enemigo.
+
+Antes de resolver una actividad que depende de la posición, comprobá el lugar de origen, el objetivo, las vías de acceso y el alcance de la capacidad utilizada. En juego narrativo, aplicá la banda que describa la situación; sobre cuadrícula, la geometría y los espacios determinan si el objetivo es válido. Las bandas no conceden una distancia adicional ni convierten todos los ataques de una misma clase en ataques con igual alcance.
+
+**Ejemplo de cobertura.** Un rival de Defensa 15 se protege detrás de un obstáculo que le concede cobertura parcial frente al atacante. Su Defensa contra ese ataque pasa normalmente a 17. Una tirada de ataque de 16 habría alcanzado 15, pero no alcanza 17. La cobertura no es Protección: no se resta como si fuera armadura del daño de un impacto. Si una pared opaca proporciona cobertura total e impide la línea válida, no se resuelve un ataque directo contra el rival. Las áreas siguen la geometría y condiciones de cada efecto.
+
+**Posición táctica.** Dos aliados pueden ocupar posiciones distintas y amenazar a un enemigo, pero rodearlo no concede por sí solo +1, +2, Ventaja ni un ataque gratuito. Si una Técnica, la Ayuda válida u otra condición concreta produce un modificador, se aplica su propia regla. La posición importa porque permite o impide alcances, líneas, rutas, coberturas y requisitos, no porque exista un bono universal de flanqueo.
 
 ### Retirada en combate
 
@@ -5203,6 +5253,24 @@ La reducción no se aplica a:
 - situaciones en las que el personaje no esté realmente abandonando el alcance cuerpo a cuerpo de una amenaza activa.
 
 Salir del alcance cuerpo a cuerpo no provoca por sí mismo un Ataque de Oportunidad universal.
+
+#### Ejemplos de retirada
+
+**Retirada sin Correr.** Un personaje de Movimiento 6 comienza su desplazamiento dentro del alcance cuerpo a cuerpo de un adversario activo y se aleja voluntariamente. Su presupuesto de retirada es 3. Si el terreno es ordinario, puede recorrer esos 3 espacios. Si uno de los espacios es terreno difícil, ese espacio consume 2 puntos y sólo le resta 1 para un espacio ordinario. Conserva la Acción si no la gastó antes.
+
+**Retirada y Correr.** En una alternativa independiente, el mismo personaje consume los 3 puntos de retirada por terreno ordinario. A continuación usa su Acción para Correr y dispone del tramo adicional normal de 6 puntos. En condiciones ordinarias y sin interrupciones puede recorrer 3 + 6 = **9 espacios**. No conserva la Acción para atacar después de Correr. La ampliación no convierte la retirada inicial en 6 puntos ni concede 12 puntos de desplazamiento.
+
+**Retirada entre medios.** Si el personaje dispone de Movimiento terrestre 5 y acuático 6, el cierre B5-I01 exige que la suma de las fracciones de la retirada no supere 1/2 y que cada tramo homogéneo respete además la mitad de su Movimiento efectivo, redondeada hacia abajo. Un punto en tierra y otro en agua cuestan 1/5 + 1/6 = **11/30**, dentro del límite. Dos en tierra y uno en agua cuestan 2/5 + 1/6 = **17/30**, superiores a 1/2, aunque ninguno de los tramos aislados exceda su máximo. En ambos casos se presupone un cambio de medio físicamente posible sin sobrecostes.
+
+**Reacciones y amenazas.** Una retirada no provoca automáticamente un ataque. Si un adversario dispone de una Técnica con un disparador que efectivamente se cumple y conserva su Reacción, puede resolverla según su texto. Recibir Carga, por ejemplo, tiene como disparador una aproximación voluntaria directa hacia quien emplea un arma de Alcance; alejarse de ese adversario no satisface ese disparador por sí solo.
+
+#### Comprobación de una secuencia táctica
+
+1. Identificá el Movimiento efectivo, los puntos disponibles y los costes del trayecto.
+2. Comprobá si el desplazamiento es una retirada voluntaria de una amenaza activa y si corresponde aplicar sus límites.
+3. Verificá la posición final legal, el alcance y la línea de cada actividad.
+4. Registrá la Acción utilizada y la Reacción disponible o gastada; no concedas recursos adicionales por dividir el Movimiento.
+5. Si existe una interrupción, aplicá el disparador, requisitos y efecto de la capacidad concreta antes de continuar según las condiciones resultantes.
 
 ### Viajes y desplazamiento de larga distancia
 
