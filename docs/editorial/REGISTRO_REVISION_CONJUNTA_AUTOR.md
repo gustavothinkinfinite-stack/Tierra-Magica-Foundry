@@ -489,3 +489,15 @@ Estas reglas se aplican a todos los paquetes raciales jugables y ayudan a entend
 Por ejemplo, una facultad que mejora la Escala efectiva del personaje para resistir un empujón no aumenta por ese motivo el alcance de sus ataques ni el daño de sus armas.
 
 - Estado: pendiente de aprobación e incorporación. I.3 abierto. El resto de reglas transversales se revisará p.8; no se altera contenido posterior ni código Foundry.
+
+
+## RJ-004 — Página 7 aprobada e incorporada
+- Decisión expresa: «Apruebo la redacción completa de la página 7 de Tierra Mágica y autorizo su incorporación al Manual Maestro.»
+- Maestro actualizado en main, commit `fc5d9f4bb79ef2ae021785213201ea3ca560e2d0`, blob `42edf095433252ade55e4f9adaa9da157f35d4f6`. Lectura completa posterior idéntica a versión preparada; sustitución inversa certifica contenido fuera de unidad intacto. Texto previo preservado en blob `3655caba46bef6887b02d079a87bd879aa988305` desde línea 368 hasta cuarta regla transversal inclusive; +19 líneas netas.
+- TM-I03-002: Concepto, Ascendencia, Origen y Trasfondo diferenciados, ejemplo de Iria, una Faceta de Origen y dos de Trasfondo; corregida confusión entre Origen y trayectoria práctica. TM-I03-003: doce pasos y presupuestos (6 aumentos, 25 PD, 3 PR, PEI 20 o) conservados, cuatro primeras reglas transversales intactas en su propósito, ejemplo de Escala efectiva añadido. No se incorporaron imágenes de referencia ni se modificaron las reglas restantes.
+- Página 7 de referencia cerrada; I.3 permanece abierto. Próxima unidad p.8, desde «Protección Natural y armadura no se suman...» hasta su límite físico verificado antes de revisión. Continúa reglas transversales e inicia Humanos. La capacidad Don sin Forma cruza el límite de p.8; mantenerla íntegra para su comprensión y no perder condiciones. Pendiente evitar redundancias posteriores de identidad, sin eliminar información. No se regeneró PDF/DOCX ni se cambió Foundry.
+
+| ID | Decisión | Estado |
+|---|---|---|
+| TM-I03-002 | Aprobar claridad de identidad y terminología | Aplicada |
+| TM-I03-003 | Aprobar guía y reglas transversales | Aplicada |
