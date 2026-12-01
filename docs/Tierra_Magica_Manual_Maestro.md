@@ -1130,7 +1130,7 @@ Estos ejemplos no son una clasificación cerrada ni otorgan prestaciones por sí
 
 1. Registrá tu Linaje y Variedad, tu Escala y tu anatomía funcional.
 2. Elegí una Adaptación Principal y una Secundaria, o solamente una Dominante. Identificá en qué órgano, estructura o particularidad del cuerpo se apoya cada elección.
-3. Si una Variedad reemplaza una adaptación, sustitutila dentro del mismo presupuesto; no sumes una prestación adicional.
+3. Si una Variedad reemplaza una adaptación, sustituila dentro del mismo presupuesto; no sumes una prestación adicional.
 4. Anotá el ámbito exacto de las adaptaciones elegidas en tu ficha. Una extremidad adicional no crea una Acción adicional.
 
 Para los sentidos especializados, verificá el estímulo, el medio, las barreras y qué información puede proporcionar realmente el órgano. Una advertencia de presencia no significa identificar automáticamente su origen o ubicación exacta (B5-I03).
