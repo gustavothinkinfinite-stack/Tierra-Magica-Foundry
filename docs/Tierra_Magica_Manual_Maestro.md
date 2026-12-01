@@ -2986,6 +2986,42 @@ Después de cerrar el inventario inicial, el personaje recibe una sola vez una *
 
 La moneda mecánica usa **10 c = 1 p; 10 p = 1 o; 100 c = 1 o**. c/p/o normaliza valor de juego; no elimina las monedas regionales del canon. Precio, Disponibilidad y acceso social/legal siguen siendo comprobaciones independientes.
 
+#### Preparar el equipo según tu historia
+
+Pensá primero en lo que tu personaje necesita para su actividad habitual y en lo que espera encontrar durante la aventura. Una cartógrafa puede priorizar instrumentos, provisiones y protección de sus documentos; un guardia puede necesitar armamento compatible con su Fuerza y entrenamiento. La profesión anterior explica estas elecciones, pero no concede objetos gratuitos. La apariencia o procedencia de un objeto tampoco altera su precio ni sus propiedades.
+
+Consultá el capítulo 9 para elegir objetos concretos. Diferenciá el precio exacto de la disponibilidad y del permiso de acceso: un artículo asequible puede no estar a la venta en la comunidad inicial. Si el catálogo indica precio variable o sin precio establecido, no lo incorpores a la Compra libre estándar asignándole un precio por tu cuenta.
+
+#### Ejemplo de compra y registro
+
+Una exploradora prepara parte de su inventario con los siguientes artículos de precio exacto del catálogo:
+
+| Artículo | Cantidad comercial | Precio en cobres |
+|---|---|---:|
+| Kit Cartográfico | 1 | 100 |
+| Kit de Escalada | 1 | 100 |
+| Kit de Campaña | 1 | 100 |
+| Provisiones para 7 días | 1 | 20 |
+| Estuche impermeable de mapas/documentos | 1 | 50 |
+| Materiales de escritura | 1 | 20 |
+| **Subtotal** | | **390** |
+
+Este subtotal deja 1.610 c de PEI para otras compras permitidas. No representa un paquete con descuento ni una lista obligatoria. Si decide cerrar su inventario con sólo esos artículos, pierde los 1.610 c restantes y recibe exclusivamente los 200 c de Reserva líquida. Antes de cerrar, debe comprobar el acceso y los requisitos aplicables a cada objeto.
+
+La cantidad comercial no siempre equivale a una unidad física: comprar dos lotes de 20 flechas ordinarias a 2 p cada uno cuesta 40 c y entrega 40 flechas. Anotá las unidades físicas que realmente quedan disponibles, sin cobrar cada flecha como un lote entero.
+
+#### Errores frecuentes al cerrar la preparación
+
+| Situación | Resolución |
+|---|---|
+| El inventario cuesta exactamente 2.000 c. | Respeta el límite monetario; aún deben verificarse requisitos y acceso. |
+| El inventario cuesta 2.001 c. | No es válido en creación estándar; hay que ajustar las compras. |
+| Sobran 300 c de PEI. | Se descartan al cerrar; la Reserva sigue siendo 200 c. |
+| Un objeto terminado cuesta 2.500 c, pero sus materiales cuestan menos. | No puede adquirirse con PEI mediante fabricación previa. |
+| Un arma exige una Fuerza o anatomía incompatible. | El presupuesto suficiente no elimina el requisito. |
+
+Al terminar, anotá por separado inventario, equipo preparado, cantidades y dinero líquido. La Reserva se concede una sola vez al cerrar la creación estándar; no se renueva al revisar la ficha ni al subir de nivel.
+
 ### Paso 7 — Valores derivados
 
 Calcula:
