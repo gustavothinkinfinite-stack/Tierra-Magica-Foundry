@@ -1129,3 +1129,104 @@ Ser Alto, Silvano, Oscuro o Común no concede INT, AGI, rangos de Naturaleza, Ar
 - La Fractura del Cielo, milenios/épocas posteriores sin fijar intervalo exacto, consolidó y diversificó las separaciones al alterar territorios, rutas y corrientes mágicas; no fue la única causa ni se identifica con el Cisma. No se atribuye la catástrofe a los Élficos ni se cambia la causa general abierta de la Fractura.
 - Tensión presente propuesta: documentos antiguos con versiones opuestas de la ruptura, restitución de archivos/refugios, cooperación y disputas entre comunidades. El acontecimiento explica una fractura histórica importante, no el origen único de todas las comunidades del pueblo ni una nueva regla biológica.
 - Alternativas: separación gradual sin conflicto central; catástrofe durante la Fractura como único origen (desaconsejada por antigüedad y diversidad). Pendientes del autor: aprobar premisa/nombre, decidir grado de violencia y certeza de la causa del deterioro, y si desea desarrollar nombres, líderes y territorio más adelante. No fijar cronología exacta o capacidades raciales antes de aprobar. 
+
+
+### RJ-009 — desarrollo histórico del Cisma de la Savia (propuesta para aprobación)
+
+- Decisiones expresas del autor: anomalía mágica de origen desconocido, guerra civil y migraciones forzadas, relaciones actuales variables según sociedad. Se conserva la causa misteriosa y no se modifica la cosmología ni reglas.
+- Propuestas nuevas que requieren aprobación: ubicación relativa en Edad de los Pactos; denominaciones Marchitez, Consejo de la Savia, Senda de la Transformación, del Equilibrio y de la Supervivencia, Ruptura del Acuerdo, Guerra de las Raíces y Noche de las Puertas Cerradas; desarrollo de acontecimientos y consecuencias. Sin fechas exactas, líderes ni geografía concreta. No implica origen único ni culpas heredadas.
+- Texto propuesto para capítulo histórico (no aplicado):
+
+### El Cisma de la Savia
+
+#### Antes de la separación
+
+Durante las antiguas edades del mundo, los Élficos todavía se reconocían como un único pueblo descendiente de la Savia de Eïra. No constituían necesariamente un reino unificado: sus ciudades, santuarios y comunidades conservaban autoridades y tradiciones propias, aunque compartían relatos de origen, vínculos de parentesco y caminos de intercambio.
+
+En tiempos de la Edad de los Pactos, antes de la Fractura del Cielo, una extensa región habitada por estas comunidades comenzó a experimentar un deterioro que alteró su historia. Los registros no permiten establecer una fecha exacta ni delimitar con certeza todos los territorios afectados.
+
+#### La Marchitez
+
+Los primeros testimonios describen cosechas que germinaban sin llegar a madurar, árboles que florecían fuera de estación y fuentes de agua rodeadas de vegetación incapaz de regenerarse. Allí donde los observadores esperaban encontrar un ritmo natural, descubrieron alteraciones persistentes en las corrientes mágicas vinculadas a la vida.
+
+El fenómeno recibió, en muchas crónicas élficas posteriores, el nombre de la Marchitez. No fue una enfermedad ordinaria ni una señal inequívoca de que Eïra hubiera abandonado a sus hijos. Su verdadera causa sigue siendo desconocida. Las explicaciones que la atribuyen a experimentos antiguos, estructuras de los Fundadores, intervenciones divinas o fenómenos naturales de la magia son hipótesis, no hechos confirmados.
+
+La pérdida de alimento y de tierras habitables provocó desplazamientos de población. Las comunidades que antes intercambiaban recursos comenzaron a competir por refugios, rutas y lugares donde las corrientes todavía podían sostener cultivos.
+
+#### El Consejo de la Savia
+
+Representantes de distintas comunidades intentaron acordar una respuesta común en una asamblea que la tradición recuerda como el Consejo de la Savia. No todos los pueblos élficos estuvieron representados, ni todos sus integrantes compartían las mismas creencias.
+
+De sus debates surgieron tres grandes líneas de actuación.
+
+La Senda de la Transformación defendía la investigación y la intervención deliberada en los procesos vitales. Sus partidarios sostenían que el conocimiento debía emplearse para restaurar aquello que la Marchitez estaba destruyendo.
+
+La Senda del Equilibrio proponía proteger las regiones todavía saludables, restaurar los ciclos naturales y abandonar temporalmente los territorios incapaces de mantener a sus habitantes. Consideraba peligrosa toda intervención cuyos efectos sobre la vida no pudieran comprenderse.
+
+La Senda de la Supervivencia centraba sus esfuerzos en establecer rutas de evacuación y refugios bajo tierra, donde ciertas corrientes se mantenían relativamente estables. Sus partidarios no renunciaban necesariamente a recuperar la superficie, pero consideraban que preservar a las personas debía preceder a cualquier disputa sobre el futuro.
+
+Estas corrientes eran alianzas de opinión y de intereses, no ramas biológicas. Una familia podía dividirse entre ellas y una comunidad podía combinar sus propuestas.
+
+#### La Ruptura del Acuerdo
+
+Los intentos de cooperación no lograron contener la crisis. En una región ya afectada, un proyecto experimental destinado a recuperar la fertilidad y estabilizar las corrientes produjo efectos inesperados sobre zonas habitadas. Hubo nuevas pérdidas y desplazamientos.
+
+El desastre agravó la Marchitez en el territorio intervenido, pero no demuestra que quienes realizaron el experimento hubieran causado la anomalía original. Las crónicas discrepan sobre las advertencias que se conocían, la necesidad de actuar y las responsabilidades de quienes autorizaron el proyecto.
+
+Algunas autoridades exigieron detener las intervenciones y entregar los centros de investigación a una administración común. Otras se negaron, convencidas de que perder acceso a sus conocimientos condenaría a las poblaciones que dependían de ellos.
+
+La escasez terminó de quebrar los acuerdos. Rutas, depósitos y tierras fértiles se convirtieron en objetivos estratégicos. Las primeras agresiones provocaron represalias y estas dieron paso a una guerra civil entre facciones élficas. Comunidades que habían permanecido neutrales fueron obligadas a tomar partido, defenderse o abandonar sus hogares.
+
+#### La Guerra de las Raíces
+
+Las crónicas recuerdan el conflicto armado como la Guerra de las Raíces. No fue una contienda simple entre tres ejércitos perfectamente organizados. Hubo coaliciones cambiantes, autoridades enfrentadas, comunidades neutrales, desertores y pactos locales que protegieron a personas de distintas tendencias.
+
+Los combatientes disputaron corredores de evacuación, depósitos de alimentos, fuentes de agua y centros de conocimiento. Hubo lugares cuyos dirigentes admitieron refugiados de sus enemigos y otros que cerraron sus fronteras para reservar los recursos a sus propias poblaciones.
+
+El episodio conocido como la Noche de las Puertas Cerradas representa uno de los recuerdos más dolorosos de la guerra. En un paso que comunicaba la superficie con una red de refugios subterráneos, las autoridades cerraron los accesos mientras todavía llegaban familias desplazadas. Las crónicas no coinciden en si la decisión respondió a un ataque inminente, al riesgo de derrumbe o al temor a no poder sostener a quienes buscaban refugio. Sí coinciden en que la separación dejó familias a ambos lados.
+
+No todas las comunidades de las profundidades participaron de aquella decisión, ni todos los habitantes de la superficie rechazaron a los refugiados. La tragedia pertenece a la historia de lugares y responsables concretos, no a una culpa hereditaria de sus descendientes.
+
+La guerra terminó de manera desigual. El agotamiento, la pérdida de territorios y los desplazamientos redujeron la posibilidad de restablecer los antiguos acuerdos. Algunas comunidades alcanzaron treguas; otras conservaron resentimientos que sobrevivieron mucho después de los combatientes originales.
+
+#### Las grandes migraciones
+
+En las generaciones posteriores, numerosas comunidades se reorganizaron alrededor de centros de estudio y reconstrucción. De algunas de ellas proceden las tradiciones que hoy se asocian a los Altos Elfos.
+
+Otras comunidades conservaron o buscaron territorios en los que era posible recuperar ecosistemas y adaptar sus asentamientos a los ciclos naturales. De parte de esas poblaciones proceden las tradiciones silvanas.
+
+En las profundidades, los refugiados y exploradores establecieron hogares duraderos. Aprendieron a conservar agua, asegurar la circulación del aire, cultivar en condiciones particulares y mantener rutas de intercambio con otros asentamientos. De algunas de estas comunidades descienden los actuales Elfos Oscuros.
+
+No todos los antepasados de los Oscuros llegaron bajo tierra durante el Cisma, ni todos lo hicieron por la misma razón. Tampoco todos los Altos o Silvanos descienden exclusivamente de quienes apoyaban una senda determinada. Durante siglos continuaron los contactos, las migraciones, las uniones entre poblaciones élficas y la formación de comunidades nuevas.
+
+El Cisma de la Savia designa el proceso histórico de crisis, ruptura, guerra y migraciones que contribuyó a consolidar esas diferencias; no un instante en el que un pueblo se transformó en tres especies.
+
+#### La Fractura del Cielo
+
+Mucho tiempo después, hacia el año -900 C., la Fractura del Cielo redistribuyó las corrientes mágicas y alteró territorios y rutas de todo el mundo conocido. Su impacto afectó también a las comunidades élficas, intensificando ciertos aislamientos y favoreciendo nuevos contactos y migraciones.
+
+No existe una relación causal demostrada entre la Marchitez y la Fractura del Cielo. La primera no explica por sí sola la segunda, ni la segunda constituye el origen único de las ramas élficas.
+
+#### La memoria del Cisma
+
+En el año 612 C., las sociedades élficas no mantienen una relación uniforme entre sí. Algunas conservan alianzas académicas, comerciales o familiares; otras disputan documentos, territorios o bienes que consideran parte de su herencia. Hay comunidades cosmopolitas donde las distinciones entre Altos, Silvanos y Oscuros apenas tienen importancia, y otras donde la memoria del Cisma constituye una parte central de la identidad colectiva.
+
+Los relatos de la guerra conservan versiones contradictorias de las responsabilidades y las pérdidas. Las antiguas ruinas, los registros recuperados y las rutas clausuradas pueden revelar información capaz de alterar interpretaciones aceptadas durante generaciones.
+
+Ninguna rama posee en exclusiva la herencia del Pueblo Élfico Primordial. El estudio de su historia no exige decidir qué pueblo merece existir, sino comprender cómo distintas comunidades sobrevivieron a una tragedia común y qué hicieron después con esa memoria.
+
+- Texto propuesto para integrar en ficha ampliada RJ-009, inmediatamente después de Un pueblo, innumerables caminos (no aplicado):
+
+###### El Cisma de la Savia
+
+Durante la antigua Edad de los Pactos, mucho antes de la Fractura del Cielo, una anomalía mágica de origen desconocido provocó un deterioro de los ecosistemas de una extensa región élfica. Las crónicas recuerdan este periodo como la Marchitez.
+
+Distintas comunidades intentaron responder a la crisis mediante el estudio y la transformación de la vida, la restauración y adaptación a los ecosistemas o la búsqueda de refugios en las profundidades. El fracaso de los acuerdos, las consecuencias de un experimento en una región afectada y las disputas por los recursos desencadenaron una guerra civil conocida como la Guerra de las Raíces.
+
+Los desplazamientos forzados y las migraciones posteriores contribuyeron a consolidar tradiciones diferentes. De algunas comunidades dedicadas a la reconstrucción y el conocimiento proceden los Altos Elfos; de otras, vinculadas a ecosistemas conservados o recuperados, los Silvanos; y de parte de las poblaciones que hicieron de las profundidades su hogar, los Oscuros.
+
+Este proceso, llamado el Cisma de la Savia, no transformó a los Élficos en tres especies distintas. Tampoco fue la única causa de su diversidad. La posterior Fractura del Cielo y siglos de nuevas migraciones, intercambios y adaptaciones continuaron dando forma a sus sociedades.
+
+En el presente, algunas comunidades élficas cooperan y otras conservan disputas históricas. Ninguna tradición posee un derecho exclusivo sobre la herencia de Eïra.
+
+- Estado: pendiente aprobación del desarrollo histórico y ficha ampliada de Élficos; no se modifica Manual Maestro, anexo, cronología esencial, PDF/DOCX ni Foundry. Si el autor aprueba, preparar ficha consolidada para revisión y reflejar el desarrollo histórico en una única sección de historia con referencia cruzada en cosmología, sin duplicación íntegra.
