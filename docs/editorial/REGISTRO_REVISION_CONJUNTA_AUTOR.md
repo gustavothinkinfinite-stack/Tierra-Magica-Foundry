@@ -3364,3 +3364,131 @@ Este proceso histórico se limita a sociedades locales del Territorio Oriental. 
 - Aplicación y verificación: sustitución inversa reproduce exactamente el Maestro previo; bloque completo desde «Características raciales» idéntico, resto del Maestro intacto. Lectura posterior íntegra, contenido y SHA de main coincidentes. Blob previo becdc4cb557a27fbe26737a48c72f21ee6a09eb0; commit 9062392f2db4068c271ea61a35618d22c32138a3; blob nuevo b378e7e1d084f405e189acca540699feedea046f.
 - Estado: primera pasada 12/12; segunda pasada narrativa 7/12 (Humanos, Enanos, Élficos, Orcos, Goblinoides, Coralios y Terios; 58,3%), 5 pendientes más auditoría transversal. Próxima unidad RJ-L07: Feéricos, pp. 11–12 REV-A012 (confirmar límite de lectura con fuente original antes de avanzar), prioridad ampliación de historia, culturas y singularidad sin alterar mecánicas. Capítulo I.3 abierto. PDF/DOCX y Foundry sin cambios.
 
+## RJ-L07 — Ampliación narrativa de Feéricos
+
+- Unidad de lectura: REV-A012, pp. 11–12, desde «Feéricos» hasta el final de «Silfo — Cuerpo del Viento», inmediatamente antes de «Ankar». Límites contra PDF de lectura y RJ-013. Ubicación en Maestro: I.3, ficha Feéricos y capítulo de historia, después de «La Segunda Forja».
+- Interrogador: cuatro variantes iniciales jugables, demás ramas de canon sin paquete inicial; no se fijan cronologías de origen individuales, lugar exacto de la nueva controversia ni normas metafísicas de pérdida del vínculo arbóreo.
+- Investigador: cotejo con la Primera Semilla, Hoja de Eïra, Fractura, fiestas del Primer Brote, Plenitud y Retorno a la Tierra, cronología de Segunda Forja (c. 460–612 C.), canon y reglas Feéricos, distinción respecto de Verdantes y Elementales de Khorun.
+- Creador: desarrollo de diversidad de sociedades, memoria, vida doméstica, tradiciones de las cuatro variantes y acontecimiento «La Vigilia de las Ramas Marcadas», de desenlace parcial y significado disputado. Se incorporan historias de inicio para personajes.
+- Estratega: priorizar lectura atractiva, singularidad feérica y vínculos personales antes de solucionar paginación. No confundir afinidades naturales con roles obligatorios.
+- Auditor adversarial: evitar convertir al conjunto en guardianes benevolentes de bosques o antagonistas de la tecnología, atribuir poderes de vuelo a Silfos, ampliar Vínculo Arbóreo, inventar efectos de muerte/distancia/traslado o convertir ejemplos culturales en ventajas. Contraargumento: una ampliación de esta extensión aumenta las necesidades de maquetación; la solución es distribuir contenido y reducir ilustraciones antes que reducir la legibilidad.
+- Decisión del Consejo: aprobación automática por autorización del autor. La narrativa de ficha aumenta de 497 a 3074 palabras (conteo aproximado hasta «Características raciales»); el texto anterior queda íntegro. La nueva historia es una decisión creativa del Consejo, con fecha exacta y localidad abiertas. Ninguna regla, paquete, presupuesto, bonus ni requisito ha cambiado.
+- Texto añadido antes de «Ramas y diversidad»:
+
+###### Los primeros caminos de la Hoja
+
+En las noches del Primer Brote, algunas familias cuentan a sus hijos que Eïra no sembró una hoja idéntica para cada criatura. La imagen de la Hoja cambia según quien relate la historia: para las Hadas puede recordar la delicadeza de una superficie que se abre hacia la luz; para una Dríade, la continuidad entre la vida de un árbol y su propia memoria; para otros Feéricos, la certeza de que ninguna forma de vida existe apartada de todo lo que la rodea.
+
+Mucho antes de las grandes ciudades y de las rutas que hoy atraviesan Edria, los Feéricos ya formaban comunidades diferentes. Algunas estaban dispersas alrededor de lugares significativos; otras compartían espacios de encuentro en los que sus habitantes cultivaban, fabricaban herramientas, conservaban relatos y negociaban con vecinos de otras ascendencias. Había pueblos que daban especial importancia a las estaciones, a la llegada de los viajeros o a la renovación de los compromisos familiares. No conservamos una crónica completa de esos primeros tiempos ni conocemos una única sociedad de la cual procedan todas esas tradiciones.
+
+Entre los descendientes de la Hoja se transmiten relatos sobre tiempos en que una arboleda, una cumbre o un curso de agua podían ser puntos de referencia tanto políticos como familiares. No eran necesariamente lugares sagrados. Una pendiente podía separar dos comunidades rivales; un árbol podía señalar los límites de una propiedad; una corriente podía alimentar a un pueblo y poner en peligro a otro.
+
+Los testimonios de la Fractura del Cielo recuerdan pérdidas que no siempre se expresan en edificios derrumbados o poblaciones desaparecidas. A veces el hogar seguía allí, pero había cambiado lo suficiente como para no poder conservar los mismos oficios o relaciones. En otras ocasiones, la destrucción de caminos impedía regresar a un sitio al que una comunidad se sentía ligada. Algunas familias se establecieron definitivamente entre otros pueblos; otras mantuvieron la memoria de aquellos lugares durante generaciones, aun cuando volver era difícil o imposible.
+
+Esta historia explica por qué no todos los Feéricos interpretan de la misma manera la idea de continuidad. Para unos, conservar una tradición exige proteger el lugar donde nació. Para otros, la tradición sólo sobrevive cuando es capaz de acompañar a sus habitantes hacia un nuevo hogar.
+
+###### La Vigilia de las Ramas Marcadas
+
+Durante la Segunda Forja, una de las regiones transitadas por las nuevas obras arcano-industriales enfrentó una controversia que todavía se recuerda en comunidades feéricas de Edria. Se estaba preparando una ampliación de las vías de transporte y se habían marcado árboles para despejar un tramo del terreno. Entre ellos había ejemplares relacionados con vínculos arbóreos de varias Dríades. Pero también estaban los árboles de antiguos patios familiares, un espacio de reunión y terrenos de vecinos que vivían de otros oficios.
+
+La noticia dividió al lugar. Quienes defendían el proyecto argumentaban que una conexión más rápida facilitaría el abastecimiento, reduciría el aislamiento y daría trabajo a las familias. Quienes se oponían denunciaban que los planos habían sido preparados sin reconocer la importancia de la arboleda ni las consecuencias de su desaparición. Algunos Feéricos defendieron la obra; otros, junto con vecinos de distintas ascendencias, se opusieron o reclamaron una modificación. La discusión no enfrentaba simplemente a la naturaleza contra la técnica.
+
+La noche anterior al comienzo de los trabajos, varias personas permanecieron junto a los árboles marcados. Colocaron luces al pie de los troncos y leyeron sus nombres, las historias de quienes los habían plantado o cuidado y los testimonios de quienes tenían vínculos con ellos. También dejaron espacios para escuchar las razones de quienes necesitaban la nueva ruta. Aquel gesto pasó a conocerse como la Vigilia de las Ramas Marcadas.
+
+Los relatos posteriores no coinciden en todos sus detalles. Sí recuerdan la interrupción temporal de los trabajos, una disputa por los costes del desvío y la presentación de alternativas técnicas. Parte de la vegetación se conservó gracias a modificaciones de la obra; otra parte se perdió. Algunas personas abandonaron la comunidad resentidas por el acuerdo, mientras otras consideraron que había impedido una pérdida mayor. No fue una victoria perfecta.
+
+Con el paso del tiempo, el episodio inspiró celebraciones de memoria y distintas formas locales de acompañar proyectos que alteraban lugares significativos. En algunos casos, la lectura de testimonios dio lugar a registros de vínculos y usos de la tierra; en otros, las vigilias se convirtieron en actos de protesta. No surgió de allí una ley universal ni una organización que hable en nombre de todos los Feéricos.
+
+Para algunos habitantes de la era actual, la Vigilia demuestra que la transformación del mundo puede negociarse sin negar lo que se pierde. Para otros, recuerda un compromiso insuficiente. Un personaje puede admirar a una ingeniera que modificó aquellos planos, recordar a una familia que perdió su arboleda o cuestionar que la memoria de una protesta haya terminado convertida en una celebración.
+
+###### La vida en los márgenes y en las ciudades
+
+Un viajero que busque a los Feéricos exclusivamente dentro de los bosques se equivocará. Es posible encontrarlos entre miradores y plazas elevadas, en puertos donde los vientos cambian con rapidez, en antiguos pueblos agrícolas y en barrios construidos alrededor de talleres o estaciones. Una comunidad mixta puede poseer costumbres de origen feérico sin que sus propios habitantes recuerden ya quién las introdujo.
+
+En las aldeas donde conviven personas de distintas ramas, las reuniones suelen celebrarse en lugares elegidos por su accesibilidad y no sólo por su belleza. Un salón puede tener pequeños descansos elevados para quienes llegan por aire, caminos amplios y firmes para quienes se desplazan por tierra, y un patio donde es posible conversar junto a vegetación cuidada. Los barrios menos prósperos no siempre disponen de estas comodidades. Allí se improvisan soluciones, se comparten espacios o se discute a quién corresponde pagar por ellos.
+
+La idea de hospitalidad tiene significados diferentes. En ciertas comunidades se acostumbra ofrecer al visitante un lugar protegido donde descansar antes de preguntarle por asuntos de trabajo. En otras, la visita comienza con un relato breve que explique qué hizo el huésped antes de llegar o a quién espera encontrar. Las formas urbanas de estas costumbres pueden ser tan sencillas como reservar unos minutos para conversar antes de cerrar un trato.
+
+No todos los hogares son abiertos y acogedores. Algunos mantienen reglas estrictas sobre el uso de sus espacios y conservan durante generaciones el recuerdo de disputas con vecinos. Otros conceden a las personas recién llegadas responsabilidades que les permiten convertirse en miembros de la comunidad. Las diferencias de riqueza, autoridad, edad y procedencia atraviesan a las sociedades feéricas tanto como a las demás.
+
+- Texto añadido antes de «Tu personaje en Tierra Mágica»:
+
+###### Las cuatro ramas jugables
+
+**Hadas — La intimidad de las alturas**
+
+En determinados pueblos de Hadas, las azoteas, balcones y plataformas forman parte de un paisaje doméstico tan familiar como las calles. Es frecuente que las familias de esas localidades recuerden sus recorridos mediante una sucesión de lugares donde es posible detenerse y descansar. Un banco elevado donde se reunían dos hermanos puede tener tanta importancia como la casa en la que crecieron. La memoria de esas rutas aparece en canciones, dibujos y descripciones que acompañan a viajeros.
+
+Algunas comunidades han refinado técnicas de escritura, miniatura, tejidos delicados o fabricación de objetos especialmente adecuados a su escala. También existen Hadas que trabajan con herramientas comunes adaptadas a sus manos, y otras que se ocupan de cuestiones financieras, administración o enseñanza. La delicadeza de una pieza artesanal no implica la fragilidad de quien la hizo.
+
+En ciertas celebraciones, las familias encienden pequeñas lámparas en varios puntos de encuentro. Cada luz representa una persona ausente, una promesa o el recuerdo de una noticia que cambió sus vidas. Hay Hadas que consideran estos gestos esenciales para mantener unidos sus hogares; otras los ven como costumbres simpáticas que practican sólo al regresar de visita.
+
+La tendencia a confundir su pequeño tamaño con inocencia o inmadurez puede resultar irritante para un adulto Hada. En una ciudad desconocida, un viajero podría descubrir que un comerciante no está dispuesto a tomarlo en serio hasta conocer su reputación. Otro puede encontrar precisamente en su diferencia una oportunidad para desarrollar un oficio exitoso. No hay una edad, temperamento ni conducta impuestos por esa apariencia.
+
+**Sátiros — Entre el camino y el hogar**
+
+Los cuernos y los rasgos caprinos caracterizan a los Sátiros, pero las grandes tradiciones de sus poblaciones no nacieron de una supuesta incapacidad para permanecer quietos. Algunas surgieron en lugares de relieve irregular donde transportar personas y mercancías requería conocer los ritmos de las estaciones, los espacios de descanso y las posibilidades de cada sendero. Otras aparecieron en comunidades agrícolas, artesanales y urbanas donde los paisajes de montaña apenas figuraban en sus historias familiares.
+
+En ciertos lugares, las reuniones de caminos antiguos dieron origen a fiestas durante las cuales se intercambiaban relatos, se reparaban objetos y se resolvían disputas sobre compromisos anteriores. La música y las interpretaciones teatrales podían conservar la memoria de una caravana extraviada, burlarse de una autoridad injusta o celebrar el regreso de un ser querido. No todos los Sátiros aman la música; en algunas comunidades es precisamente la escucha silenciosa la que distingue a un buen anfitrión.
+
+Las familias pueden conservar instrumentos, piezas textiles, útiles de oficio y versos heredados. A veces esos objetos se entregan cuando una persona decide emprender un camino propio, como reconocimiento de que forma parte de la comunidad incluso si se aleja. La partida puede ser motivo de orgullo o de discusión cuando implica abandonar una responsabilidad familiar.
+
+Un Sátiro educado en un entorno de fiestas itinerantes podría disfrutar la improvisación o preferir la seguridad de un trabajo estable después de años de incertidumbre. Otro puede considerar su taller, su huerta o una biblioteca como el centro de su vida. El deseo de viajar, la alegría y la celebración son temas que algunas culturas valoran, no impulsos que gobiernen a todos sus integrantes.
+
+**Dríades — Lo que permanece y lo que cambia**
+
+Para una Dríade, el vínculo con un árbol o conjunto de vegetación significativo puede ser tan importante como el recuerdo de una casa de la infancia. El lugar vinculado quizá sea antiguo, humilde, público o esté situado dentro de un terreno que pertenece legalmente a otra persona. La relación no convierte a la Dríade en un árbol que habla ni significa que toda la vegetación cercana forme parte de ella.
+
+Algunas Dríades viven cerca de jardines y arboledas en compañía de familiares y vecinos; otras estudian o trabajan en lugares alejados del sitio que consideran importante. El vínculo plantea preguntas que cada comunidad responde de modo diferente. ¿Quién debe decidir si un árbol enfermo necesita tratamiento? ¿Qué ocurre cuando se pone en peligro una vivienda? ¿Cómo se acuerda el cuidado de un espacio común? No existe una respuesta que sirva para todo lugar.
+
+En algunos hogares se conservan recuerdos de acontecimientos importantes mediante objetos elaborados a partir de hojas caídas, dibujos de ramas o anotaciones de cambios estacionales. También se escriben diarios sobre la vida cotidiana de quienes visitan los jardines. Allí donde existe una tradición de cuidado colectivo, los conocimientos de la tierra, las enfermedades y la construcción se comparten entre Dríades, Verdantes, Humanos y cuantos deseen aprender.
+
+Hay Dríades que interpretan la expansión industrial como una amenaza a la memoria de sus familias, y otras que investigan técnicas para mejorar cultivos, recuperar terrenos contaminados o mantener espacios verdes en las ciudades. Una puede ser una comerciante que desea construir su negocio; otra, una exploradora cuyo mayor temor es regresar y encontrar un hogar irreconocible. La importancia de un vínculo proporciona una dimensión personal a sus decisiones, no una obligación de rechazar el cambio.
+
+**Silfos — Voces de los lugares expuestos**
+
+En regiones elevadas y puertos sujetos a fuertes corrientes de aire, ciertas familias de Silfos han adquirido reputación por conservar observaciones de vientos, estaciones y tormentas. Sus conocimientos se transmiten mediante instrumentos, registros de viaje y aprendizaje compartido. En barrios con grandes edificios y calles estrechas, también se aprende a reconocer rincones protegidos y las dificultades que presentan los espacios expuestos.
+
+Algunas casas guardan cintas, campanillas o piezas móviles que acompañan los relatos de viajes memorables. Las reuniones pueden celebrarse en patios abiertos cuando el tiempo lo permite, o en salas cuidadosamente protegidas durante las tormentas. En determinadas tradiciones se recuerdan a los viajeros ausentes describiendo los lugares desde los que enviaron sus últimas noticias, en lugar de asociar sus recuerdos a una única vivienda.
+
+No todos los Silfos llevan una vida nómada. Un maestro puede preferir enseñar a varias generaciones de aprendices en el mismo puerto; una comerciante puede defender la estabilidad de su hogar; un agricultor puede valorar más la llegada de la lluvia que cualquier aventura marítima. Otras personas se dedican a observar el tiempo y a verificar sus riesgos junto con especialistas de ascendencias diferentes. Comprender una tormenta exige experiencia: la afinidad natural no vuelve infalible a un Silfo.
+
+###### Las otras ramas de la Hoja
+
+Más allá de las cuatro variantes iniciales, los relatos del mundo conservan una diversidad aún mayor. Los Trents pertenecen a la familia feérica, pero son distintos de las Dríades y los Verdantes. Náyades y Nereidas aparecen en numerosas tradiciones vinculadas a aguas interiores o marítimas, respectivamente. Los duendes del bosque, los linajes centáuricos, los espíritus florales y las ramas estacionales enriquecen los paisajes y las historias de comunidades variadas.
+
+No son pueblos intercambiables. Cada uno representa posibilidades de desarrollo futuro; sus orígenes particulares, capacidades y organizaciones no quedan fijados por estas menciones. Podés encontrarlos en relatos, encuentros y personajes del mundo, pero no se habilitan como variantes iniciales jugables en este apartado.
+
+###### Las celebraciones de la Hoja
+
+En las comunidades que veneran a Eïra, el Primer Brote puede ser una ocasión para reconocer comienzos: la llegada de un niño, una nueva amistad, un aprendizaje o la recuperación de un lugar. Durante la Plenitud se comparten los frutos del trabajo y los relatos de quienes sostuvieron a la comunidad. El Retorno a la Tierra recuerda las pérdidas y la transformación de aquello que ya no puede conservarse de la misma manera. Los rituales adaptan su calendario y expresión a las condiciones locales.
+
+Estas celebraciones también admiten desacuerdos. Un artesano puede defender que la creación de una máquina merece celebrarse como una forma de renovación de la vida comunitaria; otra persona puede recordar los recursos que se agotaron para construirla. Esas discusiones revelan formas diferentes de entender a Eïra, y no una división entre Feéricos fieles y traidores por el solo hecho de aceptar o rechazar una tecnología.
+
+###### Historias para comenzar una aventura
+
+- Una Hada recibe el diario de un familiar que trazó rutas por antiguos edificios; descubre que algunas entradas registran testimonios de la Vigilia de las Ramas Marcadas.
+- Un Sátiro debe decidir si continúa el oficio familiar o abandona su hogar para investigar la desaparición de una persona mencionada en una vieja canción.
+- Una Dríade encuentra afectados los árboles de una arboleda vinculada próxima a una instalación industrial. Averiguar las causas y defender una solución requiere investigación, cooperación y decisiones difíciles.
+- Un Silfo forma parte de una expedición encargada de revisar la seguridad de una ruta. Sus colegas discuten si deben confiar en sus observaciones, en los instrumentos disponibles o en nuevos testimonios.
+- Una comunidad necesita conservar un espacio que varias personas consideran importante por razones incompatibles. Los personajes pueden ayudar a reconstruir su historia antes de tomar partido.
+
+- Texto incorporado al capítulo histórico después de Segunda Forja y antes de «La expansión exterior y la Carrera de Nacre»:
+
+### La Vigilia de las Ramas Marcadas
+
+Durante la Segunda Forja (c. 460 a 612 C.), la ampliación de redes de transporte y de otras infraestructuras de Edria planteó conflictos sobre usos del suelo, propiedad y lugares significativos para sus habitantes. Entre los episodios conservados en tradiciones feéricas se encuentra la Vigilia de las Ramas Marcadas, relacionada con una obra de transporte proyectada junto a una arboleda utilizada por varias familias. No se fija todavía su emplazamiento ni fecha exactos.
+
+Los planes de la obra incluían la retirada de árboles identificados mediante marcas. Algunos ejemplares pertenecían a vínculos arbóreos de Dríades; otros formaban parte de la memoria familiar, de terrenos cultivados y de espacios de reunión. La controversia no se limitaba a la titularidad legal: los criterios utilizados para valorar la obra no reconocían todas las relaciones y responsabilidades existentes alrededor del lugar.
+
+Los defensores del proyecto destacaron sus beneficios económicos y de abastecimiento. Los opositores denunciaron que parte de las consecuencias no había sido considerada. Vecinos de distintas ascendencias, trabajadores y personas con formación técnica participaron en ambos grupos y en las iniciativas de negociación. Las posturas de la población feérica tampoco fueron unánimes.
+
+La víspera de los trabajos, varias personas se reunieron junto a los árboles marcados, encendieron luces y leyeron testimonios acerca del lugar. La acción hizo visible un conjunto de intereses que no figuraban en los planos. Los trabajos se interrumpieron temporalmente y se evaluaron alternativas. Según las versiones conservadas, una modificación permitió preservar parte de la vegetación, pero no toda. El acuerdo dejó costes económicos, pérdidas y desacuerdos duraderos.
+
+La memoria del episodio se extendió mediante relatos familiares, celebraciones y discusiones de oficios. Algunas comunidades incorporaron testimonios de habitantes y registros de lugares significativos a sus procesos locales de negociación; otras utilizaron las vigilias como protesta contra decisiones que consideraban injustas. La denominación no implica un movimiento centralizado, la fundación de una autoridad continental, reconocimiento legal universal de los vínculos ni una posición feérica unánime frente a la industria.
+
+El episodio proporciona una referencia histórica para interpretar tensiones presentes en la era arcano-industrial: quién participa en las decisiones sobre el territorio, qué pérdidas se reconocen y cómo se negocia la transformación de un espacio compartido. El vínculo arbóreo mantiene los límites de las reglas de Ascendencia Feérica y no otorga por sí mismo propiedad ni inmunidad frente a la destrucción de vegetación.
+
+- Aplicación y verificación: sustitución inversa reproduce exactamente el Maestro previo; bloque completo desde «Características raciales» idéntico, resto intacto. Lectura posterior íntegra y SHA de main coincidentes. Blob previo b378e7e1d084f405e189acca540699feedea046f; commit fb518d8d291f6918812e08d9003da3692bf42f76; blob nuevo 94c06007aa71b38b9c21aeb4fc2b4e1cb429fa7c.
+- Estado: primera pasada 12/12; segunda pasada narrativa 8/12 (Humanos, Enanos, Élficos, Orcos, Goblinoides, Coralios, Terios y Feéricos; 66,7%), 4 pendientes (Ankar, Cristálidos, Verdantes y Micelios) más auditoría transversal. Próxima unidad RJ-L08: Ankar, p. 12 REV-A012, hasta antes de «Cristálidos» (verificar contra PDF); ampliar origen, historia y tradiciones sin alterar mecánica. Capítulo I.3 abierto. PDF/DOCX y Foundry sin cambios.
+
