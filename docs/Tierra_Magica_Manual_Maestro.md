@@ -417,31 +417,83 @@ Estas reglas se aplican a todos los paquetes raciales jugables y ayudan a entend
 
 Por ejemplo, una facultad que mejora la Escala efectiva del personaje para resistir un empujón no aumenta por ese motivo el alcance de sus ataques ni el daño de sus armas.
 
-- **Protección Natural y armadura no se suman** por defecto; se usa el valor mayor. Una barrera independiente sólo añade otra capa si su propia regla lo establece.
-- Fisiología distinta **no equivale a inmunidad automática**. Todo pueblo jugable puede sufrir Fatiga y necesita alguna forma de sustento, descanso y ambiente viable salvo regla expresa.
-- Miembros, alas, colas, trompas u otros apéndices adicionales **no conceden Acciones ni Reacciones adicionales**.
-- Un arma natural es un arma disponible del personaje; no se suma a otra arma ni concede ataques adicionales. Puede desarrollarse con Habilidades, Especializaciones y Técnicas físicamente compatibles.
-- Los sentidos raciales revelan normalmente **presencia o categoría**, no causa, identidad, intención, funcionamiento ni método de neutralización. No sustituyen Investigación, Naturaleza, Religión, Arcana, Ritualismo ni Visión Arcana.
-- Percepción o comunicación remota no crea línea de efecto. Las extensiones de percepción, alcance o punto de origen no se encadenan salvo permiso expreso.
+##### Protección, fisiología y anatomía
+
+- **Protección Natural y armadura:** no se suman por defecto. Se utiliza el valor mayor. Una barrera independiente sólo añade otra capa si su propia regla lo establece.
+- **Necesidades físicas:** una fisiología diferente no equivale a inmunidad automática. Todo pueblo jugable puede sufrir Fatiga y necesita alguna forma de sustento, descanso y un ambiente viable, salvo regla expresa.
+- **Apéndices adicionales:** tener más miembros, alas, colas, trompas u otros apéndices no concede Acciones ni Reacciones adicionales.
+- **Armas naturales:** son armas disponibles del personaje. No se suman a otras armas ni conceden ataques adicionales por sí mismas. Pueden desarrollarse con Habilidades, Especializaciones y Técnicas físicamente compatibles.
+
+Por ejemplo, si un personaje posee Protección Natural 2 y una armadura con Protección 3, utiliza Protección 3, no 5, salvo una regla expresa que establezca otra interacción.
+
+##### Sentidos y magia
+
+- Los sentidos raciales revelan normalmente presencia o categoría, no causa, identidad, intención, funcionamiento ni método de neutralización. No sustituyen Investigación, Naturaleza, Religión, Arcana, Ritualismo ni Visión Arcana.
+- La percepción o comunicación remota no crea línea de efecto. Las extensiones de percepción, alcance o punto de origen no se encadenan salvo permiso expreso.
 - Una afinidad racial con magia no concede Fuente, Disciplina, Canalización, Hechizos, Reserva, Caudal ni Vínculo Divino salvo regla expresa.
-- Las capacidades raciales **no escalan automáticamente con nivel**.
+
+Detectar una presencia sobrenatural, por ejemplo, no significa conocer automáticamente su identidad o la magia que la originó.
+
+##### Desarrollo, equipo y movimiento
+
+- Las capacidades raciales no aumentan automáticamente al subir de nivel.
 - Una capacidad racial no puede adquirirse de nuevo para acumular el mismo beneficio salvo que posea grados expresos.
-- Equipo vestido o empuñado debe ser compatible con la Escala y anatomía del usuario. El equipo inicial y el de mercados razonablemente diversos puede asumirse adaptado; una pieza única, saqueada o histórica puede requerir modificación.
-- Volar no elimina costes de Acción, Reacción, Carga, activación de objetos ni otras reglas. Una criatura bajo Carga Pesada o Excesiva no puede usar vuelo racial sostenido salvo regla expresa.
+- El equipo vestido o empuñado debe ser compatible con la Escala y la anatomía del usuario. El equipo inicial y el de mercados razonablemente diversos puede asumirse adaptado; una pieza única, saqueada o histórica puede requerir modificación.
+- Volar no elimina los costes de Acción, Reacción, Carga, activación de objetos ni otras reglas. Una criatura bajo Carga Pesada o Excesiva no puede usar vuelo racial sostenido salvo regla expresa.
 
-#### Paquetes raciales jugables v0.3
+#### Ascendencias jugables
 
-Los siguientes doce paquetes son la lista jugable base actual. Variantes culturales, regionales o de linaje no alteran estas reglas salvo que una entrada lo diga expresamente.
+Las siguientes doce familias reúnen las opciones de Ascendencia disponibles para crear personajes. Algunas contienen variantes mecánicas con sus propios paquetes. Las variantes culturales, regionales o de linaje no modifican las reglas de una Ascendencia salvo que su entrada lo indique expresamente. Recordá elegir y registrar un único paquete racial o variante mecánica, según las reglas de creación.
 
 ##### Humanos
 
-**Trasfondo.** Las tradiciones de Aster recuerdan a los Humanos como los **Hijos del Camino**, nacidos de la Primera Elección. Aster creó una sola Humanidad y se negó a imponerle una función primordial estrecha; por eso no existen subrazas humanas divinas originales. Las diferencias humanas actuales proceden de migraciones, climas, culturas, mezclas poblacionales, magia, religión, guerras, aislamiento, alimentación, historia y adaptación. El **Don sin Forma** expresa amplitud de posibilidades, no superioridad: un Humano puede seguir casi cualquier profesión, culto o disciplina, pero no recibe por ello fuerza, longevidad, sentidos o resistencia sobrenaturales.
+**Hijos del Camino**
 
-- **Escala:** Mediana.
-- **Movimiento:** 6.
-- Anatomía y sentidos humanoides ordinarios.
-- **Don sin Forma:** durante creación obtiene gratuitamente **1 Rasgo General Significativo** o **2 Rasgos Generales Menores** compatibles, además de sus 3 PR normales. No puede utilizarse para aumentar Atributos, Ataque, Defensa, daño, Protección, Vida o Maná; tampoco para Rasgos raciales, Familiar Mágico, Vínculo Divino, Pactos, Fuentes mágicas especiales, ni Rasgos cuyo acontecimiento de ficción todavía no haya ocurrido. En el catálogo general actual son compatibles por defecto **Sentido Agudo, Trepador Natural, Afinidad Sobrenatural y Resistencia Ambiental Menor** como opciones **Menores (1 PR)**; **Visión en la Oscuridad y Resistencia Ambiental Significativa** como opciones **Significativas (2 PR)**, siempre que la ficción concreta las sostenga. Esta clasificación sirve únicamente para las opciones gratuitas de Don sin Forma, no transforma sus elecciones en PR intercambiables. La elección gratuita no paga mejoras posteriores del Rasgo.
-- Los Humanos no poseen subrazas divinas originales. Su diversidad procede de migraciones, climas, culturas, mezclas, magia, religión, guerras, aislamiento, alimentación, historia y adaptación.
+Las tradiciones de Aster recuerdan a los Humanos como los Hijos del Camino, nacidos de la Primera Elección. Según estos relatos, Aster creó una sola Humanidad y se negó a imponerle una función primordial estrecha. Sus descendientes no heredaron un único destino, sino la posibilidad de elegir su camino.
+
+No existen subrazas humanas divinas originales. La diversidad de la Humanidad nació de las migraciones, los climas, las culturas, las mezclas poblacionales, la magia, la religión, las guerras, el aislamiento, la alimentación, la historia y la adaptación.
+
+El **Don sin Forma** expresa esta amplitud de posibilidades, no superioridad sobre otros pueblos. Un Humano puede seguir casi cualquier profesión, culto o disciplina, pero no recibe por ese motivo fuerza, longevidad, sentidos o resistencia sobrenaturales.
+
+###### Características raciales
+
+| Característica | Valor |
+|---|---|
+| Escala | Mediana |
+| Movimiento | 6 |
+| Anatomía y sentidos | Humanoides ordinarios |
+
+###### Don sin Forma
+
+Durante la creación, elegí gratuitamente una de estas dos opciones:
+
+- Un Rasgo General Significativo compatible.
+- Dos Rasgos Generales Menores compatibles.
+
+Esta elección se suma a los 3 PR generales de creación; no los consume ni se convierte en PR adicionales intercambiables. La anatomía y la situación del personaje deben justificar los Rasgos elegidos.
+
+| Rasgos Menores compatibles por defecto | Clasificación |
+|---|---|
+| Sentido Agudo | Menor (1 PR) |
+| Trepador Natural | Menor (1 PR) |
+| Afinidad Sobrenatural | Menor (1 PR) |
+| Resistencia Ambiental Menor | Menor (1 PR) |
+
+| Rasgos Significativos compatibles por defecto | Clasificación |
+|---|---|
+| Visión en la Oscuridad | Significativo (2 PR) |
+| Resistencia Ambiental Significativa | Significativo (2 PR) |
+
+La clasificación se utiliza para las opciones gratuitas de Don sin Forma. No modifica el coste normal de los Rasgos ni transforma el Don en una reserva de PR. La elección gratuita no paga mejoras posteriores del Rasgo.
+
+**Límites:** Don sin Forma no puede utilizarse para aumentar Atributos, Ataque, Defensa, daño, Protección, Vida o Maná. Tampoco concede Rasgos raciales, Familiar Mágico, Vínculo Divino, Pactos, Fuentes mágicas especiales ni Rasgos cuyo acontecimiento de ficción todavía no haya ocurrido. No permite combinar un Significativo con un Menor ni duplicar beneficios para acumular bonificaciones.
+
+**Ejemplos de elección:**
+
+- Una exploradora de cavernas elige Visión en la Oscuridad, si su anatomía y su historia lo justifican.
+- Un explorador elige Sentido Agudo y Trepador Natural, si ambos Rasgos son compatibles y están justificados.
+
+En ambos casos, el personaje conserva sus 3 PR generales y adquiere sus Habilidades mediante los procedimientos normales de creación.
 
 ##### Enanos
 
