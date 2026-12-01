@@ -1567,9 +1567,80 @@ La naturaleza fúngica no concede inmunidad a daño, Sangrado, enfermedad, toxin
 
 ##### Coralios
 
-**Trasfondo.** Los Coralios nacieron de antiguos arrecifes transformados por la **Primera Semilla**. Sus pueblos pueden formar comunidades y ciudades vivientes bajo el mar, vinculadas a ecosistemas coralinos y a la circulación de magia oceánica. Esa procedencia común no implica una sola cultura, religión o modo de vida, y los Coralios que viven en puertos, costas o asentamientos de superficie siguen perteneciendo plenamente a su pueblo.
+*Pueblos de los Arrecifes Vivos*
 
-Los Coralios son pueblos biológicos coralinos y anfibios vinculados históricamente a arrecifes transformados por la Primera Semilla.
+*«El mar recuerda caminos que la tierra todavía no conoce.»* — Dicho de navegantes coralios de tradición costera.
+
+Al llegar a una ciudad coralina, un viajero puede encontrar casas que crecen junto a los arrecifes, pasajes donde la luz se fragmenta en el agua y talleres cuyos artesanos reparan canales y estructuras vivas. En otro rincón de Tierra Mágica, una Coralio que jamás conoció una ciudad submarina puede trabajar en un astillero, conducir una embarcación o estudiar en una academia. Ambas pertenecen a un pueblo cuya historia se desarrolla entre dos mundos.
+
+###### Cuando despertaron los arrecifes
+
+Los Coralios descienden de antiguos arrecifes transformados por la Primera Semilla de Eïra. Los relatos sobre su origen recuerdan un tiempo en que la vida consciente despertó más allá de las costas, en ecosistemas donde las corrientes llevaban nutrientes, la luz cambiaba con la profundidad y las formas minerales y orgánicas coexistían.
+
+En algunas tradiciones orales, aquel despertar se representa como el momento en que una comunidad de seres del arrecife aprendió a escuchar las diferencias entre el ritmo propio y el movimiento del océano. El relato es una imagen fundacional, no una descripción demostrada de cómo se desarrolló su conciencia. Lo que establece la cosmología es su origen en arrecifes transformados por la Primera Semilla; los detalles precisos de sus primeras generaciones permanecen abiertos.
+
+Los Coralios no son Elementales de Agua de Khorun, ni Terios acuáticos de ascendencia animal, ni estatuas minerales animadas. Son seres biológicos conscientes. Aunque sus cuerpos contienen estructuras coralinas, pueden crecer, sentir, enfermar, lesionarse y desarrollar relaciones personales.
+
+###### De las ciudades vivientes a las costas
+
+Desde sus primeros asentamientos, los pueblos coralios pudieron aprovechar la vida y las estructuras de los arrecifes para construir hogares. En las comunidades submarinas, una vivienda puede formar parte de un entorno en crecimiento que requiere cuidados, conocimiento de las corrientes y mantenimiento. Construir no es sólo levantar una pared: en ciertos lugares implica saber qué materiales pueden convivir con el ecosistema que sostiene a sus habitantes.
+
+La historia coralina no quedó confinada al mar. Su fisiología anfibia permitió establecer relaciones con habitantes de las costas, desarrollar intercambios de alimentos, herramientas y materiales, y participar en rutas que conectaron comunidades de distintas ascendencias. En algunos lugares se formaron barrios portuarios donde conviven familias criadas en tierra y personas procedentes de los arrecifes. Otras comunidades conservaron una mayor independencia o limitaron los contactos por razones de seguridad, recursos o tradición.
+
+La Fractura del Cielo alteró territorios y corrientes mágicas del mundo. En las regiones marinas afectadas, reconstruir rutas, identificar áreas peligrosas y conservar comunidades dependientes de condiciones ambientales concretas planteó desafíos que no podían resolverse únicamente por la capacidad de respirar bajo el agua. Las historias locales específicas de reubicación y pérdida siguen abiertas; no se atribuye a todos los Coralios un único éxodo.
+
+###### El mar en la era de la Concordia
+
+Durante la expansión comercial y tecnológica, las rutas marítimas adquirieron una importancia nueva. Los Coralios participan en ellas junto con otros pueblos: no poseen por nacimiento el derecho a controlar puertos o aguas, ni conocimientos exclusivos del océano.
+
+En Nacariel, ciudad libre de tradiciones marítimas y comerciales, pueden encontrarse Coralios ligados a transportes, seguros, exploración y vida portuaria. En Cobravia, importante puerto industrial de la Liga de Bronce, las oportunidades del trabajo marítimo conviven con las tensiones entre actividad industrial y cuidado de las aguas. En Puerto Umbral, la incertidumbre de las expediciones oceánicas puede enfrentar a quienes desean abrir nuevos caminos con quienes prefieren proteger rutas ya conocidas.
+
+A finales del siglo VI C., la Carrera de Nacre intensificó el interés por las islas emergentes, las ruinas y los recursos potenciales del Mar de Nacre. En 598 C., tres expediciones desaparecieron en la **Crisis de Nacre**. Su destino no se conoce. Para una familia coralina, la noticia puede representar una pérdida personal, un motivo de investigación o una advertencia sobre los peligros de confundir familiaridad con el mar con dominio de todas sus fuerzas. La participación concreta de determinados pueblos o personas en aquellas expediciones no está establecida universalmente.
+
+En el presente, estos acontecimientos ofrecen motivos para viajar, investigar o discutir el destino de las comunidades costeras. Véase «La expansión exterior y la Carrera de Nacre» y «La Crisis de Nacre — 598 C.» en Historia de Tierra Mágica.
+
+###### Apariencia, familias y formas de vida
+
+Los Coralios presentan estructuras calcáreas vivas integradas con tejidos flexibles. Pueden poseer crestas ramificadas, superficies estriadas, membranas o pigmentaciones muy diversas. El color, la forma de una cresta o el grosor aparente de una placa no determinan la moral, la inteligencia, la posición social ni las capacidades mágicas.
+
+Entre sus formas de vida pueden distinguirse comunidades de arrecife, comunidades litorales y comunidades de interior. Estas denominaciones describen experiencias culturales y condiciones de residencia; no son subrazas mecánicas ni jerarquías de autenticidad.
+
+En una ciudad submarina, las familias pueden organizar sus tareas alrededor de canales, espacios habitables y recursos compartidos. En un puerto, la vida cotidiana puede girar en torno a los horarios de carga, los mercados y las relaciones con vecinos de tierra firme. Un Coralio que creció tierra adentro puede conocer mejor el ferrocarril que una embarcación. Mantener la hidratación y cuidar su cuerpo forma parte de su cotidianeidad en cualquiera de esos ambientes.
+
+###### Costumbres, valores y desacuerdos
+
+En algunas comunidades de arrecife se considera valioso pensar en las consecuencias que una decisión dejará a quienes habiten el mismo lugar después. Una construcción mal cuidada o una corriente desviada puede afectar a muchas familias. Esta experiencia inspira tradiciones de responsabilidad compartida, aunque no impide la ambición, los conflictos políticos o la búsqueda de independencia individual.
+
+En poblaciones vinculadas al comercio marítimo, la capacidad de negociar, cumplir compromisos y preparar una travesía puede adquirir especial prestigio. Otras comunidades desarrollan costumbres relacionadas con las despedidas, el regreso y las historias de quienes cruzaron grandes distancias.
+
+Una costumbre local que puede encontrarse en algunos hogares es conservar un registro de las travesías familiares y contar, al regreso de un viaje importante, qué cambió en el mundo y en la persona que volvió. No se trata de memorias almacenadas en el coral ni de una práctica universal. El afecto por un lugar tampoco obliga a permanecer en él.
+
+Los desacuerdos más importantes no siempre oponen a los Coralios con otros pueblos. Una comunidad puede debatir si permite una nueva instalación industrial, si abre sus rutas a comerciantes extranjeros o si preserva un espacio de crecimiento coralino frente a la necesidad de ampliar viviendas. Quienes defienden una posición pueden tener motivos igualmente comprensibles, y ninguna postura representa a toda la Ascendencia.
+
+###### Instituciones y vida compartida
+
+Entre las instituciones que pueden encontrarse en distintas localidades se incluyen:
+
+- **Consejos de Marea:** espacios de negociación sobre acceso al agua, seguridad de muelles y necesidades comunes.
+- **Casas de Crecimiento:** organizaciones de aprendizaje y conservación de técnicas de mantenimiento de estructuras vivas.
+- **Ligaduras de Sal:** redes de intercambio entre comunidades submarinas, costeras y de superficie.
+- **Archivistas del Fondo:** personas y organizaciones dedicadas a conservar testimonios de viajes, naufragios y expediciones.
+
+Pueden incluir participantes de cualquier Ascendencia. No son autoridades universales, ciudades establecidas en el mapa ni fuentes de competencias, contactos o recursos gratuitos.
+
+###### Fe y visiones del mundo
+
+Muchas tradiciones coralinas relacionan a Eïra con la vida de los arrecifes, la renovación y las transformaciones del entorno. Hay navegantes que veneran a Vael, el Navegante, por los riesgos del viaje, y comerciantes o custodios de acuerdos que honran a Oria, la Balanza. Otras personas siguen divinidades distintas o ninguna.
+
+Los Coralios no poseen un vínculo automático con la magia oceánica. Algunas tradiciones y especialistas han estudiado la relación de ciertos miembros de su pueblo con corrientes arcanas del mar, pero conocer esas historias no equivale a dominar una Fuente, Disciplina o Hechizo.
+
+###### Interpretar a un Coralio
+
+¿Tu hogar se encuentra bajo el agua, en un puerto o tierra adentro? ¿Qué aprendiste de las personas que te criaron? ¿Considerás que una ruta debe permanecer abierta para todos, o que una comunidad tiene derecho a proteger sus aguas? ¿Tenés una razón para investigar las expediciones perdidas de Nacre?
+
+Tu personaje puede ser explorador, médica, artista, constructora, soldado, comerciante o cualquier otra persona cuya formación lo permita. Su identidad nace de sus experiencias, decisiones y vínculos; no de una profesión impuesta por su fisiología.
+
+###### Características raciales
 
 - **Escala:** Mediana.
 - **Movimiento terrestre:** 5.
@@ -1578,6 +1649,33 @@ Los Coralios son pueblos biológicos coralinos y anfibios vinculados históricam
 - **Esqueleto Coralino:** Protección Natural 1; no se suma con armadura.
 - **Sentido de Corriente:** +1 PER cuando corrientes, vibraciones o cambios de presión del agua sean el medio determinante para percibir algo. No es Percepción general.
 - La capacidad histórica de ciertos Coralios para relacionarse con magia oceánica no forma parte del paquete base; una futura Resonancia Oceánica debe aparecer como Rasgo, linaje o capacidad específica.
+
+###### Respiración, hidratación y protección
+
+Respiración Anfibia depende de que permanezcas razonablemente hidratado. La necesidad de hidratación no desaparece porque puedas respirar agua. Aplicá las reglas generales de exposición, Fatiga y sustento según la situación; no existe un reloj racial universal de daño por horas (B5-I09).
+
+El Rasgo general **Anfibio (1 PR)** puede proporcionar una fuente de respiración independiente de la hidratación racial (B5-I05). Permite respirar aire y agua ordinarios, pero no hidrata ni cura la deshidratación, Fatiga o exposición y no concede inmunidades. Las prestaciones idénticas no se acumulan ni se cobran dos veces por la misma función; esta compra representa una fuente independiente cuando la respiración racial no funciona por deshidratación.
+
+Esqueleto Coralino concede Protección Natural 1. Si utilizás una armadura con Protección 2, aplicás 2 y no 3. No concede armas naturales, aumento de Escala ni resistencia automática a la presión o Trauma.
+
+###### Movimiento y Sentido de Corriente
+
+Al combinar desplazamiento terrestre y acuático en un mismo Movimiento, sumá las fracciones del presupuesto consumidas en cada medio (B5-I01). Con Movimiento terrestre 5 y acuático 6, recorrer dos espacios en tierra y tres en agua consume 2/5 + 3/6 = 9/10, si no hay sobrecostes. Recorrer tres y tres consume 11/10 y excede la reserva disponible.
+
+Sentido de Corriente requiere que las corrientes, vibraciones o cambios de presión del agua sean determinantes para la percepción. Aplicá el +1 PER sólo cuando exista acceso al estímulo y se cumplan sus condiciones. No funciona como sonar universal, localización precisa automática, detección de magia ni identificación del causante de una vibración (B5-I03).
+
+###### Ejemplos de utilización
+
+- **El muelle sumergido:** una Coralio cruza dos espacios en tierra y tres en agua, dentro de su presupuesto de Movimiento. No dispone de otra reserva completa al cambiar de medio.
+- **La vibración:** detecta una alteración perceptible en el agua y aplica +1 PER si corresponde una prueba en la que ese estímulo sea determinante. No descubre automáticamente qué máquina la produce.
+- **El viaje seco:** un Coralio deshidratado con Anfibio puede respirar por esa fuente independiente, pero sigue sufriendo las consecuencias de deshidratación conforme a las reglas.
+- **La armadura:** una Coralio con Protección Natural 1 y armadura de Protección 2 aplica Protección 2, sin acumulación.
+
+###### Límites y restricciones
+
+Respiración y locomoción no eliminan peligros de profundidad, presión, contaminación, temperatura o corrientes. Se mantienen las reglas generales de Vida, Fatiga, sustento, descanso, Trauma, Incapacitación, curación y equipo. Resonancia Oceánica sigue fuera del paquete racial vigente: requeriría una capacidad explícita con condiciones y costes propios.
+
+**Para crear tu personaje:** registrá Coralio como tu Ascendencia y describí su anatomía, comunidad y experiencia. Elegí Origen y Trasfondo por separado. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Las Habilidades, Rasgos generales, magia y conocimientos profesionales requieren sus costes y requisitos habituales.
 
 #### Notas de balance y progresión racial
 
