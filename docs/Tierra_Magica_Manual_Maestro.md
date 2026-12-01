@@ -791,6 +791,16 @@ Este proceso, llamado el Cisma de la Savia, no transformó a los Élficos en tre
 
 En el presente, algunas comunidades élficas cooperan y otras conservan disputas históricas. Ninguna tradición posee un derecho exclusivo sobre la herencia de Eïra.
 
+###### La memoria de las raíces separadas
+
+La Guerra de las Raíces no terminó para todos el día en que cesaron las armas. Algunas familias conservaron relatos de parientes que nunca llegaron al refugio donde eran esperados. Otras heredaron cuadernos de investigación, mapas o canciones procedentes de lugares que sus descendientes jamás habían visto. Durante generaciones, la pregunta sobre quién había respondido correctamente a la Marchitez se confundió con el duelo por quienes no sobrevivieron.
+
+Entre comunidades que restablecieron contacto después de las migraciones surgieron distintas reuniones de memoria, conocidas en ciertos relatos como **Mesas de las Raíces Separadas**. En ellas se contrastaban testimonios, se intentaba identificar personas desplazadas y se comparaban recuerdos de territorios perdidos. No fueron un nuevo Consejo de la Savia ni una autoridad capaz de resolver todas las responsabilidades de la guerra.
+
+Una familia podía recordar la Noche de las Puertas Cerradas como la pérdida de quienes quedaron en la superficie; otra, como una decisión desesperada cuya motivación desconocía. En las Mesas, escuchar una versión diferente no equivalía a perdonar una injusticia ni a renunciar a investigar lo ocurrido. Algunas comunidades rechazaron participar; otras conservaron esa práctica durante siglos.
+
+En el presente, la recuperación de documentos antiguos todavía puede abrir disputas o permitir reencuentros. Véase «La memoria del Cisma» y «Las Mesas de las Raíces Separadas» en Historia de Tierra Mágica.
+
 ###### Apariencia y naturaleza
 
 Los Élficos son humanoides de Escala Mediana. Sus poblaciones presentan diversidad física, fruto de su historia, sus ambientes y su adaptación.
@@ -810,6 +820,30 @@ Necesitan alimento, agua, aire, descanso y cuidados. Como los demás pueblos, pu
 **Elfos Comunes y comunidades mixtas.** Numerosas poblaciones reúnen varias tradiciones o no se identifican con ninguna. Un Élfico puede criarse en una ciudad cosmopolita, entre pueblos diferentes, y construir una identidad propia sin adscribirse a una de las ramas anteriores.
 
 Estas denominaciones no constituyen variantes mecánicas distintas. El término «mixtas» describe comunidades y pertenencias culturales; no establece por sí solo la existencia de descendencia entre ascendencias diferentes.
+
+###### La vida cotidiana de las ramas
+
+**En los hogares de tradición alta**, los registros familiares y escolares pueden ocupar un lugar importante. Un jardín experimental puede conservar, junto a sus plantas, anotaciones de personas que trabajaron allí décadas atrás. Para algunos investigadores, reconocer públicamente un error es una forma de honrar a quienes sufrirían sus consecuencias; para otros, preservar la reputación de una escuela resulta indispensable para que continúe recibiendo recursos. Esa tensión recuerda la historia de la Marchitez y reaparece en los debates modernos de Lysendra.
+
+No todos los Altos Elfos se forman en academias. Hay mercados, talleres, artistas, trabajadores de servicios y familias que apenas participan de las disputas del conocimiento arcano. En ciertas comunidades se valora el dominio preciso del lenguaje y la discusión paciente, pero el silencio, la irreverencia y la improvisación también tienen lugar.
+
+**En las comunidades silvanas**, las decisiones cotidianas pueden organizarse alrededor de las estaciones y el estado del entorno. Una vivienda construida junto a raíces antiguas puede necesitar adaptación a medida que crece el árbol; un camino puede cambiar de trazado tras una crecida. Algunas personas aprenden a mantener pasarelas, canales o cultivos de quienes los cuidaron antes. Otras trabajan en ciudades, puertos o centros industriales lejos de cualquier bosque.
+
+La memoria silvana de la Marchitez puede inspirar prudencia ante intervenciones ambientales de gran escala, pero no determina una postura única. Un grupo puede defender una línea ferroviaria que reduzca el aislamiento de sus pueblos; otro exigir que se modifique su trazado para proteger los ciclos que sostienen sus hogares. Ambas posiciones pueden considerar que están preservando el futuro.
+
+**Entre los Elfos Oscuros**, en algunos asentamientos subterráneos, las lámparas, las fuentes de agua y las señales de paso tienen un valor social además de práctico. Una luz que se deja encendida junto a un cruce puede representar la voluntad de orientar al siguiente viajero; un mapa con advertencias y rutas verificables puede pasar de una generación a otra. No es una manifestación de Visión en la Oscuridad ni una capacidad innata para moverse sin iluminación.
+
+Las historias de los refugios pueden dar importancia a la discreción, la preparación y la responsabilidad hacia personas que dependen de una misma infraestructura. En unas sociedades esos valores sostienen redes de ayuda mutua; en otras sirven de argumento para controlar accesos o restringir la circulación. El legado de una migración forzada no convierte a todos sus descendientes en aislacionistas ni los obliga a permanecer bajo tierra.
+
+**Los Élficos comunes y de comunidades culturalmente mixtas** viven experiencias tan diversas como las ciudades y regiones que habitan. Una persona puede recordar canciones silvanas aprendidas de sus abuelos, estudiar con una maestra de tradición alta y conservar amistades entre comunidades profundas. Su pertenencia no necesita estar definida por una sola rama.
+
+###### Familias, apariencia y memoria
+
+Los Élficos presentan variaciones físicas entre poblaciones. Los rasgos de un individuo, la forma en que se viste o las marcas que lleva no bastan para establecer su historia familiar. En algunas sociedades se emplean bordados, joyas o diseños personales que recuerdan lugares, estaciones o comunidades; otros prefieren no mostrar ningún signo de pertenencia.
+
+En familias que conservan historias del Cisma, una reunión puede incluir la lectura de una carta antigua o la narración de lo que un antepasado decidió hacer ante la Marchitez. En otras, la identidad se transmite mediante canciones, arte, recetas, relatos o el trabajo compartido. No existe una memoria ancestral perfecta ni una forma única de organizar los hogares.
+
+Muchas comunidades dan importancia a la continuidad de la vida y al conocimiento que se transmite, aunque esa continuidad puede entenderse como conservación o transformación. Para algunos, la reflexión cuidadosa expresa responsabilidad; otros consideran que una decisión tardía puede resultar tan peligrosa como una intervención precipitada. Los Élficos pueden manifestar paciencia, curiosidad, firmeza, pasión o impaciencia sin que ninguno de esos rasgos sea obligatorio.
 
 ###### Eïra y los ciclos de la vida
 
@@ -838,6 +872,14 @@ En una época de expansión arcano-industrial, la convivencia entre el desarroll
 Un Élfico puede dedicarse a la ingeniería, el comercio, la medicina, la navegación, la investigación o cualquier otra profesión. Ninguna región, idioma, oficio o forma de gobierno le pertenece en exclusiva.
 
 Como ejemplo de una posible costumbre local, algunas comunidades mantienen Archivos de Estaciones donde registran cambios ambientales y errores de generaciones anteriores. Es una institución posible, no universal, que no concede gratuitamente Historia, Naturaleza ni magia.
+
+###### Relaciones y desafíos del presente
+
+En Verdelinde, las comunidades vinculadas a los ríos y bosques pueden compartir preocupaciones con Verdantes, Dríades y otros habitantes de Erelia. En Lys, la investigación de las corrientes arcanas reúne especialistas de distintas ascendencias. Las galerías del Espinazo pueden favorecer contactos entre Élficos de tradición profunda y comunidades enanas, así como disputas por seguridad, rutas y recursos. Ninguna de estas relaciones representa una alianza o enemistad permanente entre pueblos.
+
+La industria moderna plantea preguntas que recuerdan, sin repetir necesariamente, las del Consejo de la Savia. ¿Qué se puede transformar de forma responsable? ¿Quién debe participar en las decisiones cuando un proyecto afecta a seres vivos? ¿Qué riesgos está dispuesta a asumir una comunidad para mejorar su situación? Las respuestas pueden dividir a dos Silvanos o reunir a un Alto, un Oscuro y una ingeniera Goblin en una misma posición.
+
+Para los personajes, estas tensiones ofrecen relaciones y objetivos concretos: recuperar un testimonio familiar perdido, investigar una nueva anomalía sin confundirla con la Marchitez, mediar sobre una obra que afecta a un asentamiento o decidir si compartir un hallazgo con una institución que desconfía de su comunidad.
 
 ###### Interpretar a un Élfico
 
@@ -14102,6 +14144,16 @@ En el año 612 C., las sociedades élficas no mantienen una relación uniforme e
 Los relatos de la guerra conservan versiones contradictorias de las responsabilidades y las pérdidas. Las antiguas ruinas, los registros recuperados y las rutas clausuradas pueden revelar información capaz de alterar interpretaciones aceptadas durante generaciones.
 
 Ninguna rama posee en exclusiva la herencia del Pueblo Élfico Primordial. El estudio de su historia no exige decidir qué pueblo merece existir, sino comprender cómo distintas comunidades sobrevivieron a una tragedia común y qué hicieron después con esa memoria.
+
+#### Las Mesas de las Raíces Separadas
+
+Durante las generaciones posteriores al Cisma, algunas comunidades élficas que recuperaron contacto intentaron reunir testimonios sobre personas desplazadas, refugios perdidos y rutas abandonadas. Los encuentros recibieron nombres distintos; una tradición posterior los recuerda como Mesas de las Raíces Separadas.
+
+Participaban familiares, cronistas y visitantes de comunidades que conservaban versiones diferentes de la guerra. Comparaban mapas, cartas, relatos y registros de abastecimiento. Determinados encuentros permitieron reconocer parentescos y recuperar información sobre quienes habían desaparecido durante los desplazamientos. Otros terminaron sin acuerdo, especialmente cuando los documentos cuestionaban decisiones de autoridades todavía veneradas por algunos participantes.
+
+La Noche de las Puertas Cerradas se convirtió en uno de los recuerdos más discutidos. Las Mesas no establecieron una causa definitiva para el cierre de aquel paso ni determinaron responsabilidades universales. Su propósito y composición variaron según cada reunión. En ciertos lugares se organizaron para recuperar memoria familiar; en otros, para investigar decisiones, negociar acceso a documentos o restablecer vínculos entre comunidades.
+
+La posterior Fractura del Cielo volvió a alterar rutas y archivos. Algunas tradiciones continuaron, otras se interrumpieron, y sus reuniones contemporáneas pueden involucrar a personas de distintas ascendencias. En 612 C., la memoria compartida no implica reconciliación obligatoria. No existe una institución continental, derecho de acceso automático, rito sobrenatural ni solución universal atribuible a las Mesas.
 
 ### Las Tres Miradas y la Travesía de los Siete Pasos
 
