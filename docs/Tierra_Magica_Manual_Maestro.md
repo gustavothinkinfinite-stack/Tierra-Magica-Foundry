@@ -4258,6 +4258,10 @@ Fabricar exige materiales, herramientas y tiempo. Una tirada no crea materia ni 
 
 Artesanía no sustituye Ingeniería cuando el problema principal es diseñar un sistema complejo.
 
+**Aplicación en juego.** Una artesana quiere fabricar una espada corta. La receta CRAFT-03 exige Artesanía Entrenada con Forja y metal, instalación Adecuada, plano de Oficio y tiempo base de una Jornada. Requiere también Kit de Artesano apropiado o equivalente y los materiales correspondientes. La Especialización satisface ese requisito; no elimina el coste ni convierte una jornada de fabricación en una Acción de combate.
+
+**Frontera con otras competencias.** Artesanía transforma materiales y ejecuta trabajo de oficio; Ingeniería diseña o diagnostica un sistema complejo. Reparar una pieza de un mecanismo y determinar por qué todo el mecanismo falla pueden ser tareas diferentes. Si la tarea constituye un Proyecto, seguí los requisitos de CRAFT y no sustituyas el procedimiento por una prueba ordinaria que ignore tiempo, recursos o calidad.
+
 **Especializaciones:** Forja y metal; Carpintería; Cuero y textiles; Vidrio y cristal.
 
 #### Ingeniería
@@ -4281,6 +4285,10 @@ Ingeniería permite saber **qué** debe hacerse; fabricar o reparar físicamente
 
 No concede automáticamente dispositivos, Energía, componentes ni planos desconocidos.
 
+**Aplicación en juego.** Una ingeniera inspecciona una máquina arcano-industrial cuya alimentación es insuficiente. INT + Ingeniería puede diagnosticar el sistema cuando la información es accesible y hay incertidumbre relevante. Una celda menor puede almacenar 4 E y tiene Caudal 2: un consumo 3 supera su Caudal ordinario aunque le queden 4 E. No basta una buena tirada para declarar válida la activación; debe existir una construcción o regla compatible que permita resolverla, como la Sobrecarga Controlada en sus condiciones específicas.
+
+**Frontera con otras competencias.** Ingeniería no crea Energía, Arcana no reemplaza el diseño mecánico y Canalización no sustituye la alimentación de un dispositivo por Maná personal. La intervención material puede exigir Artesanía o un Proyecto según su receta. Consultá capítulos 17 y 18 para dispositivos y fabricación.
+
 **Especializaciones:** Vapor; Autómatas; Armamento; Acumuladores arcanos.
 
 #### Alquimia
@@ -4303,6 +4311,10 @@ Usos frecuentes:
 Conocer Alquimia o conocer una Fórmula **no significa poseer una dosis preparada**. Preparar una Fórmula sigue exigiendo sus materiales, tiempo, procedimiento y demás requisitos.
 
 Alquimia no sustituye Medicina para diagnosticar un paciente ni Ingeniería para diseñar un dispositivo.
+
+**Aplicación en juego.** Una alquimista conoce la Fórmula Poción Restauradora. Prepararla exige los componentes, tiempo, competencia y herramientas que fija la receta; en condiciones adecuadas la preparación conocida es rutinaria. Una vez que posee una dosis, su aplicación sigue el catálogo: la Poción Restauradora consume una Acción y recupera 4 Vida hasta el máximo y los límites de lesión. Conocer la Fórmula no concede dosis gratuitas ni transforma esa recuperación en tratamiento automático de Trauma.
+
+**Frontera con otras competencias.** Alquimia analiza y prepara sustancias; Medicina examina a un paciente y Naturaleza reconoce organismos y materiales naturales cuando corresponde. Activar una preparación no es lo mismo que fabricarla. Los límites de dosis, Saturación y compatibilidad del capítulo 16 y las recetas CRAFT-11 prevalecen sobre una interpretación libre de la Habilidad.
 
 **Especializaciones:** Medicinales; Potenciadores; Toxinas; Reactivos; Explosivos.
 
@@ -4330,6 +4342,10 @@ Encontrar una trampa oculta suele usar Investigación; desactivarla suele usar L
 
 La ausencia de herramientas esenciales puede volver imposible una apertura o desactivación.
 
+**Aplicación en juego.** Una aventurera descubre mediante Investigación que un cofre contiene una trampa fabricada. Si desea desactivarla, consulta el método y la DF de Mecanismo previstos por su ficha CRAFT-06 y realiza la prueba pertinente de Latrocinio cuando dispone de herramientas y competencia suficientes. Encontrarla no significa desactivarla; superarla por una ruta alternativa puede ser una tarea diferente si la ficción y sus reglas lo permiten.
+
+**Frontera con otras competencias.** Investigación detecta y correlaciona indicios; Latrocinio interviene sobre mecanismos de seguridad; Sigilo evita ser detectado; Ingeniería estudia su diseño técnico. Una prueba favorable no concede herramientas, acceso o conocimiento especializado inexistentes ni autoriza repetir una manipulación fallida sin cambio significativo.
+
 **Especializaciones:** Cerraduras y mecanismos; Trampas y seguridad física; Carterismo y sustracción discreta.
 
 #### Armas Ligeras
@@ -4351,6 +4367,10 @@ Un ataque usa normalmente:
 
 El arma define su Atributo de ataque cuando corresponde. Poseer rango alto no concede ataques adicionales ni permite ignorar las propiedades del arma.
 
+**Aplicación en juego.** Iria utiliza espada corta con AGI 3 y Armas Ligeras Entrenada (+2). Si obtiene 6 y 5, totaliza 16; contra Defensa 15 hipotética impacta. Su ficha registra Daño 5 (base 4 + FUE 1), Pen 0. Contra Protección 2, causa 3 de daño final antes de otras consecuencias aplicables. No se suma el bono de Habilidad al daño por defecto.
+
+**Frontera con otras competencias.** La propiedad Ligera no concede ataques extra. Una cadena corta de combate o un látigo se resuelve con su perfil de arma flexible ligera, no con un alcance inventado. Usar una pieza de modo arrojado exige el perfil correspondiente; no se elige la Habilidad por conveniencia después de tirar.
+
 **Especializaciones:** Cuchillos y dagas; Espadas ligeras; Armas ligeras arrojadizas.
 
 #### Armas Marciales
@@ -4370,6 +4390,10 @@ El ataque se resuelve contra Defensa y el daño sigue la entrada concreta del ar
 
 Armas Marciales no permite utilizar competentemente un arma clasificada como Pesada sólo porque sea cuerpo a cuerpo.
 
+**Aplicación en juego.** Darek lleva su lanza preparada. Con FUE 3 y Armas Marciales Entrenada (+2), su ataque es 2d10 + 5; necesita ambas manos y cumple FUE mínima 1. La lanza posee Alcance, Daño 8 en su ficha y Pen 0. Si se presenta el disparador de Recibir Carga puede utilizar la Técnica, consumiendo su Reacción, porque la adquirió por separado. Armas Marciales no le concede esa Técnica gratuitamente.
+
+**Frontera con otras competencias.** Una lanza y una alabarda no comparten automáticamente categoría sólo por llevar asta. Consultá el perfil de cada arma y las reglas de equipo. Las maniobras no son ataques ordinarios gratuitos: tienen su Acción, oposición y condiciones según el capítulo 7 y el capítulo 8.
+
 **Especializaciones:** Espadas; Hachas; Mazas y martillos; Lanzas.
 
 #### Armas Pesadas
@@ -4385,6 +4409,10 @@ Usos frecuentes:
 - Técnicas compatibles.
 
 La FUE mínima, propiedad Pesada, Alcance y demás propiedades del arma siguen aplicándose. El rango de Habilidad no elimina requisitos físicos del equipo.
+
+**Aplicación en juego.** Un combatiente con FUE 3 y Armas Pesadas Entrenada (+2) cumple la FUE mínima 2 de un mandoble adaptado a su Escala y anatomía. Con ambas manos disponibles y un resultado de dados 12, su total de ataque es 17 usando FUE. Comparado con una Defensa 16 hipotética, impacta; el daño se determina por la entrada del arma y las reglas de Protección. El rango Entrenado no permite manejar equipo incompatible con su cuerpo.
+
+**Frontera con otras competencias.** Armas Pesadas no equivale a una mejora automática de Armas Marciales. Pesada, Alcance y Dos manos son propiedades distintas; un mandoble pesado no obtiene Alcance porque una alabarda lo posea. Para calcular Bono Defensivo se utiliza el mayor rango base de las cuatro Habilidades de armas, nunca la suma de sus rangos.
 
 **Especializaciones:** Grandes hojas; Grandes contundentes; Armas de asta pesadas.
 
@@ -4406,6 +4434,10 @@ El arma determina alcance, Recarga, Penetración y demás propiedades.
 Estar adyacente a un enemigo no impone por sí solo una penalización universal a todo ataque a distancia; el arma, la línea disponible, la situación física y cualquier regla específica determinan si el disparo es viable o sufre modificadores.
 
 Armas a Distancia no elimina Recarga ni genera munición.
+
+**Aplicación en juego.** Darek dispara su arco largo con PER 2 y Armas a Distancia Entrenada (+2). Con dados que suman 12 obtiene 16, alcanza Defensa 16 hipotética y consume una flecha. Su Daño 8 incluye FUE 3 limitada por Potencia 3; Pen 1 reduce Protección 3 a 2, para 6 de daño final sin otros modificadores. Ese cálculo no se traslada a ballestas o armas de fuego que no añaden FUE salvo regla expresa.
+
+**Frontera con otras competencias.** PER es un Atributo sugerido, no universal: los proyectiles convencionales de capítulo 9 usan AGI + Armas a Distancia según su perfil. Un arma con Recarga exige las Acciones indicadas; una arrojadiza deja de estar en la mano al lanzarla. Pilotaje o Ingeniería pueden encargarse del vehículo o mecanismo, pero no reemplazan por sí solos la resolución del ataque. Las Técnicas de tiro se adquieren aparte.
 
 **Especializaciones:** Arcos; Ballestas; Armas de fuego cortas; Armas de fuego largas.
 
