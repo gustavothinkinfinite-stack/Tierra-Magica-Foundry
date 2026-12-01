@@ -855,3 +855,13 @@ En ambos casos, el personaje conserva sus 3 PR generales y adquiere sus Habilida
 **Para crear tu personaje:** el Don sin Forma no sustituye los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales ni el presupuesto de equipo. La elección se realiza durante la creación y no se modifica libremente después. Consultá las descripciones de los Rasgos Generales para conocer sus efectos, requisitos y límites.
 
 - Estado: pendiente aprobación expresa de la ficha ampliada de Humanos. No se modifica Maestro, anexo, PDF/DOCX ni implementación.
+
+
+### RJ-007 — resolución del autor y aplicación
+
+- El autor aprueba la redacción ampliada de los Humanos, autoriza su incorporación al Manual Maestro y adopta esta estructura editorial para las restantes Ascendencias.
+- Aplicación: se reemplazó exclusivamente la entrada Humanos de §3 antes de Enanos por la propuesta RJ-007. Se preservó íntegramente el bloque de reglas aprobado en RJ-005, las demás Ascendencias y el anexo.
+- Blob anterior: b94b5e3418bb511013d7a1fd47dc3c208873f559. Commit: 2157f101e1bc887b45826f4c75901c90184617f2. Blob nuevo: 04a273fa7e33719c53cf4688563c7b1002106caa.
+- Verificación: lectura posterior idéntica al texto esperado; reemplazo inverso reproduce el documento anterior. La regla Don sin Forma, sus opciones, restricciones y presupuesto permanecen sin cambios mecánicos.
+- Pendientes: consolidación posterior del anexo y referencias cruzadas sin pérdida de contenido; estaturas y longevidades precisas siguen sin definirse. No se regenera PDF/DOCX ni se modifica Foundry.
+- Siguiente revisión: página 9 de REV-A012, desde Enanos hasta antes de Élficos, con el nuevo criterio editorial. RJ-006 permanece sin aplicar y requiere nueva revisión. I.3 abierto.
