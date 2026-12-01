@@ -3039,3 +3039,75 @@ Los Acuerdos no establecieron un tratado continental ni fundaron necesariamente 
 - Aplicación y verificación: tres inserciones en ficha Enanos y una en historia §3; contenido previo íntegro, bloque mecánico idéntico y resto del Maestro sin cambios. Sustitución inversa reproduce versión anterior. Lectura posterior idéntica. Blob anterior da7412fa11177fdcc5f176e983d27e6f3a439519; commit eb3c20a83b54b5286df723f3c153bdb2e4a119d7; blob nuevo 008616a04981f510ace0b88de3809f3370618d18.
 - Estado: primera pasada 12/12; segunda pasada de profundidad narrativa 3/12 (Humanos, Enanos, Coralios; 25%), 9 pendientes más auditoría transversal. Siguiente unidad RJ-L03: Élficos, desde encabezado p. 9 REV-A012 hasta Orcos; verificar alcance. Preservar Cisma de la Savia aprobado y priorizar vida cotidiana y consecuencias actuales. Capítulo I.3 abierto; PDF/DOCX y Foundry sin cambios.
 
+## RJ-L03 — Élficos: segunda pasada de profundidad narrativa (página 9)
+
+- Fecha: 2026-12-01. Aprobación automática conforme a delegación del autor y prioridad de lore.
+- Alcance verificado REV-A012: desde «Élficos» p. 9 hasta antes de «Orcos» p. 9; ampliación histórica en §2 Cisma de la Savia, después de «La memoria del Cisma» y antes de «Las Tres Miradas y la Travesía de los Siete Pasos».
+- Interrogador Metódico: conservar las tres decisiones expresas del autor sobre anomalía desconocida, guerra civil/migraciones forzadas y relaciones actuales variables. Precisar cultura, familias, memoria, vida material y conflictos contemporáneos.
+- Investigador Resolutivo: cotejo §26 Eïra, historia del Cisma, anexo Élficos, geografía de Erelia/Lysendra/Kharum y Segunda Forja. No fijar causa de Marchitez, culpa universal, jerarquía de pureza ni nueva fisiología racial.
+- Creador: desarrollo autorizado de las Mesas de las Raíces Separadas, reuniones históricas locales posteriores al Cisma, testimonios y reencuentros con resultados diversos; extensión de la memoria hasta el presente. Costumbres de Altos, Silvanos, Oscuros y Comunes, lámparas y guías de paso, arte y vestido, aprendizaje, debates ambientales y vínculos interculturales. Nuevas tradiciones se circunscriben a ejemplos locales, no atributos universalmente heredados.
+- Auditor Adversarial: no convertir las Mesas en gobierno o reconciliación obligatoria, no explicar Noche de Puertas Cerradas ni resolver la anomalía. No conceder Visión en la Oscuridad, magia, Habilidades o bonificaciones por tradición cultural; bloque mecánico y Cisma previo íntegros. No asumir descendencia interascendencia.
+- Estratega: mantener la historia aprobada y desarrollar sus consecuencias humanas y culturales, conectar con la realidad arcano-industrial, ofrecer posibilidades de interpretación que no se limiten a la profesión o el conflicto racial.
+- Objeción principal: una división rígida de tres ramas enfrentadas o reconciliadas para siempre negaría las decisiones del autor. Los vínculos dependen de comunidades, personas, intereses y experiencias concretas.
+- Resultados cuantitativos: 1405 → 2467 palabras aproximadas de introducción/lore (+1062, +75,6%), además del desarrollo histórico adicional. Maquetación pendiente; el recuento no sustituye calidad narrativa.
+
+### Adiciones a la ficha
+
+###### La memoria de las raíces separadas
+
+La Guerra de las Raíces no terminó para todos el día en que cesaron las armas. Algunas familias conservaron relatos de parientes que nunca llegaron al refugio donde eran esperados. Otras heredaron cuadernos de investigación, mapas o canciones procedentes de lugares que sus descendientes jamás habían visto. Durante generaciones, la pregunta sobre quién había respondido correctamente a la Marchitez se confundió con el duelo por quienes no sobrevivieron.
+
+Entre comunidades que restablecieron contacto después de las migraciones surgieron distintas reuniones de memoria, conocidas en ciertos relatos como **Mesas de las Raíces Separadas**. En ellas se contrastaban testimonios, se intentaba identificar personas desplazadas y se comparaban recuerdos de territorios perdidos. No fueron un nuevo Consejo de la Savia ni una autoridad capaz de resolver todas las responsabilidades de la guerra.
+
+Una familia podía recordar la Noche de las Puertas Cerradas como la pérdida de quienes quedaron en la superficie; otra, como una decisión desesperada cuya motivación desconocía. En las Mesas, escuchar una versión diferente no equivalía a perdonar una injusticia ni a renunciar a investigar lo ocurrido. Algunas comunidades rechazaron participar; otras conservaron esa práctica durante siglos.
+
+En el presente, la recuperación de documentos antiguos todavía puede abrir disputas o permitir reencuentros. Véase «La memoria del Cisma» y «Las Mesas de las Raíces Separadas» en Historia de Tierra Mágica.
+
+###### La vida cotidiana de las ramas
+
+**En los hogares de tradición alta**, los registros familiares y escolares pueden ocupar un lugar importante. Un jardín experimental puede conservar, junto a sus plantas, anotaciones de personas que trabajaron allí décadas atrás. Para algunos investigadores, reconocer públicamente un error es una forma de honrar a quienes sufrirían sus consecuencias; para otros, preservar la reputación de una escuela resulta indispensable para que continúe recibiendo recursos. Esa tensión recuerda la historia de la Marchitez y reaparece en los debates modernos de Lysendra.
+
+No todos los Altos Elfos se forman en academias. Hay mercados, talleres, artistas, trabajadores de servicios y familias que apenas participan de las disputas del conocimiento arcano. En ciertas comunidades se valora el dominio preciso del lenguaje y la discusión paciente, pero el silencio, la irreverencia y la improvisación también tienen lugar.
+
+**En las comunidades silvanas**, las decisiones cotidianas pueden organizarse alrededor de las estaciones y el estado del entorno. Una vivienda construida junto a raíces antiguas puede necesitar adaptación a medida que crece el árbol; un camino puede cambiar de trazado tras una crecida. Algunas personas aprenden a mantener pasarelas, canales o cultivos de quienes los cuidaron antes. Otras trabajan en ciudades, puertos o centros industriales lejos de cualquier bosque.
+
+La memoria silvana de la Marchitez puede inspirar prudencia ante intervenciones ambientales de gran escala, pero no determina una postura única. Un grupo puede defender una línea ferroviaria que reduzca el aislamiento de sus pueblos; otro exigir que se modifique su trazado para proteger los ciclos que sostienen sus hogares. Ambas posiciones pueden considerar que están preservando el futuro.
+
+**Entre los Elfos Oscuros**, en algunos asentamientos subterráneos, las lámparas, las fuentes de agua y las señales de paso tienen un valor social además de práctico. Una luz que se deja encendida junto a un cruce puede representar la voluntad de orientar al siguiente viajero; un mapa con advertencias y rutas verificables puede pasar de una generación a otra. No es una manifestación de Visión en la Oscuridad ni una capacidad innata para moverse sin iluminación.
+
+Las historias de los refugios pueden dar importancia a la discreción, la preparación y la responsabilidad hacia personas que dependen de una misma infraestructura. En unas sociedades esos valores sostienen redes de ayuda mutua; en otras sirven de argumento para controlar accesos o restringir la circulación. El legado de una migración forzada no convierte a todos sus descendientes en aislacionistas ni los obliga a permanecer bajo tierra.
+
+**Los Élficos comunes y de comunidades culturalmente mixtas** viven experiencias tan diversas como las ciudades y regiones que habitan. Una persona puede recordar canciones silvanas aprendidas de sus abuelos, estudiar con una maestra de tradición alta y conservar amistades entre comunidades profundas. Su pertenencia no necesita estar definida por una sola rama.
+
+###### Familias, apariencia y memoria
+
+Los Élficos presentan variaciones físicas entre poblaciones. Los rasgos de un individuo, la forma en que se viste o las marcas que lleva no bastan para establecer su historia familiar. En algunas sociedades se emplean bordados, joyas o diseños personales que recuerdan lugares, estaciones o comunidades; otros prefieren no mostrar ningún signo de pertenencia.
+
+En familias que conservan historias del Cisma, una reunión puede incluir la lectura de una carta antigua o la narración de lo que un antepasado decidió hacer ante la Marchitez. En otras, la identidad se transmite mediante canciones, arte, recetas, relatos o el trabajo compartido. No existe una memoria ancestral perfecta ni una forma única de organizar los hogares.
+
+Muchas comunidades dan importancia a la continuidad de la vida y al conocimiento que se transmite, aunque esa continuidad puede entenderse como conservación o transformación. Para algunos, la reflexión cuidadosa expresa responsabilidad; otros consideran que una decisión tardía puede resultar tan peligrosa como una intervención precipitada. Los Élficos pueden manifestar paciencia, curiosidad, firmeza, pasión o impaciencia sin que ninguno de esos rasgos sea obligatorio.
+
+###### Relaciones y desafíos del presente
+
+En Verdelinde, las comunidades vinculadas a los ríos y bosques pueden compartir preocupaciones con Verdantes, Dríades y otros habitantes de Erelia. En Lys, la investigación de las corrientes arcanas reúne especialistas de distintas ascendencias. Las galerías del Espinazo pueden favorecer contactos entre Élficos de tradición profunda y comunidades enanas, así como disputas por seguridad, rutas y recursos. Ninguna de estas relaciones representa una alianza o enemistad permanente entre pueblos.
+
+La industria moderna plantea preguntas que recuerdan, sin repetir necesariamente, las del Consejo de la Savia. ¿Qué se puede transformar de forma responsable? ¿Quién debe participar en las decisiones cuando un proyecto afecta a seres vivos? ¿Qué riesgos está dispuesta a asumir una comunidad para mejorar su situación? Las respuestas pueden dividir a dos Silvanos o reunir a un Alto, un Oscuro y una ingeniera Goblin en una misma posición.
+
+Para los personajes, estas tensiones ofrecen relaciones y objetivos concretos: recuperar un testimonio familiar perdido, investigar una nueva anomalía sin confundirla con la Marchitez, mediar sobre una obra que afecta a un asentamiento o decidir si compartir un hallazgo con una institución que desconfía de su comunidad.
+
+### Desarrollo histórico incorporado
+
+#### Las Mesas de las Raíces Separadas
+
+Durante las generaciones posteriores al Cisma, algunas comunidades élficas que recuperaron contacto intentaron reunir testimonios sobre personas desplazadas, refugios perdidos y rutas abandonadas. Los encuentros recibieron nombres distintos; una tradición posterior los recuerda como Mesas de las Raíces Separadas.
+
+Participaban familiares, cronistas y visitantes de comunidades que conservaban versiones diferentes de la guerra. Comparaban mapas, cartas, relatos y registros de abastecimiento. Determinados encuentros permitieron reconocer parentescos y recuperar información sobre quienes habían desaparecido durante los desplazamientos. Otros terminaron sin acuerdo, especialmente cuando los documentos cuestionaban decisiones de autoridades todavía veneradas por algunos participantes.
+
+La Noche de las Puertas Cerradas se convirtió en uno de los recuerdos más discutidos. Las Mesas no establecieron una causa definitiva para el cierre de aquel paso ni determinaron responsabilidades universales. Su propósito y composición variaron según cada reunión. En ciertos lugares se organizaron para recuperar memoria familiar; en otros, para investigar decisiones, negociar acceso a documentos o restablecer vínculos entre comunidades.
+
+La posterior Fractura del Cielo volvió a alterar rutas y archivos. Algunas tradiciones continuaron, otras se interrumpieron, y sus reuniones contemporáneas pueden involucrar a personas de distintas ascendencias. En 612 C., la memoria compartida no implica reconciliación obligatoria. No existe una institución continental, derecho de acceso automático, rito sobrenatural ni solución universal atribuible a las Mesas.
+
+- Aplicación y verificación: tres inserciones en ficha Élficos y una subsección histórica al final del Cisma. Texto previo preservado, bloque mecánico idéntico, resto del Maestro intacto. Sustitución inversa reproduce versión anterior; lectura posterior idéntica por blob Git comprobado a partir del SHA de main. Blob anterior 008616a04981f510ace0b88de3809f3370618d18; commit eefef466c683ad88e6be55459a6c5ba44e0580a1; blob nuevo 1342f279de110121586449c8bced09fa01a5d6f9.
+- Nota operativa para próximas revisiones: el Manual Maestro superó el límite de lectura íntegra de la API de contenido por ruta; si fetch_file devuelve contenido vacío pero SHA válido, obtener contenido mediante github_fetch_blob con ese SHA. Verificado que devuelve el documento íntegro en UTF-8. Para escribir usar SHA vigente y para verificar releer SHA de main y fetch_blob; nunca interpretar respuesta vacía como archivo vacío ni sobrescribirlo.
+- Estado: primera pasada 12/12; segunda pasada de profundidad narrativa 4/12 (Humanos, Enanos, Élficos y Coralios; 33,33%), 8 pendientes más auditoría transversal. Siguiente unidad RJ-L04: Orcos, desde encabezado de p. 9 REV-A012 hasta Goblinoides; verificar límite final en PDF. Preservar Guerra de las Cadenas aprobada y profundizar culturas y linajes. Capítulo I.3 abierto; PDF/DOCX y Foundry sin cambios.
+
