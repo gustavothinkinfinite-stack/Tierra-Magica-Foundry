@@ -3111,3 +3111,74 @@ La posterior Fractura del Cielo volvió a alterar rutas y archivos. Algunas trad
 - Nota operativa para próximas revisiones: el Manual Maestro superó el límite de lectura íntegra de la API de contenido por ruta; si fetch_file devuelve contenido vacío pero SHA válido, obtener contenido mediante github_fetch_blob con ese SHA. Verificado que devuelve el documento íntegro en UTF-8. Para escribir usar SHA vigente y para verificar releer SHA de main y fetch_blob; nunca interpretar respuesta vacía como archivo vacío ni sobrescribirlo.
 - Estado: primera pasada 12/12; segunda pasada de profundidad narrativa 4/12 (Humanos, Enanos, Élficos y Coralios; 33,33%), 8 pendientes más auditoría transversal. Siguiente unidad RJ-L04: Orcos, desde encabezado de p. 9 REV-A012 hasta Goblinoides; verificar límite final en PDF. Preservar Guerra de las Cadenas aprobada y profundizar culturas y linajes. Capítulo I.3 abierto; PDF/DOCX y Foundry sin cambios.
 
+## RJ-L04 — Orcos: segunda pasada de profundidad narrativa (páginas 9–10)
+
+- Fecha: 2026-12-01. Aprobación automática conforme a delegación del autor y prioridad de lore.
+- Alcance verificado REV-A012: desde «Orcos» p. 9 hasta inmediatamente antes de «Goblinoides» p. 10. Adición histórica en §2 Guerra de las Cadenas, antes de «Dos interpretaciones de Varkor».
+- Interrogador Metódico: conservar orígenes autorizados de Sangre, Grises y Grandes Orcos, y distinguir herencia, memoria, cultura, constitución y responsabilidad individual.
+- Investigador Resolutivo: cotejo de cosmología Varkor, Guerra de las Cadenas, Pacto de los Caminos Libres, Apertura de los Pasos y geografía de Edria (Risco de Ceniza, Liga de Bronce, Nacariel, Valdoria, Solenar). No se fijan fechas o territorios inéditos del Dominio.
+- Creador: desarrollo de la memoria de reconstrucción y Jornada del Eslabón Abierto, conmemoración local de la Apertura de los Pasos (decisión creativa nueva autorizada). Cuatro tradiciones con costumbres cotidianas, diversidad de hogares, compromiso, hospitalidad, disputas y formas de participación contemporánea, sin moral hereditaria.
+- Auditor Adversarial: evitar hacer del linaje una casta, otorgar escalas o rasgos adicionales a Grandes Orcos, convertir el juramento en poder automático o atribuir culpa hereditaria por el Dominio. Preservar Cadenas y todas las reglas de Complexión Orca y Voluntad del Colmillo literalmente. No presentar una única doctrina de Varkor.
+- Estratega: fortalecer identidad y consecuencias narrativas de una historia ya sólida, desarrollar sociedades más allá de la guerra y vincular la memoria de libertad con decisiones del presente.
+- Objeción principal: la nueva conmemoración podría convertir a todos los Orcos en liberadores o idealizarlos; se limita a tradiciones locales y versiones discrepantes y se conservan posturas de dominio y otros valores.
+- Resultados cuantitativos: 1496 → 2616 palabras aproximadas de introducción/lore (+1120, +74,9%), además de subsección histórica adicional; extensión no constituye meta fija de calidad.
+
+### Adiciones a la ficha
+
+###### La memoria de la Apertura de los Pasos
+
+La caída del Dominio del Yugo dejó una dificultad que no podía resolverse con una victoria militar: reconstruir hogares y decidir qué hacer con quienes habían sostenido al régimen, quienes habían desertado y quienes habían sobrevivido a sus cámaras de transformación. Algunos asentamientos aceptaron el regreso de antiguos combatientes; otros exigieron testimonios y reparación antes de permitir su reintegración. Los acuerdos de los Caminos Libres tampoco resolvieron todos los conflictos por los recursos recuperados.
+
+En ciertas comunidades, la memoria de la Apertura de los Pasos se conserva mediante la **Jornada del Eslabón Abierto**. Al recordar a quienes mantuvieron las rutas de evacuación y abastecimiento, algunas familias dejan un lugar libre en su mesa para un visitante, abren un refugio durante la celebración o exhiben un eslabón separado de una cadena. Los actos varían y no todos recuerdan el mismo momento de la guerra.
+
+La conmemoración puede celebrar una victoria o plantear preguntas incómodas. ¿Quién recibió protección y quién quedó fuera? ¿Qué ocurre cuando una promesa de defender a los propios se utiliza para someter a otros? El pasado de un linaje no decide la responsabilidad de una persona actual. Véase «La memoria de la Apertura de los Pasos» en Historia de Tierra Mágica.
+
+###### Cuatro maneras de vivir el legado
+
+**Entre los Orcos Comunes**, existen comunidades agrícolas que valoran el esfuerzo sostenido durante una cosecha, hogares urbanos donde el sentido de pertenencia se construye en talleres, mercados y asociaciones vecinales, y familias que conservan tradiciones de marcha y defensa. En determinados lugares, una prueba de madurez consiste en asumir un trabajo que beneficie a otras personas hasta terminarlo. Puede tratarse de cuidar un rebaño, enseñar una habilidad o reparar una vivienda, no necesariamente de ganar un combate. También hay sociedades donde el prestigio militar y los linajes dirigentes tienen mayor peso.
+
+**Entre los Orcos de Sangre**, la memoria del antiguo Juramento puede expresarse mediante compromisos públicos, relatos familiares o relaciones de protección. Algunas comunidades consideran que una promesa sólo tiene valor si puede aceptarse libremente; otras valoran especialmente conservar la palabra dada incluso cuando resulta costoso. Una familia puede conservar una marca ancestral, una pieza ceremonial o el registro de un juramento sin saber qué descendientes manifestarán resonancia hereditaria.
+
+En estas tradiciones, la sangre es tanto una imagen de vínculo como una herencia discutida. Hay Orcos de Sangre que buscan comprender la resonancia de su familia, otros que sienten presión por cumplir expectativas religiosas y otros que no desean reproducir un compromiso de sus antepasados. Rechazar una tradición no borra su ascendencia.
+
+**Las comunidades grises** que conservan memorias de las tierras alteradas pueden valorar la previsión y la capacidad de aprovechar recursos escasos. En algunos hogares se registran niveles de agua, lugares de refugio y señales de peligro aprendidas de generaciones anteriores. Cocinar con lo disponible, reservar provisiones para visitantes y reparar una herramienta antes de descartarla pueden adquirir importancia cultural. También existen disputas sobre el reparto de reservas, la apertura a extranjeros y el valor de abandonar un territorio para vivir mejor.
+
+No todos los Grises viven entre cenizas, ni todos necesitan asumir una vida austera. Una artista gris de Nacariel puede conservar historias de migración familiar sin haber vivido jamás en los ambientes que formaron su linaje.
+
+**Entre los Grandes Orcos**, la diversidad de procedencias influye en las historias familiares. Algunas familias recuerdan generaciones de personas de talla extraordinaria anteriores al Dominio; otras preservan testimonios de ancestros transformados contra su voluntad. Hay quienes hablan abiertamente de esa historia y quienes desean que se respete su intimidad. Ninguna procedencia constituye una marca de culpa ni autoriza a exigir explicaciones sobre su cuerpo.
+
+En lugares donde conviven personas de constituciones diversas, la adaptación de espacios, mobiliario y herramientas puede formar parte de la vida comunitaria. El bienestar y el diseño de espacios accesibles interesan a muchos pueblos, no sólo a los Grandes Orcos. El tamaño no determina la profesión: entre ellos puede haber docentes, artistas, comerciantes o personas que rechazan por completo las ocupaciones físicas. El Manual Básico mantiene su paquete de Escala Mediana; las constituciones extraordinarias no obtienen reglas adicionales por descripción.
+
+###### Familia, hospitalidad y maneras de resolver conflictos
+
+En numerosas comunidades orcas, cumplir con quienes dependen de una persona puede importar más que demostrar fuerza ante un adversario. El compromiso puede expresarse mediante el cuidado de un familiar enfermo, la defensa de un vecino o la continuidad de una obra común. En algunas, las personas más respetadas son quienes sostuvieron una comunidad en tiempos difíciles, incluso si nunca portaron armas.
+
+Ciertas tradiciones distinguen entre desafíos que se resuelven mediante competencia acordada y disputas que requieren intervención de testigos o mediadores. En otras, el duelo y la autoridad militar ocupan un lugar destacado. Estas prácticas pueden generar conflictos internos cuando la rivalidad se transforma en violencia o cuando el prestigio de un dirigente impide cuestionar sus decisiones.
+
+Las familias pueden formar hogares por parentesco, convivencia, amistad, adopción y elección. En algunos hogares, compartir alimento con un visitante expresa que no se le considera enemigo mientras exista un acuerdo de hospitalidad. La costumbre no impide conflictos ni crea un juramento universal. Los Orcos pueden celebrar con música, relatos, competiciones, comidas o reuniones de trabajo; su identidad no se agota en el campo de batalla.
+
+###### Los Hijos del Colmillo en la era moderna
+
+En las ciudades industriales de la Liga de Bronce existen posibilidades de participación en talleres, transporte y organizaciones de trabajadores, junto con riesgos de explotación. La memoria de la Guerra de las Cadenas puede llevar a ciertas comunidades a cuestionar contratos abusivos, pero no impone una única postura sobre gremios, empleadores o gobiernos.
+
+En Risco de Ceniza, la extracción de cristal y el poder de las compañías plantean desafíos que pueden recordar antiguas disputas por rutas y refugios. Una familia gris podría decidir permanecer en esa frontera y otra alejarse. En Valdoria, Solenar y Nacariel, Orcos de distintos linajes pueden participar de instituciones cívicas, caravanas, comercio marítimo y otras tradiciones compartidas con sus vecinos.
+
+Los Goblinoides y los Orcos comparten un origen vinculado a Varkor, aunque el Colmillo y el Ojo representan respuestas diferentes al conflicto. La cooperación entre ellos no es automática, ni sus desacuerdos equivalen a una enemistad ancestral obligatoria. Las comunidades pueden establecer alianzas familiares, comerciales o políticas con Élficos, Humanos, Enanos y otros pueblos según su situación concreta.
+
+La fortaleza, en este contexto, puede representar disciplina, insistencia, orgullo por lo logrado o resistencia a la presión. También puede manifestarse como obstinación, ambición desmedida o incapacidad de aceptar ayuda. Estos valores se discuten dentro de las propias sociedades orcas. Un personaje no necesita demostrar constantemente su fuerza para pertenecer a los Hijos del Colmillo.
+
+### Desarrollo histórico incorporado
+
+#### La memoria de la Apertura de los Pasos
+
+La desaparición de los principales centros del Dominio del Yugo no resolvió inmediatamente los problemas de los territorios recuperados. Algunas comunidades confrontaron disputas por reservas y viviendas; otras debieron decidir cómo recibir a desertores, sobrevivientes de las transformaciones arcanas y personas que regresaban de refugios lejanos. La reconstrucción adoptó formas diferentes y no se conoce una autoridad única que la dirigiera.
+
+En ciertas comunidades resistentes surgieron actos de memoria vinculados a la Apertura de los Pasos. Con el tiempo, algunas tradiciones los denominaron Jornada del Eslabón Abierto. Los testimonios mencionan refugios abiertos a viajeros, reuniones de familias, testimonios de quienes participaron en las evacuaciones y eslabones separados como símbolos de la ruptura del sometimiento. No se conoce una fecha única, ni todas las comunidades organizaban la misma ceremonia.
+
+El recuerdo también fue objeto de disputa. Algunos conmemoraban la victoria militar, otros el trabajo de quienes mantuvieron alimentos, rutas y refugios, y otros exigían que se reconocieran los daños sufridos por quienes no pudieron escapar. En comunidades actuales, valorar la memoria de la resistencia puede inspirar hospitalidad, denuncia de coerción o debates sobre contratos y compromisos. También hay personas que cuestionan esas interpretaciones o no conservan la celebración.
+
+La Jornada no constituye un pacto sobrenatural, una obligación religiosa, una ley universal ni una autoridad entre los Orcos. La diversidad de sus prácticas prolonga una de las preguntas que dejó la Guerra de las Cadenas: cómo ejercer la fuerza sin apropiarse de la libertad de otros.
+
+- Aplicación y verificación: tres inserciones narrativas en ficha Orcos y una subsección histórica dentro de Guerra de las Cadenas. Contenido previo y mecánicas intactos; resto del Maestro sin cambios. Sustitución inversa reproduce versión anterior. Verificación SHA de main y lectura íntegra por blob idéntica. Blob anterior 1342f279de110121586449c8bced09fa01a5d6f9; commit 79af64a1c228aa32a9832de50929b6ccea64c110; blob nuevo 0290d5cb0b3e16f57df73449f5996568ac4eb8d0.
+- Estado: primera pasada 12/12; segunda pasada narrativa 5/12 (Humanos, Enanos, Élficos, Orcos y Coralios; 41,67%), 7 pendientes más auditoría transversal. Próxima unidad RJ-L05: Goblinoides, desde encabezado de p. 10 REV-A012 hasta Terios; preservar Travesía de los Siete Pasos y profundizar culturas de las tres ramas. Capítulo I.3 abierto; PDF/DOCX y Foundry sin cambios.
+
