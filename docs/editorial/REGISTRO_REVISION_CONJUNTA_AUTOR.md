@@ -2349,3 +2349,94 @@ Los rasgos raciales no conceden inmunidad general a la exposición, el hambre, F
 - Aplicación y verificación: reemplazo exclusivo de Feéricos en §3. Los cuatro bloques mecánicos originales permanecen, junto con las aclaraciones previas del cierre normativo. Cosmología, historia general, anexo y demás Ascendencias sin modificación. Lectura posterior idéntica; sustitución inversa reproduce la versión anterior. Blob anterior 892e56f4943146b2b78e798cda860391576ed8d3; commit 95a9250b191a03eb5e376e4de7bd39d5b521c58e; blob nuevo 140ee91898a86a42f01bc164ae9691c9338d9366.
 - Estado: Feéricos aprobados e incorporados; 7/12 Ascendencias revisadas en formato ampliado (58,33%). Capítulo I.3 abierto. Siguiente unidad: Ankar, desde el encabezado de p. 12 de REV-A012 hasta antes de Cristálidos; verificar límite en PDF. No regenerado PDF/DOCX; Foundry sin cambios.
 
+## RJ-014 — Ankar (página 12)
+
+- Fecha: 2026-12-01. Orden manual «avanzar»; aprobación automática conforme a delegación del autor.
+- Alcance verificado en REV-A012: desde «Ankar» de p. 12 hasta «Ser Ankar no concede Religión, Medicina, Ritualismo, Arcana ni magia divina», inmediatamente antes de «Cristálidos». Unidad completa.
+- Interrogador Metódico: distinguir alma, espíritu y eco; facultad perceptiva de facultad defensiva; misión primordial de obligación individual y autoridad social.
+- Investigador Resolutivo: cotejo con §31 Primera Profanación, §32 Vaelun y Primer Tránsito, anexo «ANKAR — GUARDIANES DEL UMBRAL», B5-I03/I10/I12. Referencia editorial Pathfinder para lectura progresiva de lore y reglas, sin incorporar texto o reglas externos.
+- Creador: entrada narrativa, historia desde la Primera Profanación, Tres Obligaciones, instituciones locales ya propuestas en anexo y aplicaciones culturales contemporáneas. Sin cronología inventada, institución universal ni confirmación metafísica nueva.
+- Auditor Adversarial: Sentido no localiza, identifica, revela intención o causa ni atraviesa sellos automáticamente. Ilusión sin fenómeno pertinente no activa Sentido. Custodia +1 Defensa Mental sólo en disparadores publicados, incluso cuando Sentido no detecta presencia. No concede inmunidad, expulsión, conocimiento profesional, ni justifica hostilidad indiscriminada hacia No Muertos. En los ejemplos no se añaden acciones o facultades; sin afirmación de balance empírico.
+- Estratega: integrar el lore cosmológico y cultural en ficha inicial, preservando literalmente bloque mecánico. No duplicar §32 ni extender su cosmología a cuestiones aún abiertas.
+- Objeción principal: identificar a los Ankar exclusivamente como sacerdotes o cazadores de No Muertos empobrecería su potencial narrativo y daría una falsa impresión de poderes profesionales gratuitos. La misión histórica no obliga a seguir profesión, culto ni código moral. Las instituciones son ejemplos locales.
+
+### Texto definitivo incorporado
+
+##### Ankar
+
+*Guardianes del Umbral*
+
+Una viajera Ankar llega a un pueblo donde nadie recuerda el nombre de quienes murieron durante una antigua guerra. Puede ayudar a recuperar sus historias, pero no necesita invocar a sus almas para hacerlo. Para muchas tradiciones de su pueblo, recordar a alguien y permitirle partir son dos formas de respetar su existencia.
+
+Los Ankar son humanoides altos y esbeltos, de rasgos cánidos estilizados. Su semejanza con un Terio Chacal no implica parentesco: los Terios pertenecen a la Sangre de Eïra, mientras que los Ankar fueron creados por Vaelun.
+
+###### Origen e historia
+
+La muerte existía antes de Vaelun. Los primeros pueblos mortales ya conocían el nacimiento, el envejecimiento y la pérdida. Sin embargo, la Primera Profanación de Nereth reveló que una persona podía sufrir incluso después de morir: su alma podía ser retenida, consumida, desplazada o esclavizada.
+
+Vaelun, Guardián del Último Umbral, apareció como respuesta a esa vulnerabilidad. El Primer Tránsito recuerda un acontecimiento distinto de la primera muerte del mundo: el primer paso espiritual reconocido, acompañado y protegido por Vaelun. Las tradiciones cuentan que el guardián ofreció a un alma vulnerable la posibilidad de continuar su camino sin intentar poseerla ni decidir su destino por ella.
+
+De esa responsabilidad surgieron los Ankar, cuya misión primordial se resume en una promesa: «Que ningún alma sea tomada contra su voluntad».
+
+Con el paso de las generaciones, numerosas comunidades Ankar transmitieron sus enseñanzas mediante ritos funerarios, testimonios, archivos y prácticas de protección espiritual. No todas desarrollaron las mismas instituciones ni interpretaron la promesa de igual manera. En tiempos de guerras, migraciones y catástrofes, esas tradiciones pueden orientar la recuperación de restos y la conservación de la memoria. En la era arcano-industrial también plantean preguntas sobre el uso de fenómenos espirituales en la investigación y la tecnología.
+
+Vaelun custodia el tránsito, pero no ha revelado de manera concluyente el destino último de las almas. La oposición entre Vaelun y Nereth no enfrenta Vida contra Muerte, sino Tránsito contra Apropiación. Un Ankar puede venerar a Vaelun, a otra divinidad o a ninguna.
+
+###### Las Tres Obligaciones
+
+Muchas tradiciones Ankar transmiten tres deberes, que cada comunidad e individuo puede interpretar de manera diferente.
+
+- **Recordar:** preservar nombres, testimonios, historias y voluntades sin apropiarse de la identidad de quienes ya no están.
+- **Custodiar:** proteger a los muertos y a las almas vulnerables frente a la explotación. No implica prohibir toda autopsia, excavación o investigación; importan la finalidad, el consentimiento cuando corresponda y los riesgos.
+- **Dejar Partir:** aceptar que la memoria y el duelo no otorgan derecho a retener una conciencia contra su voluntad.
+
+Una máxima resume estas enseñanzas: «Recordar no significa retener».
+
+No todo No Muerto debe ser considerado automáticamente un enemigo. Un Revenant que intenta completar una promesa y una entidad que esclaviza almas presentan problemas distintos. El consentimiento tampoco convierte por sí solo cualquier práctica espiritual en segura o legítima.
+
+###### Comunidades y tradiciones
+
+Existen diversas maneras de llevar estas enseñanzas a la vida cotidiana. Entre las instituciones que pueden encontrarse en comunidades de Edria se incluyen:
+
+- **Casas de la Última Carta:** asociaciones de testigos dedicadas a custodiar documentos y voluntades.
+- **Vigilias de Puente:** redes comunitarias de ayuda para recuperar e identificar restos después de accidentes o conflictos.
+- **Archivos del Último Nombre:** espacios que preservan testimonios y memorias con permiso de las familias.
+
+Estos son ejemplos culturales locales, no organizaciones universales de los Ankar. Pueden incluir integrantes de cualquier Ascendencia y no conceden autoridad, prestigio, equipo ni Habilidades por sí mismos.
+
+###### Tu personaje en Tierra Mágica
+
+¿Compartís las Tres Obligaciones o las interpretás de otra manera? ¿Creciste entre personas que custodian cementerios, entre comerciantes, en un taller o lejos de toda tradición funeraria? ¿Qué harías ante un espíritu que afirma querer permanecer en el mundo?
+
+Un Ankar puede trabajar como ingeniero, médico, aventurero, comerciante, agricultor, artista o soldado. No necesita convertirse en sacerdote, nigromante ni cazador de No Muertos.
+
+###### Características raciales
+
+- **Escala:** Mediana.
+- **Movimiento:** 6.
+- **Sentido del Umbral:** dentro de 6 espacios puede advertir la presencia general de un alma desencarnada manifiesta, un espíritu en tránsito incompleto, un No Muerto sostenido espiritualmente o un efecto activo que retenga, desplace o esclavice un alma. No determina automáticamente ubicación exacta, identidad, intención, poderes, causa ni método de neutralización; un fenómeno sellado u oculto específicamente contra percepción espiritual puede exigir investigación o magia.
+- **Custodia del Alma:** +1 Defensa Mental únicamente contra posesión, control directo del alma, expulsión o desplazamiento cuerpo/alma y retención o esclavización espiritual. No protege de miedo, sugestión, ilusión, persuasión ni ataques mentales generales.
+- Ser Ankar no concede Religión, Medicina, Ritualismo, Arcana ni magia divina.
+
+###### Comprender tus capacidades
+
+**Sentido del Umbral** advierte presencia general, no identifica automáticamente el número de presencias ni descubre información oculta sobre ellas. Un alma es la continuidad espiritual de un mortal; un espíritu puede tener otros orígenes y un eco puede ser sólo una impresión residual. Una aparición no demuestra necesariamente que haya un alma retenida. Respetá el alcance, medio, barreras y límites de percepción aplicables (B5-I03): advertir una presencia no equivale a atravesar cualquier sello ni a obtener un objetivo válido para un ataque.
+
+**Custodia del Alma** y Sentido del Umbral tienen disparadores diferentes. Una posesión puede activar Custodia aunque no exista ninguna presencia detectable por Sentido. El +1 se aplica sólo a la Defensa Mental contra los efectos indicados, no a toda prueba mental ni a la defensa de otros personajes. No implica inmunidad ni concede facultades para expulsar o controlar almas.
+
+###### Ejemplos de utilización
+
+- **La cripta clausurada:** a cinco espacios advertís una presencia espiritual que cumple los requisitos de Sentido del Umbral. No sabés en qué sarcófago se encuentra. Un sello específico contra percepción espiritual puede impedir esa advertencia o requerir investigación adicional.
+- **La falsa aparición:** una ilusión visual que simula un fantasma, sin alma ni efecto espiritual comprendido por el rasgo, no activa Sentido del Umbral por sí sola.
+- **El intento de posesión:** si un efecto intenta poseerte y se resuelve contra Defensa Mental, aplicás +1 por Custodia del Alma. Un efecto de miedo ordinario no recibe esa modificación.
+- **La promesa pendiente:** un Revenant pide ayuda para terminar una tarea. Sentido no te permite saber si dice la verdad, y Custodia no permite obligarlo a partir. El grupo debe decidir mediante conversación, investigación y las reglas pertinentes.
+
+###### Límites y restricciones
+
+La herencia Ankar no concede Fuente, Maná, hechizos, Vínculo Divino, conocimiento automático sobre los muertos ni autoridad para decidir su destino. Tampoco elimina las reglas generales de sustento, enfermedad, exposición, Fatiga, daño, Vida, Incapacitación, Trauma, muerte o curación. No otorga Acciones ni Reacciones adicionales.
+
+**Para crear tu personaje:** registrá Ankar como tu Ascendencia. Elegí tu Origen y Trasfondo conforme a tu sociedad y trayectoria. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Las Habilidades, Rasgos generales y facultades mágicas requieren sus costes y condiciones habituales.
+
+- Aplicación y verificación: reemplazo exclusivo de Ankar en §3; bloque mecánico original íntegro; historia general, cosmología, anexo y demás Ascendencias preservados; lectura posterior idéntica y sustitución inversa reproduce la versión anterior. Blob anterior 140ee91898a86a42f01bc164ae9691c9338d9366; commit da7ac364794869060eee4be048534ea62a491e34; blob nuevo 1c5edb537de54b8529a9df385bfc6b24f02ebe10.
+- Estado: Ankar aprobados e incorporados; 8/12 Ascendencias revisadas en formato ampliado (66,67%). Capítulo I.3 abierto. Siguiente unidad: Cristálidos, desde encabezado de p. 12 de REV-A012 hasta antes de Verdantes; verificar límite final en el PDF. No regenerado PDF/DOCX; Foundry sin cambios.
+
