@@ -307,3 +307,19 @@ Los costes ya pagados no se recuperan por fallar, salvo que una regla indique ex
 Iria, la exploradora que conoceremos en el capítulo de creación de personajes, atraviesa con su grupo una zona boscosa inundada. Acompañaremos sus decisiones para comprender cuándo se realiza una prueba, cómo intervienen la Ayuda, la Ventaja y las Especializaciones, qué representa el margen y cuándo puede repetirse un intento.
 
 - Estado: decisiones mecánicas expresas registradas. Pendiente ratificación de redacción e incorporación al Maestro; I.2 seguirá abierto hasta revisar p.6.
+
+
+## RJ-002 — Página 5 aprobada e incorporada al Manual Maestro
+- Decisión expresa: «Apruebo la redacción completa de la página 5 de Tierra Mágica y autorizo su incorporación al Manual Maestro.»
+- Commit del Maestro `82ea85a7d8ab97f67071292717983d4e42cbf857`, blob `79adcba7661a0bfbeeb362aee2777a8ffa9e49d1`. Texto completo comprobado por lectura posterior; sustitución inversa verifica que fuera de la unidad no cambió nada. Se preservó el texto original en blob `2e187c99eadd898a2dbaede96f3f54aa5bd93fb4` líneas 168–200; la revisión añade 77 líneas netas, por lo que las referencias históricas deben resolverse sobre el blob correspondiente o por título/contenido.
+- Ventaja/Desventaja: cancelación por presencia de ambas y no acumulación confirmadas. Hazañas y Pifias: regla universal, nunca invierten éxito/fallo. Desempate: exclusivamente Atributo + Habilidad. Flujo: ocho etapas del orden original con pago antes de requisitos; objeción preservada. Márgenes y umbrales idénticos. Ejemplos 8+6=14, 3+6=9, 21-14=7 y empate 17/17 con bonos 5 y 4 verificados. Ayuda y Repetición mantienen el núcleo original. Los recursos visuales del chat son orientativos y no se incorporaron; se mantuvieron tablas y listas editables en Markdown.
+- C01/C08: criterio universal aprobado; adaptación de cláusulas particulares (Aceleración, Prototipo, Réplica y otras afectadas) sigue pendiente. No se declara armonización completa ni balance certificado. La objeción al flujo de pago/requisitos queda registrada, sin cambio aprobado a ese orden.
+- Página 5 de referencia cerrada; I.2 sigue abierto. No se modificaron el PDF/DOCX de referencia ni el código de Foundry. Se actualizará la edición de lectura al consolidar las correcciones.
+- Siguiente unidad: página 6 original, desde «Primero consulta un mapa propio...» (continuación de Iria) hasta el límite físico de esa página que deberá verificarse antes de presentar la revisión. Revisar y ajustar el ejemplo social al desempate aprobado; solicitar cierre explícito de I.2 cuando proceda.
+
+| ID | Decisión | Estado |
+|---|---|---|
+| TM-I02-001 | Ventaja/Desventaja aclaradas | Aplicada |
+| TM-I02-002 | Desempate Atributo + Habilidad | Aplicada |
+| TM-I02-003 | Mantener flujo original | Cerrada con objeción registrada |
+| C01/C08 | Regla universal | Criterio aplicado; armonización específica pendiente |
