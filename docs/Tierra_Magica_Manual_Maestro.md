@@ -2860,6 +2860,36 @@ Resumen del catálogo cerrado en CREA-14:
 
 Los 3 PR generales existen **además** del paquete racial. Si el paquete racial ya concede una propiedad equivalente a un Rasgo general, no se compra de nuevo para acumularla. Un Rasgo puede ampliar una capacidad racial sólo cuando su propia regla describa expresamente esa mejora. Una misma propiedad no se cobra dos veces.
 
+#### Elegir Rasgos que expresen tu concepto
+
+Un Rasgo representa una propiedad persistente, no un oficio aprendido. Puede expresar una particularidad corporal, una experiencia de vida o un vínculo sobrenatural. Dos personajes de la misma Ascendencia pueden elegir Rasgos distintos; su aspecto y su historia ayudan a explicar esas elecciones, pero no conceden efectos adicionales.
+
+Antes de gastar PR, revisá las capacidades que ya entrega tu Ascendencia. Después consultá la entrada completa de cada Rasgo en el capítulo 5: el cuadro anterior es una referencia de costes, no una descripción completa de sus efectos.
+
+| Ejemplo orientativo | Elecciones | Total |
+|---|---|---:|
+| Exploradora de regiones frías | Sentido Agudo (oído), Resistencia Ambiental Significativa (frío) | 3 PR |
+| Protector resistente | Masivo | 3 PR |
+| Investigadora de fenómenos sobrenaturales | Vínculo Divino, Afinidad Sobrenatural (espíritus) | 3 PR |
+| Compañero de una criatura mágica | Familiar Mágico | 3 PR |
+
+Estas combinaciones presuponen que el personaje no posee ya una propiedad equivalente y cumple las condiciones de cada entrada. La investigadora debe registrar una deidad o poder reconocido y un juramento concreto coherente con el Panteón. Quien elija Familiar Mágico continúa con el Paso 5.
+
+#### Qué anotar y qué no concede un Rasgo
+
+Registrá el nombre, coste y cualquier elección exigida: sentido, exposición ambiental y grado, afinidad, anatomía o vínculo, según corresponda. Para un Pacto Externo, consultá su entrada y dejá definidos la entidad, Condición, Precio y Consecuencia antes de jugar.
+
+Por ejemplo, Anfibio permite respirar aire y agua ordinarios, pero no concede entrenamiento en Natación. Masivo aumenta la Vida máxima, no el Vigor ni la Escala. Vínculo Divino permite acceder a una Fuente apropiada, pero no entrega Hechizos ni sustituye su adquisición con PD. La apariencia de una prótesis tampoco autoriza herramientas o armas integradas gratuitas.
+
+#### Comprobación del presupuesto
+
+- Una elección de 2 PR y otra de 1 PR consumen los 3 PR iniciales.
+- Vuelo Natural cuesta 4 PR: no puede comprarse con el presupuesto estándar, aunque sobren PD.
+- Resistencia Ambiental Significativa cuesta 2 PR y reemplaza el beneficio del grado Menor; no se suman ambos grados.
+- No se adquiere dos veces un mismo Rasgo salvo lo expresamente previsto en su entrada. No se duplica una propiedad racial ni se obtienen PR adicionales por Rasgos negativos.
+
+Si una capacidad racial concede una elección gratuita, aplicá sus condiciones particulares antes de calcular el gasto general. Consultá la compatibilidad con Don sin Forma en el capítulo 5 cuando corresponda. Las concesiones expresas de campaña no forman parte del presupuesto estándar.
+
 ### Paso 5 — Familiar, si corresponde
 
 **Familiar Mágico cuesta 3 PR durante creación.** Si se adquiere posteriormente mediante progresión, su coste canónico es **6 PD**. El Familiar es una criatura independiente con voluntad, personalidad y naturaleza propias, no un segundo PJ gratuito.
