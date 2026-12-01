@@ -982,3 +982,12 @@ La ascendencia no concede Visión en la Oscuridad ni rangos gratuitos de Habilid
 **Para crear tu personaje:** elegí una Ascendencia, un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Una guardiana de pasos puede adquirir Supervivencia y una Habilidad de arma; un cronista con Origen Kharumita puede registrar Común de Concordia, Kharumita y una Faceta cultural válida. Ninguno obtiene conocimientos profesionales, Recursos, Fuentes o dispositivos gratuitos por su ascendencia.
 
 - Estado: pendiente aprobación expresa de la ficha ampliada de Enanos. I.3 abierto. No se modifica Maestro, anexo, PDF/DOCX ni implementación.
+
+
+### RJ-008 — resolución del autor y aplicación
+
+- El autor aprueba la redacción ampliada completa de los Enanos, historia y reglas, y autoriza su incorporación al Manual Maestro.
+- Aplicación: sustitución exclusiva de la entrada Enanos de §3 hasta antes de Élficos. Se incorpora la Primera Forja, Khorun, apariencia, sociedad, cuatro tradiciones, las Holdas, ejemplos e íntegramente las reglas propuestas RJ-008, con la aclaración vigente B5-I02. Se preservan Humanos, las otras Ascendencias y el anexo.
+- Blob anterior: 04a273fa7e33719c53cf4688563c7b1002106caa. Commit: bd88bb6984014eff95431d68768357ad31849966. Blob nuevo: cabe160a33376b55afd0237a0c34fd4a7edced54.
+- Verificación: lectura posterior idéntica al texto esperado, reemplazo inverso reproduce el documento previo; escala Pequeña, Movimiento 5, Cuerpo de Piedra y Sangre de Metal comprobados. No se crean subrazas mecánicas ni Visión en la Oscuridad innata. Estatura y longevidad exactas permanecen abiertas.
+- Próxima revisión: Élficos, p. 9 de REV-A012, desde Élficos hasta antes de Orcos. La redacción RJ-006 de Élficos y Orcos sigue pendiente de revisión ampliada; I.3 abierto. Dos de doce ascendencias aprobadas bajo el nuevo formato. No se modifica anexo, PDF/DOCX ni Foundry.
