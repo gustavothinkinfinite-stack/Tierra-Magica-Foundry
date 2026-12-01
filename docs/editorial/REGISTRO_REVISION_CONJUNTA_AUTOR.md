@@ -140,3 +140,84 @@ No todas las acciones requieren una prueba. Un personaje competente puede realiz
 | ID | Unidad | Decisión del autor | Aplicación | Estado |
 |---|---|---|---|---|
 | TM-I01-001 | RJ-001 / p.4 | Aprobar redacción completa y cerrar I.1 | `5024cce8f190c1d433acdcbaa62207e5e74efdcd`, verificado | Cerrada |
+
+
+## RJ-002 — Página 5 de referencia: resolución de acciones (pendiente de aprobación)
+- Maestro cotejado, blob `2e187c99eadd898a2dbaede96f3f54aa5bd93fb4`, líneas 168–200 (hasta párrafo introductorio del ejemplo inclusive). Cotejo de C01/C08 por contenido: Aceleración línea 4992; Prototipo 8795 aprox. y Réplica 8905; regla general y §24 línea 10775. 
+- TM-I02-001 (media): explicitar no acumulación y cancelación por presencia de ambas fuentes. Enumeración exacta 100/1000 resultados; por ejemplo DF14 con +4: normal 64%, Ventaja 84,6%, Desventaja 37,8%. Hazaña/Pifia normales 1% cada una; ventajas 2,8%/0,1%, desventajas 0,1%/2,8%. No certifica balance.
+- C01/C08 (alta): general no invierte automáticamente éxito/fallo; Aceleración, Prototipo y Réplica redactan Hazañas como éxito/funcionalidad/estabilización y Pifia a veces supone retrabajo/bloqueo. Recomendación mantener resultado principal determinado por total en todo sistema y exigir éxito para efectos de éxito; contrastar/corregir cláusulas específicas en su revisión, no anticipar cambios. Alternativa permitir excepciones expresas deliberadas, con límites claros. Decisión pendiente.
+- TM-I02-002 (media): explicitar fórmula del margen de éxito, sin crear grados de fallo; definir «bono relevante» en empate como suma de Atributo, Habilidad y modificadores aplicados, excluyendo dados (propuesta pendiente, no inferida como norma aprobada). Alternativa comparar sólo Atributo+Habilidad.
+- TM-I02-003 (media): el flujo vigente cobra antes de comprobar requisitos, también repetido en B5-I08 y B5-I10 (líneas 495,497). Propuesta añadir comprobación inicial de posibilidad/requisitos conocidos antes de consumir recursos, preservando comprobación posterior cuando corresponda y no devolución tras intento válido; no cambiar orden ratificado B5 sin aprobación y auditoría de dependencias. Alternativa mantener orden original. 
+- Propuesta editorial autónoma para esta página base (no aplicada; decisiones específicas pendientes pueden modificarla):
+
+### Ventaja y Desventaja
+
+A veces, las circunstancias favorecen o dificultan una acción de forma especial. En estos casos, en lugar de tirar dos dados de diez caras, se tiran tres (3d10).
+
+- Con Ventaja, conservá los dos resultados más altos.
+- Con Desventaja, conservá los dos resultados más bajos.
+
+Por ejemplo, si obtenés 8, 3 y 6, con Ventaja sumás 8 + 6 = 14; con Desventaja, 3 + 6 = 9. Después añadís los valores y modificadores correspondientes a la prueba.
+
+Varias fuentes de Ventaja se consideran una sola Ventaja. Lo mismo ocurre con Desventaja. Si están presentes ambas, se cancelan y la prueba se realiza normalmente con 2d10, sin importar cuántas fuentes haya de cada una.
+
+### Hazañas y Pifias
+
+Una Hazaña ocurre cuando los dos dados conservados muestran 10 y 10 naturales. Una Pifia ocurre cuando muestran 1 y 1 naturales. Sólo cuenta lo que muestran los dados conservados, sin añadir Atributos, Habilidades ni modificadores para reconocer una Hazaña o Pifia.
+
+Primero comprobá si la prueba tiene éxito o falla al comparar el total con la Dificultad. Después interpretá el resultado extraordinario. Por regla general, una Hazaña no transforma un fallo en éxito, ni una Pifia un éxito en fallo. Sus consecuencias deben ser coherentes con lo que el personaje intentó hacer y la situación.
+
+Un personaje puede fallar al intentar abrir un mecanismo complejo y, gracias a una Hazaña, descubrir una pista útil sin llegar a abrirlo. También puede superar una prueba con una Pifia: alcanza su objetivo, pero puede sufrir una complicación apropiada.
+
+### Margen y grados de resultado
+
+Cuando una regla requiere medir el grado de éxito, restá la Dificultad al total de una prueba exitosa:
+
+**Margen de éxito = total de la prueba - DF**
+
+| Margen | Grado de éxito |
+|---:|---|
+| 0-4 | Ajustado |
+| 5-9 | Claro |
+| 10+ | Dominante |
+
+Si obtenés un total de 21 contra DF 14, el margen es 7: éxito Claro. No es necesario calcularlo en todas las pruebas.
+
+### Ayuda
+
+Los personajes pueden colaborar cuando sus acciones aportan algo significativo a la tarea, disponen de la competencia o el método apropiado y realmente pueden intervenir. La Ayuda normalmente concede Ventaja a quien realiza la prueba.
+
+Por ejemplo, un personaje puede iluminar el interior de un mecanismo y señalar un componente mientras otro lo examina. Si esa colaboración ayuda de forma significativa, puede conceder Ventaja. Varias personas ayudando no añaden dados adicionales.
+
+### Repetición
+
+Fallar una prueba no permite volver a tirar inmediatamente hasta conseguir un resultado favorable. Para intentarlo de nuevo debe cambiar algo significativo: el tiempo disponible, las herramientas, la información, la ayuda, la posición, el método o el riesgo o coste aceptado.
+
+Por ejemplo, si no conseguís abrir una cerradura, repetir exactamente el mismo intento no justifica otra prueba. Conseguir una herramienta apropiada o descubrir información sobre el mecanismo sí podría cambiar la situación.
+
+### Pruebas enfrentadas
+
+Cuando dos personajes compiten directamente entre sí y no existe una defensa pasiva adecuada, ambos realizan la prueba pertinente. Gana quien obtenga el total mayor.
+
+En caso de empate, se compara el bono relevante. Si persiste el empate, se mantiene la situación anterior o prevalece el defensor, según corresponda.
+
+### Flujo de resolución
+
+Cuando una acción requiere una resolución completa:
+
+1. Declará qué intenta hacer el personaje.
+2. Pagá los costes obligatorios.
+3. Comprobá los requisitos.
+4. Resolvé las Reacciones válidas.
+5. Realizá la prueba, si corresponde.
+6. Determiná éxito o fallo y si hay Hazaña o Pifia.
+7. Aplicá los efectos.
+8. Aplicá las consecuencias.
+
+Los costes ya pagados no se recuperan por fallar, salvo que una regla indique expresamente lo contrario.
+
+### Ejemplo de juego: una resolución de exploración
+
+Iria, la exploradora que conoceremos en el capítulo de creación de personajes, atraviesa con su grupo una zona boscosa inundada. Acompañaremos sus decisiones para comprender cuándo se realiza una prueba, cómo intervienen la Ayuda, la Ventaja y las Especializaciones, qué representa el margen y cuándo puede repetirse un intento.
+
+- Estado: revisión presentada, ninguna decisión expresa ni modificación al Maestro. No cerrar I.2 ni p.5 hasta recibir decisiones; p.6 continúa ejemplo de exploración.
