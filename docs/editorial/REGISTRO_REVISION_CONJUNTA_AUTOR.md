@@ -428,3 +428,64 @@ Además, cuando termina la preparación del equipo, el personaje recibe una Rese
 |---|---|---|
 | TM-I02-004 | Aprobar ejemplos y cierre I.2 | Cerrada |
 | TM-I03-001 | Aprobar introducción y recursos iniciales | Aplicada; I.3 abierto |
+
+
+## RJ-004 — Página 7 de referencia: guía de creación e identidad (propuesta)
+- Maestro cotejado blob `3655caba46bef6887b02d079a87bd879aa988305`, desde «No se convierten unas en otras» (línea 368) hasta cuarta regla transversal de paquetes raciales (no acumulación de Escala efectiva), inclusive. PDF REV-A012 p.7 / p.8 extraído: p.8 comienza con Protección Natural y armadura; primera entrada PEI de p.7 ya aprobada en RJ-003.
+- TM-I03-002 (media): «origen militar/académico/religioso» confunde la categoría Origen (sociedad de formación) con trayectoria práctica/Trasfondo. Verificada identidad estructurada I.3 (líneas 633–640), glosario y ejemplo de Iria. Propuesta aclarar Concepto, Ascendencia, Origen y Trasfondo sin cambiar beneficios: una elección exacta de cada identidad, una Faceta de Origen y dos de Trasfondo, familiaridades e idiomas. No adicionar rangos, recursos, capacidades gratuitas. La nomenclatura de raza/pueblo se conserva como referencia de paquetes vigentes. 
+- TM-I03-003 (baja): doce pasos en lenguaje accesible; no alterar gastos, requisitos ni orden general. Explicar que una adquisición exige cumplir sus propios requisitos; preservar PEI, 25 PD, 3 PR, Familiar cuando proceda, datos derivados y control final. Se conservan las cuatro primeras reglas transversales; ejemplo de Escala no crea nueva facultad ni modifica magnitudes. Contraargumento: adelantar definiciones que reaparecen en identidad estructurada genera repetición; futuras unidades deben evitar duplicación sin sacrificar información. No se certifica balance racial.
+- Redacción propuesta (no aplicada):
+
+Estos recursos de creación no se convierten entre sí. El paquete racial jugable se equilibra por separado y no consume los 25 Puntos de Desarrollo (PD) ni los 3 Puntos de Rasgo (PR) generales del personaje.
+
+### Guía de creación en doce pasos
+
+1. **Definí tu concepto.** Registrá exactamente una Ascendencia, un Origen y un Trasfondo. Aplicá el paquete racial, elegí las Facetas correspondientes y anotá los idiomas iniciales.
+2. **Distribuí los Atributos.** Repartí los seis aumentos disponibles entre tus siete Atributos iniciales siguiendo sus reglas.
+3. **Planificá los PD.** Decidí cómo utilizar tus 25 Puntos de Desarrollo y comprobá los requisitos de cada elección antes de adquirirla.
+4. **Adquirí Habilidades.** Elegí las competencias que representan el entrenamiento y los conocimientos de tu personaje.
+5. **Elegí Especializaciones y Técnicas.** Desarrollá sus capacidades particulares respetando los requisitos de cada una.
+6. **Desarrollá su magia, si corresponde.** Adquirí las Disciplinas y los Hechizos que el personaje pueda aprender.
+7. **Elegí los Rasgos.** Utilizá los 3 PR generales de creación según las reglas correspondientes.
+8. **Definí su Familiar Mágico, si posee uno.** Registrá el vínculo y el perfil simplificado del Familiar.
+9. **Prepará su equipo.** Utilizá el Presupuesto de Equipo Inicial (PEI) de 20 o y cerrá la preparación material según sus reglas.
+10. **Calculá los valores derivados.** Completá los valores de la ficha que dependen de tus elecciones.
+11. **Completá su identidad.** Añadí los datos narrativos que definen al personaje.
+12. **Revisá la ficha.** Utilizá la lista final de comprobación de requisitos y legalidad antes de comenzar a jugar.
+
+Este orden sirve como guía. Si una elección requiere otra, primero debés cumplir el requisito correspondiente; el orden de presentación no permite ignorarlo.
+
+### Paso 1 — Concepto, Ascendencia, Origen y Trasfondo
+
+Antes de elegir números, imaginá a la persona que vas a interpretar. ¿Qué hace? ¿De dónde viene? ¿Qué desea conseguir? ¿Qué relaciones son importantes para ella? ¿Qué lugar ocupa en el mundo de Tierra Mágica?
+
+El concepto resume libremente quién es tu personaje, pero no sustituye las tres elecciones de identidad obligatorias.
+
+#### Las tres elecciones de identidad
+
+- **Ascendencia:** determina el pueblo jugable o la variante mecánica de tu personaje. Su paquete racial puede representar anatomía, fisiología, sentidos, movimiento, adaptaciones o relaciones sobrenaturales propias de esa familia.
+- **Origen:** representa la sociedad o región donde se formó principalmente el personaje. Determina su Familiaridad Cultural, Perfil Lingüístico y una Faceta de Origen.
+- **Trasfondo:** representa la trayectoria práctica del personaje antes de comenzar sus aventuras. Determina su Familiaridad Práctica y dos Facetas de Trasfondo.
+
+Por ejemplo, Iria es una Elfa cuya formación tuvo lugar en Erelia y cuya trayectoria se relaciona con la exploración. Su Ascendencia es Elfo, su Origen es Ereliano y su Trasfondo es Expedición y Cartografía.
+
+Dos personajes de la misma Ascendencia pueden haber crecido en sociedades diferentes, ejercido profesiones distintas y elegido sus propias creencias. Tu Ascendencia no determina tu cultura, profesión, religión, personalidad ni moral.
+
+Cultura y Origen no conceden por sí mismos Atributos, Habilidades, PD, PR, Defensa, Vida, Maná, Acciones, Técnicas ni competencias gratuitas. El Trasfondo tampoco concede rangos de Habilidad ni recursos mecánicos por inferencia. Los beneficios de identidad son los establecidos expresamente por sus reglas.
+
+Los paquetes raciales disponibles para la creación se equilibran por separado de los 3 PR generales y los 25 PD profesionales. Elegir uno no reduce esos presupuestos.
+
+Una trayectoria militar, académica, religiosa, gremial, criminal, rural o privilegiada puede explicar conocimientos, contactos, licencias o elecciones de equipo cuando las reglas y la situación lo permitan. Las ventajas mecánicas y materiales que correspondan deben respetar los presupuestos normales de creación. Haber recibido una formación religiosa no concede automáticamente Vínculo Divino; haber trabajado en un taller arcano-industrial tampoco concede dispositivos excepcionales gratis.
+
+#### Reglas transversales de los paquetes raciales
+
+Estas reglas se aplican a todos los paquetes raciales jugables y ayudan a entender los límites de las capacidades que conceden.
+
+- La raza o pueblo del personaje no determina su cultura, profesión, religión, personalidad ni moral.
+- Ningún paquete racial concede rangos gratuitos de Habilidad ni aumentos generales de Atributo.
+- Si una capacidad racial modifica la Escala efectiva, sólo se aplica a las interacciones que esa capacidad enumera. No aumenta por inferencia el alcance, daño, Defensa, espacio ocupado, tamaño de armas utilizables ni otras magnitudes.
+- Varias mejoras equivalentes de Escala efectiva no se acumulan, salvo que una regla lo permita expresamente.
+
+Por ejemplo, una facultad que mejora la Escala efectiva del personaje para resistir un empujón no aumenta por ese motivo el alcance de sus ataques ni el daño de sus armas.
+
+- Estado: pendiente de aprobación e incorporación. I.3 abierto. El resto de reglas transversales se revisará p.8; no se altera contenido posterior ni código Foundry.
