@@ -221,3 +221,89 @@ Los costes ya pagados no se recuperan por fallar, salvo que una regla indique ex
 Iria, la exploradora que conoceremos en el capítulo de creación de personajes, atraviesa con su grupo una zona boscosa inundada. Acompañaremos sus decisiones para comprender cuándo se realiza una prueba, cómo intervienen la Ayuda, la Ventaja y las Especializaciones, qué representa el margen y cuándo puede repetirse un intento.
 
 - Estado: revisión presentada, ninguna decisión expresa ni modificación al Maestro. No cerrar I.2 ni p.5 hasta recibir decisiones; p.6 continúa ejemplo de exploración.
+
+
+## RJ-002 — Decisiones mecánicas aprobadas y redacción definitiva pendiente de ratificación
+- Decisión expresa del autor: «Mis decisiones para la página 5 son: Hazañas y Pifias: regla universal. Empates: Atributo + Habilidad. Flujo: mantener original. Prepará la redacción definitiva para que pueda revisarla.»
+- C01/C08: criterio universal ratificado; un resultado extraordinario no invierte el resultado principal. Quedan pendientes las adaptaciones específicas de Aceleración, Prototipo, Réplica y demás cláusulas afectadas, a revisar en sus propias unidades. No se han aplicado todavía.
+- TM-I02-002: desempate por Atributo + Habilidad exclusivamente, sin otros modificadores ni dados. El ejemplo de empate tiene sumas 5 y 4; ambas pueden producir total 17 con resultados de dados 12 y 13. Se revisará la terminología del ejemplo social en la p.6; no se altera ahora.
+- TM-I02-003: se conserva el orden original de resolución, incluso el pago antes de comprobar requisitos. Riesgo editorial/operativo comunicado; no añadir comprobación inicial formal ni alterar B5. Los requisitos y costes particulares siguen vigentes.
+- Redacción definitiva para lectura del autor (pendiente de aprobación del texto y autorización explícita de incorporación; sin modificaciones al Maestro):
+
+### Ventaja y Desventaja
+
+A veces, las circunstancias favorecen o dificultan una acción de forma especial. Cuando una regla o situación concede Ventaja o Desventaja, se tiran tres dados de diez caras (3d10) en lugar de dos.
+
+- Con Ventaja, conservá los dos resultados más altos.
+- Con Desventaja, conservá los dos resultados más bajos.
+
+Por ejemplo, si obtenés 8, 3 y 6, con Ventaja sumás 8 + 6 = 14; con Desventaja, 3 + 6 = 9. Después añadís los valores y modificadores correspondientes a la prueba.
+
+Varias fuentes de Ventaja se consideran una sola Ventaja. Lo mismo ocurre con Desventaja. Si están presentes ambas, se cancelan y la prueba se realiza normalmente con 2d10, sin importar cuántas fuentes haya de cada una.
+
+### Hazañas y Pifias
+
+Una Hazaña ocurre cuando los dos dados conservados muestran 10 y 10 naturales. Una Pifia ocurre cuando muestran 1 y 1 naturales. Sólo cuenta lo que muestran los dados conservados, sin añadir Atributos, Habilidades ni modificadores para reconocer una Hazaña o Pifia.
+
+Primero determiná el éxito o el fallo de acuerdo con el criterio de resolución de la prueba. En una prueba contra una Dificultad, compará el total con la DF. Después interpretá el resultado extraordinario.
+
+Una Hazaña nunca convierte un fallo en éxito, y una Pifia nunca convierte un éxito en fallo. Esta regla se aplica a todo el sistema. Sus consecuencias deben ser coherentes con la acción intentada y la situación.
+
+Por ejemplo, un personaje puede fallar al intentar abrir un mecanismo complejo y, gracias a una Hazaña, descubrir una pista útil sin llegar a abrirlo. También puede superar una prueba con una Pifia: alcanza su objetivo, pero puede sufrir una complicación apropiada.
+
+### Margen y grados de resultado
+
+Cuando una regla requiere medir el grado de éxito, restá la Dificultad al total de una prueba exitosa:
+
+**Margen de éxito = total de la prueba - DF**
+
+| Margen | Grado de éxito |
+|---:|---|
+| 0-4 | Ajustado |
+| 5-9 | Claro |
+| 10+ | Dominante |
+
+Si obtenés un total de 21 contra DF 14, el margen es 7: éxito Claro. No es necesario calcularlo en todas las pruebas.
+
+### Ayuda
+
+Los personajes pueden colaborar cuando sus acciones aportan algo significativo a la tarea, disponen de la competencia o el método apropiado y realmente pueden intervenir. La Ayuda normalmente concede Ventaja a quien realiza la prueba.
+
+Por ejemplo, un personaje puede iluminar el interior de un mecanismo y señalar un componente mientras otro lo examina. Si esa colaboración ayuda de forma significativa, puede conceder Ventaja. Varias personas ayudando no añaden dados adicionales.
+
+### Repetición
+
+Una prueba idéntica no se repite hasta que cambie algo significativo. Si fallás, no podés volver a tirar simplemente para buscar un resultado favorable. Para realizar una nueva prueba debe existir un cambio significativo: más tiempo, otras herramientas, información nueva, ayuda pertinente, otra posición, otro método o la aceptación de un riesgo o coste diferente.
+
+Por ejemplo, si no conseguís abrir una cerradura, repetir exactamente el mismo intento no justifica otra prueba. Conseguir una herramienta apropiada o descubrir información sobre el mecanismo sí podría cambiar la situación.
+
+### Pruebas enfrentadas
+
+Cuando dos participantes compiten directamente entre sí y no existe una defensa pasiva adecuada, ambos realizan la prueba pertinente. Gana quien obtenga el total mayor.
+
+Si ambos obtienen el mismo total, compará únicamente la suma del Atributo y la Habilidad utilizados en cada prueba. No se tienen en cuenta los dados ni los modificadores circunstanciales u otros modificadores de la prueba en este desempate.
+
+Si el empate persiste, se mantiene la situación anterior o prevalece el defensor, según corresponda.
+
+Por ejemplo, si ambos participantes obtienen un total de 17, pero uno suma Atributo 2 + Habilidad 3 y el otro Atributo 2 + Habilidad 2, gana el primero por su bono de 5 frente a 4.
+
+### Flujo de resolución
+
+Cuando una acción requiere una resolución completa:
+
+1. Declará qué intenta hacer el personaje.
+2. Pagá los costes obligatorios.
+3. Comprobá los requisitos.
+4. Resolvé las Reacciones válidas.
+5. Realizá la prueba, si corresponde.
+6. Determiná éxito o fallo y si hay Hazaña o Pifia.
+7. Aplicá los efectos.
+8. Aplicá las consecuencias.
+
+Los costes ya pagados no se recuperan por fallar, salvo que una regla indique expresamente lo contrario.
+
+### Ejemplo de juego: una resolución de exploración
+
+Iria, la exploradora que conoceremos en el capítulo de creación de personajes, atraviesa con su grupo una zona boscosa inundada. Acompañaremos sus decisiones para comprender cuándo se realiza una prueba, cómo intervienen la Ayuda, la Ventaja y las Especializaciones, qué representa el margen y cuándo puede repetirse un intento.
+
+- Estado: decisiones mecánicas expresas registradas. Pendiente ratificación de redacción e incorporación al Maestro; I.2 seguirá abierto hasta revisar p.6.
