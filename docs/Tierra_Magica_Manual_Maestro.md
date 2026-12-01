@@ -2937,6 +2937,31 @@ Durante creación registra:
 
 Las Técnicas de Vínculo posteriores no cambian retroactivamente el coste de 3 PR y no crean un segundo turno gratuito.
 
+#### Dar identidad al Familiar
+
+Antes de elegir sus números, imaginá cómo se encontraron y qué sostiene su relación. Los primeros vínculos están documentados desde la Edad de los Pactos; los Cristales de Resonancia se identificaron después de la Fractura del Cielo. No son huevos ni fabrican criaturas. La Saturación Mágica juvenil es una posible circunstancia del encuentro, no un requisito universal ni una reserva adicional de Maná. Consultá el capítulo 14, **Familiares, vínculos e invocaciones**, para conocer estos antecedentes.
+
+Un Familiar puede acompañarte por afecto, curiosidad o un propósito compartido. Elegí algo que le importe independientemente de tu personaje y una situación en la que podría discrepar con él. Su apariencia no otorga capacidades que el perfil no contemple.
+
+| Perfil | Ejemplo narrativo hipotético | Elección que debe registrarse |
+|---|---|---|
+| Compañero | Una pequeña criatura feérica que busca compañía y se inquieta ante discusiones. | Temperamento y prioridad. |
+| Explorador | Una criatura alada curiosa que prefiere observar desde lugares elevados. | Locomoción Volador: terrestre 4, vuelo 6. |
+| Guardián | Un animal compacto que procura mantenerse cerca de su compañero. | Temperamento y prioridad; Protección 1 del perfil. |
+| Místico | Un espíritu que se interesa por manifestaciones de fuego sobrenatural. | Resonancia: fuego sobrenatural. |
+
+Son ejemplos de interpretación, no especies nuevas del catálogo. Todos los perfiles requieren registrar la naturaleza, el temperamento y las demás elecciones del Paso 5.
+
+#### Ejemplo de uso durante una aventura
+
+Una exploradora con un Familiar Volador le pide que vigile desde un lugar elevado. La orden simple puede mantenerse mientras las circunstancias lo permitan. Si advierte algo, el Familiar sólo transmite emociones y conceptos simples dentro del alcance ordinario del vínculo: no entrega una imagen exacta ni coordenadas. Si necesita resolver una percepción incierta, usa 2d10 + 4; con dados de 5 y 6 obtiene 15, que se compara con la dificultad correspondiente.
+
+Si la exploradora quiere coordinar un ataque del Familiar, esa intervención significativa utiliza normalmente su Reacción mediante Acción Vinculada. Una nueva orden táctica compleja consume su Acción. La orden de vigilar no autoriza ataques gratuitos repetidos. Si ya gastó su Reacción, no puede utilizarla nuevamente para coordinar otra intervención.
+
+Un Guardián con VOL +2 y RES +3 tiene Defensa Mental 13 y Defensa Corporal 14. Un Místico con PER +3 usa +4 únicamente para advertir manifestaciones directamente perceptibles de su categoría de Resonancia; fuera de ella conserva +3. Advertir no equivale a identificar. Ninguno obtiene Maná o hechizos por elegir su perfil.
+
+Al terminar, comprobá que el coste de creación sea 3 PR, que exista un solo perfil inicial y que las elecciones especiales estén anotadas. El vínculo comienza en grado I y modo Autónomo; los desarrollos posteriores se consultan en el capítulo 14.
+
 ### Paso 6 — Equipo inicial, PEI y Reserva
 
 La preparación material utiliza **PEI 20 o = 2.000 c**. El PEI es presupuesto de creación, no dinero del personaje: no puede convertirse en PD, PR, Reserva ni efectivo posterior.
