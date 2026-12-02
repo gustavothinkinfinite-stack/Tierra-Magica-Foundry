@@ -19714,6 +19714,34 @@ nuevas vías de poder: títulos profesionales, patentes, contratos, riqueza merc
 servicio público. Un maestro ingeniero o sanador puede negociar de igual a igual con nobles menores.
 Esa movilidad genera tensión porque las instituciones antiguas no siempre reconocen con rapidez las
 nuevas formas de prestigio.
+
+### La pertenencia se construye
+
+Un personaje de Tierra Mágica no queda definido únicamente por el pueblo del que desciende. Una niña nacida en una ciudad industrial puede crecer entre cartas de navegación, talleres y familias de procedencias distintas; un adulto criado en una comunidad de montaña puede marcharse a estudiar a Lys o a trabajar en una explotación de la Liga. Es posible conservar una lengua familiar y adoptar las costumbres de otra localidad. Estos recorridos forman parte de la historia personal, no son excepciones al funcionamiento del mundo.
+
+| Dimensión de la identidad | Pregunta para construir el personaje |
+|---|---|
+| Ascendencia | ¿Qué características físicas, adaptaciones y relaciones mágicas le corresponden según su entrada de la Parte I? |
+| Origen | ¿Dónde y en qué circunstancias creció, y qué vínculos conserva con ese entorno? |
+| Trasfondo | ¿Qué experiencia, aprendizaje o actividad marcó su vida antes de la aventura? |
+| Cultura | ¿Qué costumbres aprendió, cuáles practica y cuáles cuestiona? |
+| Pertenencia política | ¿Qué relación mantiene con las autoridades, comunidades y obligaciones del lugar donde vive? |
+| Convicciones | ¿Qué causas, creencias y personas considera importantes? |
+
+Las tres primeras dimensiones remiten a las elecciones estructuradas de creación. Las restantes ayudan a interpretarlas y enriquecer la ficción, pero no añaden automáticamente beneficios, requisitos, idiomas, posiciones de autoridad ni puntos de desarrollo. La identidad cultural puede ser plural, y ninguna de las identidades descritas en este capítulo es una lista de comportamientos obligatorios.
+
+#### Lengua, oficio y memoria
+
+El Común de Concordia facilita el encuentro entre viajeros y comerciantes, pero no borra las lenguas regionales ni garantiza comprender un documento especializado. Un texto puede estar escrito en una lengua conocida y, aun así, exigir conocimientos de ingeniería, historia o magia para interpretarlo correctamente. De forma similar, un personaje con prestigio profesional puede resultar desconocido al cruzar una frontera. La reputación depende del contexto, de las personas que la reconocen y de lo que pueda demostrar.
+
+**Ejemplos de identidad posibles:**
+
+- Una persona de ascendencia enana criada en Verdelinde que trabaja como guía fluvial y conserva lazos familiares con una Holda. Su ascendencia no la obliga a dedicarse a la minería.
+- Una persona de ascendencia goblin nacida en Auraval que ha aprendido un oficio urbano y mantiene recuerdos familiares de tradiciones goblinoides. Su ascendencia no determina su posición política.
+- Una persona de ascendencia humana vinculada a un taller de Cobravia que viaja a Heliara por convicciones religiosas o razones profesionales. Su lugar de nacimiento no decide qué deidad venera.
+
+Estos ejemplos no incorporan personajes oficiales al canon. Muestran cómo las elecciones de la Parte I pueden convivir con las circunstancias de Edria. La pregunta más útil al presentar a una persona no es qué deben hacer todos los miembros de su pueblo, sino qué aprendió esa persona, qué desea y qué está dispuesta a defender.
+
 ## 10. Conflictos activos del presente
 La Guerra Fría del Cobre
 La Liga de Bronce y Valdoria compiten por controlar tarifas, patentes y rutas ferroviarias. Ninguna
@@ -19741,6 +19769,30 @@ Un pequeño número de autómatas avanzados ha mostrado conductas que sus constr
 explicar con facilidad. Los ingenieros hablan de patrones emergentes, algunos religiosos de posible
 alma y varios gobiernos de fraude o espionaje. No existe una respuesta canónica definitiva sobre
 conciencia artificial.
+
+### Conflictos para los personajes, no respuestas predeterminadas
+
+En 612 C. los seis conflictos descritos siguen abiertos. Su importancia reside en que pueden afectar tanto a quienes gobiernan como a quienes dependen de una ruta, un empleo o un hogar. Cada conflicto ofrece varias razones para intervenir y diferentes interpretaciones de los hechos. Ninguna aventura está obligada a resolverlo en su totalidad.
+
+| Conflicto | Problema que puede llegar a la mesa | Lo que debe permanecer abierto |
+|---|---|---|
+| Guerra Fría del Cobre | Investigación de una pérdida industrial, disputa por una patente o transporte comprometido. | La responsabilidad por un incidente concreto y su posible escalada dependen de la campaña. |
+| Disputa del Espinazo | Hallazgos bajo minas activas, acceso académico, financiación y reclamaciones de soberanía. | La propiedad de cada hallazgo, su finalidad antigua y los detalles de los acuerdos no se resuelven por anticipado. |
+| Fronteras Verdes | Protección de recursos o continuidad de obras que afectan a comunidades y territorios vinculados con espíritus. | No todos los partidarios de la industria ni todos sus opositores tienen intereses idénticos. |
+| Problema de los Umbrales | Indicios de pactos no autorizados o fenómenos de una frontera planar debilitada. | No se ratifica una causa única ni que una entidad sea responsable de todos los episodios. |
+| Carrera de Nacre | Competencia por rutas, testimonios, hallazgos y recursos de una expedición. | Continúa sin determinarse qué sucedió exactamente en la Crisis de Nacre de 598 C. |
+| Cuestión de los Autómatas | Una conducta inesperada plantea problemas para constructores, propietarios y observadores. | No se establece si los autómatas avanzados poseen Alma o conciencia. |
+
+#### El conflicto a escala humana
+
+Una amenaza comercial puede significar para un trabajador la pérdida de su sustento; una disputa por ruinas puede obligar a un grupo de mineros a suspender sus labores; una concesión ferroviaria puede dividir a vecinos por los beneficios y riesgos que cada uno anticipa. Presentar estas consecuencias permite comprender lo que está en juego sin convertir a toda una nación, especie o institución en antagonista.
+
+Cuando los personajes acepten un encargo, el Director de Juego puede presentar sus circunstancias mediante tres elementos: un hecho observable, una parte interesada y una incertidumbre significativa. Los testimonios posteriores permiten corroborar o cuestionar la primera explicación. Las consecuencias deberían depender de los actos de los personajes, la reacción de los actores implicados y la evolución de las circunstancias, no de un vencedor canónico fijado de antemano.
+
+**Situación ilustrativa:** en una explotación del Espinazo se interrumpen los trabajos al descubrir un complejo antiguo. Quienes sostienen el lugar quieren evitar una nueva pérdida de ingresos; los responsables de seguridad necesitan determinar si abrirlo es peligroso; una parte interesada en estudiarlo ofrece asistencia. Los personajes pueden recoger información, negociar condiciones o intervenir ante una amenaza inmediata. El desenlace no adjudica automáticamente todos los complejos a una potencia ni implica que el incidente haya ocurrido en la historia oficial.
+
+Es posible combinar conflictos cuando las dependencias establecidas lo justifiquen: un hallazgo puede necesitar transporte, capital y expertos de varias regiones. Esa relación no demuestra la existencia de una conspiración común detrás de los seis problemas.
+
 ## 11. Fronteras, ruinas y regiones peligrosas
 El Espinazo del Mundo
 Cordillera central que divide Edria de norte a sur. Contiene minas, ciudades de Kharum, glaciares,
@@ -19768,6 +19820,30 @@ Las Ciudades Hundidas
 Bajo varios lagos y estuarios se conocen restos urbanos anteriores a la Fractura. No todas pertenecen a
 la misma cultura. Algunas permanecen secas detrás de barreras inexplicables; otras solo son accesibles
 durante cambios de marea o fenómenos astronómicos.
+
+### Explorar lugares que aún no se comprenden
+
+Los territorios peligrosos de Tierra Mágica no son espacios vacíos. Pueden contener rutas utilizadas por habitantes locales, actividades económicas, restos de otras épocas y fenómenos que todavía no se han explicado. Una expedición no descubre necesariamente un lugar por primera vez cuando consigue llegar a él; puede estar recuperando una senda, contrastando una carta o entrando en un territorio conocido por otras comunidades.
+
+| Región | Aspecto que condiciona una expedición | Preparaciones pertinentes |
+|---|---|---|
+| Espinazo del Mundo | Montaña, túneles de extensión desconocida y estructuras antiguas. | Averiguar condiciones de acceso, estabilidad del terreno y posibilidades de retirada. |
+| Bosque de las Mil Voces | Alteraciones de percepción y mapas cuya fiabilidad cambia. | Contrastar información local, orientar el recorrido y prever cómo mantener contacto con el grupo. |
+| Mar de Nacre | Niebla, corrientes arcanas, islas emergentes y restos sumergidos. | Consultar cartas disponibles, elegir transporte apropiado y considerar contingencias marítimas. |
+| Desierto de Vidrio | Temperaturas nocturnas extremas, orientación difícil y reflejos anómalos. | Preparar suministros, refugio, medios de navegación y datos sobre corredores conocidos. |
+| Cinturón Flotante de Vigilia | Movimiento de ciertas islas y corrientes que afectan a la navegación aérea. | Contrastar observaciones recientes y determinar condiciones de aproximación y retirada. |
+| Ciudades Hundidas | Accesos condicionados por el agua, barreras o fenómenos temporales. | Identificar condiciones de entrada, equipo apropiado y alternativas para salir del lugar. |
+
+#### La incertidumbre también es información
+
+Una carta puede mostrar un camino observado anteriormente sin garantizar que continúe transitable. El relato de un habitante puede describir una amenaza real sin precisar su causa. Un vestigio puede pertenecer a una cultura antigua todavía no identificada. El valor de esas pistas aumenta cuando se comparan y se distinguen las observaciones directas de las suposiciones.
+
+Los peligros ambientales, encuentros, suministros y desplazamientos se resuelven con los procedimientos correspondientes de la Parte I. Los rasgos regionales no establecen por sí solos modificadores, dificultades, frecuencias de encuentros ni inmunidades. No se deben improvisar distancias o ubicaciones como si fueran datos ratificados del mapa maestro.
+
+**Situación ilustrativa:** una expedición alcanza una ruina del entorno de Nacre señalada en una carta anterior. Las condiciones de acceso difieren de las descritas en el documento; parte del grupo necesita permanecer en un punto seguro mientras otros consideran explorar. La aventura puede girar en torno a reconocer el entorno, decidir qué riesgos aceptar y recuperar información sin perder la retirada. No presupone quién construyó la ruina ni resuelve las causas de la Crisis de Nacre.
+
+Explorar también puede consistir en regresar con un informe fiable, preservar un hallazgo o reconocer que continuar resulta imprudente. No toda ruina debe convertirse en un combate ni toda expedición concluir con un artefacto recuperado.
+
 ## 12. Ley, guerra y diplomacia
 Leyes sobre magia
 La magia personal ordinaria no es ilegal por sí misma. Los estados regulan efectos, no la mera
@@ -19796,6 +19872,32 @@ gran escala.
 Estas prohibiciones no son una garantía moral; son normas jurídicas que a veces se violan. Su
 existencia permite investigaciones, tribunales, encubrimientos y conflictos diplomáticos como parte de
 las campañas.
+
+### Autoridad, competencia y responsabilidad
+
+Para comprender las relaciones jurídicas de Edria conviene distinguir capacidad, acreditación, autorización y responsabilidad. Una persona puede saber realizar una tarea sin estar habilitada para ejercerla en determinado lugar; puede disponer de una licencia sin tener derecho a utilizarla sobre bienes ajenos; y una intervención autorizada puede producir consecuencias que deban investigarse. Estos principios ayudan a interpretar el canon sin convertir todas las jurisdicciones en un único código legal.
+
+| Situación | Distinción relevante |
+|---|---|
+| Uso ordinario de magia personal | La capacidad mágica por sí sola no constituye un delito. Importan el efecto, el contexto y la legislación aplicable. |
+| Práctica profesional regulada | La certificación de competencia no equivale necesariamente al permiso para operar en cualquier territorio. |
+| Intervención urgente | Se deben considerar la necesidad, la proporcionalidad y las consecuencias, según las circunstancias y las normas locales. |
+| Investigación de pactos o entidades | El asesoramiento especializado es distinto de la potestad de clausurar un lugar o imponer medidas. |
+| Disputa entre poderes | La Mesa de Concordia permite negociar; no actúa como gobierno soberano de Edria. |
+| Violación de una prohibición de Concordia | La existencia de una norma permite investigar responsabilidades, no garantiza cumplimiento ni una pena universal. |
+
+Los personajes pueden encontrarse con autoridades civiles, militares, profesionales o religiosas. Sus funciones no son intercambiables. Un título gremial no concede mando sobre un ejército, y un contrato privado no transforma a su titular en magistrado. La identificación de la institución competente constituye una parte legítima de una investigación o negociación.
+
+#### Guerra y consecuencias
+
+La guerra contemporánea depende de rutas, abastecimiento, información, capacidad de reparación y atención de heridos. La presencia de armas de fuego y magia no significa que cada combatiente sea un canalizador ni que una fortificación quede obsoleta. Las operaciones militares involucran personas y bienes cuya protección puede condicionar decisiones estratégicas.
+
+En conflictos de campaña, la Parte I establece cómo se resuelven las acciones concretas de los personajes. Este capítulo no concede facultades militares, nuevas acciones, inmunidad jurídica ni excepciones al Maná, la Fatiga o la recuperación.
+
+**Situación ilustrativa:** una instalación empleada por población civil queda inutilizada durante una disputa. Los personajes pueden descubrir documentación, auxiliar a quienes necesitan atención o prestar testimonio sobre hechos observados. La investigación debe diferenciar un accidente, una actuación negligente y un acto deliberado sin presuponer cuál ocurrió. Si existen motivos para examinar una prohibición de Concordia, corresponde determinar su aplicación según los hechos y autoridades pertinentes.
+
+El derecho y la diplomacia son elementos de la ambientación capaces de generar aventuras; no son un procedimiento judicial exhaustivo. Cuando no exista una norma local fijada, el Director puede establecer cómo se desarrolla una situación en su campaña sin presentarla como legislación oficial de todo el continente.
+
 ## 13. Cómo se vive en Tierra Mágica
 La magia cotidiana
 Una persona corriente conoce la existencia de trucos, sanación menor, protección y lectura arcana,
@@ -19841,6 +19943,37 @@ Motivos habituales para una campaña
 cartografiadas.
 • Enfrentarse a conflictos laborales, sucesorios o gremiales donde ninguna facción es automáticamente
 enemiga.
+
+### Un día en Edria
+
+Al amanecer, una estación comienza a recibir viajeros y mercancías mientras un taller prepara sus herramientas. Cerca de un mercado, una boticaria ofrece sus conocimientos a personas que conocen la existencia de la magia, pero que también necesitan remedios, trabajo, comida y descanso. En una localidad apartada, la jornada depende de los caminos y de las personas capaces de atender problemas que en una gran ciudad podrían repartirse entre varios especialistas.
+
+Esta escena posible resume una característica central de Tierra Mágica: los cambios técnicos y arcanos conviven con las necesidades materiales ordinarias. La magia no elimina el valor de un oficio, la importancia del alimento ni el tiempo necesario para llegar de un sitio a otro. Las posibilidades se amplían cuando existen recursos adecuados, y vuelven a limitarse cuando falta infraestructura o personal capacitado.
+
+#### La diferencia entre vivir en una ciudad y vivir lejos de ella
+
+| Necesidad | En un centro urbano especializado | En una comunidad apartada |
+|---|---|---|
+| Obtener noticias | Puede haber correo frecuente y acceso a estaciones o servicios especializados. | Puede ser necesario esperar la llegada de viajeros o transportes. |
+| Aprender un oficio o disciplina | Existen más posibilidades de buscar talleres, instituciones o maestros. | El aprendizaje puede depender de personas concretas, tradiciones locales o desplazamientos. |
+| Recibir atención | Los hospitales y especialistas pueden ofrecer alternativas diferentes. | La atención disponible depende de los recursos y conocimientos locales. |
+| Reparar un dispositivo | Puede ser más fácil localizar profesionales y componentes. | A veces habrá que adaptar la solución o esperar suministros compatibles. |
+| Preparar un viaje | Los centros de intercambio pueden facilitar contratos, equipo y contactos. | La experiencia de quienes conocen el entorno puede resultar especialmente valiosa. |
+
+Estas diferencias son tendencias de escenarios posibles, no garantías de servicio ni categorías rígidas. Una ciudad también puede sufrir escasez y una comunidad apartada puede poseer conocimientos singulares.
+
+#### Familiares, convivencia y responsabilidad
+
+Un Familiar puede acompañar a una persona durante su vida cotidiana sin convertirse en instrumento de uso indiscriminado. Su naturaleza propia y el vínculo que mantiene con ella son parte de la relación. Una familia que busca ayuda ante una posible resonancia juvenil necesita distinguir los indicios de riesgo de una conclusión definitiva. No debe presumirse que todos los niños requieran un Vínculo Familiar, que un Cristal de Resonancia cree una criatura o que el vínculo pueda sustituirse fácilmente.
+
+Las capacidades, costes y procedimientos de los Familiares se encuentran en la Parte I. Su presencia en el mundo no altera los requisitos de creación y desarrollo de personajes ni proporciona un compañero adicional por defecto.
+
+#### De la vida ordinaria a la aventura
+
+Un aventurero puede comenzar su historia intentando cobrar un trabajo, encontrar a alguien, proteger una ruta, estudiar un fenómeno o auxiliar a una comunidad. No es imprescindible que posea un destino grandioso desde su aparición. La decisión inicial adquiere importancia por las consecuencias que tiene para las personas, los compromisos asumidos y las circunstancias que se descubren.
+
+**Ejemplo de inicio:** una persona que vuelve de una jornada de trabajo recibe noticias de que un transporte esperado no ha llegado. Alguien necesita sus suministros; otra persona dispone de información incompleta sobre el recorrido. El grupo tiene motivos para intervenir incluso antes de saber si existe una amenaza extraordinaria. Las acciones pueden resolverse mediante conversación, investigación, viaje o las reglas de resolución de la Parte I, según las decisiones de los personajes.
+
 ## 14. Registro de canon y límites de expansión
 Canon fijado por esta versión
 • El continente principal de juego se llama Edria y el presente es 612 C.
@@ -19885,6 +20018,40 @@ conflictos. Un director puede concentrarse en intriga urbana, exploración, guer
 comercio, religión o frontera. Lo importante es que cada historia se sienta parte del mismo mundo:
 antiguo, habitable, tecnológicamente cambiante, mágicamente real y todavía lleno de territorios que
 nadie comprende por completo.
+
+### Qué puede establecer una campaña
+
+El mundo de Tierra Mágica combina una base común con espacios que permiten historias originales. El canon no exige conocer de antemano cada localidad, habitante o acontecimiento futuro. Es posible crear un taller, una familia, una expedición o un problema local compatible con el mundo sin modificar sus fundamentos.
+
+| Tipo de afirmación | Tratamiento |
+|---|---|
+| Hecho ratificado | Se conserva lo establecido en el Manual Maestro. Una ampliación debe ser compatible con ese hecho. |
+| Tradición o testimonio interno | Se puede presentar como una creencia, recuerdo o explicación de alguien sin elevarlo automáticamente a verdad universal. |
+| Interpretación ilustrativa | Puede utilizarse como ejemplo para responder una situación, sin convertirse por sí sola en un hecho histórico oficial. |
+| Espacio deliberadamente abierto | Puede explorarse en una campaña; no queda resuelto para todo el mundo por una hipótesis local. |
+| Revisión expresa de canon | Si una propuesta contradice o sustituye un hecho vigente, debe tratarse como revisión documentada y no como mera ampliación. |
+
+Esta distinción es especialmente importante en relación con los Fundadores, la causa de la Fractura, la naturaleza última de las deidades y la posible existencia de Alma en máquinas. También protege la diferencia entre los siete Primordiales y las Cinco Luminarias, entre el origen de una ascendencia y las convicciones de sus integrantes, y entre el mapa ratificado y aquellas fronteras o detalles todavía no definidos.
+
+#### Comprobación de continuidad
+
+Antes de incorporar un elemento a una historia o ampliación editorial, conviene comprobar:
+
+- **Tiempo:** ¿es compatible con 612 C., las fechas establecidas y los períodos históricos aproximados?
+- **Lugar:** ¿respeta la geografía ratificada sin convertir una localización abierta en coordenadas definitivas?
+- **Sociedad:** ¿mantiene separadas ascendencia, cultura, ciudadanía, religión y profesión?
+- **Instituciones:** ¿distingue las competencias reales de las organizaciones y las autoridades?
+- **Magia y tecnología:** ¿respeta las fuentes, límites, requisitos y condiciones de uso de la Parte I?
+- **Naturaleza de la afirmación:** ¿queda claro si se trata de un hecho del canon, un relato interno, un ejemplo o una pregunta abierta?
+
+**Ejemplo:** un Director de Juego puede presentar a una comunidad que atribuye una ruina a los Fundadores. La comunidad y su creencia pueden formar parte de esa campaña, mientras que la identidad definitiva de los constructores permanece abierta. Si una ampliación pretende explicar universalmente el origen de los Fundadores, esa decisión requiere un tratamiento distinto en el registro de canon.
+
+### Cierre de la Parte II
+
+La Parte I describe cómo se crean y desarrollan los personajes, cómo actúan y cómo se resuelven sus decisiones. La Parte II proporciona el mundo en el que esas decisiones adquieren significado: relaciones históricas, rutas, ciudades, credos, poderes, instituciones y problemas todavía abiertos.
+
+Ambas partes se complementan. El detalle de una región o de una tradición no constituye por sí solo una regla adicional, y el resultado de una acción en una campaña no reescribe automáticamente la historia compartida de Edria. Este marco permite comenzar una historia sin esperar a que todas las incógnitas del mundo estén resueltas.
+
 Fin del Canon del Mundo v1.2
 
 # APÉNDICE — PROCEDENCIA DEL ARCHIVO NARRATIVO HISTÓRICO
