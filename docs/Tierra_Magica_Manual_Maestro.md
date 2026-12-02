@@ -7693,6 +7693,39 @@ Los siguientes perfiles utilizan **Armas a Distancia** y **AGI** para la tirada 
 Estos perfiles no poseen **Recarga** ni **Repetición** y no producen ataques adicionales. Tampoco convierten una Azagaya o Jabalina en una Lanza cuerpo a cuerpo gratuita: si un objeto se utiliza de otra forma, debe existir un perfil apropiado o resolverse como uso improvisado conforme a la ficción.
 
 
+#### Calcular un ataque con proyectiles convencionales
+
+Un explorador tiene AGI 3, FUE 2 y Armas a Distancia Entrenada (+2). Utiliza por separado cualquiera de estos seis perfiles, con el arma preparada, la munición o el objeto disponible, las manos necesarias y los demás requisitos cumplidos. Su bono de ataque es +5 (AGI 3 + Habilidad 2). La FUE 2 se añade al Daño, no al ataque, y no se aplica una segunda bonificación de FUE por utilizar un proyectil.
+
+| Arma | Alcance óptimo | Daño base | Daño bruto con FUE 2 | Daño tras Protección 2 |
+|---|---:|---:|---:|---:|
+| Honda | 12 | 3 | 5 | 3 |
+| Honda de guerra | 18 | 4 | 6 | 4 |
+| Fustíbalo | 25 | 5 | 7 | 5 |
+| Azagaya | 12 | 3 | 5 | 3 |
+| Jabalina | 10 | 4 | 6 | 4 |
+| Jabalina pesada | 8 | 5 | 7 | 5 |
+
+Los seis perfiles tienen Penetración 0. Supongamos un objetivo a 8 espacios de distancia, con Defensa 14 y Protección 2, sin cobertura, Reacciones ni otras mitigaciones; cada situación se resuelve independientemente. Con dados que sumen 9, el explorador obtiene 14 y alcanza la Defensa. Los daños de la última columna corresponden a impactos válidos, no se aplican si el ataque falla. Con dados que sumen 8, el total sería 13: fallaría con cualquiera de estos perfiles en las mismas condiciones.
+
+El Fustíbalo requiere ambas manos disponibles y la Jabalina pesada exige FUE mínima 1. El explorador tiene FUE 2, por lo que cumple este último requisito, pero la Habilidad de ataque no sustituye las manos ni el acceso físico al arma.
+
+#### Elegir según el alcance y los recursos
+
+Si el objetivo se encuentra a 15 espacios en una línea válida, la Honda de guerra (18) y el Fustíbalo (25) son los únicos de estos seis perfiles cuyo alcance óptimo tabulado cubre esa distancia. La Honda y la Azagaya tienen 12; la Jabalina 10; la Jabalina pesada 8. Que un alcance óptimo no cubra una distancia no establece por sí solo un alcance máximo, un modificador universal o un permiso de ataque ilimitado: comprobá la geometría y la regla aplicable antes de resolver la declaración.
+
+El Fustíbalo combina mayor alcance óptimo y Daño base que la Honda, pero requiere dos manos. La Jabalina pesada tiene mayor Daño base que la Jabalina ordinaria a cambio de menor alcance óptimo y un requisito de FUE. La comparación depende de la posición, equipo preparado y recursos disponibles, no sólo de la cifra de Daño.
+
+#### Ejemplo: munición frente a objetos arrojados
+
+Una viajera lleva una Honda de guerra preparada y tres proyectiles apropiados. Realiza un disparo válido con su Acción: tanto si impacta como si falla, consume un proyectil y conserva dos disponibles. La Honda sigue siendo su arma; no se descuenta una Honda por cada disparo. Cuando no tiene proyectiles accesibles y compatibles, no puede resolver otro disparo ordinario con ella.
+
+Otro personaje dispone de dos Jabalinas ordinarias y arroja una mediante su Acción. La Jabalina arrojada sale de su mano y le queda una sin lanzar. Para efectuar otro ataque necesita tener la segunda preparada y disponer de la intervención correspondiente, o recuperar la primera si la posición, tiempo y circunstancias lo permiten. Un fallo no devuelve automáticamente el objeto a la mano, y un impacto no garantiza que siga entero ni accesible. Si extraer o preparar la segunda Jabalina requiere una manipulación relevante, se aplica la regla de acceso al equipo de este capítulo, sin inventar una Acción gratuita.
+
+Ninguno de los seis perfiles tiene Recarga N. Eso significa que no se añade el coste específico de Acciones de Recarga que tienen las ballestas y ciertas armas de fuego; no elimina la necesidad física de preparar un nuevo proyectil u objeto. Tampoco permite encadenar disparos o lanzamientos adicionales con una sola Acción sin autorización expresa.
+
+Las propiedades Proyectil, Arrojadiza e Impactante no determinan por sí solos un bono de Penetración, un efecto de Derribo o una lesión automática. Se aplica el Tipo y Modo de Daño del perfil y la resolución ordinaria del impacto.
+
 ### Armas flexibles ligeras
 
 Cadena corta de combate, Látigo y Látigo reforzado usan **Armas Ligeras** y **AGI** para atacar. Los tres perfiles añaden **FUE al daño** porque así lo establece cada entrada.
