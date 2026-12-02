@@ -17,8 +17,9 @@ Orden del autor: 02-12-2026. Fuente oficial única: `docs/Tierra_Magica_Manual_M
 | DE-007 | I.19–I.22 | Economía, pueblos, pertenencia y transporte; auditoría digital archivada, referencias por nombre y reglas conservadas. | `6129a00e0297c1a65c2bcfbb516bca0e492d28d1` |
 | DE-008 | I.23–I.26 | Perfiles, dirección, cosmología y Eïra; auditoría Foundry archivada, referencias editoriales depuradas. | `f57cc912172404594c2f590a6ee0151ed0de7b1a` |
 | DE-009 | I.27–I.30 | Khorun, Varkor, Aster e Ilyr; referencias editoriales y denominación histórica archivadas; distinción entre mitos, reglas y tradiciones preservada. | `a3de252a522527879d7539a20c8eb4f7dd400ab8` |
+| DE-010 | I.31–I.34 | Nereth, Vaelun, Aurea y Nemor; referencias internas y especificaciones gráficas archivadas; doctrinas y límites mecánicos preservados. | `7be5e3033fc5da2b8dff251d58640858a06c620f` |
 
-- Progreso: 30 de 52 capítulos principales, más apertura.
+- Progreso: 34 de 52 capítulos principales, más apertura.
 - Archivo literal de origen: [DE-001_apertura_I.1-I.2.md](DE-001_apertura_I.1-I.2.md).
 - Blob anterior: `acb617c20bc1274fdee7b79d5b3a1375b3fd25f8`.
 - Blob posterior: `5fd8dc197568b7dc0bd816b9911fac7f9c768b82`.
@@ -50,4 +51,6 @@ Orden del autor: 02-12-2026. Fuente oficial única: `docs/Tierra_Magica_Manual_M
 - Blob origen: `03b84d0d057da8093cf060f7f10b666b26d873c7`; blob depurado: `66348ce35d38fed9b3f88abdea8eb0422bf5ccd5`. Lectura posterior idéntica; fuera del bloque intacto. Conservadas 142 filas de tablas, once perfiles y encuentros, siete Primordiales y cinco Luminarias. Sin cambios de reglas ni expansión de lore.
 - Archivo literal DE-009: [DE-009_I.27-I.30.md](DE-009_I.27-I.30.md).
 - Blob origen: `66348ce35d38fed9b3f88abdea8eb0422bf5ccd5`; blob depurado: `cc144e192aca34a8beff5e19bd28deac946db8b3`. Archivo literal y lectura posterior del Maestro idénticos a lo escrito; fuera del bloque intacto. 459 líneas revisadas; 27 sustituciones editoriales localizadas. Se mantienen las cuatro Virtudes, cinco Sendas, seis Alas, órdenes celestiales y distinción entre Caídos y Demonios. No se añaden reglas ni lore; las cuestiones no definidas se conservan como tales o se retiran del texto cuando son exclusivamente planes de desarrollo.
-- Próximo bloque: I.31–I.34.
+- Archivo literal DE-010: [DE-010_I.31-I.34.md](DE-010_I.31-I.34.md).
+- Blob origen: `cc144e192aca34a8beff5e19bd28deac946db8b3`; blob depurado: `d0b7fae3821a3b31f3de01b3886651a3b3988177`. Lectura posterior idéntica; fuera del bloque intacto. 695 líneas revisadas, 29 intervenciones localizadas. Se preservan los cinco estados de No Muerte, seis funciones demoníacas, Tres Obligaciones Ankar, cultos y símbolos de Aurea y Nemor. Especificaciones de reproducción visual conservadas en el archivo literal y en su referencia visual original; no se añaden reglas ni lore. Las cuestiones cosmológicas y jurídicas indeterminadas siguen sin solución universal.
+- Próximo bloque: I.35–I.38.
