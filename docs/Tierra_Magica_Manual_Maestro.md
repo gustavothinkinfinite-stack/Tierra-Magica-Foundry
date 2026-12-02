@@ -19340,6 +19340,30 @@ Ninguna potencia domina todos los recursos estratégicos. Valdoria controla ruta
 manufactura y puertos; Lysendra, conocimiento; Erelia, recursos vivos y fluviales; Solenar, corredores
 orientales y redes religiosas; Kharum, metales y pasos montañosos. La interdependencia sostiene la paz
 tanto como los tratados.
+
+### Las potencias desde la perspectiva de un viajero
+
+Las fronteras políticas de Edria no separan seis culturas herméticas. Una potencia puede albergar personas de distintas ascendencias, profesiones y convicciones. En una misma expedición pueden participar ciudadanos de varios estados; su procedencia no determina qué intereses defienden. La posición de un gobierno tampoco coincide necesariamente con la de sus comunidades, compañías o autoridades locales.
+
+| Potencia | Dónde se concentra su capacidad | Tensiones que pueden afectar a los personajes |
+|---|---|---|
+| Valdoria | Agricultura, caminos, administración y negociación entre Corona y autoridades territoriales. | Una autorización central puede requerir trámites locales; la defensa de un fuero puede entrar en conflicto con una obra de interés general. |
+| Liga de Bronce | Puertos, manufactura, crédito comercial y obras industriales. | Una interrupción en materias primas puede enfrentar a fabricantes, transportistas, trabajadores y comerciantes. |
+| Lysendra | Academias, investigación arcana, observación y documentación especializada. | La protección de conocimientos o las condiciones de investigación pueden entrar en tensión con la necesidad de atender una emergencia. |
+| Erelia | Navegación fluvial, botánica, alquimia medicinal y manejo de bosques. | Una nueva conexión comercial puede beneficiar a unas comunidades y amenazar los recursos o la autonomía de otras. |
+| Solenar | Corredores orientales, asistencia hospitalaria, mediación y redes religiosas. | Una ruta hacia un santuario puede plantear cuestiones de seguridad, obligaciones contractuales y jurisdicción sin que todos los cultos compartan una respuesta. |
+| Kharum | Ingeniería de montaña, minas, metalurgia y manufactura de precisión. | Una estructura antigua descubierta durante trabajos mineros puede colocar en conflicto seguridad, continuidad laboral e investigación. |
+
+La especialización de una potencia expresa su posición estratégica, no un monopolio absoluto. Puede haber un buen ingeniero en Erelia, una comunidad agrícola en la Liga o un templo importante en Lysendra. Su presencia no elimina las diferencias de escala, acceso y especialización descritas en este capítulo.
+
+#### Fronteras, representación y cooperación
+
+Para establecer la situación inicial de una aventura que involucre más de una potencia, conviene identificar quién controla físicamente el lugar, quién posee o administra los recursos afectados y quién tiene capacidad para aceptar un acuerdo. Esos actores pueden ser distintos. La Corona de Valdoria, el Directorio de la Liga, el Consejo de Rutas, el Sínodo y el Consejo de Martillos no deben tratarse como instituciones intercambiables: sus competencias proceden de sistemas políticos diferentes.
+
+El mapa maestro ratificado sirve como referencia para establecer la procedencia y las conexiones geográficas. No deben deducirse fronteras exactas, distancias ni recorridos no establecidos a partir de la tabla de especializaciones. En particular, la ubicación aprobada de Lysendra no determina todavía la geometría del lago Lys.
+
+**Situación de juego:** si se interrumpe el transporte de carbón de montaña hacia talleres costeros, una empresa puede contratar a los personajes para averiguar si falla una instalación, falta un repuesto o existe una disputa contractual. La intervención no exige identificar de entrada a un estado enemigo. El problema puede repercutir en empleos, abastecimiento y relaciones diplomáticas, según su alcance. Es un ejemplo posible, no un nuevo incidente de la cronología.
+
 ## 5. Ciudades canónicas
 Ciudad Estado Identidad y función
 Auraval Valdoria Capital diplomática construida en
@@ -19403,6 +19427,36 @@ Movilidad dentro de las ciudades
 Carros, animales de tiro, ascensores de contrapeso, tranvías de cable y pequeños sistemas de vapor
 comparten las calles. Los dispositivos arcanos de transporte son caros y especializados. La mayoría de
 la población se desplaza por medios mundanos mejorados, no mediante teletransporte cotidiano.
+
+### Una ciudad es una red de actividades
+
+La identidad urbana se percibe en lo que hacen sus habitantes y en la relación entre sus espacios. Al llegar, un viajero necesita orientarse, conseguir alojamiento, acceder a servicios y saber ante quién responde por sus actos. Las instalaciones que caracterizan a cada ciudad también generan trabajos, controles, conflictos y oportunidades.
+
+| Ciudad | Primera impresión y actividad característica | Posibles motivos de visita |
+|---|---|---|
+| Auraval | Terrazas, puentes, estaciones y edificios diplomáticos. | Consultar archivos, negociar representación o tramitar un asunto entre jurisdicciones. |
+| Cobravia | Muelles, talleres, grúas y movimiento continuo de mercancías. | Conseguir componentes, investigar una avería o preparar un transporte marítimo. |
+| Lys | Bibliotecas, torres arcanas y observación de fenómenos antiguos. | Contrastar testimonios, estudiar una muestra o buscar un especialista. |
+| Verdelinde | Canales, muelles y grandes árboles junto a espacios de intercambio. | Encontrar reactivos, guías fluviales o conocimiento botánico. |
+| Heliara | Santuarios, plazas claras, hospitales y caravasares. | Preparar una peregrinación, solicitar asistencia o localizar mediadores. |
+| Kar-Dur | Fortaleza, fundiciones y conexiones ferroviarias con el interior de la montaña. | Obtener piezas de precisión, estudiar problemas mineros o preparar una incursión subterránea. |
+| Nacariel | Bahía protegida, comercio oceánico y documentación de rutas. | Contratar cobertura de riesgo, comparar cartas náuticas o reunir una expedición. |
+| Vigilia Alta | Torre astronómica y actividad asociada a la navegación aérea. | Buscar pilotos, consultar registros de observación o preparar un viaje en dirigible. |
+| Risco de Ceniza | Actividad minera y presencia de compañías y vigilantes privados. | Investigar un accidente, una concesión o un hallazgo. |
+| Puerto Umbral | Tránsito hacia regiones exteriores y convivencia de intereses comerciales y exploratorios. | Contratar transporte, reunir información o abastecerse antes de salir de las rutas seguras. |
+
+Los motivos de visita describen escenas posibles: no garantizan permisos, servicios disponibles a toda hora, nombres de establecimientos ni localización de barrios concretos.
+
+#### Preparar una escena urbana
+
+1. Seleccionar un espacio relacionado con la función de la ciudad: un hospital, muelle, archivo, mercado o taller, cuando corresponda a la ficción.
+2. Determinar qué personas utilizan ese espacio y qué necesitan conservar, obtener o proteger.
+3. Identificar el obstáculo: distancia, tiempo, información incompleta, autorización, coste o peligro.
+4. Distinguir la autoridad competente de la persona que posee la información o los recursos.
+5. Resolver las intervenciones con la Parte I cuando el resultado sea incierto y relevante.
+
+Una visita a Cobravia no requiere que todos los barrios tengan fábricas. De igual modo, la importancia de los hospitales de Heliara no convierte cada edificio en un santuario. Los elementos característicos orientan el ambiente sin sustituir la diversidad de una ciudad habitada. Las ciudades libres no se consideran potencias mayores adicionales; Risco de Ceniza sigue oficialmente bajo Valdoria y la condición fronteriza de Puerto Umbral no establece por sí sola su soberanía.
+
 ## 6. Gremios, órdenes e instituciones
 Colegio de Ingenieros de la Segunda Forja
 Organización transnacional que certifica ingenieros, inspectores de calderas y diseñadores de sistemas
@@ -19434,6 +19488,29 @@ No es un ejército nacional, sino una red de escoltas, guías y contratistas con
 toda Edria. Sus miembros protegen caravanas, trenes, expediciones y convoyes. Aventureros
 independientes suelen comenzar aquí porque la Compañía reconoce experiencia de campo aunque
 carezca de títulos nobles.
+
+### Instituciones como interlocutores
+
+Un gremio, orden o consorcio puede facilitar conocimientos, contactos y actividades especializadas sin representar automáticamente al estado donde actúa. Su reconocimiento profesional y su capacidad jurídica son cuestiones distintas. Una certificación puede acreditar competencia sin conceder acceso irrestricto a una instalación, y un contrato puede autorizar un trabajo sin conferir potestad policial.
+
+| Institución | Qué puede aportar según su actividad | Límite que debe respetarse |
+|---|---|---|
+| Colegio de Ingenieros de la Segunda Forja | Inspección, acreditación y conocimiento de sistemas integrados. | El sello profesional no sustituye los permisos de la jurisdicción. |
+| Hermandad de Cartógrafos del Horizonte | Comparación de rutas, cartas históricas e información de exploración. | Las cartas más precisas pueden no estar disponibles; un mapa no garantiza seguridad ni paso libre. |
+| Círculo de Sanadores de la Lámpara Blanca | Asistencia médica, restauración y conocimientos de tratamiento. | El consentimiento y la distinción entre tratamiento y curación mágica siguen siendo relevantes. |
+| Consorcio de Acumuladores | Acceso a proveedores, reguladores y componentes normalizados. | Su posición comercial no lo convierte en fabricante único ni en autoridad universal. |
+| Orden del Umbral Sereno | Evaluación de pactos, entidades y lugares sellados. | Una clausura requiere autoridad estatal; sus facultades fuera de Solenar dependen de convenios. |
+| Liga de Maestros Artesanos | Peritajes, formación y conocimientos de manufactura especializada. | Una marca de calidad no garantiza que cualquier reparación sea posible ni que todos los talleres compartan planos. |
+| Compañía de Rutas Libres | Guías, escoltas, conexiones para expediciones y trabajo contractual. | No es un ejército nacional y sus cartas de operación no equivalen a inmunidad. |
+
+#### Encargos y relaciones profesionales
+
+Cuando una institución interviene en una aventura, el contrato o acuerdo debe tener un objeto inteligible: qué se pretende conseguir, qué recursos se ofrecen, a quién debe entregarse el resultado y qué responsabilidades asumen las partes. Los personajes pueden negociar sus condiciones o rechazar el encargo; la pertenencia a una organización no les concede por defecto beneficios mecánicos, rango, salarios ni equipo adicional.
+
+Las instituciones permiten además generar conflictos que no son guerras entre estados. Una perita puede estar interesada en la seguridad de una máquina mientras el propietario quiere reanudar la producción. Una expedición puede necesitar datos reservados de la Hermandad, o un taller puede negarse a entregar planos que considera propios. Las personas de una misma organización pueden discrepar sobre cómo aplicar sus objetivos.
+
+**Situación de juego:** una compañía ha contratado una escolta para transportar un acumulador. Si el equipo llega dañado, sus integrantes pueden recurrir a un técnico del Colegio, al proveedor o a las autoridades pertinentes, según su función y los términos del contrato. Ninguno tiene por definición acceso a toda la información. El encargo puede convertirse en una investigación con testigos, documentación y decisiones sobre la seguridad de terceros.
+
 ## 7. Magia, religión y cosmología social
 La Trama
 La palabra “Trama” es el término común para describir el conjunto de relaciones entre alma, ambiente,
@@ -19510,6 +19587,38 @@ Límites religiosos
 Ninguna iglesia puede crear Maná ilimitado, resucitar de forma rutinaria a los muertos o eliminar
 todas las consecuencias de una lesión grave. Los milagros poderosos existen, pero son excepcionales,
 condicionados y políticamente significativos. La muerte conserva peso social y narrativo.
+
+### La religión vivida y el conocimiento de la magia
+
+La coexistencia de las cuatro fuentes de magia no implica que todas sigan los mismos procedimientos. La Trama ofrece un vocabulario común para describir relaciones y fenómenos, mientras las reglas de la Parte I establecen cómo funciona cada intervención en juego.
+
+| Fuente | Pregunta útil para comprender una situación |
+|---|---|
+| Alma (magia personal) | ¿Qué puede realizar el practicante con su formación y recursos personales? |
+| Ambiental | ¿Qué condiciones del lugar, material o fenómeno resultan relevantes? |
+| Divina | ¿Qué relación, dominio o juramento sostiene la práctica? |
+| Externa | ¿Qué entidad, pacto o vínculo interviene y qué condiciones tiene? |
+
+La identificación de una fuente no concede automáticamente acceso a su magia ni demuestra una teoría completa sobre su naturaleza. Las personas del mundo pueden discrepar incluso ante fenómenos observables. Una investigación distingue las manifestaciones comprobadas de las interpretaciones de quienes las estudian.
+
+#### Los cultos y las personas
+
+La existencia de los Doce como Panteón Central no obliga a todas las personas a conocerlos del mismo modo, pertenecer a una iglesia o establecer un Vínculo Divino. Un origen cosmológico no equivale a una devoción personal. La invocación cultural de una deidad, la participación en un rito y el uso efectivo de magia Divina son hechos diferentes.
+
+| Interés o circunstancia | Luminaria cuyos ámbitos pueden resultar pertinentes |
+|---|---|
+| Renovación, protección del hogar o valor ante una amenaza | Aurea |
+| Custodia de la memoria, ancestros y tumbas | Nemor |
+| Acuerdos, intercambio y registros | Oria |
+| Viajes, cambios o navegación ante la incertidumbre | Vael |
+| Sueño, secretos y límites entre mundos | Selene |
+
+Esta tabla presenta asociaciones de ámbitos, no competencias exclusivas ni beneficios de juego. Un devoto de Vael no queda obligado a realizar todos sus viajes de una manera determinada. Nemor, relacionado con muerte y memoria, no se convierte en otra denominación de Vaelun. Vael y Vaelun tampoco son la misma deidad. Los cultos de las Luminarias y las tradiciones de los Primordiales se desarrollan en sus capítulos correspondientes de la Parte I.
+
+En una escena religiosa se deben distinguir la convicción del personaje, los medios de su comunidad, las capacidades efectivamente disponibles y la autoridad legal que corresponda. La pertenencia religiosa de una persona no decide por sí sola su moral ni sus alianzas.
+
+**Situación de juego:** tras hallar una cámara sellada, un investigador puede intentar caracterizar sus fenómenos; un religioso puede reconocer relaciones con determinados ámbitos divinos, y un habitante del lugar puede conservar una tradición sobre ella. Estos testimonios pueden complementarse sin demostrar automáticamente qué entidad creó la cámara. Si se necesita una operación arcana concreta, se emplean sus requisitos y límites de la Parte I.
+
 ## 8. Tecnología, comercio y vida material
 Nivel tecnológico
 La tecnología civil de Edria corresponde a una industrialización temprana desigual. Hay zonas con
@@ -19543,6 +19652,36 @@ Comercio estratégico
 • Reactivos alquímicos: Erelia y varios archipiélagos exportan sustancias raras.
 • Planos y fórmulas: conocimiento protegido por gremios, academias y estados.
 • Cartas de ruta: un mapa fiable puede valer tanto como una carga de mercancías.
+
+### Infraestructura, abastecimiento y trabajo
+
+En Edria existe una diferencia decisiva entre disponer de una tecnología y poder emplearla de manera fiable. Una estación, una caldera o un sistema arcano integrado no funcionan únicamente gracias al diseño: requieren insumos, mantenimiento, operadores y condiciones adecuadas. La interdependencia material permite que un problema localizado tenga consecuencias económicas o sociales más amplias.
+
+| Actividad | Dependencias relevantes | Consecuencia posible de una interrupción |
+|---|---|---|
+| Producción industrial | Energía, agua, metal, repuestos y personal especializado. | Reducción temporal de producción o necesidad de reorganizar el trabajo. |
+| Transporte ferroviario | Vías transitables, locomotoras, combustible y mantenimiento. | Retrasos, desvíos y dificultades de aprovisionamiento. |
+| Navegación aérea | Nave compatible con la tarea, tripulación, mantenimiento y condiciones de vuelo. | Cancelación o modificación de un trayecto y necesidad de recurrir a otras rutas. |
+| Operaciones con acumuladores | Capacidad, Caudal y Estabilidad adecuados al uso previsto. | Limitación de servicio o necesidad de revisión técnica. |
+| Uso de autómatas | Modelo apto para la tarea y medios de operación y mantenimiento. | Sustitución temporal del trabajo, reparación o imposibilidad de completar una operación especializada. |
+| Comercio especializado | Bienes, documentación, acuerdos y logística. | Cambios de disponibilidad, competencia por proveedores y renegociación. |
+
+La Estabilidad no debe confundirse con una cantidad de energía almacenada; tampoco una Capacidad elevada garantiza un Caudal suficiente. Para valores, cálculos y procedimientos se aplican los apartados de Ingeniería y dispositivos de la Parte I. El presente apartado explica por qué esas diferencias importan a habitantes, comerciantes y autoridades.
+
+#### Escala y vida material
+
+La presencia de un corredor ferroviario no implica que cada asentamiento tenga estación; una red industrial importante puede depender de talleres manuales situados lejos de los grandes centros. Los personajes pueden encontrar medios tradicionales y modernos en una misma región. La elección depende de disponibilidad, propósito, condiciones locales y costes según las reglas aplicables.
+
+Las armas de fuego tampoco han eliminado las armas tradicionales. Su presencia en una ciudad o unidad militar no concede acceso automático a modelos repetidores ni sustituye las reglas de competencia, adquisición y mantenimiento.
+
+La cuestión del Alma de los autómatas avanzados permanece abierta. Una máquina puede mostrar conductas difíciles de explicar sin que eso demuestre por sí solo conciencia, personalidad jurídica o una naturaleza espiritual. Distinguir lo observado de su interpretación permite investigar ese conflicto sin resolverlo prematuramente.
+
+#### Del abastecimiento a la aventura
+
+Una expedición hacia una región apartada puede necesitar diferentes medios de transporte para sus distintos tramos, materiales de reparación, conocimientos locales y provisiones suficientes. Un contrato para recuperar mercancías puede exigir decidir entre reparar un mecanismo, buscar otra vía o negociar ayuda. Antes de asignar cifras, debe comprobarse qué bienes y servicios están realmente disponibles; las reglas de equipo, economía, viajes y fabricación aportan los procedimientos pertinentes.
+
+**Ejemplo ilustrativo:** una localidad dependiente de una instalación de bombeo pierde parte de su suministro. El equipo descubre que hay energía almacenada, pero la entrega requerida no se sostiene en las condiciones presentes. Un informe técnico, la búsqueda de una pieza compatible o una solución provisional pueden formar parte de la aventura. La descripción no presupone el valor del acumulador ni modifica las reglas de ingeniería; tampoco obliga a que exista una conspiración tras cada avería.
+
 ## 9. Pueblos, culturas y pertenencia
 Tierra Mágica no vincula automáticamente cultura, nación y especie. Las grandes ciudades son
 diversas, las fronteras han cambiado muchas veces y familias enteras han migrado siguiendo guerras,
