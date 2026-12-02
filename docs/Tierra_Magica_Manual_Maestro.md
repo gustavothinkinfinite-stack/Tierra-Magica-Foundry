@@ -15444,9 +15444,9 @@ El asterisco de un constructo indica que su “Defensa Mental” representa sól
 
 Un Troll dominante puede incluir Barrido, empuje reactivo, descarga y dos Reacciones entre turnos propios cuando su perfil lo especifique. Esas Reacciones siguen sin poder repetirse sobre el mismo disparador salvo capacidad expresa.
 
-### Estado editorial de los perfiles de referencia
+### Cómo completar los perfiles de referencia
 
-La tabla anterior reúne **11 perfiles de referencia**, no once fichas exhaustivas de criatura. Se deben conservar sus valores publicados sin completar por inferencia los campos contextuales o las capacidades no detalladas:
+La tabla anterior reúne **11 perfiles de referencia**, no once fichas exhaustivas de criatura. Antes de dirigir una escena, concretá los campos abiertos sin atribuir capacidades que el perfil no define:
 
 - **Civil:** «Ataque principal: Contextual» no fija una tirada, arma ni Daño universal. Requiere concretar la situación o una ficha de encuentro.
 - **Soldado:** «Marcial +5, daño 7–8, Pen 1» es un intervalo de referencia; una ficha cerrada debe identificar el armamento y el Daño concretos antes de utilizar ese ataque.
@@ -15454,11 +15454,11 @@ La tabla anterior reúne **11 perfiles de referencia**, no once fichas exhaustiv
 - **Troll dominante:** Barrido, empuje reactivo, descarga y dos Reacciones están formulados como posibilidades condicionales; no se atribuyen automáticamente todas esas capacidades a cada troll ni se inventan sus disparadores o efectos.
 - **Centinela de Bronce:** «Defensa Mental 12*» mantiene la restricción de aplicabilidad indicada en la nota del constructo; no debe convertirse en una mente biológica ordinaria por defecto.
 
-**Criterio de cierre editorial:** cada ejemplo que se presente como adversario «listo para jugar» debe precisar las elecciones que su tabla deja abiertas y remitir a las reglas vigentes para efectos, acciones y recursos. Este inventario documenta lagunas de presentación y **no modifica estadísticas, concede capacidades ni crea reglas nuevas**.
+Antes de utilizar un adversario, definí las elecciones que su perfil deja abiertas y consultá las reglas de sus acciones y recursos.
 
-### Encuentros de referencia listos para dirigir (sin nuevas reglas)
+### Once encuentros de referencia
 
-Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de PNJ y criaturas. Los encuentros 10 y 11 añaden **elecciones explícitas de ejemplo**, delimitadas como tales y no como variantes universales ratificadas. Las situaciones narrativas son ejemplos, no acontecimientos canónicos de Edria. **Cuando existe un ataque declarado**, se resuelve mediante la regla universal **2d10 + bono de Ataque contra Defensa**; el daño sólo se aplica después de acertar, con la Protección y Penetración correspondientes. El encuentro civil no tiene ataque numérico fijado. No se asignan capacidades especiales no escritas.
+Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de PNJ y criaturas. Los encuentros 10 y 11 concretan algunas elecciones propias de esas escenas, sin convertirlas en características universales. Las situaciones narrativas son ejemplos, no acontecimientos canónicos de Edria. **Cuando existe un ataque declarado**, se resuelve mediante la regla universal **2d10 + bono de Ataque contra Defensa**; el daño sólo se aplica después de acertar, con la Protección y Penetración correspondientes. El encuentro civil no tiene ataque numérico fijado. No se asignan capacidades especiales no escritas.
 
 **Encuentro 1 — Bandido en una ruta comercial.** Un salteador intenta detener a los viajeros y exigirles que abandonen parte de la carga. Puede comenzar a distancia con arco corto o acercarse y usar espada corta; no obtiene ataques adicionales ni usa ambas armas simultáneamente por figurar las dos en su perfil.
 
@@ -15473,7 +15473,7 @@ Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de P
 
 **Resolución de ejemplo:** si declara un ataque con espada corta, tira 2d10 + 4 contra la Defensa del objetivo; si acierta, aplica Daño 6 antes de mitigación. La rendición, retirada o negociación dependen del desarrollo de la escena y no requieren una regla especial del bandido.
 
-**Encuentro 2 — Guardia en un acceso fortificado.** Un guardia protege la entrada de un puesto y exige autorización para pasar. En caso de conflicto, utiliza su lanza conforme al perfil ya publicado. La negociación previa no concede modificadores automáticos al combate.
+**Encuentro 2 — Guardia en un acceso fortificado.** Un guardia protege la entrada de un puesto y exige autorización para pasar. En caso de conflicto, utiliza su lanza conforme al perfil de referencia. La negociación previa no concede modificadores automáticos al combate.
 
 | Campo | Valor |
 |---|---|
@@ -15517,9 +15517,9 @@ Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de P
 | Defensa / Corporal / Mental / Maniobra | 16 / 14 / 14 / 17 |
 | Protección | 3 |
 | Movimiento / Iniciativa | 6 / +4 |
-| Ataque principal publicado | Ataque +7; Daño 8; Pen 1 |
+| Ataque principal | Ataque +7; Daño 8; Pen 1 |
 
-**Resolución de ejemplo:** el ataque válido se resuelve con 2d10 + 7 contra Defensa; al acertar causa Daño 8, Penetración 1. El equipo físico y su compatibilidad narrativa se deberán definir en la escena sin deducir nuevas propiedades, Técnicas o acciones del bono genérico publicado.
+**Resolución de ejemplo:** el ataque válido se resuelve con 2d10 + 7 contra Defensa; al acertar causa Daño 8, Penetración 1. El equipo físico y su compatibilidad narrativa se deberán definir en la escena sin deducir nuevas propiedades, Técnicas o acciones del bono genérico.
 
 **Encuentro 6 — Tirador en un puesto de vigilancia.** Un tirador mantiene línea de visión desde una posición protegida. El Director determina alcance y cobertura de acuerdo con las reglas generales, sin conceder Ventaja por la mera descripción del puesto.
 
@@ -15557,7 +15557,7 @@ Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de P
 
 **Resolución de ejemplo:** el Director describe los riesgos del entorno; los personajes pueden ayudar mediante acciones permitidas por las reglas generales. Si se produce un ataque contra el civil, se utiliza su Defensa 12 y Protección 0. **No** se realiza una tirada de ataque «civil» inventada: para convertirlo en combatiente deberá identificarse un arma y un procedimiento aplicables en una ficha concreta.
 
-**Encuentro 9 — Troll dominante defendiendo un desfiladero.** Un troll intercepta a quienes cruzan su territorio. Este ejemplo emplea **sólo sus dos ataques ordinarios publicados**, sin activar las capacidades adicionales cuya definición sigue condicionada al perfil particular.
+**Encuentro 9 — Troll dominante defendiendo un desfiladero.** Un troll intercepta a quienes cruzan su territorio. Este ejemplo emplea **sólo sus dos ataques ordinarios**, sin activar las capacidades adicionales cuya definición sigue condicionada al perfil particular.
 
 | Campo | Valor |
 |---|---|
@@ -15570,7 +15570,7 @@ Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de P
 
 **Resolución de ejemplo:** cuando el ataque elegido es físicamente válido, tira 2d10 + 7 contra Defensa; un impacto de Garra causa Daño 9, Pen 1, o un impacto de Martillo causa Daño 11, Pen 2. Que el perfil incluya dos opciones **no** concede dos ataques por Acción. **Barrido, empuje reactivo, descarga y dos Reacciones** no se incorporan en este encuentro básico: requieren perfiles específicos que fijen su funcionamiento.
 
-**Encuentro 10 — Soldado defendiendo una barricada (opción editorial no universal).** La tabla canónica indica «Marcial +5, daño 7–8, Pen 1»; para demostrar una resolución concreta, **este encuentro elige Daño 7**, que ya pertenece a ese intervalo. Esta elección pertenece exclusivamente al ejemplo: no fija el daño de todos los soldados ni permite deducir qué arma porta. La ficha de un soldado plenamente equipado deberá identificar el arma y justificar sus propiedades.
+**Encuentro 10 — Soldado defendiendo una barricada.** El perfil de referencia indica «Marcial +5, daño 7–8, Pen 1»; para demostrar una resolución concreta, **este encuentro elige Daño 7**, que ya pertenece a ese intervalo. Esta elección pertenece exclusivamente al ejemplo: no fija el daño de todos los soldados ni permite deducir qué arma porta. La ficha de un soldado plenamente equipado deberá identificar el arma y justificar sus propiedades.
 
 | Campo | Valor |
 |---|---|
@@ -15581,9 +15581,9 @@ Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de P
 | Ataque marcial de este ejemplo | Ataque +5; Daño 7; Pen 1 |
 | Perfil canónico de referencia | Marcial +5; Daño 7–8; Pen 1 |
 
-**Resolución de ejemplo:** si la posición y el equipo de la escena permiten ese ataque marcial, tira 2d10 + 5 contra Defensa; en caso de impacto, aplica Daño 7, Pen 1. No se adjudican alcance, recarga, propiedades, Técnicas ni ataques adicionales por inferencia. **Bloqueo de ficha definitiva:** concretar arma y equipo antes de incorporar una variante de Soldado al Compendio.
+**Resolución de ejemplo:** si la posición y el equipo de la escena permiten ese ataque marcial, tira 2d10 + 5 contra Defensa; en caso de impacto, aplica Daño 7, Pen 1. No se adjudican alcance, recarga, propiedades, Técnicas ni ataques adicionales por inferencia.
 
-**Encuentro 11 — Canalizador hostil en una cámara de vigilancia (opción editorial no universal).** La tabla canónica indica Maná 15, Canalización +6 y Protección 0–1, pero no fija Disciplina, hechizos conocidos ni valor de Protección concreto. Como **elección exclusiva de este ejemplo** se utiliza Protección 0 y se propone que el PNJ **conozca Evocación** y los hechizos existentes **Luz Arcana** y **Barrera Cinética**. Estas elecciones no constituyen un repertorio universal de canalizadores hostiles ni modifican las reglas de adquisición de hechizos.
+**Encuentro 11 — Canalizador hostil en una cámara de vigilancia.** La tabla canónica indica Maná 15, Canalización +6 y Protección 0–1, pero no fija Disciplina, hechizos conocidos ni valor de Protección concreto. Como **elección exclusiva de este ejemplo** se utiliza Protección 0 y se propone que el PNJ **conozca Evocación** y los hechizos existentes **Luz Arcana** y **Barrera Cinética**. Estas elecciones no constituyen un repertorio universal de canalizadores hostiles ni modifican las reglas de adquisición de hechizos.
 
 | Campo | Valor |
 |---|---|
@@ -15598,28 +15598,6 @@ Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de P
 **Resolución de ejemplo:** con los requisitos de Método Directo y hechizo conocido satisfechos, Luz Arcana consume 2 Maná y produce únicamente la iluminación descrita; no detecta ni ciega. Si el canalizador dispone de su Reacción y recibe un ataque válido, puede gastar 3 Maná en Barrera Cinética para elevar su Defensa normal de 13 a **15 únicamente contra ese ataque**. No altera su Defensa Mental ni Corporal y no conserva el bono para ataques posteriores. Con ambas activaciones, si son válidas y se producen, su Maná pasa de 15 a 10.
 
 **Límites del ejemplo mágico:** no se inventa un Atributo de lanzamiento ni se convierte «Canalización +6» en una tirada universal para otros hechizos. Este encuentro no define ataque ofensivo mágico ni autoriza lanzar hechizos no elegidos. La ficha específica de un canalizador combativo deberá concretar Fuente, Disciplina, hechizos, Atributo de lanzamiento cuando corresponda, competencia y requisitos.
-
-**Alcance del cierre:** hay once **ejemplos de encuentro**, uno por perfil de referencia, pero **no once fichas técnicas completas ni once entradas nuevas de Compendio**. Civil permanece sin ataque universal; Soldado tiene una elección de Daño sólo para su ejemplo; Canalizador hostil utiliza una selección ejemplificativa de hechizos y Protección; Troll dominante sólo emplea ataques ordinarios; Veterano y Centinela conservan campos abiertos. Cada adaptación al runtime requiere resolver esos campos de forma explícita, no por inferencia.
-
-
-### Conciliación documental con el compendio Foundry VTT
-
-**AUDITADO EN CÓDIGO FUENTE · NO EQUIVALE A PRUEBA DE EJECUCIÓN EN FOUNDRY.** El catálogo `scripts/catalog/npc-catalog.mjs` define los **11 perfiles de referencia** de este capítulo como documentos de Actor tipo `npc`, conservando sus cifras y las incertidumbres relevantes. `tools/build-packs.mjs` incorpora esos perfiles al compendio de Actores `bestiary`, declarado en `system.json`.
-
-La implementación existente no obliga a crear desde cero esos once Actores. Mantiene expresamente:
-
-- Civil sin ataque cuantificado;
-- Soldado con el intervalo de Daño 7–8, sin seleccionar unilateralmente un valor;
-- Canalizador hostil con Maná 15, Canalización +6 y Protección posible 0–1, **sin** adjudicarle hechizos por defecto;
-- Centinela de Bronce sin un valor numérico de Defensa Corporal inventado;
-- Troll dominante sin activar capacidades o Reacciones especiales opcionales por su mero nombre.
-
-El archivo `test/bestiary.test.mjs` contiene pruebas automatizadas que comprueban cantidad de perfiles, valores derivados, defensa no aplicable del Centinela, incertidumbres del Canalizador, opciones condicionales del Troll, interfaz de ataque NPC y enlazado de arte. **Validación automatizada comprobada:** el flujo `Validate` de GitHub Actions [ejecución 44236019982](https://github.com/gustavothinkinfinite-stack/Tierra-Magica-Foundry/actions/runs/44236019982) terminó en **success** para el commit `4b126772d10a50c252950b35c7715822db1d09c0` (2026-11-18). La definición `.github/workflows/validate.yml` ejecuta `npm run audit:crafting` y `npm run validate` (compilación de compendios, chequeos y pruebas). Este resultado confirma el éxito del pipeline para ese commit; no sustituye una prueba interactiva de Foundry VTT.
-
-El mismo proceso de compilación incluye **12 Actores adicionales de diseño original**: `original-bestiary.mjs` (1), `eidolon-manivoro.mjs` (1), `approved-creatures-v1.mjs` (5) y `approved-creatures-v2.mjs` (5). Las fichas de diseño original no se confunden con los once perfiles del Manual Maestro ni ascienden automáticamente a canon por estar empaquetadas; su estado requiere control editorial explícito. El total previsto por las cinco fuentes de construcción es **23 Actores**. La compilación forma parte del pipeline de validación que superó la ejecución antes citada; sigue pendiente inspeccionar el contenido del paquete en una instalación de Foundry VTT.
-
-**Pendiente de cierre técnico:** verificar que el compendio generado abra correctamente en una instalación compatible de Foundry, comprobar tiradas/recursos/efectos en escenas y revisar que los estados de canon o propuesta sigan identificables dentro del paquete publicado. Los ejemplos editoriales de encuentros 10 y 11 no se transfieren automáticamente a los Actores base.
-
 
 ### Leer la amenaza según la situación
 
@@ -15638,8 +15616,6 @@ Evaluá la escena completa, no sólo una criatura. Un Guardia que protege un acc
 **Ejemplo de resolución transversal.** Un Guardia realiza un ataque válido con Lanza (+4, Daño 7, Pen 1) contra un objetivo hipotético de Defensa 14 y Protección 3. Si sus dados suman 11, obtiene total 15 e impacta. La Protección efectiva es 2 y el daño tras Protección es 5, antes de otras mitigaciones o efectos aplicables. El bono de Ataque no se añade al Daño. Si hubiera una Reacción defensiva válida, se resolvería en su ventana antes de determinar el resultado definitivo del ataque.
 
 Un enfrentamiento puede concluir con retirada, rendición, acuerdo, rescate, cumplimiento del objetivo o derrota según el desarrollo de la escena. La motivación de una criatura no equivale a obediencia absoluta ni existe un umbral universal de Vida que obligue automáticamente a todos los PNJ a rendirse.
-
-La tabla y los ejemplos de este capítulo siguen siendo referencias del Manual. La conciliación técnica del Compendio descrita anteriormente conserva su fecha y alcance: los 11 perfiles, los 11 encuentros ilustrativos y los Actores originales adicionales no constituyen una afirmación de que todos sean fichas exhaustivas, nuevas entradas canónicas o una prueba de ejecución en Foundry.
 
 ## 24. Dirección de juego
 
@@ -15663,10 +15639,9 @@ No existe un número obligatorio de encuentros por día. La recuperación de Vid
 
 Los jefes no reciben inmunidades arbitrarias contra control. El catálogo ordinario evita que una única opción barata elimine sostenidamente todas sus acciones; cuando una criatura tenga una inmunidad o resistencia especial, debe proceder de su naturaleza o perfil.
 
-### Reglas antes que excepciones
+### Arbitrar situaciones imprevistas
 
-No se crea un subsistema nuevo para anticipar un problema hipotético. Primero se usa el núcleo, después una propiedad o Técnica concreta y sólo se añade una regla nueva cuando exista una necesidad reproducible que el sistema actual no resuelva bien.
-
+Ante una situación imprevista, recurrí primero a las reglas fundamentales y después a las propiedades o Técnicas pertinentes. Reservá las reglas adicionales para necesidades recurrentes que el sistema no pueda resolver.
 
 ### Procedimiento rápido para arbitrar una escena
 
@@ -15686,7 +15661,7 @@ Una acción imposible no adquiere una pequeña probabilidad de éxito sólo porq
 
 ### Casos prácticos de arbitraje
 
-**La información no es una recompensa aleatoria.** Un PJ consulta un registro público al que tiene acceso y que contiene claramente el dato solicitado. Si puede leerlo y no hay incertidumbre, obtiene la información sin prueba. Si el registro está incompleto, dañando su legibilidad y con tiempo limitado antes de evacuar el edificio, el Director puede plantear una prueba de Investigación con DF adecuada; establece antes si el riesgo es perder tiempo, abandonar documentos o quedar expuesto a otro peligro. Una tirada alta no inventa un documento inexistente.
+**La información no es una recompensa aleatoria.** Un PJ consulta un registro público al que tiene acceso y que contiene claramente el dato solicitado. Si puede leerlo y no hay incertidumbre, obtiene la información sin prueba. Si el registro está incompleto, con problemas de legibilidad y con tiempo limitado antes de evacuar el edificio, el Director puede plantear una prueba de Investigación con DF adecuada; establece antes si el riesgo es perder tiempo, abandonar documentos o quedar expuesto a otro peligro. Una tirada alta no inventa un documento inexistente.
 
 **Un nuevo intento necesita un cambio real.** Una puerta cerrada tiene un mecanismo que el personaje intenta manipular con herramientas adecuadas. Falla una prueba válida. Repetir exactamente la misma manipulación no concede nuevas tiradas. Si consigue información sobre el mecanismo, accede a la otra cara de la puerta o emplea otro procedimiento físicamente viable, puede existir una nueva resolución. No es necesario bloquear todas las alternativas para que el fallo tenga consecuencias.
 
@@ -15712,7 +15687,7 @@ El Director puede consultar los capítulos anteriores para compatibilidad de acc
 
 ## 25. Cosmología: los Principios Primordiales
 
-Esta sección consolida la cosmología conforme a **Tierra Mágica — Canon del Mundo v1.2** y al material histórico que éste mantiene vigente. Las reglas mecánicas antiguas o no ratificadas no se reintroducen por esta vía.
+Los relatos sobre el origen del mundo sitúan a los Principios Primordiales en el centro de la cosmología de Tierra Mágica.
 
 La cosmología conocida se articula alrededor de siete acontecimientos primordiales: **Primera Semilla, Primera Forja, Primera Guerra, Primera Elección, Primera Luz, Primera Profanación y Primer Tránsito**. Cada uno expresa un principio y está asociado a una deidad primordial. Estos principios no obligan moralmente a los pueblos creados por cada dios: origen, cultura, religión y conducta individual son dimensiones distintas.
 
@@ -15730,7 +15705,7 @@ Con Vaelun se cierra el **Panteón Primordial**. El rango primordial describe fu
 
 ### Las Cinco Luminarias y el Panteón Central
 
-El Canon del Mundo v1.2 establece además cinco **Dioses Menores reales**, posteriores a los Primordiales y conocidos como las **Cinco Luminarias**. No son nombres alternativos, avatares ni aspectos de los Primordiales, aunque algunos ámbitos puedan solaparse.
+Existen además cinco **Dioses Menores reales**, posteriores a los Primordiales y conocidos como las **Cinco Luminarias**. No son nombres alternativos, avatares ni aspectos de los Primordiales, aunque algunos ámbitos puedan solaparse.
 
 | Luminaria | Ámbitos asociados |
 |---|---|
@@ -15740,25 +15715,25 @@ El Canon del Mundo v1.2 establece además cinco **Dioses Menores reales**, poste
 | **Vael, el Navegante** | viaje, cambio, tormentas, descubrimiento y fortuna incierta |
 | **Selene, la Velada** | sueño, misterio, percepción, secretos y fronteras entre mundos |
 
-Los siete Primordiales y las cinco Luminarias forman los **Doce del Panteón Central canónico conocido**. Pueden existir otros dioses, espíritus regionales, santos, ancestros, héroes divinizados y entidades planares, pero su existencia no los incorpora automáticamente al Panteón Central.
+Los siete Primordiales y las cinco Luminarias forman los **Doce del Panteón Central conocido**. Pueden existir otros dioses, espíritus regionales, santos, ancestros, héroes divinizados y entidades planares, pero su existencia no los incorpora automáticamente al Panteón Central.
 
 Los dominios divinos no son propiedades exclusivas. Eïra y Aurea pueden compartir aspectos de vida; Ilyr y Aurea, protección; Vaelun y Nemor, muerte y memoria; Aster y Vael, viaje y descubrimiento; Ilyr y Oria, justicia y ley; Vaelun y Selene, fronteras espirituales. Estos solapamientos no implican identidad.
 
 ### Leer la cosmología en Tierra Mágica
 
-La existencia de los siete Primordiales y la función cosmológica de cada acontecimiento pertenecen al canon. Las imágenes, máximas y relatos que explican un acontecimiento pueden ser literales para una tradición y simbólicos para otra. Esa diversidad de interpretaciones no autoriza a sustituir el acontecimiento por otro ni a convertir toda creencia en hecho demostrado.
+La existencia de los siete Primordiales y la función cosmológica de cada acontecimiento son hechos de la cosmología conocida. Las imágenes, máximas y relatos que explican un acontecimiento pueden ser literales para una tradición y simbólicos para otra. Esa diversidad de interpretaciones no autoriza a sustituir el acontecimiento por otro ni a convertir toda creencia en hecho demostrado.
 
 | Plano de lectura | Cómo utilizarlo |
 |---|---|
 | Principio primordial | Identifica la función cosmológica de la deidad. |
 | Acontecimiento | Sitúa su aparición o expresión fundamental en la historia primordial. |
 | Tradición religiosa | Aporta símbolos, relatos, doctrinas y debates; no garantiza una organización universal. |
-| Pueblos y criaturas | Establece sus relaciones de origen cuando están ratificadas, no su moral ni su profesión. |
+| Pueblos y criaturas | Establece sus relaciones de origen cuando se conocen, no su moral ni su profesión. |
 | Capacidad mecánica | Se consulta en la Ascendencia, Fuente, Vínculo, hechizo, Ritual o Perfil correspondiente. |
 
 Para una aventura, el Director puede confrontar interpretaciones, intereses e instituciones sin resolver todas las incógnitas de la metafísica. Que una deidad sea real no significa que sus fieles conozcan siempre su voluntad, que sus autoridades sean infalibles ni que cualquier rito produzca un milagro.
 
-Los recuadros de aplicación narrativa que siguen son situaciones ilustrativas, no acontecimientos históricos nuevos ni dogmas adicionales. Los límites y cuestiones expresamente abiertos en cada capítulo se conservan.
+Las situaciones de campaña que siguen ilustran posibles conflictos e interpretaciones, no acontecimientos históricos ni dogmas.
 
 ## 26. Eïra y la Primera Semilla
 
@@ -15770,7 +15745,7 @@ Eïra no representa el Bien ni promete una naturaleza segura. Su principio compr
 
 ### La Primera Semilla
 
-La **Primera Semilla** es el acontecimiento primordial asociado al despertar de la Vida consciente vinculada a Eïra. Las tradiciones religiosas describen una fuente originaria de vida y transformación cuyas raíces alcanzaron tierra, aguas y profundidades. Algunas escuelas consideran este relato literal y otras lo interpretan como representación mítica de un acontecimiento primordial. El canon no obliga a resolver esa diferencia.
+La **Primera Semilla** es el acontecimiento primordial asociado al despertar de la Vida consciente vinculada a Eïra. Las tradiciones religiosas describen una fuente originaria de vida y transformación cuyas raíces alcanzaron tierra, aguas y profundidades. Algunas escuelas consideran este relato literal y otras lo interpretan como representación mítica de un acontecimiento primordial. Ambas interpretaciones conviven entre las tradiciones.
 
 La obra de Eïra se expresa mediante tres imágenes: **Hoja, Savia y Sangre**, tres maneras en que la naturaleza aprendió a pensar.
 
@@ -15780,7 +15755,7 @@ La obra de Eïra se expresa mediante tres imágenes: **Hoja, Savia y Sangre**, t
 
 **La Sangre** dio origen a los Terios, llamados Anihombres en muchas culturas. Un Terio pertenece a un pueblo de ascendencia animal y no es un humano transformado. Un Terio lupino, por ejemplo, no es un hombre lobo; la licantropía, si existe, constituye un fenómeno diferente. Los Terios se describen mediante **Linaje** y **Variedad**, y sus rasgos anatómicos deben ser funcionales y coherentes con el cuerpo que los posee. Las listas de linajes son abiertas y no convierten cada animal posible en una especie mecánica independiente.
 
-La Primera Semilla también dio origen a otros pueblos naturales. Entre ellos se encuentran los **Micelios**, vinculados a formas de vida fúngica y redes miceliales; los **Verdantes**, pueblos vegetales conscientes y móviles distintos de Dríades y Trents; y los **Coralios**, pueblos vinculados a antiguos ecosistemas coralinos transformados por la influencia de la Primera Semilla. Sus culturas, ciudades, territorios y variantes concretas permanecen sujetos al desarrollo histórico y geográfico.
+La Primera Semilla también dio origen a otros pueblos naturales. Entre ellos se encuentran los **Micelios**, vinculados a formas de vida fúngica y redes miceliales; los **Verdantes**, pueblos vegetales conscientes y móviles distintos de Dríades y Trents; y los **Coralios**, pueblos vinculados a antiguos ecosistemas coralinos transformados por la influencia de la Primera Semilla. Sus culturas, ciudades, territorios y variantes se comprenden a través de sus respectivas historias y regiones.
 
 El origen cosmológico de un pueblo no determina su cultura, profesión, moralidad ni religión. Un hijo de la Primera Semilla puede venerar a Eïra, a otra divinidad o a ninguna.
 
@@ -15820,7 +15795,7 @@ Sus fechas y formas concretas varían según región, clima, cultura y calendari
 
 ### Manifestaciones y Vínculo Divino
 
-La imagen canónica conocida de Eïra constituye su principal referencia iconográfica, pero no establece que una deidad primordial posea una única anatomía metafísica. Las tradiciones describen manifestaciones vegetales, animales, humanoides o vinculadas al ecosistema donde su presencia se hace perceptible.
+La iconografía de Eïra no implica que la deidad posea una única anatomía metafísica. Las tradiciones describen manifestaciones vegetales, animales, humanoides o vinculadas al ecosistema donde su presencia se hace perceptible.
 
 Eïra puede actuar como **Fuente Divina** mediante un Vínculo apropiado. Sus Vínculos pueden relacionarse narrativamente con preservación, sanación orgánica, crecimiento, adaptación, fertilidad, supervivencia, restauración ambiental, afinidad con seres vivos y protección frente a corrupción biológica.
 
