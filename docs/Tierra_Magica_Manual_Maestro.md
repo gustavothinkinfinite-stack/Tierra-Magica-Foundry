@@ -8564,6 +8564,48 @@ Se supone que un personaje puede portar un equipo personal razonable para su Esc
 
 La ficción importa también para acceder al equipo. Un arma envainada, una poción dentro de una mochila cerrada o una herramienta guardada no son idénticos a un objeto ya preparado en la mano. Cuando el acceso durante combate sea relevante y ninguna regla específica indique otra cosa, el DJ adjudica el coste a partir de Acción/Movimiento y de la complejidad real de la manipulación, sin crear Acciones gratuitas.
 
+#### Evaluar qué puede transportar un personaje
+
+No es necesario pesar cada objeto del equipo personal ordinario. Cuando la carga puede cambiar el resultado de una escena, examiná la situación: Escala real, FUE, anatomía, volumen y forma de los objetos, medios disponibles de transporte y condiciones del terreno. Las facultades que modifican la Escala efectiva para Carga se aplican sólo en el ámbito que establece su propia regla.
+
+| Situación ilustrativa | Resolución |
+|---|---|
+| Un viajero lleva su equipo personal ordinario y compatible con su cuerpo. | Si no existe dificultad relevante, no se exige una prueba de Carga. |
+| Un personaje quiere trasladar un cofre voluminoso por una escalera estrecha. | Se comprueban capacidad física, dimensiones y paso disponible; Atletismo puede resolver una incertidumbre real. |
+| El grupo pretende transportar una pieza que nadie puede levantar o sostener. | Debe conseguir ayuda, equipo o transporte adecuados; una tirada no vuelve físicamente viable lo imposible. |
+| Una criatura intenta volar bajo Carga Pesada o Excesiva. | Se aplican los límites de la capacidad de vuelo correspondiente, sin inventar una reserva adicional de Movimiento. |
+| Una expedición utiliza una carreta o montura para transportar equipo. | Se comprueban capacidad, acceso y terreno según el medio; los objetos transportados no están necesariamente al alcance de cada viajero. |
+
+La carga no concede un modificador general a todas las pruebas. Cuando un perfil o estado establece una consecuencia concreta, se aplica esa consecuencia: por ejemplo, una Armadura pesada que exige FUE 3, llevada por un personaje de FUE 2 sin excepción aplicable, produce Movimiento -1, Carga Pesada y Desventaja en las acciones físicas relevantes. No se deduce de ello una tabla universal de penalizaciones para todos los objetos.
+
+**Escala efectiva.** Para Carga, un Enano con Cuerpo de Piedra se trata como Mediano y un Bugbear con Complexión Bugbear se trata como Grande según sus respectivas facultades. Sus Escalas reales siguen siendo Pequeña y Mediana. El primer beneficio no permite al Enano equiparse con una pieza sobredimensionada; el segundo no concede al Bugbear el uso de armas de Escala Grande, daño o alcance adicionales. El Arnés de carga aplica su propia regla a levantar, sostener, arrastrar o transportar una carga, no a todas las interacciones de combate.
+
+#### Registrar equipo y comprobar el acceso
+
+Para los objetos que pueden importar durante la aventura, anotá qué se lleva, dónde está y quién puede acceder a ello. Las siguientes posiciones describen la situación física, no categorías de inventario con capacidades o costes universales.
+
+| Situación del objeto | Qué debe comprobarse |
+|---|---|
+| En la mano o físicamente preparado | Requisitos de uso, manos, compatibilidad y recursos. |
+| Envainado o al alcance inmediato | Manipulación real necesaria para disponer de él. |
+| Dentro de una mochila cerrada o contenedor asegurado | Tiempo, acceso, cierre y manipulación necesaria. |
+| Transportado por otra persona o en una montura | Posición, posibilidad de entrega y acceso real. |
+| Guardado en un campamento o vehículo distante | Primero debe recuperarse; estar en el inventario del grupo no lo pone en la mano. |
+
+Cuando haya presión, el Director resuelve el coste conforme a la Acción, Movimiento y manipulación aplicables, respetando cualquier regla específica. Fuera de presión, una manipulación ordinaria viable no exige una prueba sólo por cambiar la ubicación de un objeto.
+
+Llevar más extremidades no concede Acciones o Reacciones adicionales. Mantener un objeto físicamente listo tampoco equivale a utilizar la Acción Preparar del capítulo 6, que exige declarar una respuesta y un disparador observable y después emplear la Reacción pertinente.
+
+#### Ejemplo: acceder a una poción bajo presión
+
+Una aventurera tiene una Poción Restauradora preparada en la mano y una intervención válida disponible. Si la utiliza, gasta una Acción y consume una dosis conforme a su perfil. Que esté preparada elimina la necesidad de recuperarla de un contenedor, pero no el coste de activación.
+
+En una situación independiente, la misma poción se encuentra al fondo de una mochila cerrada y la aventurera está en combate. El Director considera, dadas las circunstancias concretas, que recuperarla exige su Acción. Puede emplear esa Acción para acceder a la poción; no puede beberla pagando una segunda Acción inexistente durante ese mismo turno. Si conserva la dosis y dispone de una Acción válida en su siguiente turno, podrá utilizarla entonces. El coste de recuperar esa poción es una adjudicación del ejemplo, no una tarifa de inventario aplicable a todos los contenedores.
+
+Si un objeto tiene una regla particular, ésta prevalece. Por ejemplo, cambiar un acumulador portátil accesible durante combate consume normalmente una Acción conforme a CRAFT-09; uno cuyo acceso exige abrir una carcasa o realizar una calibración puede requerir más tiempo. Ninguna de estas reglas convierte el cambio de todo objeto del inventario en una Acción universal.
+
+El objetivo es que el equipo elegido tenga consecuencias comprensibles sin administrar una tabla universal de pesos. Antes de un encuentro, conviene ordenar los artículos que el personaje pueda necesitar; durante el encuentro, se comprueba su ubicación real y se pagan los recursos de uso que cada regla establece.
+
 ### Comprar y vender equipo
 
 La moneda usa:
