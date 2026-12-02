@@ -6507,6 +6507,56 @@ En la mayoría de los ataques el defensor **no hace una tirada defensiva separad
 
 La cobertura parcial concede normalmente **+2 Defensa**. Cobertura total impide ser objetivo directo cuando no existe una línea válida.
 
+
+#### Elegir la Defensa que corresponde
+
+La Defensa indica la dificultad de afectar a un objetivo mediante una intervención concreta. No es una reserva de puntos que se gasta durante la ronda, ni equivale a Protección. Consultá la regla del ataque, hechizo o maniobra antes de tirar: el atacante no elige libremente la Defensa más baja del objetivo.
+
+| Pregunta que debe resolverse | Defensa habitual |
+|---|---|
+| ¿El ataque alcanza al objetivo a pesar de su movilidad, entrenamiento y equipo aplicable? | Defensa. |
+| ¿El efecto supera directamente la resistencia física del organismo? | Defensa Corporal si el efecto así se resuelve. |
+| ¿La influencia supera la voluntad del objetivo? | Defensa Mental si el efecto así se resuelve. |
+| ¿La intervención consigue controlar, desplazar o desarmar físicamente al objetivo mediante una maniobra? | Defensa de Maniobra, con los requisitos y modificadores del capítulo 7. |
+
+La descripción narrativa orienta la elección cuando corresponde; no sustituye una oposición explícita. Un conjuro energético puede atacar Defensa ordinaria o Defensa Corporal según su ficha. No todo peligro corporal exige Defensa Corporal: si una regla pide una prueba de VIG contra una DF, se utiliza esa prueba en vez de inventar un ataque contra Defensa Corporal.
+
+#### Calcular las cuatro Defensas
+
+Una guardiana hipotética tiene AGI 2, VIG 3 y VOL 1. Posee Armas Marciales en Experto y Armas Ligeras en Entrenado, sin otra Habilidad de arma de rango superior. Lleva un escudo estándar. Según el Paso 7 de creación, su Bono Defensivo es +2: procede de Experto, no de sumar +2 y +1 ni del bono completo de +4 usado en pruebas de Armas Marciales.
+
+| Valor | Cálculo ordinario sin modificadores situacionales | Resultado |
+|---|---|---:|
+| Defensa | 11 + 2 + 2 | 15 |
+| Defensa Corporal | 11 + 3 | 14 |
+| Defensa Mental | 11 + 1 | 12 |
+| Defensa de Maniobra | 11 + 2 + 2 | 15 |
+
+El escudo estándar aporta +1 de Defensa pasiva cuando cubre el frente del ataque, elevándola a 16 frente a esa amenaza. No aumenta por sí solo las otras tres Defensas. Si la guardiana está Desprevenida frente a ese ataque, pierde el Bono Defensivo y la defensa pasiva de escudo dependiente de orientación: conserva AGI, de modo que su Defensa queda en 13 sin otros modificadores aplicables.
+
+Los perfiles simplificados de criaturas no necesitan reproducir toda la ficha de un personaje. Por ejemplo, un Familiar Guardián utiliza RES +3 para su Defensa Corporal 14 y VOL +2 para su Defensa Mental 13, tal como indican el Paso 5 y el capítulo 14. No se le inventan valores de AGI o rangos marciales para reemplazar la Defensa que ya establece su perfil.
+
+#### Una situación, cuatro resoluciones
+
+Estas intervenciones contra la guardiana son alternativas independientes. Se supone que los atacantes cumplen todos los requisitos, que no hay modificaciones adicionales y que no se declara una Reacción.
+
+| Intervención | Total de la prueba | Defensa aplicable | Resultado |
+|---|---:|---:|---|
+| Ataque ordinario que entra por el frente cubierto por su escudo | 15 | 16 | Fallo. |
+| Martillo Cinético, que especifica Defensa Corporal mediante su resolución de lanzamiento | 14 | 14 | Éxito; aplicar daño y desplazamiento según la entrada del hechizo. |
+| Intimidar mediante una amenaza válida y resistida | 12 | 12 | Éxito; aplicar exclusivamente el efecto de Intimidar. |
+| Derribar con un método viable y sin restricción de Escala | 15 | 15 | Éxito; aplicar Derribado según el capítulo 7. |
+
+Una Defensa superada no concede consecuencias de otra intervención. Derribar no añade gratuitamente el daño de un arma; Intimidar no elimina automáticamente el turno del rival. Un efecto que causa daño aplica además las mitigaciones pertinentes.
+
+#### Posición, cobertura y respuestas activas
+
+Sin escudo aplicable, la guardiana tiene Defensa 15. Con cobertura parcial válida frente a un atacante, normalmente pasa a 17 contra ese ataque: un total de 16 falla y un total de 17 alcanza su Defensa. En cambio, si la cobertura total impide una línea válida, no se realiza el ataque directo. Las áreas y demás efectos siguen sus condiciones particulares.
+
+La cobertura no es Protección: el +2 no se resta nuevamente del daño. Tampoco permite recibir automáticamente un bono a Defensa Mental, Corporal o de Maniobra. Los cambios situacionales deben corresponder a la amenaza concreta; no modifican permanentemente los valores de la ficha.
+
+La Defensa base no se gasta cuando falla un atacante y no requiere reservar la Acción o la Reacción. Antes de resolver una intervención, comprobá si existe además una Reacción defensiva habilitada, su disparador, el recurso disponible y la Defensa que modifica. Una respuesta que aumenta Defensa normal no aumenta automáticamente las otras tres.
+
 ### Reacciones de combate
 
 Una Reacción se gasta sólo cuando existe un disparador válido. Las respuestas más frecuentes son:
