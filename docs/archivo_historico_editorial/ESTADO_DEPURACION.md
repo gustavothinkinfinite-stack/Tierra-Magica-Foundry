@@ -9,11 +9,16 @@ Orden del autor: 02-12-2026. Fuente oficial única: `docs/Tierra_Magica_Manual_M
 | Bloque | Unidad | Resultado | Commit verificado |
 |---|---|---|---|
 | DE-001 | Apertura, I.1–I.2 | Apertura orientada al lector; instrucciones y trazabilidad archivadas; redacción armonizada; tablas, ejemplos, condiciones y mecánicas conservados. | `052c388907e91530c9cc45659d58f27109ba084e` |
+| DE-002 | I.3–I.4 | Nueve pasos coherentes con el procedimiento y lista de control; fichas de doce familias conservadas; códigos de auditoría sustituidos por referencias comprensibles; redacción de progresión armonizada; 26 Habilidades y tablas íntegras. | `b32de6e7d178f5d36e0138010c0bcf5b848ad013` |
 
-- Progreso: 2 de 52 capítulos principales, más apertura.
+- Progreso: 4 de 52 capítulos principales, más apertura.
 - Archivo literal de origen: [DE-001_apertura_I.1-I.2.md](DE-001_apertura_I.1-I.2.md).
 - Blob anterior: `acb617c20bc1274fdee7b79d5b3a1375b3fd25f8`.
 - Blob posterior: `5fd8dc197568b7dc0bd816b9911fac7f9c768b82`.
 - Verificación: contenido descargado desde main idéntico al escrito; capítulo I.3 y todo el resto del documento idénticos al texto anterior; sin marcadores internos detectados en la apertura ni I.1–I.2.
 - Se mantiene la voz española rioplatense y la numeración de capítulos. La apertura se titula «Tierra Mágica — Manual básico» y la Parte I «Reglas y guía de juego»; al sincronizar la edición ilustrada adaptar, si procede, los identificadores del proceso de maquetación a estos encabezados.
-- Próximo bloque: I.3 (Creación de personaje paso a paso) e I.4 (Desarrollo y subida de nivel). Son extensos; preservar todas las fichas, datos y reglas verificadas. Después continuar en orden hasta II.14, revisar apéndices y ayudas de consulta, hacer auditoría de coherencia global y sincronizar la edición ilustrada antes de producir y verificar el PDF final. No declarar terminado el libro antes de esas comprobaciones.
+- Archivo literal del bloque DE-002: [DE-002_I.3-I.4.md](DE-002_I.3-I.4.md).
+- Blob origen DE-002: `5fd8dc197568b7dc0bd816b9911fac7f9c768b82`; blob depurado: `7460c8e52dd4143433a623337149967003dd3a9c`.
+- Verificación DE-002: lectura posterior idéntica al escrito; apertura, I.1–I.2 e I.5 en adelante idénticos al contenido previo. Las 453 filas de tablas permanecen idénticas; las doce familias de Ascendencia y las 26 Habilidades están presentes. Se conservó el presupuesto, las fórmulas, las condiciones, las fechas y los ejemplos; no se añadieron reglas ni lore. Se corrigió la discrepancia de los pasos 12/9 y el nombre de las variantes registrables Feéricas y Terio/Anihombre según la lista oficial del mismo capítulo.
+- La sección denominada antes «Cierre normativo de Ascendencias» ahora se titula «Interacciones de las capacidades de Ascendencia». Al depurar los capítulos restantes, reemplazar referencias a B5, su índice y claves internas por referencias directas de lectura sin perder sus reglas: B5-I01: Movimiento entre medios; B5-I02: Escala efectiva, Enraizar y Derribar; B5-I03: Sentidos y ocultación; B5-I04: Enlace Micelial; B5-I05: Respiración Teria, Coralios y Anfibio; B5-I06: Hobgoblin y Ojo para la Oportunidad; B5-I07: Voluntad, Ojo y Ayuda; B5-I08: Conductor Vivo; B5-I09: Sustento y biomas; B5-I10: 0 Vida y simultaneidad; B5-I11: Rasgos equivalentes; B5-I12: Costes profesionales.
+- Próximo bloque: I.5 (Rasgos y Puntos de Rasgo), I.6 (Turno, movimiento y posición), I.7 (Escala y maniobras) y, si es viable, I.8 (Combate). Continuar después en orden hasta II.14; revisar apéndices y ayudas de consulta, hacer auditoría de coherencia global y sincronizar la edición ilustrada antes de producir y verificar el PDF final. No declarar terminado el libro antes de esas comprobaciones.
