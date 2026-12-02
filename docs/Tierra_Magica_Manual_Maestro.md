@@ -7442,6 +7442,42 @@ El ejemplo termina después de resolver ese disparo; no implica que finalice el 
 
 **Nueva ronda:** después de que todos hayan actuado, continúa el mismo orden salvo reglas como Retrasar.
 
+#### Referencia de mesa: comprobar y resolver
+
+Usá esta guía como recordatorio; las reglas completas y las excepciones se encuentran en los apartados de este capítulo y en las entradas específicas de cada capacidad.
+
+| Momento | Qué comprobar antes de continuar |
+|---|---|
+| Inicio del combate | Posición, percepción, cobertura, equipo preparado, condiciones y posible iniciación no percibida. Iniciativa: 2d10 + PER + modificadores; no hay ronda universal de sorpresa. |
+| Inicio del turno propio | Reemplazar la Reacción anterior, disponer de Acción y Movimiento permitidos, resolver efectos de inicio de turno. |
+| Declaración | Elegir intervención, objetivo, alcance, línea válida, requisitos, costes y modificadores previos a la tirada. |
+| Resolución | Comprobar disparadores y Reacciones válidas; resolver contra la Defensa o DF correspondiente. Igualar la Defensa es suficiente para impactar. |
+| Impacto | Calcular daño, mitigaciones, Vida y consecuencias; aplicar Incapacitado inmediatamente al llegar a 0 Vida. |
+| Fin del turno propio | Resolver Sangrado y demás efectos que indiquen ese momento; conservar únicamente la Reacción todavía disponible. |
+| Cambio de ronda | Mantener el orden de Iniciativa salvo cambios válidos, sin repetir turnos ni renovar Reacciones por el solo cambio de ronda. |
+| Fin del combate | Confirmar que no queda oposición activa que requiera resolución secuenciada. Mantener los efectos persistentes y resolver la recuperación según sus reglas. |
+
+#### Resolver el daño ordinario en tres pasos
+
+1. **Daño bruto:** daño base más Atributo de daño autorizado y demás bonos aplicables.
+2. **Protección efectiva:** max(0, Protección - Penetración). Restarla del daño bruto sin dejar el daño tras Protección por debajo de 0.
+3. **Daño final:** si existe Inmunidad al tipo, 0; en caso contrario, max(0, daño tras Protección + Vulnerabilidad - Resistencia), con los valores aplicables y sin sumar fuentes equivalentes indebidamente.
+
+Sólo después aplicá la pérdida de Vida y evaluá las consecuencias. El umbral de Daño Grave (5 + VIG) indica evaluar la lesión, no adjudicarla automáticamente. El Modo No letal conserva sus excepciones. Una caída pertinente de Vida positiva a 0 con Trauma 0 en un personaje orgánico eleva Trauma a 1 según el capítulo 10; recibir daño repetido a 0 no lo eleva automáticamente.
+
+#### Decisiones que suelen confundirse
+
+| Si querés… | Recordá… |
+|---|---|
+| Moverte y actuar | El Movimiento puede dividirse; Correr consume la Acción y la retirada tiene su presupuesto propio. |
+| Defenderte durante el intervalo | Guardia consume la Acción; Parada consume la Reacción contra un ataque parable. |
+| Responder fuera del turno | Necesitás disparador válido, capacidad correspondiente y Reacción disponible. Contraataque forma parte de una Parada que convierte impacto en fallo. |
+| Esperar una oportunidad | Preparar compromete Acción y luego Reacción; Retrasar cambia la posición del turno completo. No duplican intervenciones. |
+| Usar magia, medicina o tecnología | Consultá sus requisitos, costes, tiempo de uso y efectos; no conviertas Maná, Energía o acciones de Familiares en recursos gratuitos. |
+| Resolver una maniobra o influencia | Utilizá la Defensa que corresponda al efecto y sus requisitos físicos o narrativos; no elijas libremente la más baja. |
+
+Esta guía no sustituye las reglas particulares. Ante un efecto con un orden explícito de resolución, respetá ese orden. Para equipo consultá el capítulo 9; para heridas, Trauma y recuperación, el capítulo 10; para magia, el capítulo 11; y para Técnicas, el capítulo 13.
+
 ## 9. Armas, armaduras, equipo y suministros
 
 Este capítulo explica **qué hace el equipo durante el juego**. Los precios, Disponibilidad y reglas comerciales completas se encuentran en **Economía, disponibilidad y equipo**.
