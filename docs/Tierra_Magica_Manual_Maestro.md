@@ -19383,6 +19383,34 @@ El mapa maestro ratificado sirve como referencia para establecer la procedencia 
 
 **Situación de juego:** si se interrumpe el transporte de carbón de montaña hacia talleres costeros, una empresa puede contratar a los personajes para averiguar si falla una instalación, falta un repuesto o existe una disputa contractual. La intervención no exige identificar de entrada a un estado enemigo. El problema puede repercutir en empleos, abastecimiento y relaciones diplomáticas, según su alcance. Es un ejemplo posible, no un nuevo incidente de la cronología.
 
+### La vida entre las seis potencias
+
+#### Los pliegos de tránsito
+
+Después de la apertura de la Línea del Espinazo en 447 C., comerciantes, familias y trabajadores comenzaron a recorrer itinerarios que atravesaban varias jurisdicciones. En algunas estaciones y oficinas mercantiles surgió la práctica de reunir en un mismo pliego los comprobantes de procedencia, los encargos de transporte y las constancias de recepción. Estos pliegos no eran pasaportes continentales ni sustituían los permisos locales. Su utilidad consistía en permitir que personas que nunca se habían conocido pudieran reconstruir la historia de una carga o de un compromiso.
+
+La práctica se difundió de manera desigual durante la Segunda Forja. Los transportistas valoraban la continuidad de los registros; algunos funcionarios desconfiaban de documentos emitidos lejos de su jurisdicción. Los pequeños productores, por su parte, temían que el costo de acreditar cada operación favoreciera a las grandes compañías. En 612 C. todavía conviven procedimientos distintos, y la autenticidad de un documento no garantiza que todas las autoridades acepten sus efectos.
+
+#### Seis maneras de recibir al viajero
+
+En Valdoria, las diferencias entre fueros locales pueden hacerse visibles al cruzar un puente, contratar un alojamiento o presentar una mercancía ante un mercado. Las familias que viven junto a caminos importantes suelen conocer tanto las costumbres de sus vecinos como las necesidades de quienes están de paso.
+
+En la Liga de Bronce, los ritmos del puerto y de los talleres organizan buena parte de la jornada urbana. Una familia puede depender de varios oficios vinculados a una misma cadena productiva sin poseer ninguna fábrica. La prosperidad industrial convive con la incertidumbre de los encargos y las interrupciones de suministro.
+
+En Lysendra, la presencia de academias atrae copistas, artesanos, proveedores y estudiantes de procedencias diversas. Fuera de los recintos de investigación, la vida cotidiana también depende de quienes abastecen los valles y mantienen los edificios. La autoridad académica no equivale a autoridad sobre toda la sociedad.
+
+En Erelia, los cambios del agua y las estaciones condicionan el movimiento de personas y mercancías. Las comunidades ribereñas pueden compartir conocimientos de navegación y conservación sin coincidir en cómo administrar un bosque o aceptar una nueva obra industrial.
+
+En Solenar, los viajeros encuentran redes de asistencia junto a mercados y alojamientos vinculados a los corredores orientales. La convivencia de cultos permite distintas formas de hospitalidad, pero también desacuerdos sobre prioridades y responsabilidades. Recibir ayuda no implica adoptar la fe de quien la ofrece.
+
+En Kharum, el funcionamiento de los pasos y las instalaciones compartidas hace especialmente visible el trabajo de mantenimiento. Los hogares de superficie y los asentamientos subterráneos dependen unos de otros de formas que no siempre se reflejan en sus disputas políticas. La pertenencia a una Holda no determina la ascendencia ni el oficio de sus habitantes.
+
+#### La memoria de una ruta
+
+Los pliegos conservados por familias y asociaciones de oficio pueden contener testimonios de migraciones, acuerdos incumplidos o mercancías que nunca llegaron. Su valor histórico reside en las relaciones que documentan, no en una autoridad sobrenatural. Un registro puede ser auténtico y, aun así, estar incompleto o reflejar una versión interesada de los hechos.
+
+Para una campaña, un pliego contradictorio puede vincular a personajes de distintos orígenes: una heredera busca el último destino de un familiar, un taller reclama una entrega y una comunidad necesita demostrar que cumplió su parte de un acuerdo. Ninguna de estas situaciones presupone culpables ni introduce reglas nuevas.
+
 ## 5. Ciudades canónicas
 Ciudad Estado Identidad y función
 Auraval Valdoria Capital diplomática construida en
