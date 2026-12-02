@@ -19813,6 +19813,28 @@ El Común de Concordia facilita el encuentro entre viajeros y comerciantes, pero
 
 Estos ejemplos no incorporan personajes oficiales al canon. Muestran cómo las elecciones de la Parte I pueden convivir con las circunstancias de Edria. La pregunta más útil al presentar a una persona no es qué deben hacer todos los miembros de su pueblo, sino qué aprendió esa persona, qué desea y qué está dispuesta a defender.
 
+### Hogares compartidos y comunidades de llegada
+
+Las migraciones que siguieron a la Fractura y, siglos después, la expansión de los ferrocarriles y los puertos transformaron la composición de numerosos barrios de Edria. En 612 C., compartir una calle no implica compartir una historia familiar. Las comunidades de llegada pueden conservar vínculos con sus lugares de origen durante generaciones, mientras sus descendientes desarrollan relaciones propias con la ciudad que habitan.
+
+En los barrios industriales de Cobravia, las familias que dependen de un mismo taller suelen organizar sus horarios alrededor de los turnos de trabajo. Los espacios comunes permiten cocinar, reparar herramientas y cuidar a quienes no pueden trabajar temporalmente. Sin embargo, la cercanía entre vivienda y empleo también facilita que un conflicto laboral afecte simultáneamente al sustento y al alojamiento de varias familias.
+
+En Verdelinde, la convivencia entre comunidades ribereñas y recién llegados exige aprender a interpretar las crecidas, los caminos estacionales y las necesidades de quienes viven del río. Una familia puede aportar conocimientos de navegación sin poseer tierras; otra puede disponer de un almacén sin conocer las rutas seguras. Los acuerdos locales nacen de estas dependencias recíprocas y no siempre sobreviven a una mala temporada.
+
+En Nacariel, las ausencias prolongadas de navegantes y comerciantes favorecen hogares que reúnen personas sin parentesco directo. Quienes permanecen en tierra pueden encargarse de mantener una vivienda, atender a los menores o recibir noticias de quienes viajan. Estos arreglos privados no equivalen por sí mismos a matrimonio, adopción ni reconocimiento jurídico en otras jurisdicciones.
+
+#### La mesa de bienvenida
+
+En algunos barrios de tránsito se conserva la costumbre de ofrecer una comida comunitaria a las personas recién instaladas. No es una ceremonia religiosa uniforme ni una institución de la Concordia. En ocasiones basta una reunión de vecinos; en otras, participan asociaciones de oficio o familias que comparten una vivienda. La comida permite presentar a los recién llegados, explicar usos locales y descubrir necesidades que no aparecen en los contratos de alquiler o trabajo.
+
+La costumbre tiene también un lado incómodo: quien controla la invitación puede excluir a una familia, exigir reciprocidades abusivas o convertir la hospitalidad en una demostración de influencia. Otros vecinos rechazan estas prácticas y defienden que la ayuda no debe depender de la procedencia ni de las convicciones del recién llegado.
+
+#### Diferencias materiales, decisiones comunes
+
+La diversidad de ascendencias se manifiesta en cuestiones concretas de arquitectura, mobiliario, abastecimiento y privacidad. Una vivienda adecuada para sus primeros habitantes puede requerir modificaciones cuando cambia de ocupantes. Los artesanos y propietarios negocian esas adaptaciones según sus recursos y conocimientos. Las necesidades individuales se consultan en las entradas correspondientes de la Parte I; ninguna ascendencia presupone una única forma de hogar o de organización familiar.
+
+Para una aventura, un desalojo tras el cierre de un taller, una crecida que obliga a compartir refugios o una disputa por la reparación de una vivienda pueden revelar alianzas y rivalidades que no aparecen en los mapas políticos. Los personajes pueden intervenir como vecinos, mediadores, trabajadores o viajeros, sin que su ascendencia determine de antemano a quién deben apoyar.
+
 ## 10. Conflictos activos del presente
 La Guerra Fría del Cobre
 La Liga de Bronce y Valdoria compiten por controlar tarifas, patentes y rutas ferroviarias. Ninguna
