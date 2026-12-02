@@ -4687,3 +4687,62 @@ La fórmula del paso 8 expresa la reducción por Protección. Antes de descontar
 
 - Verificación: sustitución inversa reproduce Maestro previo; lectura íntegra del blob nuevo idéntica. Blob previo f7213c37c3c05e5ae63bcb9fc2ed1e2c9819cf3c; nuevo 76f4249d46f4fd620de4309d339a02a4a68622f5; commit dd5a4c776316cc0ee7117d7be08edaecb6c0ad9e. Anexo, Foundry y exportaciones intactos.
 - Estado: RJ-053 cerrada; I.8 abierto. Primera revisión de Ascendencias 12/12, segunda pasada narrativa 12/12, auditoría cerrada según registro anterior. Próxima unidad RJ-054: «Tipos de daño, resistencias y daño no letal» hasta antes de «Defensas: qué representan y cuándo se usan».
+
+
+## RJ-054 — Tipos de daño, resistencias y daño no letal
+
+- Fecha: 2026-12-01. Alcance: «Tipos de daño, resistencias y daño no letal» hasta antes de «Defensas: qué representan y cuándo se usan». Párrafos originales íntegros; añadidas explicaciones, tablas y ejemplos (753 unidades aproximadas por espacios incluyendo Markdown).
+- Consejo: Interrogador delimita tipo, modo y legalidad; Investigador coteja capítulo 8, daño mágico del capítulo 11 y Vida/Trauma/caídas del capítulo 10; Creador concreta ejemplos de mitigación y captura; Auditor comprueba topes, inmunidad, no acumulación y excepciones; Estratega mantiene las fórmulas originales y remisiones. Contraargumento: un ejemplo podría implicar Protección universal o que cualquier golpe puede convertirse en No letal; se explicita que depende de la Protección aplicable y del modo autorizado por la regla.
+- Comprobaciones: 8 casos independientes de mitigación y 1 caso mágico reproducidos aritméticamente (5,6,3,10,5,0,0,0 y 3); VIG 2 → umbral informativo 7, Vida 4 con daño 7 → 0; se distingue Trauma de la primera caída letal pertinente frente a No letal. Sin pruebas empíricas de balance.
+- Texto incorporado (conservado en Maestro):
+
+#### Identificar el tipo y el modo antes de resolver el daño
+
+La entrada del arma, hechizo, criatura o peligro indica cómo clasificar su daño. No deduzcas un tipo adicional sólo por el aspecto del efecto: una espada ordinaria no causa Arcano por estar encantada, ni una llama invocada por un sacerdote pasa automáticamente a causar Divino. Consultá el perfil concreto y sus excepciones.
+
+El tipo determina qué mitigaciones especiales corresponden; el modo determina qué consecuencias de lesión se evalúan después de descontar Vida. Que un ataque sea Contundente no implica que sea No letal, y la intención de capturar al adversario no sustituye los requisitos del efecto utilizado.
+
+#### Ejemplos de mitigación
+
+Los valores de la tabla son hipotéticos y representan impactos que ya superaron la Defensa. Se supone que la Protección indicada es aplicable al efecto. Cada fila es una situación independiente.
+
+| Daño bruto | Protección / Penetración | Mitigación por tipo | Daño final |
+|---:|---|---|---:|
+| 8 Cortante | 4 / 1 | Ninguna | 5 |
+| 8 Perforante | 4 / 6 | Resistencia 2 a Perforante | 6 |
+| 8 Fuego | 3 / 1 | Resistencias 2 y 3 a Fuego | 3 |
+| 8 Frío / Hielo | 3 / 1 | Vulnerabilidades 2 y 4 equivalentes a Frío / Hielo | 10 |
+| 8 Eléctrico | 3 / 1 | Resistencia 3 y Vulnerabilidad 2 a Eléctrico | 5 |
+| 8 Tóxico | No aplicable | Inmunidad y Vulnerabilidad 3 a Tóxico | 0 |
+| 4 Contundente | 6 / 0 | Ninguna | 0 |
+| 5 Cortante | 0 / 0 | Resistencia 7 a Cortante | 0 |
+
+En el segundo ejemplo, la Penetración 6 deja la Protección efectiva en 0: los dos puntos de Penetración sobrantes no anulan la Resistencia 2. En el tercero, la Protección efectiva es 2, quedan 6 puntos y sólo se resta la mayor Resistencia (3). En el cuarto se añade únicamente la mayor Vulnerabilidad equivalente (4). La Inmunidad del sexto caso prevalece incluso cuando el objetivo posee una Vulnerabilidad al mismo tipo.
+
+**Ejemplo mágico.** Proyectil Ígneo tiene Daño 6 y Penetración 2; si impacta y encuentra Protección aplicable 3, quedan 5 puntos después de Protección. Contra un objetivo hipotético con Resistencia 2 a Fuego y sin otras mitigaciones aplicables, causa 3 de daño final. No se añade un Atributo por el mero hecho de haberlo utilizado en la tirada de lanzamiento. El capítulo 11 desarrolla la resolución de la magia.
+
+**Protección aplicable.** No toda Protección interviene contra todas las fuentes. Por ejemplo, la armadura ordinaria no mitiga una caída según el capítulo 10. No confundas el número de Protección anotado en la ficha con un permiso universal para restarlo de cualquier pérdida de Vida.
+
+#### Ejemplo de captura y daño no letal
+
+Un guardia orgánico tiene 4 Vida actual, VIG 2 y Trauma 0. Recibe un impacto Contundente con daño final 7. Compará dos situaciones independientes, suponiendo que el efecto utilizado permite el modo indicado:
+
+| Modo del impacto | Vida resultante | Estado y consecuencias |
+|---|---:|---|
+| Letal ordinario | 0 | Incapacitado; primera caída pertinente desde Vida positiva: Trauma 1. El umbral informativo de Daño Grave (7) indica evaluar si la ficción justifica una Herida Grave. |
+| No letal | 0 | Incapacitado; conserva Trauma 0. Este impacto no activa por sí solo Daño Grave, Herida Grave ni Sangrado. |
+
+En ninguno de los dos casos llegar a 0 Vida significa muerte automática. El modo No letal no restaura Trauma previo, no cura una Herida Grave anterior ni detiene un Sangrado existente. Las consecuencias de otros efectos y las excepciones expresas se resuelven por sus propias reglas.
+
+#### Comprobación antes de registrar las consecuencias
+
+1. Confirmá el impacto o la resolución válida del efecto, su tipo y su modo.
+2. Calculá daño bruto y Protección efectiva pertinente, sin volver negativa la Protección ni el daño de esa etapa.
+3. Comprobá Inmunidad; en su ausencia, aplicá la mayor Resistencia y la mayor Vulnerabilidad equivalente pertinentes sin sumar fuentes del mismo grupo.
+4. Registrá el daño final no negativo y descontá Vida.
+5. Evaluá las consecuencias según el modo y los requisitos de cada capacidad. Un impacto que causa 0 daño no satisface por sí solo una condición que exija haber causado daño.
+
+La Defensa determina si un ataque alcanza al objetivo. Las mitigaciones de este apartado determinan qué daño recibe después de un impacto válido.
+
+- Verificación posterior: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo 76f4249d46f4fd620de4309d339a02a4a68622f5; nuevo 8dd96c6f9e77c109d1f6f7d762db077637f6cfa5; commit fdcefb23d0e3b5a85462cda5ab990de2a140d39f. No se cambió canon ni equilibrio; Foundry, anexo y PDF/DOCX intactos.
+- Estado: RJ-054 cerrada; I.8 abierto. Próxima unidad RJ-055: «Defensas: qué representan y cuándo se usan», hasta antes de «Reacciones de combate». Balance y maquetación definitiva pendientes.
