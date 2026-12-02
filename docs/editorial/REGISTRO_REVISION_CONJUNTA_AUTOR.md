@@ -5336,3 +5336,50 @@ Al cerrar la intervención de apoyo, registrá el recurso gastado, dosis y Satur
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo 56943d5476b51e9bc50a6b0446bbfebbad45db2a; nuevo 508f471873ea2e823de765e33c54d306661da9de; commit 863810bf75f1f2b5d6ccb6e0cbee3cdc0420a243. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-065 cerrada; I.8 abierto. Próxima unidad RJ-066: «Desprevenido», hasta antes de «0 Vida, Daño Grave y final de un combate». Balance y maquetación definitiva pendientes.
+
+
+## RJ-066 — Desprevenido
+
+- Fecha: 2026-12-01. Alcance exclusivo: «Desprevenido» hasta antes de «0 Vida, Daño Grave y final de un combate». Texto previo íntegro; añadidas aproximadamente 656 unidades por espacios incluyendo Markdown.
+- Consejo: Interrogador distingue amenaza, percepción y orientación; Investigador coteja Paso 7, capítulos 6, 8, 9 y CRAFT-06; Creador aporta situaciones comparadas y trampa; Auditor verifica pérdida sólo de bonos pertinentes, conservación de AGI y Protección, reacción condicionada y no impacto automático; Estratega conserva la condición original. Contraargumento: equiparar Desprevenido con flanqueo, sorpresa universal o indefensión completa altera el equilibrio. No se establece duración universal nueva.
+- Diez comprobaciones aritméticas/relacionales seleccionadas: defensas 16/15/13, comparación 12 y 13, daño 4, golpe oculto con totales 12 y 13 y comparación de impacto. Sin pruebas empíricas de balance.
+- Texto incorporado:
+
+#### Reconocer la amenaza y la posibilidad de responder
+
+Desprevenido describe una situación defensiva concreta: la criatura no está preparada frente a la amenaza en cuestión. No es un sinónimo automático de estar rodeado, tener un resultado bajo de Iniciativa o haber gastado la Reacción.
+
+Al determinar si corresponde aplicar la condición, el Director considera qué pudo percibir el objetivo, desde dónde llega la amenaza y si existe una posibilidad efectiva de responder. El hecho de que un aliado haya advertido al atacante no significa que todos los demás lo hayan percibido; tampoco convierte automáticamente a todo el grupo en Desprevenido si una sola criatura no lo vio.
+
+Una emboscada, una agresión inesperada durante una conversación o un mecanismo oculto pueden justificar la condición. Estar detrás de un enemigo que te ha identificado y puede responder no basta por sí solo: la posición determina cobertura, orientación, alcance y oportunidades reales, pero no existe un bono universal de flanqueo.
+
+#### Calcular la Defensa aplicable
+
+Una guardiana tiene AGI 2, Bono Defensivo +2 (rango marcial Experto), escudo estándar con Defensa pasiva frontal +1 y armadura con Protección 2. No existen otros efectos aplicables en estos ejemplos independientes.
+
+| Situación | Cálculo de Defensa | Resultado |
+|---|---|---:|
+| Amenaza percibida y escudo frontal válido | 11 + 2 + 2 + 1 | 16 |
+| Amenaza percibida fuera del frente cubierto, sin Desprevenido | 11 + 2 + 2 | 15 |
+| Amenaza frente a la cual está Desprevenida | 11 + 2 | 13 |
+
+No pierde AGI, su rango marcial no cambia y su armadura conserva la Protección 2 cuando sea aplicable. Tampoco se retiran por defecto otros beneficios que sigan cumpliendo sus propias condiciones. Cuando una oposición utiliza Bono Defensivo, comprobá si corresponde perderlo frente a esa amenaza; no se resta una segunda penalización a Defensa Corporal o Mental, cuyas fórmulas no incluyen ese bono.
+
+Si un ataque válido obtiene total 12 contra Defensa 13, falla incluso estando la guardiana Desprevenida. Con total 13 impacta; si causa daño bruto 6 con Penetración 0, la armadura de Protección aplicable 2 deja 4 de daño antes de otras mitigaciones. No hay impacto automático por el mero hecho de no haber advertido la amenaza.
+
+#### Reacciones y respuesta posterior
+
+Disponer de una Reacción no equivale a poder usarla frente a cualquier ataque. Si la guardiana no percibió la agresión a tiempo y no podía reaccionar, no puede declarar Parada, Bloqueo u otra respuesta que requiera esa posibilidad. La condición por sí misma no significa que la Reacción se gaste ni que pierda toda capacidad de responder a cualquier amenaza posterior.
+
+Volvé a evaluar la situación cuando cambien la información y las posiciones. Una amenaza que acaba de hacerse perceptible puede dejar de justificar Desprevenido frente a intervenciones posteriores, siempre que se cumplan las circunstancias correspondientes. No se fija una ronda de sorpresa ni una duración universal adicional: se aplica la situación real y cualquier regla específica que establezca el efecto.
+
+#### Caso de una trampa
+
+CRAFT-06 contiene el perfil Golpe oculto Estándar, con ataque +4 contra Defensa. Si la trampa se activa sin que la guardiana pueda percibirla y corresponde Desprevenido, se compara su ataque con Defensa 13. Con dados que sumen 8 obtiene 12 y falla; con dados que sumen 9 obtiene 13 e impacta. El daño y la Penetración serán los de su carga real, no un bono adicional por estar oculta.
+
+Una trampa de área, un mecanismo de maniobra o una caída utiliza su propia forma de resolución; no se convierte automáticamente en Golpe mecánico. Detectar un mecanismo no lo desactiva. Consultá CRAFT-06 y el capítulo 10 según el peligro.
+
+Antes de tirar, registrá qué amenaza justifica Desprevenido y qué modificadores pierde el objetivo. Al resolverla, comprobá la posibilidad de Reacción, el impacto y las mitigaciones normales. Este procedimiento conserva la competencia y los recursos que no hayan sido afectados por la situación.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo 508f471873ea2e823de765e33c54d306661da9de; nuevo 44823dfaa031b71f86e26ee57b0483a7bcc4fc02; commit 6f2fe6dc5f10579215328039d3f785b32f443e9d. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-066 cerrada; I.8 abierto. Próxima unidad RJ-067: «0 Vida, Daño Grave y final de un combate», hasta antes de «Ejemplo completo: tres rondas». Balance y maquetación definitiva pendientes.
