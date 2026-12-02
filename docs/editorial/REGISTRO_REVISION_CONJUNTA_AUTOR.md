@@ -7257,3 +7257,51 @@ El precio, el acceso y la fabricación constituyen un sistema conectado, pero no
 
 
 - Estado: RJ-097 cerrada editorialmente. Siguiente bloque propuesto RJ-098: I.20 «Pueblos jugables, herencias, culturas y orígenes» e I.21 «Guía narrativa de Origen y pertenencia», sin duplicar los desarrollos de lore ni inventar nuevos rasgos. Balance, conciliación de disponibilidad en Foundry y maquetación definitiva pendientes.
+
+
+## RJ-098 — Pueblos jugables y guía narrativa de pertenencia
+
+- Fecha: 2026-12-02 (Argentina). Alcance: desde «## 20. Pueblos jugables, herencias, culturas y orígenes» hasta antes de «## 22. Vehículos, monturas y autómatas», incluyendo capítulo 21. Dos inserciones; texto anterior íntegro.
+- Consejo: Interrogador, separar identidad mecánica y pertenencia; Investigador, contrastar las tablas de Origen, Trasfondo e idiomas del Paso 1; Creador, desarrollar tres identidades y vínculos de aventura; Auditor, comprobar ausencia de beneficios gratuitos y preservar fisiología y compatibilidad no resuelta; Estratega, remitir a historia y fichas sin duplicarlas.
+- Contraargumento: ampliar aquí el lore completo duplicaría las fichas e introduciría divergencias; se optó por orientar su consulta y aplicar el contenido a personajes. Ejemplos ficticios autorizados, no nuevo canon histórico. Riesgo: confundir contactos narrativos con acceso garantizado; se aclara expresamente.
+- Verificación: límites únicos, reversión exacta de las dos inserciones, lectura posterior idéntica; tres ejemplos contrastados con las tablas vigentes (una Ascendencia, un Origen, un Trasfondo, una Faceta de Origen y dos de Trasfondo; idiomas correspondientes). Sin cambios mecánicos, pruebas empíricas, PDF REV-A012 ni consulta de documentos individuales del Consejo o Pathfinder. Blob anterior c4c60bc6998f27ac77f301368c298ea08192d84f; nuevo 17a80523c500dbb672623ca7e9ff530b13f061e5; commit 2a67dcbb3f03170f7313365acbc2486c2ffb15c4. Registro anterior 63a65249f5f2d5f25d712e320a260ce1c0de5f1f.
+- Texto incorporado:
+
+### Cómo consultar la historia de tu pueblo
+
+Empezá por la ficha de Ascendencia del Paso 1: allí se distinguen el origen del pueblo, sus relatos de origen, su trayectoria histórica y sus variantes. Después consultá la cronología complementaria de las Ascendencias y las secciones históricas pertinentes de las Partes II y III para situar la comunidad concreta de tu personaje. No todas las tradiciones conservan la misma interpretación de un acontecimiento; una creencia familiar no equivale a un hecho histórico demostrado.
+
+Una familia puede conservar una ceremonia de sus antepasados, adoptar la lengua de su lugar de residencia y ejercer un oficio aprendido de otro pueblo. Esas tres experiencias pueden coexistir sin modificar la Ascendencia registrada. Si una rama posee reglas propias, utilizá exclusivamente las indicadas en su ficha; una denominación cultural no constituye por sí sola una variante mecánica.
+
+
+
+### De la identidad a una historia personal
+
+Elegí una comunidad de crianza, una relación que todavía importe y una razón para abandonar tu vida anterior. No hace falta escribir una biografía extensa: una decisión pendiente suele ofrecer más posibilidades de juego que una lista de hazañas. Acordá con el Director qué personas o instituciones existen efectivamente en la campaña y qué vínculos pueden tener consecuencias.
+
+| Pregunta | Ejemplo de respuesta |
+|---|---|
+| ¿Quién me enseñó a vivir en comunidad? | Una familia adoptiva que trabajaba en los muelles. |
+| ¿Qué costumbre conservo? | Compartir noticias de viajeros al terminar la jornada. |
+| ¿Qué expectativa decidí rechazar? | Continuar el negocio familiar. |
+| ¿Qué responsabilidad quedó pendiente? | Entregar una carta a un antiguo compañero. |
+| ¿Por qué viajo con el grupo? | Necesito llegar a un destino que también interesa a mis compañeros. |
+
+#### Tres identidades posibles
+
+**Una Goblin criada en Bronce.** Registra Goblin, Origen Broncino (industria y talleres), Trasfondo Trabajo Industrial (seguridad y turnos; logística de planta), Común de Concordia y Broncino. Conoce la rutina de su entorno laboral; una antigua compañera podría advertirle de un problema en una instalación. Diagnosticar una avería compleja exige la competencia correspondiente. Su historia no presupone una personalidad determinada por su Ascendencia.
+
+**Un Elfo de crianza kharumita.** Registra Elfo, Origen Kharumita (obras públicas), Trasfondo Administración y Escribanía (formularios y archivos; permisos y licencias), Común de Concordia y Kharumita. Puede conocer los procedimientos públicos habituales de su comunidad y querer investigar una obra abandonada. Su familiaridad no le concede autorización para entrar en un archivo reservado ni formación de ingeniería.
+
+**Una Coralio de vida caravanera.** Registra Coralio, Origen Solenario (caravanas y rutas), Trasfondo Vida Caravanera (campamentos y animales; Lengua de trabajo: Nacarielense), Común de Concordia, Solenario y Nacarielense. Puede haber viajado por rutas compatibles con sus necesidades fisiológicas, que siguen rigiéndose por su ficha de Ascendencia. Su pasado no elimina esas necesidades ni le concede montura, dinero o equipo adicional.
+
+Son personajes ilustrativos, no PNJ históricos ni afirmaciones sobre la distribución demográfica de los pueblos. Cada uno registra una Ascendencia, un Origen, un Trasfondo, una Faceta de Origen y dos de Trasfondo; Lengua de trabajo sustituye una de estas últimas.
+
+#### Llevar la pertenencia a la mesa
+
+La familiaridad puede resolver una pregunta cotidiana sin tirada cuando no exista incertidumbre relevante. Ante un secreto, una tarea especializada o una situación peligrosa, se aplican las reglas de Habilidades y los requisitos correspondientes. Un contacto puede ofrecer una conversación o plantear una obligación, pero no garantiza ayuda, acceso, descuentos ni éxito. Una reputación puede variar con las decisiones del personaje durante la campaña; no modifica automáticamente su paquete de creación.
+
+Cuando una historia familiar incluya varias tradiciones, describilas en la ficción y mantené una única Ascendencia mecánica y un único Origen registrado. Si se propone una herencia biológica o sobrenatural todavía no definida, distinguí esa propuesta de las posibilidades ya establecidas: no combines paquetes ni declares resuelta su compatibilidad por analogía.
+
+
+- Estado: RJ-098 cerrada editorialmente. Segunda pasada narrativa de Ascendencias no reabierta. Siguiente RJ-099: «## 22. Vehículos, monturas y autómatas». Anexo y Foundry intactos.
