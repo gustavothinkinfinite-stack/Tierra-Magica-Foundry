@@ -6799,6 +6799,48 @@ Retrasar no crea una Acción guardada.
 
 La criatura desplaza su turno a un momento posterior de la ronda. A partir de entonces conserva esa nueva posición de iniciativa. Nunca obtiene dos turnos en la misma ronda por Retrasar.
 
+
+#### Cambiar el momento de actuar
+
+Retrasar significa posponer tu turno completo antes de realizarlo, no ejecutar una parte y reservar el resto para después. Registrá la nueva posición en el orden de la ronda. No requiere volver a tirar Iniciativa ni cambia por sí mismo las posiciones físicas de los combatientes.
+
+Puede resultar útil si querés que un aliado despeje una trayectoria, que una amenaza se revele o que un adversario se acerque antes de intervenir. A cambio, los demás combatientes que ahora te preceden pueden actuar antes que vos. Retrasar no impide que te ataquen mientras esperás ni te garantiza que la situación que esperabas vaya a ocurrir.
+
+#### Ejemplo de cambio de iniciativa
+
+Cuatro combatientes obtienen los siguientes totales de Iniciativa: Iria 18, Darek 15, Rival A 12 y Rival B 10. En la primera ronda, Iria decide Retrasar antes de realizar su turno, para actuar después de Rival A y antes de Rival B.
+
+| Posición | Orden inicial | Ronda 1, tras Retrasar | Ronda 2, sin otros cambios |
+|---:|---|---|---|
+| 1 | Iria | Darek | Darek |
+| 2 | Darek | Rival A | Rival A |
+| 3 | Rival A | Iria | Iria |
+| 4 | Rival B | Rival B | Rival B |
+
+Darek y Rival A realizan sus turnos. Después llega el único turno de Iria en esa ronda. Si Iria tiene Movimiento 6 y puede actuar normalmente, puede avanzar 2 espacios, realizar una Acción de ataque válida y avanzar otros 4 espacios de su presupuesto. No recibe una segunda Acción por haber retrasado el turno. Rival B actúa después y, al comenzar la segunda ronda, el orden registrado se conserva.
+
+No se modifican los totales originales de Iniciativa para inventar un nuevo resultado de dados. El orden de actuación cambia mediante Retrasar; no se vuelve a ordenar por aquellos totales en cada ronda.
+
+#### Recursos y efectos durante la espera
+
+Diferenciá el antiguo lugar en el orden de iniciativa del momento en que realmente comienza el turno retrasado. Retrasar no crea dos inicios o dos finales de turno.
+
+Si un combatiente tenía su Reacción gastada antes de retrasar, no obtiene una Reacción nueva al decidir esperar y otra cuando llega su turno. La recuperación o reemplazo ordinario se realiza al comienzo de su turno propio. Durante la espera sólo puede utilizar Reacciones que realmente estén disponibles, con sus disparadores y requisitos.
+
+Del mismo modo, los efectos vinculados al inicio o final del turno propio se resuelven en esos momentos conforme a sus reglas. Guardia y las preparaciones expiran al inicio del siguiente turno propio; Sangrado ordinario reduce 1 Vida al final del turno mientras siga activo. Por ejemplo, un combatiente con 8 Vida y Sangrado ordinario que completa su único turno retrasado sin detener el Sangrado ni recibir otros efectos termina con 7 Vida. No elimina el Sangrado por cambiar de posición en la iniciativa ni se le aplica dos veces por haber retrasado.
+
+#### Diferenciar Retrasar de otras decisiones
+
+| Intención | Opción y consecuencia |
+|---|---|
+| Actuar en una posición posterior de la ronda. | Retrasar mueve el turno completo y conserva el nuevo orden. |
+| Responder a un acontecimiento concreto. | Preparar consume la Acción y exige la Reacción disponible al cumplirse el disparador. |
+| Protegerse durante el intervalo siguiente. | Guardia consume la Acción y mejora Defensa según sus reglas. |
+
+Retrasar no funciona como un disparador de Preparar. No concede un turno intercalado dentro de la resolución de un ataque enemigo ni permite interrumpir cualquier actividad a voluntad. Cualquier intervención reactiva sigue dependiendo de su propia regla.
+
+Antes de cerrar la ronda, comprobá que cada combatiente haya realizado sólo el turno que le corresponde y que el nuevo orden esté registrado. Si un personaje ya realizó su turno, Retrasar no le permite actuar nuevamente en esa misma ronda.
+
 ### Maniobras: Derribar, Empujar, Agarrar y Desarmar
 
 Las reglas completas están en **Escala y maniobras**. En combate todas consumen la Acción y se resuelven antes de aplicar su consecuencia.
