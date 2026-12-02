@@ -9685,7 +9685,9 @@ Cuando una entrada exige una condición contextual o no especifica un valor num�
 
 ## 13. Técnicas
 
-Las Técnicas representan entrenamiento, maniobras o capacidades aprendidas. Sus grados y costes normales son Básica 2 PD, Avanzada 3 PD, Maestra 5 PD y Legendaria 8+ PD. Una Técnica sólo hace lo que especifica: no crea competencia, acciones, Reacciones, alcance o recursos adicionales salvo que lo indique expresamente.
+El dominio de una Técnica distingue a quien ha practicado una maniobra de quien sólo conoce sus fundamentos. Las Técnicas representan entrenamiento y capacidades aprendidas que amplían las posibilidades del personaje en situaciones concretas.
+
+Su coste normal en Puntos de Desarrollo (PD) depende del grado: Básica, 2 PD; Avanzada, 3 PD; Maestra, 5 PD; y Legendaria, 8 PD o más. Cada Técnica concede únicamente el efecto descrito: no otorga competencia, Acciones, Reacciones, alcance ni recursos adicionales salvo indicación expresa.
 
 | Técnica | Grado | Coste | Requisito / activación | Efecto |
 |---|---|---:|---|---|
@@ -9706,11 +9708,9 @@ Las Técnicas representan entrenamiento, maniobras o capacidades aprendidas. Sus
 | Origen Remoto | Avanzada | 3 PD | Familiar Mágico; Vínculo III | Usa la posición del Familiar como origen de un hechizo compatible; recursos y lanzamiento siguen perteneciendo al personaje. |
 | Coordinación Reactiva | Avanzada | 3 PD | Familiar Mágico; Vínculo III | Define un disparador simple y observable para una respuesta del Familiar; no crea Reacciones ni cadenas adicionales. |
 
-**Intercepción** está ratificada como Técnica Básica de 2 PD con la resolución indicada en el catálogo anterior.
+### Uso de Técnicas en partida
 
-#### Uso de Técnicas en partida
-
-Una Técnica conocida se consulta antes de resolver la Acción o Reacción a la que afecta. Comprobá el requisito del equipo, la competencia, el objetivo válido y la ventana de activación. Después aplicá exactamente el efecto del perfil. Aprenderla con PD no significa que se pueda activar sin sus requisitos.
+Antes de resolver una Acción o Reacción mediante una Técnica, comprobá que disponés del equipo y la competencia necesarios, que el objetivo es válido y que se cumplen las condiciones de activación. Aprender una Técnica no permite ignorar sus requisitos.
 
 | Situación | Aplicación del catálogo |
 |---|---|
@@ -9728,11 +9728,13 @@ Las Técnicas vinculadas a un Familiar se desarrollan en el capítulo 14; las re
 
 ## 14. Familiares, vínculos e invocaciones
 
-**Familiar Mágico** es un Rasgo de Vínculo de 3 PR. El Familiar es una criatura independiente vinculada al personaje, no una extensión perfecta del jugador ni un segundo personaje completo gratuito. Tiene personalidad, deseos, conocimiento, criterio y una naturaleza propia. El vínculo no implica obediencia absoluta.
+Un Familiar no es una posesión. Es una criatura con personalidad, deseos, conocimientos y criterio propios, unida al personaje por un vínculo que no implica obediencia absoluta. La relación puede definir la vida de ambos, pero no convierte al Familiar en una extensión de la voluntad del jugador ni en un segundo personaje bajo su control.
+
+**Familiar Mágico** es un Rasgo de Vínculo que cuesta 3 PR durante la creación del personaje. Si se adquiere mediante progresión, cuesta 6 PD (véase el paso 5 de la creación de personaje).
 
 Un Familiar usa un perfil simplificado: Escala, Movimiento, Vida, Defensa, Protección, Ataque, Daño, Percepción, Resistencia, Voluntad, Rasgos y capacidades relevantes. No obtiene por defecto un segundo depósito completo de Maná. Si una criatura concreta posee Maná por su propia naturaleza, esa excepción debe estar expresamente definida.
 
-En Vínculo I se utilizan los cuatro **Perfiles Iniciales del Paso 5**. Para pruebas simplificadas usa PER, RES o VOL directamente como bono; Defensa Mental es 11 + VOL y Defensa Corporal es 11 + RES. Un ataque del Familiar usa 2d10 + Ataque contra Defensa y su Daño listado.
+En Vínculo I, elegí uno de los cuatro **Perfiles Iniciales** del capítulo 3, paso 5. Las pruebas simplificadas utilizan 2d10 + PER, RES o VOL, según corresponda. La Defensa Mental es 11 + VOL y la Defensa Corporal, 11 + RES. Un ataque del Familiar se resuelve con 2d10 + Ataque contra la Defensa del objetivo y causa el Daño indicado en su perfil antes de aplicar Protección.
 
 ### Origen del vínculo y Saturación Mágica juvenil
 
@@ -9752,7 +9754,7 @@ El Familiar es una entidad animada con voluntad propia y puede adoptar naturalez
 
 ### Grados de vínculo
 
-Los grados son referencias narrativas y prerrequisitos, no paquetes gratuitos:
+Los grados expresan la profundidad de la relación y determinan los requisitos de ciertas Técnicas. No conceden capacidades adicionales por sí solos:
 
 | Grado | Nombre | Función |
 |---|---|---|
@@ -9761,21 +9763,21 @@ Los grados son referencias narrativas y prerrequisitos, no paquetes gratuitos:
 | III | Profundo | Habilita capacidades tácticas/mágicas avanzadas. |
 | IV | Excepcional | Vínculo extraordinario; no concede bonos por sí mismo. |
 
-Los perfiles **Compañero, Explorador, Guardián y Místico** son las plantillas numéricas iniciales de creación definidas en el Paso 5. No son clases y no progresan automáticamente: fijan el perfil de Vínculo I con el que el Familiar entra en juego. Cambiar de perfil después de comenzar la campaña requiere reconstrucción autorizada o una transformación real, no una elección entre escenas.
+Los Perfiles Iniciales —**Compañero, Explorador, Guardián y Místico**— determinan los valores del Familiar al entrar en juego. No son clases ni progresan automáticamente; tampoco deben confundirse con los grados del Vínculo. Una vez comenzada la campaña, cambiar de perfil requiere una reconstrucción autorizada o una transformación real de la criatura.
 
 ### Comunicación y llamada
 
-El vínculo ordinario transmite a corta distancia emociones y conceptos simples de forma aproximada. No es GPS, telepatía perfecta ni conocimiento compartido. **Llamar** comunica una llamada compatible con el vínculo; no teletransporta, no revela coordenadas y no obliga a obedecer.
+A corta distancia, el vínculo ordinario permite transmitir emociones y conceptos simples de manera aproximada. No permite compartir conocimientos, pensamientos exactos ni ubicaciones precisas. **Llamar** comunica una llamada a través del vínculo dentro de sus límites; no teletransporta al Familiar, no revela su posición ni lo obliga a obedecer.
 
 ### Modos de control
 
-**Autónomo:** el Familiar actúa según su personalidad, deseos, peligro y órdenes previas. El jugador no obtiene control táctico gratuito de un segundo PJ.
+**Autónomo:** el Familiar actúa según su personalidad, deseos, peligro y órdenes previas. El jugador no controla por ello un segundo personaje.
 
 **Vinculado:** una intervención táctica coordinada significativa utiliza normalmente la **Acción Vinculada**, que consume la Reacción del personaje. Cambiar una orden táctica compleja consume la Acción del personaje.
 
 **Reactivo:** sólo existe cuando una capacidad como Coordinación Reactiva lo habilita. El disparador debe ser simple, concreto y observable. No concede Reacciones adicionales.
 
-Una orden simple persistente puede cubrir seguir, moverse, esconderse, vigilar, huir, transportar un objeto, esperar o mantener posición. No autoriza ataques repetidos, magia, maniobras, Ayuda táctica, Intercepción u otra intervención significativa gratuita ronda tras ronda.
+Una orden simple persistente puede cubrir seguir, moverse, esconderse, vigilar, huir, transportar un objeto, esperar o mantener posición. No permite realizar ataques repetidos, magia, maniobras, Ayuda táctica, Intercepción u otras intervenciones significativas sin pagar su coste de coordinación en cada ocasión.
 
 ### Desarrollo del vínculo
 
@@ -9793,15 +9795,15 @@ Los PD invertidos pertenecen al desarrollo del vínculo del personaje. La muerte
 
 Vuelo, tamaño Diminuto, sentidos especiales, sigilo o movilidad extraordinaria pertenecen al cuerpo o Rasgos del Familiar y deben estar pagados o justificados por su naturaleza. Vuelo no elimina clima, cobertura, distancia o detección. Diminuto permite atravesar sólo aberturas físicamente válidas. Un explorador remoto informa únicamente lo que puede percibir, comprender y comunicar.
 
-A 0 Vida el Familiar queda Incapacitado o gravemente herido según su naturaleza. La muerte y la ruptura del vínculo son consecuencias narrativas dependientes de esa naturaleza y no borran automáticamente Familiar Mágico.
+Al llegar a 0 Vida, el Familiar queda Incapacitado, conforme al perfil del capítulo 3. La gravedad de sus heridas, la muerte y la ruptura del vínculo dependen de su naturaleza y de las circunstancias. La pérdida del Familiar no elimina automáticamente el Rasgo Familiar Mágico.
 
 ### Invocaciones
 
 Las criaturas invocadas usan los mismos tres modos conceptuales: Autónoma, Vinculada o Reactiva. Invocar, contener y controlar son funciones distintas. Una invocación Vinculada no concede un segundo turno completo: cambiar una orden táctica compleja consume la Acción del invocador y una orden persistente sólo continúa gratis mientras sea simple y no constituya una intervención táctica significativa repetida. Varias invocaciones demandantes quedan sujetas a los límites de Sostenimiento aplicables.
 
-#### El vínculo en la mesa
+### El vínculo en la mesa
 
-Al crear el personaje registrá Familiar Mágico, perfil inicial, naturaleza, grado de Vínculo y capacidades adquiridas. Describí por separado lo que la criatura puede percibir o hacer por su cuerpo y lo que el personaje puede coordinar gracias al Vínculo. Los perfiles de Vínculo I del Paso 5 son el punto de partida numérico; no se reconstruyen a partir de los nombres de los grados.
+Registrá en la ficha el Rasgo Familiar Mágico, el Perfil Inicial, la naturaleza de la criatura, el grado de Vínculo y las capacidades adquiridas. Diferenciá las facultades naturales del Familiar de las que el personaje puede emplear gracias al Vínculo.
 
 | Intención del personaje | Resolución |
 |---|---|
@@ -9820,9 +9822,9 @@ Al crear el personaje registrá Familiar Mágico, perfil inicial, naturaleza, gr
 
 ## 15. Ritualismo
 
-Ritualismo es una Habilidad independiente de Canalización. Un ritual usa **2d10 + Atributo apropiado + Ritualismo** cuando necesita una prueba. Cada ritual define Complejidad, DF, Tiempo, Participantes, Componentes, Fuente, Alcance, Efecto y consecuencias de fallo.
+Un ritual exige preparación, tiempo y un procedimiento capaz de canalizar las fuerzas implicadas. **Ritualismo** es una Habilidad independiente de Canalización. Cuando la ejecución requiere una prueba, se resuelve con **2d10 + Atributo apropiado + Ritualismo**. El perfil de cada ritual define Complejidad, DF, Tiempo, Participantes, Componentes, Fuente, Alcance, Efecto y consecuencias de fallo.
 
-Referencias de complejidad: Menor DF 11–13 y unos 10 minutos; Básico DF 14–16 y 30–60 minutos; Avanzado DF 17–19 y horas; Maestro DF 20–22 y horas o días; Legendario DF 23+ y normalmente días.
+La complejidad orienta la dificultad y el tiempo de ejecución: Menor, DF 11–13 y unos 10 minutos; Básico, DF 14–16 y 30–60 minutos; Avanzado, DF 17–19 y horas; Maestro, DF 20–22 y horas o días; Legendario, DF 23+ y normalmente días.
 
 Existe un único **Director** y una tirada principal. Los asistentes deben aportar ayuda real y su número útil está limitado por el ritual. No existe +1 por cada participante ni donación ilimitada de Maná. Cuando un ritual permite aportes, especifica el Maná mínimo del Director y el máximo por asistente. El aporte ajeno no sustituye el requisito del Director.
 
@@ -9831,12 +9833,12 @@ Los componentes habilitan el procedimiento; no son bonos numéricos arbitrarios.
 | Ritual | Grado | DF | Tiempo | Director | Asistentes | Efecto |
 |---|---|---:|---|---:|---|---|
 | Círculo de Protección | Básico | 15 | 30 min | 3 Maná | hasta 2, máx. 1 Maná c/u | Barrera contra una categoría sobrenatural definida. |
-| Vínculo de Localización | Avanzado | 18 | 2 h | 5 Maná | hasta 2 útiles | Dirección/región aproximada; no GPS. |
+| Vínculo de Localización | Avanzado | 18 | 2 h | 5 Maná | hasta 2 útiles | Dirección o región aproximada; no ubicación exacta. |
 | Portal Estable | Maestro | 21 | 8 h | 8 Maná | hasta 4, máx. 2 Maná c/u; Caudal 3 | Conexión temporal entre dos Anclas compatibles. |
 
 La investigación ritual puede descubrir procedimientos nuevos, pero una tirada no vuelve viable algo que el mundo establece como imposible. No existe Resurrección estándar ni una regla universal de sacrificio convertido en Maná.
 
-#### Preparación y desarrollo de un ritual
+### Preparación y desarrollo de un ritual
 
 Consultá el perfil del ritual antes de comenzar. Identificá al Director, la competencia y Fuente pertinentes, el Tiempo, la ubicación y los participantes útiles. Comprobá los componentes exigidos y, si corresponde, Anclas e infraestructura compatible. Una vez satisfechos los requisitos, resolvé la prueba principal cuando exista incertidumbre y aplicá el efecto o las consecuencias de fallo definidos.
 
@@ -9853,13 +9855,13 @@ Consultá el perfil del ritual antes de comenzar. Identificá al Director, la co
 
 **Portal Estable.** Una preparación de ocho horas exige Anclas compatibles, Director con 8 Maná, DF 21 y Caudal 3. Una fuente de Caudal 2 no cumple ese requisito por el mero hecho de almacenar mucha Energía. Hasta cuatro asistentes pueden aportar como máximo 2 Maná cada uno según el ritual; reunir más colaboradores no produce aportes ilimitados ni convierte el procedimiento en un lanzamiento de combate.
 
-Consultar Ritualismo para los hechizos de Método Ritual (capítulos 11 y 12). Un efecto de localización aproximada, un Portal o una protección ritual no se amplían más allá de su perfil mediante un resultado elevado. Cuando se diseñe un procedimiento nuevo, corresponde investigación del capítulo 18 (CRAFT-10).
+Los hechizos de Método Ritual (capítulos 11 y 12) se rigen por estas reglas. Un resultado elevado no amplía un efecto de localización aproximada, un Portal ni una protección ritual más allá de lo establecido en su perfil. Para diseñar un procedimiento nuevo, consultá «Investigación, prototipos y estabilización de diseños» en el capítulo 18.
 
 ## 16. Alquimia
 
-Una Fórmula se describe mediante **Nombre, Grado, Preparación, Componentes, Herramientas, Vía, Activación, Duración, Saturación, Efecto y Preservación**. Preparar una fórmula conocida en laboratorio adecuado, con ingredientes, tiempo y competencia suficientes, es una tarea rutinaria y no exige tirada. La improvisación, presión o investigación sí pueden hacerlo.
+La Alquimia transforma ingredientes en preparaciones mediante procedimientos definidos. Cada Fórmula especifica **Nombre, Grado, Preparación, Componentes, Herramientas, Vía, Activación, Duración, Saturación, Efecto y Preservación**. Preparar una Fórmula conocida en un laboratorio adecuado, con ingredientes, tiempo y competencia suficientes, es una tarea rutinaria que no exige tirada. La improvisación, la presión o la investigación pueden requerir una prueba.
 
-Costes de conocimiento actualmente usados: Común 1 PD, Refinada 1 PD, Compleja 2 PD y las fórmulas superiores requieren desarrollo acorde; el coste Maestro de referencia es 3 PD mientras permanezca expresamente definido por el catálogo/proyecto correspondiente.
+Aprender una Fórmula Común o Refinada cuesta 1 PD; una Compleja cuesta 2 PD. Las Fórmulas superiores requieren el desarrollo correspondiente. Para una Fórmula Maestra, el coste de referencia es 3 PD cuando la receta o el proyecto lo establece expresamente.
 
 ### Saturación
 
@@ -9873,7 +9875,7 @@ Una **dosis** es la unidad mecánica preparada por la Fórmula.
 - colocar varias dosis de la misma preparación en un único vehículo, arma, recipiente o superficie **no crea varias resoluciones simultáneas**;
 - una misma exposición física se resuelve como una sola aplicación salvo que una Fórmula o dispositivo de dosificación defina expresamente otra cosa;
 - dosis adicionales deben permanecer separadas o aplicarse mediante exposiciones válidas posteriores;
-- mezclar Fórmulas distintas no crea automáticamente una combinación de efectos estable: si la compatibilidad no está catalogada, corresponde CRAFT-10 o una consecuencia contextual.
+- mezclar Fórmulas distintas no crea automáticamente una combinación de efectos estable: si la compatibilidad no está descrita, corresponde investigar según «Investigación, prototipos y estabilización de diseños» (capítulo 18) o resolver las consecuencias según las circunstancias.
 
 Esto impide multiplicar resistencias, daño o recuperación apilando físicamente consumibles sobre una única activación.
 
@@ -9892,26 +9894,24 @@ Un veneno define Vía, Latencia, DF, Efecto y Duración. Normalmente concede una
 
 Los explosivos usan una prueba de colocación cuando existe incertidumbre, normalmente AGI + Armas a Distancia u otra combinación apropiada; cobertura y posición importan. No añaden una segunda tirada defensiva genérica si la resolución ya establece cómo afecta el área.
 
-**CRAFT-11 — Catálogo de proyectos y recetas de referencia** fija precio, CM, tiempo, competencia y activación completa de estas ocho Fórmulas.
+### Preparación, dosificación y uso
 
-#### Preparación, dosificación y uso
-
-Separá conocer una Fórmula, preparar una dosis y aplicarla. El coste en PD adquiere conocimiento; el coste de materiales y el Tiempo permiten preparar el consumible; la Activación y Vía determinan su uso. CRAFT-11 contiene las ocho fichas de referencia: consultalas para sus requisitos de elaboración, duración y preservación.
+Conocer una Fórmula, preparar una dosis y aplicarla son procedimientos distintos. Los PD permiten aprender la Fórmula; el coste de materiales y el Tiempo corresponden a su elaboración; la Activación y la Vía determinan su uso. Las ocho fichas completas del «Catálogo de proyectos y recetas de referencia» (capítulo 18) establecen el precio, el coste de materiales (CM), el tiempo, la competencia, la activación, la duración y la preservación.
 
 | Situación en partida | Resolución |
 |---|---|
 | Fórmula conocida, condiciones adecuadas y requisitos completos | Preparación rutinaria sin tirada. |
 | Preparación improvisada o bajo presión | Resolver la incertidumbre según el procedimiento aplicable; no ignorar requisitos esenciales. |
-| Aplicación de un Bálsamo Restaurador | Vía tópica y 1 minuto, según REF-ALQ-01. No equivale a una Acción instantánea de combate. |
-| Poción Restauradora | Vía oral y Acción, según REF-ALQ-02. |
+| Aplicación de un Bálsamo Restaurador | Vía tópica y 1 minuto, según su ficha en el capítulo 18. No equivale a una Acción instantánea de combate. |
+| Poción Restauradora | Vía oral y Acción, según su ficha en el capítulo 18. |
 | Varias dosis de la misma fórmula en una única exposición | Una aplicación, salvo perfil expreso de dosificación. |
-| Combinación inédita de Fórmulas | Consultar compatibilidad; si no existe, investigar mediante CRAFT-10. |
+| Combinación inédita de Fórmulas | Consultar compatibilidad; si no está descrita, aplicar las reglas de investigación del capítulo 18. |
 
 **Saturación y recuperación.** Un personaje tiene 6 Vida de un máximo de 12, sin restricciones por lesión, y consume una Poción Restauradora válida. Recupera 4 Vida y queda en 10; registra Saturación Restaurativa. Aplicar luego Bálsamo Restaurador no concede otra recuperación beneficiosa de esa familia antes de un Respiro efectivo. Después del Respiro se elimina la Saturación compatible, pero no se recupera Vida sólo por respirar. Una Poción de Recuperación Arcana pertenece a otra familia y recupera hasta 3 Maná, sin eliminar Fatiga ni Sobrecarga.
 
-**Neutralizante Común.** Su preparación debe ser compatible con la familia de toxina. Otorga una nueva resistencia con Ventaja según REF-ALQ-06, no una inmunidad ni una curación universal. Tras beneficiarse de una dosis, la Saturación Antitóxica impide obtener otra resistencia por una aplicación de esa familia hasta un Respiro efectivo.
+**Neutralizante Común.** Su preparación debe ser compatible con la familia de toxina. Otorga una nueva resistencia con Ventaja según su ficha en el capítulo 18, no una inmunidad ni una curación universal. Tras beneficiarse de una dosis, la Saturación Antitóxica impide obtener otra resistencia por una aplicación de esa familia hasta un Respiro efectivo.
 
-Al registrar consumibles conservá la cantidad de dosis preparadas, sus condiciones de preservación y las Saturaciones del personaje; los precios, costes de materiales, requisitos y tiempos se leen en CRAFT-11. El efecto ficticio de una Fórmula no permite deducir una receta de química real.
+Registrá las dosis disponibles, sus condiciones de preservación y las Saturaciones del personaje. Las Fórmulas y sus componentes pertenecen a la ficción de Tierra Mágica; no representan procedimientos de química real.
 
 ## 17. Ingeniería arcano-industrial
 
