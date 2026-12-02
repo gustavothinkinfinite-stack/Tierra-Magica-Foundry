@@ -19753,6 +19753,28 @@ Una expedición hacia una región apartada puede necesitar diferentes medios de 
 
 **Ejemplo ilustrativo:** una localidad dependiente de una instalación de bombeo pierde parte de su suministro. El equipo descubre que hay energía almacenada, pero la entrega requerida no se sostiene en las condiciones presentes. Un informe técnico, la búsqueda de una pieza compatible o una solución provisional pueden formar parte de la aventura. La descripción no presupone el valor del acumulador ni modifica las reglas de ingeniería; tampoco obliga a que exista una conspiración tras cada avería.
 
+### Los oficios del intervalo
+
+La apertura de la Línea del Espinazo en 447 C. no convirtió inmediatamente a Edria en un territorio industrial uniforme. Entre las estaciones y los lugares donde terminaba el transporte regular crecieron pequeños negocios dedicados a completar el recorrido de personas y mercancías. Arrieros, barqueros, carreteros, reparadores y guías encontraron trabajo precisamente allí donde la infraestructura moderna dejaba de ser suficiente. En algunas localidades se los conoce colectivamente como los oficios del intervalo, aunque nunca constituyeron un gremio continental.
+
+En los primeros años de expansión, los comerciantes que enviaban productos desde talleres alejados de las vías dependían de acuerdos personales con estos trabajadores. Una carga podía pasar por varias manos antes de alcanzar una estación. Los daños, las demoras y las diferencias entre medidas locales ocasionaban disputas difíciles de resolver cuando ninguna de las partes conocía el recorrido completo. Los intermediarios más respetados eran aquellos capaces de explicar las condiciones de cada tramo, incluso cuando hacerlo reducía sus propias ganancias.
+
+#### Los patios de enlace
+
+En algunos pueblos próximos a los corredores surgieron patios compartidos donde podían reunirse transportistas, artesanos y compradores. No eran necesariamente propiedades ferroviarias: podían pertenecer a familias, comerciantes o asociaciones locales. Allí se reparaban ruedas, se reorganizaban cargas, se protegían mercancías de la intemperie y se negociaba el siguiente tramo del viaje.
+
+Estos espacios cambiaron la vida de las localidades que los acogieron. Las posadas ampliaron sus servicios, los talleres comenzaron a recibir encargos de procedencias distantes y algunas familias abandonaron trabajos agrícolas estacionales para dedicarse al transporte. Otras perdieron ingresos cuando los nuevos corredores desviaron el comercio de sus antiguos caminos. El crecimiento de una estación podía significar la decadencia de un pueblo vecino.
+
+En Kharum, los conocimientos de metalurgia y reparación favorecen la colaboración entre talleres especializados y transportistas. En Erelia, los enlaces entre rutas terrestres y fluviales dependen también de quienes conocen las condiciones cambiantes de las aguas. En la Liga de Bronce, la concentración de manufacturas genera demanda de repuestos y servicios de distribución, pero también tensiones entre grandes compradores y pequeños proveedores. Ninguna de estas actividades pertenece exclusivamente a una ascendencia.
+
+#### La deuda del invierno
+
+En regiones donde las condiciones estacionales dificultan el transporte, algunos patios mantienen acuerdos informales para reservar espacio y materiales destinados a reparaciones urgentes. La ayuda puede pagarse después, mediante trabajo, mercancías o dinero. La expresión deuda del invierno alude a esa obligación de reciprocidad, incluso en lugares donde la interrupción no se debe al frío.
+
+La costumbre tiene límites. Un propietario puede favorecer a sus socios habituales, excluir a recién llegados o reclamar una compensación desproporcionada. Las comunidades discuten hasta dónde llega la responsabilidad de quien controla un recurso indispensable cuando otros no tienen alternativas inmediatas. No existe una obligación uniforme en toda Edria: cada acuerdo depende de las personas e instituciones implicadas.
+
+En 612 C., estos conflictos ofrecen motivos para viajar más allá de las grandes ciudades. Un taller puede recibir una pieza cuya procedencia contradice la versión de su proveedor; dos pueblos pueden disputar el acceso a un patio de enlace; una familia puede intentar recuperar un camino comercial abandonado. Los personajes encuentran así problemas que no se resuelven únicamente derrotando a un enemigo, sino comprendiendo quién depende de cada ruta y qué consecuencias tendría interrumpirla.
+
 ## 9. Pueblos, culturas y pertenencia
 Tierra Mágica no vincula automáticamente cultura, nación y especie. Las grandes ciudades son
 diversas, las fronteras han cambiado muchas veces y familias enteras han migrado siguiendo guerras,
