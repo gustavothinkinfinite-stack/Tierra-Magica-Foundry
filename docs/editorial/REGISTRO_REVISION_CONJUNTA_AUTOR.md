@@ -5771,3 +5771,48 @@ Las propiedades Proyectil, Arrojadiza e Impactante no determinan por sí solos u
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo c4bf63be9727ba92dee52869b547e4c83bc8bf49; nuevo 196ce8b8f26bc6cdc4d0f9e79cdd367042b00a94; commit c5d5be525dcaaac5bb512c1706052806b680628f. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-074 cerrada; I.9 abierto. Próxima unidad RJ-075: «Armas flexibles ligeras», hasta antes de «Catálogo ampliado aprobado de armas». Balance y maquetación definitiva pendientes.
+
+
+## RJ-075 — Armas flexibles ligeras
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Armas flexibles ligeras» hasta antes de «Catálogo ampliado aprobado de armas». Texto previo íntegro; 630 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo: Interrogador distingue ataque y maniobra; Investigador coteja los tres perfiles, Desarmar, Derribar, Defensa de Maniobra y Escala; Creador incorpora tablas de daño y Desarmar; Auditor evita inferir Alcance, Enganche, control automático o daño gratis; Estratega separa utilidad narrativa de beneficio mecánico.
+- Contraargumento: las armas flexibles podrían parecer insuficientemente diferenciadas por sus valores, pero agregarles alcance o control automático alteraría el canon y requeriría una decisión de diseño y pruebas de balance. Se conserva la diferenciación de perfiles y métodos físicamente viables.
+- 12 comprobaciones aritméticas y relacionales superadas, que incluyen los tres perfiles, el ataque, el modificador por dos manos y los márgenes de Desarmar. No constituyen pruebas empíricas de balance.
+- Texto incorporado:
+#### Ataque ordinario con un arma flexible
+
+Una combatiente posee AGI 3, FUE 2 y Armas Ligeras Entrenada (+2). En situaciones independientes utiliza una Cadena corta de combate, un Látigo o un Látigo reforzado, cada uno preparado y compatible con su anatomía y posición. Su bono habitual de ataque es +5. AGI contribuye al ataque y FUE al daño; no se suma la FUE dos veces.
+
+| Arma | Daño bruto | Pen | Daño tras Protección 2 |
+|---|---:|---:|---:|
+| Cadena corta de combate | 4 + 2 = 6 | 0 | 4 |
+| Látigo | 2 + 2 = 4 | 0 | 2 |
+| Látigo reforzado | 3 + 2 = 5 | 0 | 3 |
+
+Supongamos un objetivo válido con Defensa 14 y Protección 2, sin Reacciones ni otras mitigaciones. Con dados que sumen 9, el total de ataque es 14 e impacta. Con dados que sumen 8, totaliza 13 y falla. Las cifras de daño indicadas sólo se aplican al acertar. Los tres perfiles conservan FUE mínima 0 y Penetración 0; Impactante no agrega Daño ni Penetración a la Cadena o al Látigo reforzado.
+
+#### Una maniobra no es un ataque adicional
+
+La misma combatiente quiere separar al adversario de un objeto que sostiene. Si la posición y la naturaleza del objeto permiten un método de Desarmar mediante el Látigo, puede declarar esa maniobra como su Acción. El hecho de portar un arma Flexible no garantiza que pueda envolver, alcanzar o arrancar cualquier objeto: antes de tirar hay que comprobar su acceso, separación y método.
+
+Supongamos que este intento admite AGI + Armas Ligeras, que el objetivo tiene Defensa de Maniobra 14 y que no hay otros modificadores. Los dados suman 14, por lo que el total de la maniobra es 19.
+
+| Cómo sostiene el objeto | Defensa de Maniobra aplicable | Margen | Resultado |
+|---|---:|---:|---|
+| Una mano, objeto separable | 14 | 5 | Claro: puede hacerlo caer en un espacio adyacente válido dentro de su alcance. |
+| Dos manos, objeto separable | 16 | 3 | Ajustado: el objeto cae en el espacio del objetivo o lugar válido más cercano. |
+| Objeto asegurado de forma que no se pueda soltar | — | — | Desarmar ordinario no puede retirarlo. |
+
+Son alternativas independientes. En ninguna se aplica automáticamente el Daño del Látigo: la Acción se utilizó en Desarmar, no en un ataque ordinario. Si consigue un éxito Dominante, sólo puede apoderarse del objeto cuando dispone de una mano libre y la ficción lo permite. Consultá el capítulo 7 para la resolución completa.
+
+**Derribar.** Una cadena o látigo puede justificar un método de pérdida de apoyo cuando la situación lo permite. Se utiliza la maniobra correspondiente, con su oposición, límites de Escala y Atributo/Habilidad apropiados (por ejemplo, AGI + Acrobacia si ese método procede). No se sustituye automáticamente esa prueba por un ataque de Armas Ligeras ni se deja Derribado al objetivo simplemente por impactarlo.
+
+#### Elegir y aplicar el perfil
+
+Un Látigo tiene menor Daño base y precio que una Cadena corta de combate, pero eso no le concede mayor alcance ni una capacidad de control automática como compensación. La elección puede responder a la naturaleza del objeto que se desea manipular, su accesibilidad, el equipo del personaje o las circunstancias de la escena.
+
+Recibir Carga exige un arma con la propiedad Alcance, no sólo un objeto largo o flexible. Una capacidad de Enganche, sujeción o ataque múltiple debe estar definida por una regla que permita utilizarla. No se deduce del nombre del arma. Si no existe una regla específica para un uso propuesto, el Director evalúa su posibilidad física mediante las reglas generales, sin adjudicar bonos numéricos ni condiciones adicionales por defecto.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo 196ce8b8f26bc6cdc4d0f9e79cdd367042b00a94; nuevo 672548346b18735947478d850010f0f3848994b1; commit 05ceaaf6756c5c9e826f987b73508c6e7272c60d. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-075 cerrada; I.9 abierto. Próxima unidad RJ-076: «Catálogo ampliado aprobado de armas», hasta antes de «Munición y Recarga». Balance y maquetación definitiva pendientes.
