@@ -5434,3 +5434,50 @@ Separá el final táctico de la recuperación: dejar de combatir no concede por 
 
 - Verificación: lectura íntegra por commit coincide con el texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo 44823dfaa031b71f86e26ee57b0483a7bcc4fc02; nuevo 9da520bfe3db4296b0bba03e167ef34252320ebd; commit 944964d1103ea3c11189c40536b08f4ca5abf0b3. Sin modificaciones de reglas, canon, equilibrio, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-067 cerrada; I.8 abierto. Próxima unidad RJ-068: «Ejemplo completo: tres rondas», hasta antes de «Ejemplo breve: ataque a distancia, cobertura y Penetración». Balance y maquetación definitiva pendientes.
+
+
+## RJ-068 — Ejemplo completo: tres rondas
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.8, desde «Ejemplo completo: tres rondas» hasta antes de «Ejemplo breve: ataque a distancia, cobertura y Penetración». Texto anterior íntegro; 777 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo: Interrogador delimita alcance, recursos y estado inicial; Investigador coteja Movimiento, retirada, Parada, Contraataque, Guardia, Golpe Potente, Daño Grave y perfil del Bandido; Creador desarrolla dos tablas y las consecuencias; Auditor detecta evaluación omitida en el primer impacto, explicita supuestos del encuentro sin alterar el perfil de referencia y verifica que Golpe Potente no era necesario para Incapacitar; Estratega conserva la secuencia original y distingue demostración de una Técnica de optimización táctica.
+- Contraargumento: el ejemplo ampliado aumenta la extensión y contiene una elección no óptima de Golpe Potente; se conserva como demostración didáctica y se explica su coste de precisión.
+- 26 comprobaciones aritméticas y relacionales superadas; no son pruebas empíricas de balance. Se aclara el umbral 6 para este encuentro con Vida máxima ordinaria 12 y VIG 1, sin establecer un atributo universal del perfil de PNJ.
+- Texto incorporado:
+#### Lectura del ejemplo: alcance, recursos y consecuencias
+
+Para seguir estas tres rondas, tomá un terreno ordinario sin cobertura, con ambas armas preparadas, sin efectos previos que alteren las cifras y sin otras criaturas que intervengan. La espada larga de Mara tiene Daño base 5, añade FUE 2 al daño y no tiene Penetración ni una mejora especial de Parada. El +4 de ataque procede de FUE 2 y Armas Marciales Entrenada (+2); el Daño 6 publicado para la espada corta del Bandido ya representa el daño del perfil antes de mitigación, por lo que no se le suma otro Atributo por defecto.
+
+Los 3 puntos de Movimiento iniciales representan el recorrido necesario para ponerse al alcance válido de la espada larga en esta situación. En la segunda ronda, Mara abandona voluntariamente ese alcance: con Movimiento 6 dispone de 3 puntos para la retirada y recorre 2 espacios ordinarios. Conserva su Acción para Guardia. No hay Ataque de Oportunidad universal y el ejemplo no atribuye al Bandido ninguna capacidad reactiva especial. El Bandido recorre luego esos 2 espacios para volver al alcance cuerpo a cuerpo; ambos siguen al alcance al comenzar la tercera ronda.
+
+| Momento | Movimiento consumido | Acción del turno | Reacción de Mara al terminar ese momento | Vida del Bandido |
+|---|---|---|---|---:|
+| R1, turno de Mara | Mara: 3 de 6 | Ataque | Disponible | 6 |
+| R1, turno del Bandido | Bandido: 0 de 6 | Ataque | Gastada: Parada y Contraataque | 6 |
+| R2, turno de Mara | Mara: 2 de 3 de retirada | Guardia | Disponible, renovada | 6 |
+| R2, turno del Bandido | Bandido: 2 de 6 | Ataque | Disponible | 6 |
+| R3, turno de Mara | Mara: 0 de 6 | Ataque con Golpe Potente | Disponible, renovada | 0 |
+
+El Movimiento disponible pertenece a su turno y no se acumula para el siguiente. El Contraataque de la primera ronda no consume otra Acción ni otra Reacción: forma parte de la Parada exitosa. No abre una cadena reactiva ofensiva. En la segunda ronda, el ataque del Bandido ya falla contra Defensa 16 gracias a Guardia; al no utilizar Parada, Mara tampoco obtiene Contraataque. Su Reacción sin gastar se reemplaza por la nueva al inicio de la tercera ronda, no se suma a ella.
+
+#### Comprobación del intercambio
+
+| Ataque | Dados + modificador | Defensa aplicable | Daño final |
+|---|---:|---:|---:|
+| R1, Mara | 10 + 4 = 14 | 13 | 6 |
+| R1, Bandido | 11 + 4 = 15 | 16 (Parada) | 0: fallo |
+| R1, Contraataque | 8 + 4 = 12 | 13 | 0: fallo |
+| R2, Bandido | 10 + 4 = 14 | 16 (Guardia) | 0: fallo |
+| R3, Mara | 11 + 2 = 13 | 13 | 8 |
+
+Que un ataque falle no equivale a impactar y quedar reducido a 0 por Protección. Mara no pierde Vida en este intercambio. Golpe Potente sería un riesgo si los dados sumaran 10 en la tercera ronda: 10 + 2 = 12 no alcanzaría Defensa 13 y no causaría daño, mientras que el ataque ordinario con esos mismos dados obtendría 14 e infligiría 6 de daño final. El golpe ordinario habría bastado en el intercambio concreto para quitar los 6 puntos de Vida restantes; Golpe Potente no era necesario para Incapacitar al Bandido.
+
+#### Evaluación de las lesiones en ambas rondas de impacto
+
+Para este encuentro ilustrativo, asumí que el Bandido es orgánico, empieza con Trauma 0 y sus 12 puntos corresponden a su Vida máxima ordinaria con VIG 1 (10 + 2 × 1 = 12). Su umbral es entonces 6 (5 + 1). Es una precisión de este ejemplo, no un campo adicional establecido para todos los PNJ del perfil de referencia.
+
+El primer golpe de 6 alcanza exactamente ese umbral: se evalúa la lesión, y para poder seguir las tres rondas tal como están descritas, se supone que la ficción no justifica una Herida Grave ni Sangrado. El tercer golpe causa 8 de daño final, también alcanza el umbral y, al llevarlo desde 6 hasta 0 Vida mediante un ataque pertinente, causa Incapacitado y Trauma 1. La posible Herida Grave se evalúa por separado. No se adjudica automáticamente por el daño ni se declara muerto al Bandido.
+
+El combate termina durante la tercera ronda, antes de un nuevo turno del Bandido, porque en este encuentro no queda oposición activa. No es necesario completar artificialmente la ronda; los efectos persistentes y la atención médica siguen las reglas correspondientes.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo 9da520bfe3db4296b0bba03e167ef34252320ebd; nuevo ff738b92371dea40589dd52528636c833f84f5a6; commit 930924f4addba4cd5e3935f299eb1104bf937b03. Sin modificación de reglas, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-068 cerrada; I.8 abierto. Próxima unidad RJ-069: «Ejemplo breve: ataque a distancia, cobertura y Penetración», hasta antes de «Resumen rápido del flujo». Balance y maquetación definitiva pendientes.
