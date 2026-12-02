@@ -19915,6 +19915,26 @@ Los peligros ambientales, encuentros, suministros y desplazamientos se resuelven
 
 Explorar también puede consistir en regresar con un informe fiable, preservar un hallazgo o reconocer que continuar resulta imprudente. No toda ruina debe convertirse en un combate ni toda expedición concluir con un artefacto recuperado.
 
+### Las cartas de regreso
+
+La apertura de rutas comerciales y el crecimiento de las expediciones durante la Concordia dejaron una enseñanza que los habitantes de las fronteras de Edria todavía recuerdan: conocer un camino de ida no significa conocer el de vuelta. En las posadas de montaña, embarcaderos y estaciones próximas a regiones peligrosas se desarrolló la costumbre de depositar una carta de regreso antes de partir. No es un permiso oficial ni un contrato obligatorio, sino un testimonio voluntario que permite a quienes permanecen atrás comprender las intenciones de los viajeros.
+
+Una carta suele recoger los nombres de quienes desean identificarse, el destino previsto, los lugares donde esperan encontrar refugio y las personas a quienes avisar si no regresan. Algunos viajeros dejan también instrucciones sobre sus pertenencias o mensajes para sus familiares. Las cartas pueden permanecer cerradas hasta que se cumpla una condición acordada con su custodio. La confianza en quien las conserva importa tanto como la precisión del itinerario.
+
+#### Una tradición, distintas fronteras
+
+En el Espinazo del Mundo, los relatos de quienes regresan de los túneles se conservan junto a las cartas antiguas para distinguir los pasos realmente recorridos de aquellos que sólo figuran en planos. Una anotación sobre una galería derrumbada puede salvar a otra expedición, pero también perjudicar a quienes dependen económicamente de esa ruta.
+
+En las comunidades próximas al Bosque de las Mil Voces, los testimonios de habitantes locales tienen especial importancia. Un explorador que desconoce las sendas puede interpretar como una contradicción lo que para sus guías constituye una diferencia entre estaciones, condiciones del entorno o experiencias personales. Los custodios prudentes no borran un testimonio sólo porque otro lo contradiga.
+
+En el Mar de Nacre, las cartas pueden quedar en manos de familias de navegantes o de quienes administran un embarcadero. Cuando una tripulación cambia de destino, el documento original puede convertirse en la única prueba de sus intenciones iniciales. En el Desierto de Vidrio, los santuarios de los corredores conocidos ofrecen lugares naturales para dejar noticias; en Vigilia, los relatos de pilotos que vuelven de las islas flotantes ayudan a interpretar observaciones anteriores. Ninguna de estas prácticas implica una red universal de rescate.
+
+#### El precio de una noticia
+
+La costumbre no elimina los conflictos. Un patrocinador puede intentar ocultar una carta que contradice su versión de una expedición perdida. Una familia puede reclamar la apertura de un mensaje que el viajero había pedido mantener cerrado. Un guía puede negarse a revelar un refugio utilizado por su comunidad, incluso cuando esa información resulta valiosa para otros. Los custodios no adquieren por ello autoridad judicial ni derechos sobre los descubrimientos.
+
+En 612 C., las cartas de regreso ofrecen un vínculo entre la vida cotidiana y las grandes incógnitas del mundo. Los aventureros pueden recibir el encargo de entregar un mensaje cuyo destinatario nunca volvió, investigar dos testimonios incompatibles sobre una misma ruta o acompañar a una familia que busca recuperar noticias de una expedición. La verdad de cada caso pertenece a la aventura: la existencia de la tradición no determina el destino de los desaparecidos ni el origen de los fenómenos de frontera.
+
 ## 12. Ley, guerra y diplomacia
 Leyes sobre magia
 La magia personal ordinaria no es ilegal por sí misma. Los estados regulan efectos, no la mera
