@@ -6918,6 +6918,49 @@ Una criatura que ya fue afectada o resistió una amenaza concreta no puede ser s
 
 Fuera del combate, Intimidación usa los mismos principios, pero el éxito produce consecuencias sociales coherentes con la amenaza y la situación en vez de una penalización táctica obligatoria.
 
+
+#### Determinar si la amenaza es viable
+
+Una amenaza puede ser verbal, gestual o una demostración física inmediata, siempre que el objetivo pueda percibirla y comprender su significado. La competencia Intimidación no crea una consecuencia inexistente ni vuelve temible cualquier situación. Si el método depende de una demostración real de fuerza, puede corresponder FUE + Intimidación en lugar de PRE + Intimidación; no se suman ambos Atributos.
+
+Imaginá que una guardiana intenta contener al adversario mientras sus aliados se retiran. Le hace saber que sigue armada, dispuesta a defender la posición y capaz de oponerse a su avance. Si la amenaza resulta creíble y el adversario se resiste, procede la prueba. La demostración no concede simultáneamente un ataque, una maniobra ni daño gratuito.
+
+#### Ejemplo de resolución
+
+La guardiana tiene PRE 3 e Intimidación Entrenada (+2). El rival tiene VOL 3, por lo que su Defensa Mental ordinaria es 11 + 3 = 14. Sin otros modificadores, la guardiana gasta su Acción y tira 2d10 + 5.
+
+| Dados sumados | Total | Resultado contra Defensa Mental 14 |
+|---:|---:|---|
+| 8 | 13 | Fallo. |
+| 9 | 14 | Éxito. |
+| 13 | 18 | Éxito. |
+
+El éxito no reduce Vida, no aumenta Trauma y no aplica una penalización fija a todas las pruebas del adversario. Genera el efecto táctico concreto de Intimidar: Desventaja para la próxima prueba hostil dirigida directamente contra la guardiana, hasta el final del siguiente turno propio del rival.
+
+Si el objetivo está protegido por Valor Inspirado y el efecto es compatible con esa protección mental, el hechizo puede elevar su Defensa Mental a 16. Los mismos totales 13 y 14 fallan, y 18 tiene éxito. Los modificadores se verifican antes de resolver la prueba; protecciones mentales mágicas equivalentes no se acumulan entre sí, conforme al capítulo 12.
+
+#### Registrar y consumir el efecto
+
+Supongamos que la guardiana tuvo éxito. Anotá quién intimidó, quién quedó afectado y cuándo vence el efecto. Estos casos son alternativas independientes:
+
+| Decisión del rival antes de que expire el efecto | Aplicación |
+|---|---|
+| Ataca directamente a la guardiana. | La prueba hostil recibe Desventaja; tras aplicarla termina el efecto. |
+| Intenta Derribar a la guardiana mediante una prueba válida. | Es una prueba hostil dirigida contra ella; recibe Desventaja y consume el efecto. |
+| Ataca únicamente a otro aliado. | No recibe esa Desventaja por este efecto; no se consume por dicha prueba. |
+| Se desplaza, usa Guardia o realiza una actividad que no constituye una prueba hostil contra la guardiana. | Conserva su capacidad de actuar; el efecto no impone una acción concreta. |
+| Termina su siguiente turno sin realizar una prueba hostil directamente contra la guardiana. | El efecto expira sin aplicarse a una prueba. |
+
+**Ejemplo con Desventaja.** El rival tiene un bono de ataque +4 y dirige su próxima prueba hostil contra la guardiana, de Defensa 15 hipotética. Si obtiene 9, 7 y 3 en sus tres dados, conserva los dos menores, 7 y 3. El total es 10 + 4 = 14: falla por no alcanzar 15. No se le aplica nuevamente esta misma Desventaja en su siguiente prueba por esa intimidación.
+
+Si la prueba también recibe Ventaja, aplicá la regla general del capítulo 2: se cancelan y se tira normalmente con 2d10. La Desventaja de Intimidar corresponde a esa próxima prueba, no queda almacenada porque otra fuente la contrarreste. Cuando una capacidad como Voluntad del Colmillo resulte aplicable, respetá sus requisitos: B5-I07 exige que todas las fuentes de Desventaja sean de dolor, miedo o agotamiento físico y sólo permite ignorar una fuente elegible.
+
+#### Límites de la presión
+
+Una amenaza fallida no se vuelve automáticamente más creíble repitiéndola en el turno siguiente. La misma amenaza contra quien ya la resistió o fue afectado necesita un cambio material de circunstancias durante la misma Escena. Cambiar solamente las palabras o el Atributo utilizado no constituye por sí solo ese cambio.
+
+Un adversario puede decidir negociar, replegarse o rendirse de forma coherente con sus intereses; esa decisión no es una consecuencia mecánica obligatoria de Intimidar. En una negociación o interrogatorio se aplican los principios sociales del capítulo de Habilidades, sin trasladar automáticamente la penalización táctica de combate.
+
 ### Técnicas ofensivas y defensivas frecuentes
 
 Las Técnicas no conceden economía adicional salvo que lo indiquen.
