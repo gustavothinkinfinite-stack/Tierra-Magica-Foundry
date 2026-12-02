@@ -6592,3 +6592,60 @@ Fuera de la creación, una compra se paga con moneda disponible o se adquiere eq
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo de4b724ac279bfe175bd8c61ca33c4c0e9e41c88; nuevo 894425818dbb9074099826bdb2c3e981a0adf972; commit dccab89c2111beb5c8af2edd393ca716ab00bf9c. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-089 cerrada; I.9 abierto. Próxima unidad RJ-090: «Ejemplo de preparación para una expedición», hasta antes de I.10. Balance y maquetación definitiva pendientes.
+
+
+## RJ-090 — Ejemplo de preparación para una expedición
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Ejemplo de preparación para una expedición» hasta antes de I.10. Texto previo íntegro; 610 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador, distinguir una selección de compras de un inventario suficiente para viajar; Investigador, contrastar precios, PEI, moneda, perfiles y consumo con las reglas vigentes; Creador, integrar presupuesto, preparación, tres jornadas y registro físico final; Auditor, evitar creación implícita de herramientas, agua, iluminación o beneficios automáticos; Estratega, cerrar I.9 con una comprobación breve y referencias a los capítulos pertinentes.
+- Contraargumento: repetir todas las reglas de equipo dentro del ejemplo aumentaría redundancia y mantenimiento; se desarrolla únicamente una aplicación integrada, con referencias y supuestos explícitos.
+- 14 controles locales conformes: total de compras, suma por partidas, remanente PEI, Potencia del arco, tres saldos de consumibles, conservación del texto previo, inversión de la inserción, cuatro comprobaciones de canon (arco, Kits, consumo y PEI) y límite de alcance. No constituyen prueba empírica de balance ni ejecución Foundry.
+- Texto incorporado:
+
+#### Del presupuesto al inventario
+
+Para comprobar el total, expresá las compras en cobres:
+
+| Concepto | Coste en c |
+|---|---:|
+| Arco largo y 20 flechas ordinarias | 220 |
+| Armadura ligera | 150 |
+| Kit Cartográfico y Kit de Escalada | 200 |
+| Provisiones y combustible | 40 |
+| Estuche impermeable de mapas | 50 |
+| **Total** | **660** |
+
+Si esta selección forma parte de la creación estándar, consume 660 c de los 2.000 c de PEI. Quedan **13 o 4 p** de presupuesto para completar el equipo inicial. El remanente no se transforma en dinero; la Reserva líquida inicial de 2 o se entrega por separado conforme a CREA-14. Si compra durante la campaña, debe disponer del dinero y encontrar los bienes en condiciones válidas de adquisición.
+
+Esta lista no pretende ser un equipo completo para toda expedición. Antes de partir, la exploradora comprueba si dispone de agua potable, una lámpara o farol compatible con el combustible, mapas o materiales de escritura y medios de refugio adecuados. También comprueba los requisitos físicos de la ruta. Estos recursos no aparecen automáticamente por haber adquirido los Kits o el estuche.
+
+#### Tres jornadas de exploración
+
+Supongamos que viaja sola durante tres jornadas ordinarias, utiliza una fuente de luz compatible durante dos noches y realiza tres disparos ordinarios, dos de los cuales fallan. No encuentra nuevos suministros ni recupera proyectiles.
+
+- **Orientación:** con el Kit Cartográfico puede medir y registrar referencias observadas cuando dispone del método y los materiales adecuados. El Kit no revela rutas desconocidas ni le concede éxito automático en una prueba.
+- **Obstáculo:** ante una pared que puede ascender, emplea el Kit de Escalada si existen anclajes y condiciones físicas válidas. Resuelve la prueba de Atletismo pertinente cuando corresponda; disponer del Kit no garantiza superar el obstáculo.
+- **Enfrentamiento:** su arco largo requiere dos manos y usa Pen 1 con flechas ordinarias. Si tiene FUE 2, un impacto ordinario utiliza Daño bruto 7 (5 + 2 por Potencia 3), antes de las demás reglas aplicables. Su armadura ligera aporta Protección 1 cuando corresponde, no un punto adicional de Defensa.
+- **Transporte:** guarda sus mapas en el estuche impermeable, que los protege de humedad ordinaria, no necesariamente de una inmersión prolongada o de daños físicos graves.
+
+| Recurso | Al partir | Consumido | Restante |
+|---|---:|---:|---:|
+| Flechas ordinarias | 20 | 3 | 17 |
+| Raciones personales | 7 | 3 | 4 |
+| Combustible (noches de uso ordinario) | 5 | 2 | 3 |
+
+Los dos disparos fallidos también consumen munición. Los Kits, el arco, la armadura y el estuche siguen en el inventario mientras se conserven físicamente; su uso ordinario no implica descontar una unidad por jornada. Si hubiese pérdidas, deterioro, reparaciones o reposición, registralos cuando ocurran según las reglas pertinentes.
+
+#### Comprobación al cerrar la preparación
+
+Antes de salir o prolongar un viaje, comprobá cuatro cosas:
+
+1. Qué equipo posee realmente el personaje y qué puede utilizar en las condiciones previstas.
+2. Cuántos recursos consumibles quedan y para cuántas personas, jornadas o usos alcanzan.
+3. Qué necesidades físicas siguen sin resolver y qué alternativas existen si se agotan los suministros o cambia la ruta.
+4. Qué reglas resuelven la acción: viaje y campamento en el capítulo 6, combate en el capítulo 8, heridas y recuperación en el capítulo 10, fabricación y mantenimiento en el capítulo 18, y adquisición y comercio en el capítulo 19.
+
+El capítulo de equipo permite elegir herramientas y administrar existencias. No sustituye la resolución de las acciones ni elimina los riesgos del terreno, del combate o de las lesiones.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo 894425818dbb9074099826bdb2c3e981a0adf972; nuevo 0229fd5dd94a19d87765f920a1a6b0c6182e8324; commit 3367ae85883b3d04f22511c309c2e12ff4a64c42. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-090 cerrada; I.9 cerrada editorialmente. Próxima unidad RJ-091: «Vida, heridas, Trauma y recuperación», desde el inicio de I.10 hasta antes de «Caídas». Balance y maquetación definitiva pendientes.
