@@ -6947,3 +6947,90 @@ Antes de dar por concluida la recuperación, comprobá Vida y Maná actuales, Tr
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa de las dos inserciones reproduce íntegramente Maestro anterior. Blob previo ea115dfccdc87a32ac8718f027b1311dee78367d; nuevo 350c93e7d7b95faeefdd02628790bea0f39844e3; commit 621d00823ded59dbe8d04a1d4bc7bb7fc7f8f04e. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-094 cerrada; capítulo I.10 cerrado editorialmente. Próximo bloque RJ-095: I.11 «Magia» e I.12 «Grimorio canónico», hasta antes de I.13 «Técnicas». Balance y maquetación definitiva pendientes.
+
+
+## RJ-095 — Magia y Grimorio canónico; cierre de I.11 e I.12
+
+- Fecha: 2026-12-01. Modo acelerado; alcance exclusivo I.11–I.12, hasta antes de I.13. 1098 unidades añadidas por separación de espacios, incluidos marcadores Markdown. Corrección editorial de referencia: los costes de aprendizaje en PD se definen en el capítulo 4, «Desarrollo y subida de nivel», no en el capítulo 11. Los 60 perfiles del grimorio se conservan íntegros, así como el resto del texto previo.
+- Consejo (cinco perspectivas): Interrogador, separar adquisición, competencia, recurso y resolución; Investigador, comprobar los 60 perfiles únicos, conteos por Disciplina y Grado y los costes de Maná; Creador, añadir ejemplos de encadenamiento, Sostenimiento, Sobrecarga, ilusión y tránsito dimensional; Auditor, impedir segunda resistencia improvisada, acumulación equivalente y cambios de perfiles; Estratega, cerrar dos capítulos relacionados en una unidad y preparar el bloque I.13–I.17.
+- Contraargumento: reescribir individualmente los hechizos produciría redundancia y riesgo de alterar el catálogo aprobado. Se conservan sus entradas y se añaden referencias prácticas. Contramagia conserva resolución contextual y el rango de Medicina de Reconstrucción sigue sin cuantificación universal; no se inventan nuevos parámetros ni se afirma que cada ficha posea todos los campos detallados.
+- 18 controles locales conformes: tamaño, unicidad, costes, Grados, Disciplinas, rituales explícitos, perfiles idénticos, referencia PD, corrección única, Arco Fulminante, Sostenimiento, Sobrecarga, DF de Ilusión, Jaula Dimensional, Matriz Vital, límite de regla nueva, alcance e inversión. No constituyen prueba empírica de balance ni ejecución Foundry.
+- Texto incorporado en I.11:
+
+#### Elegir el procedimiento correcto
+
+Antes de resolver magia, distinguí Fuente (de dónde procede el poder), Disciplina (campo que permite desarrollar el repertorio), hechizo conocido (efecto adquirido) y Método (competencia operativa). Comprar un hechizo con PD no paga su activación en Maná. La adquisición y progresión se rigen por el capítulo 4; el perfil concreto se consulta en el grimorio.
+
+| Situación | Procedimiento |
+|---|---|
+| Hechizo conocido, válido, seguro y rutinario | Cumple requisitos y paga su coste; no se tira exclusivamente por tratarse de magia. |
+| Hechizo Directo con oposición | 2d10 + Atributo pertinente + Canalización contra la Defensa o DF definida. |
+| Hechizo de Reacción | Verifica disparador, Reacción disponible y Maná; resuelve en su ventana. |
+| Método Ritual | Usa Ritualismo, requisitos y Tiempo pertinentes; consultá el capítulo 15. |
+| Requisito previo incumplido | No inicia el lanzamiento ni paga recursos. |
+| Lanzamiento válido comprometido que falla | Pierde el Maná y la Acción o Reacción utilizada. |
+
+#### Casos de resolución que requieren especial atención
+
+**Encadenamiento selectivo frente a área.** Una canalizadora con INT 3 y Canalización Experta (+4) declara Arco Fulminante contra tres blancos válidos. El primero está al alcance pertinente y cada objetivo posterior se encuentra a no más de 3 espacios del anterior. Paga 6 Maná y obtiene 9 en los dados: total 16. Contra Defensas respectivas 14, 16 y 18 afecta a los dos primeros, pero no al tercero. Si el segundo posee Protección 2 aplicable y no hay otras mitigaciones, recibe 4 - max(0, 2 - 1) = 3 de daño. No se añade INT al daño ni se tiran dados nuevos por cada blanco. No afecta a una cuarta criatura sólo por estar cerca de la cadena.
+
+**Sostenimiento y reemplazo.** Estos casos son independientes y suponen las instancias indicadas, costes y requisitos válidos cuando comienza un lanzamiento.
+
+| Estado anterior | Resultado de la nueva resolución | Estado posterior |
+|---|---|---|
+| Piel Alterada sostenida, límite 1 | Adherencia entra con éxito | Adherencia; termina Piel Alterada. |
+| Piel Alterada sostenida | Su relanzamiento válido falla | Permanece la instancia anterior, según su duración y condiciones. |
+| Piel Alterada sostenida | Su relanzamiento tiene éxito | La nueva instancia reemplaza a la anterior. |
+| Piel Alterada y Adherencia, límite 2 por Doble Sostenimiento; Piel es la más antigua | Respiración Adaptada entra con éxito | Adherencia y Respiración Adaptada. |
+| Dos efectos demandantes | El lanzador queda Incapacitado | Terminan los Sostenimientos demandantes. |
+
+Un espacio adicional de Sostenimiento no permite acumular efectos equivalentes prohibidos. Una protección pasiva o un efecto autónomo no pasa a ser demandante por analogía: se consulta su regla.
+
+**Sobrecarga.** Para un hechizo válido de coste 4 Maná, con los demás requisitos cumplidos y sin Colapsado:
+
+| Maná actual | Resolución |
+|---:|---|
+| 4 o más | Pago ordinario de 4 Maná. |
+| 3 | Puede intentar Sobrecarga y gastar 3. |
+| 2, 1 o 0 | No alcanza el coste ni cumple la condición de Sobrecarga. |
+
+Con VOL 2 y Canalización Experta, el bono a la prueba de Sobrecarga es +6. Si los dados suman 10, el total 16 falla contra DF 17: no hay hechizo, el Maná comprometido se pierde y se registra la Fatiga correspondiente. Con dados que sumen 11 llega a 17 y puede continuar con la resolución normal del hechizo. En ambos casos termina Exhausto, o Colapsado si ya estaba Exhausto. No confundir esta prueba específica con la oposición del objetivo.
+
+- Texto incorporado en I.12:
+
+#### Referencia del catálogo y selección de hechizos
+
+| Disciplina | Hechizos del catálogo |
+|---|---:|
+| Evocación | 10 |
+| Alteración | 10 |
+| Restauración | 9 |
+| Percepción e Ilusión | 11 |
+| Influencia | 10 |
+| Conjuración | 10 |
+| **Total** | **60** |
+
+| Grado presente en el catálogo | Cantidad | PD de aprendizaje | Maná de referencia | Competencia operativa mínima |
+|---|---:|---:|---:|---|
+| Menor | 7 | 1 | 2 | Entrenado |
+| Básico | 19 | 2 | 3–4 | Entrenado |
+| Avanzado | 19 | 3 | 5–7 | Experto |
+| Maestro | 10 | 5 | 8–11 | Maestro |
+| Legendario | 5 | 8+ | 12+ | Gran Maestro |
+
+La tabla sintetiza el catálogo vigente; no agrega Trucos al listado ni concede hechizos por alcanzar un rango. Los cuatro perfiles que declaran expresamente Método Ritual son Regeneración, Renovación Integral, Llamada Mayor y Gran Traslación. Portal exige Anclas compatibles y normalmente preparación prolongada; no conviertas esa preparación en una activación instantánea ni deduzcas un Método Ritual sólo por su nombre o duración.
+
+#### Cómo leer las restricciones de un perfil
+
+- **Defensa y DF:** utilizá la oposición que define el hechizo. Martillo Cinético se resuelve contra Defensa Corporal, a diferencia de Proyectil Ígneo contra Defensa. No añadas una segunda resistencia por defecto.
+- **Daño y desplazamiento:** la Penetración afecta la Protección aplicable, no la Resistencia. Si el hechizo desplaza, respeta sus condiciones y límites, no deduzcas un desplazamiento extra del daño.
+- **Protección y estados:** Piel Alterada, Cuerpo Mineral y armadura equivalente no suman capas equivalentes; Valor Inspirado y Mente Anclada tampoco se acumulan entre sí.
+- **Curación y tratamiento:** una recuperación de Vida como Cierre Restaurador no equivale a reparar una lesión como Regeneración. Matriz Vital recupera 2 Vida por pulso al fin de ronda, máximo tres pulsos; no recupera al lanzar ni genera pulsos adicionales por relanzamiento.
+- **Ilusiones:** una ilusión persistente creada con Atributo 3 y Canalización Experta (+4) tiene DF de examen 18 (11 + 3 + 4), independientemente de una tirada de lanzamiento excepcional. Revelación Sensorial aporta la Ventaja indicada cuando corresponde examinarla.
+- **Desplazamiento espacial:** si una Trasposición válida que normalmente usa DF 14 cruza la frontera de una Jaula Dimensional, usa DF efectiva 18 (max(14, 18)), no dos pruebas. Se conservan voluntariedad, posiciones válidas, requisitos y demás límites. Si la DF normal fuese 21, seguiría siendo 21.
+- **Invocaciones:** presencia no equivale a obediencia; se respetan los modos y límites del capítulo 14. El Sostenimiento demandante pertenece al lanzador y una invocación no recibe automáticamente los beneficios de un Familiar.
+
+Cuando una entrada requiere una condición contextual o aún no cuantifica un parámetro —por ejemplo el rango de Medicina de Reconstrucción—, no conviertas una interpretación en regla universal ni inventes un valor fijo. Las reglas generales resuelven lo que ya está definido; una ampliación mecánica futura debe registrarse explícitamente antes de incorporarse al catálogo.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; inversión de inserciones y precisión editorial reproduce íntegramente Maestro anterior. Blob previo 350c93e7d7b95faeefdd02628790bea0f39844e3; nuevo 16d1b499c30a24d569142f694b026a30b8790b3b; commit 8ab42deb3e76f7b0881257f32ddc8ad80b38c959. Sin modificación mecánica, de perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-095 cerrada; I.11 e I.12 cerrados editorialmente. Próximo bloque RJ-096: I.13 «Técnicas», I.14 «Familiares, vínculos e invocaciones», I.15 «Ritualismo», I.16 «Alquimia» e I.17 «Ingeniería arcano-industrial», hasta antes de I.18. Balance y maquetación definitiva pendientes.
