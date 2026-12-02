@@ -15124,15 +15124,15 @@ La moneda mecánica de referencia usa **cobre (c), plata (p) y oro (o)**:
 - **10 p = 1 o**
 - **100 c = 1 o**
 
-El cobre es la unidad mínima ordinaria. Oro, plata y cobre son tres formas de presentar un único valor; no son patrimonios independientes. En Foundry la fuente autoritativa se almacena como un entero de cobres.
+El cobre es la unidad mínima ordinaria. Oro, plata y cobre son tres formas de presentar un único valor; no son patrimonios independientes. Registrá los saldos en cobres enteros.
 
 Las monedas regionales continúan existiendo dentro de Edria. c/p/o es una normalización mecánica del valor y no afirma que todas las potencias acuñen la misma moneda física. Cuando una divisa concreta importe, puede registrarse como un bien separado hasta ser aceptada o cambiada. No existe un tipo de cambio regional universal.
 
 ### PEI y Reserva inicial
 
-La creación estándar usa **PEI 20 o = 2.000 c** como presupuesto material. No es dinero y no puede convertirse en saldo. Durante CREA-14 existe una única modalidad mecánica: **Compra libre** con objetos de precio exacto. Las listas recomendadas de equipo son sólo atajos editoriales y cada objeto conserva su precio normal. Todo PEI no utilizado se pierde al cerrar la preparación.
+La creación estándar usa **PEI 20 o = 2.000 c** como presupuesto material. No es dinero y no puede convertirse en saldo. Durante la preparación material se utiliza **Compra libre** con objetos de precio exacto. Las listas recomendadas de equipo son sólo atajos editoriales y cada objeto conserva su precio normal. Todo PEI no utilizado se pierde al cerrar la preparación.
 
-Tras cerrar la preparación material, un personaje jugador creado mediante el procedimiento estándar recibe una sola vez una **Reserva líquida de 2 o = 200 c**. NPC, Familiares, plantillas, personajes importados o Actors antiguos no reciben esa Reserva automáticamente.
+Tras cerrar la preparación material, un personaje jugador creado mediante el procedimiento estándar recibe una sola vez una **Reserva líquida de 2 o = 200 c**. Los PNJ, Familiares, plantillas y personajes ya existentes no reciben esa Reserva automáticamente.
 
 ### Precio, Unidad Comercial y mercado
 
@@ -15144,25 +15144,13 @@ La **Unidad Comercial** indica cuántas unidades físicas cubre el precio. Ejemp
 - 12 disparos ordinarios de arma de fuego = **5 p**
 - repuesto de Kit Médico, 5 usos = **5 p**
 
-El capítulo 9 también fija **20 flechas perforantes = 4 p** y **20 virotes perforantes = 6 p**. Estas entradas poseen precio y efecto de munición especiales; la tabla de recetas de munición de **CRAFT-03** sólo especifica la fabricación de flechas, virotes y disparos **ordinarios**. No se debe deducir de esas recetas un procedimiento ni un coste de fabricación para la variante perforante. Esta precisión es documental y no cambia el catálogo ni sus valores.
+El capítulo 9 también fija **20 flechas perforantes = 4 p** y **20 virotes perforantes = 6 p**. Estas entradas poseen precio y efecto de munición especiales; la tabla de recetas de munición de «Armas, armaduras y herramientas» (capítulo 18) sólo especifica la fabricación de flechas, virotes y disparos **ordinarios**. No se debe deducir de esas recetas un procedimiento ni un coste de fabricación para la variante perforante.
 
 El precio no es el único límite. Un objeto o servicio también puede tener **Disponibilidad** —Común, Profesional, Restringida, Rara o Excepcional— y un régimen de acceso social/legal. Tener suficiente dinero no crea existencias ni elimina licencias, requisitos o logística.
 
-### Auditoría de disponibilidad en Foundry (pendiente de conciliación)
+### Disponibilidad y acceso
 
-**Hallazgo técnico documental, sin modificación de las reglas comerciales:** el capítulo distingue cinco categorías de Disponibilidad, mientras que `scripts/rules/commerce.mjs` usa cuatro niveles operativos de establecimiento (`village`, `town`, `city`, `metropolis`). **No existe en este capítulo una equivalencia universal ratificada** entre esas dos clasificaciones. Nivel de mercado y régimen social/legal no son conceptos idénticos.
-
-Al revisar el código fuente se identifican tres límites concretos:
-
-1. `offerAvailabilityTier(item)` asigna actualmente `common` cuando el campo de disponibilidad está ausente. Este **valor operativo por defecto no constituye ratificación** de que todos esos bienes sean «Comunes» en el mundo. El catálogo `CANONICAL_EQUIPMENT` de `scripts/catalog/equipment-canonical.mjs` contiene 25 objetos con precio exacto, pero sus entradas no declaran una disponibilidad individual.
-2. El código sí reconoce `rare` como nivel 3 y las armas `Pistola repetidora` y `Rifle repetidor` llevan `availability: "rare"` en `scripts/content.mjs`, concordando con la anotación **Rara** de la tabla de precios. No debe extenderse esa clasificación a otras armas sólo por similitud.
-3. La función de comercio no incluye una clave específica `professional`; `restricted` se dirige al nivel 4. Su traducción a las categorías **Profesional** y **Restringida** y las restricciones de licencia/acceso requieren una tabla explícita de correspondencias y reglas de autorización. Un nivel comercial por sí solo no demuestra derecho legal a comprar.
-
-**Corrección técnica de compatibilidad (2026-11-18):** el comercio distingue desde ahora un estado operativo `availabilityStatus: "unspecified"` cuando el objeto carece de clasificación; no lo presenta como categoría canónica «Común». La oferta conserva ese estado al normalizarse y el editor del comerciante lo muestra explícitamente. El motor reconoce además `professional` como entrada de disponibilidad operativa de nivel de mercado 2. **Son medidas de trazabilidad e interoperabilidad, no asignaciones canónicas nuevas.** Para no romper comercios previamente creados, el nivel mínimo de un bien `unspecified` continúa provisionalmente en 1; esa compatibilidad de compra **no equivale** a declarar el bien Común. El editor permite modificar el nivel mínimo de cada oferta. Se añadieron pruebas automatizadas para estado ausente, estado explícito y `professional`.
-
-**Salvaguarda comercial provisional (2026-11-18):** un artículo etiquetado **Restringida** no se compra mediante la venta automática del comerciante, aunque éste sea de nivel `metropolis` y posea existencias. `quoteCommerce` consulta la disponibilidad del objeto real y también la conservada en la oferta para evitar que modificar el nivel mínimo o el registro de oferta eluda la restricción. La interfaz deshabilita la compra cuando la oferta declara `restricted`; si una oferta heredada no almacena esa etiqueta, el servidor continúa validando el objeto real. Los **cofres** mantienen su funcionamiento independiente como entregas gratuitas del Director. **No se ha creado un sistema de permisos, licencias ni adjudicado nuevas rarezas:** es una barrera temporal contra ventas automáticas no justificadas mientras se ratifican las reglas de acceso.
-
-**Pendiente de decisión de implementación:** ratificar equivalencias entre los cinco grados de Disponibilidad y los cuatro niveles de mercado; concretar el procedimiento para autorizar ventas **Restringidas** y sus controles; definir la política definitiva de venta de bienes `unspecified` sin bloquear comercio legítimo ni elevar su rareza por inferencia; ampliar pruebas de autorización una vez aprobado el diseño. Hasta esa resolución, no se atribuirán disponibilidades canónicas a los 25 objetos de EQP-01 ni a otras entradas por inferencia.
+La categoría de Disponibilidad describe el acceso al bien, no el tamaño del establecimiento. Un mercado con existencias no garantiza autorización para adquirir bienes Restringidos. Cuando el catálogo no indique categoría, el Director determina las existencias y condiciones de acceso del lugar sin asignar una rareza universal al objeto.
 
 ### Catálogo monetario de equipo
 
@@ -15202,31 +15190,25 @@ Kits: Artesano 1 o; Ingeniería de campo 2 o; Minería 1 o; Médico 2 o; Alquimi
 
 Otros: Gancho de escalada 3 p; Palanca 2 p; Pico o pala 2 p; Caja pequeña asegurada 5 p; Catalejo 1 o; Estuche impermeable de documentos/mapas 5 p; Provisiones personales 7 días (7 raciones) 2 p; Combustible de iluminación personal 5 noches 2 p; Repuesto médico 5 usos 5 p; materiales de escritura 2 p.
 
-Las ocho Fórmulas alquímicas vigentes poseen precio monetario ratificado en **CRAFT-11 — Catálogo de proyectos y recetas de referencia**. Otros bienes cuyo único precio histórico estuviera expresado en Coronas permanecen **sin precio monetario establecido** hasta una ratificación específica; no se convierte ese precio legado por inferencia.
+Las ocho Fórmulas alquímicas vigentes poseen precio monetario ratificado en «Catálogo de proyectos y recetas de referencia» (capítulo 18). Los bienes sin precio establecido requieren una valoración explícita antes de comerciar.
 
 ### Compra, venta y fabricación
 
-La **venta rápida** usa exactamente **25% del Valor Aplicable (VA)** definido por CRAFT-02 y redondea hacia abajo al cobre. Una **venta directa** no posee una tasa universal; alrededor de **50% del VA** es la referencia ordinaria cuando existe comprador.
+La **venta rápida** usa exactamente **25% del Valor Aplicable (VA)** definido por «Economía de fabricación» (capítulo 18) y redondea hacia abajo al cobre. Una **venta directa** no posee una tasa universal; alrededor de **50% del VA** es la referencia ordinaria cuando existe comprador.
 
-La economía completa de fabricación se encuentra en el capítulo 18, **CRAFT-02 — Economía de fabricación**. Como referencia universal, una fabricación ordinaria sin receta económica propia consume materiales equivalentes al **50% del Valor de Referencia**, redondeados hacia arriba. Fabricar un objeto produce el objeto, no dinero automático.
+La economía completa de fabricación se encuentra en el capítulo 18, «Economía de fabricación». Como referencia universal, una fabricación ordinaria sin receta económica propia consume materiales equivalentes al **50% del Valor de Referencia**, redondeados hacia arriba. Fabricar un objeto produce el objeto, no dinero automático.
 
-Los materiales Especializados, Raros y Excepcionales se resuelven mediante **CRAFT-05 — Materiales especiales**. Su valor, propiedades y disponibilidad no se infieren del precio ordinario del objeto.
+Los materiales Especializados, Raros y Excepcionales se resuelven mediante «Materiales especiales» (capítulo 18). Su valor, propiedades y disponibilidad no se infieren del precio ordinario del objeto.
 
-Un trabajo realizado para un comprador preacordado es un **Encargo** y remunera materiales, trabajo e infraestructura conforme a CRAFT-02. Producir primero y buscar comprador después utiliza las reglas normales de venta.
+Un trabajo realizado para un comprador preacordado es un **Encargo** y remunera materiales, trabajo e infraestructura conforme a «Economía de fabricación» (capítulo 18). Producir primero y buscar comprador después utiliza las reglas normales de venta.
 
 La rentabilidad exige costes, tiempo y demanda reales. Dinero compra recursos y servicios disponibles; **PD compra desarrollo personal**.
 
-### Adaptación de equipo — REV-CREA-08-001
+### Adaptación de equipo
 
 Adaptación menor: recargo **25%** del precio base. Adaptación mayor: **50%**. El recargo mínimo es **1 p = 10 c**. Si el porcentaje produce fracción de cobre, el recargo se redondea hacia arriba al cobre entero.
 
-CRAFT-03 aclara que fabricar desde cero para un usuario conocido incluye el ajuste ordinario de talla. El recargo de Adaptación se aplica al modificar equipo terminado o cuando anatomía, Escala o estructura exigen un cambio real fuera del patrón ordinario. Cuando la Adaptación se realiza personalmente como Proyecto, el recargo funciona como VR del servicio y CRAFT-02 determina sus costes.
-
-### Monedas de registros antiguos
-
-**crowns** es una denominación obsoleta, no una cuarta moneda canónica. No tiene equivalencia automática. Si un registro antiguo contiene crowns, debe conservarse su valor original hasta que se establezca explícitamente cuántos cobres vale 1 crown o se decida archivarlo sin convertirlo. Nunca se suma crowns silenciosamente a un saldo canónico existente.
-
-> **Nota técnica para Foundry:** el sistema preserva el valor original del campo legado crowns y marca el Actor como pendiente hasta que una persona confirme la conversión o el archivo sin conversión.
+«Armas, armaduras y herramientas» (capítulo 18) aclara que fabricar desde cero para un usuario conocido incluye el ajuste ordinario de talla. El recargo de Adaptación se aplica al modificar equipo terminado o cuando anatomía, Escala o estructura exigen un cambio real fuera del patrón ordinario. Cuando la Adaptación se realiza personalmente como Proyecto, el recargo funciona como VR del servicio y «Economía de fabricación» (capítulo 18) determina sus costes.
 
 ### Consultas de mercado y ejemplos de transacción
 
@@ -15239,14 +15221,14 @@ Antes de gastar dinero, distinguí **precio**, **cantidad**, **disponibilidad** 
 | Venta directa | Oferta acordada con comprador; 50% del VA es una referencia, no garantía. |
 | Encargo previo | Cotización por materiales pendientes, trabajo e infraestructura además de otros gastos reales. |
 | Fabricación propia | CM y requisitos de la receta, no el precio de venta como ingreso. |
-| Desmantelamiento | VI recuperado según CRAFT-02/05; no se abona como dinero. |
+| Desmantelamiento | VI recuperado según «Economía de fabricación» y «Materiales especiales» (capítulo 18); no se abona como dinero. |
 | Adaptación | Recargo correspondiente y mínimo de 10 c, si realmente modifica equipo terminado o exige cambio fuera del patrón ordinario. |
 
-**Compra y Unidad Comercial.** Dos lotes de flechas ordinarias son 40 flechas por 4 p (40 c), mientras que dos lotes de flechas perforantes son 40 por 8 p (80 c). El precio es por lote de 20, no por flecha. La segunda compra no habilita una receta de fabricación perforante a partir de CRAFT-03. Verificá que ambos lotes estén disponibles antes de descontar el saldo.
+**Compra y Unidad Comercial.** Dos lotes de flechas ordinarias son 40 flechas por 4 p (40 c), mientras que dos lotes de flechas perforantes son 40 por 8 p (80 c). El precio es por lote de 20, no por flecha. La segunda compra no habilita una receta de fabricación perforante a partir de «Armas, armaduras y herramientas» (capítulo 18). Verificá que ambos lotes estén disponibles antes de descontar el saldo.
 
 **PEI frente a dinero líquido.** En una creación estándar, suponiendo equipo compatible y permitido, una espada larga (2 o), malla (10 o), escudo estándar (1 o 5 p) y siete raciones (2 p) suman 13 o 7 p = 1.370 c de PEI. Quedan 630 c del presupuesto material, que se pierden si el personaje cierra la preparación sin adquirir más equipo. La Reserva líquida posterior es 200 c, otorgada una única vez. El personaje no comienza con 830 c por sumar el sobrante de PEI ni transforma los 630 c en materias primas.
 
-**Venta y reparación.** Una daga Común de VR 6 p (60 c), Dañada, tiene VA 36 c. Su venta rápida paga 9 c; la referencia de venta directa ronda 18 c si existe comprador. En una reparación ordinaria que sólo afecta ese objeto, el CM es 6 c, además del tiempo y acceso al oficio. Recuperada su condición Operativa, la venta rápida paga 15 c: descontando únicamente esos materiales se obtienen 9 c netos, igual que venderla Dañada, sin contar el trabajo. El ejemplo no incorpora capas especiales ni un Encargo y no garantiza un comprador directo.
+**Venta y reparación.** Una daga de calidad Común de VR 6 p (60 c), Dañada, tiene VA 36 c. Su venta rápida paga 9 c; la referencia de venta directa ronda 18 c si existe comprador. En una reparación ordinaria que sólo afecta ese objeto, el CM es 6 c, además del tiempo y acceso al oficio. Recuperada su condición Operativa, la venta rápida paga 15 c: descontando únicamente esos materiales se obtienen 9 c netos, igual que venderla Dañada, sin contar el trabajo. El ejemplo no incorpora capas especiales ni un Encargo y no garantiza un comprador directo.
 
 **Adaptación menor o mayor.** Si un equipo terminado de precio 3 p (30 c) necesita una adaptación menor, el 25% produce 7,5 c y se aplica el mínimo de 10 c. Si requiere adaptación mayor, el 50% asciende a 15 c. El precio de compra con adaptación sería respectivamente 40 c o 45 c, suponiendo que el servicio está disponible y se contrata en esas condiciones. Fabricar para una talla ordinaria conocida no genera ese recargo por defecto.
 
@@ -15254,19 +15236,17 @@ Antes de gastar dinero, distinguí **precio**, **cantidad**, **disponibilidad** 
 
 Registrá por separado la categoría canónica cuando exista, las condiciones de acceso y la existencia concreta en el lugar. Si el catálogo no fija categoría, conservá esa ausencia: el Director puede resolver la disponibilidad circunstancial en su mercado sin atribuir nueva rareza universal al objeto. La moneda regional se valora sólo conforme a un cambio o trato establecido.
 
-La nota técnica de Foundry describe una implementación pendiente de conciliación. No se utiliza como tabla de equivalencias canónicas, no autoriza automáticamente compras Restringidas y no cambia ninguna clasificación del catálogo. La adquisición narrativa y la automatización digital se distinguen hasta que exista una resolución explícita de esas correspondencias.
-
 El precio, el acceso y la fabricación constituyen un sistema conectado, pero no intercambiable: el capítulo 9 fija el uso del equipo, el 18 su producción y reparación, y el 19 su circulación comercial. Consultá los tres únicamente cuando la operación lo requiera.
 
 ## 20. Pueblos jugables, herencias, culturas y orígenes
 
-### Regla mecánica vigente
+### Ascendencias y creación
 
-Las **12 familias de ascendencias jugables v0.3**, con **17 opciones de Ascendencia registrables** según las variantes mecánicas de cada familia, están definidas de forma completa en **3. Creación de personaje > Paso 1 — Concepto, Ascendencia, Origen y Trasfondo**. Esa es la sección operativa para crear un PJ y contiene, para cada pueblo, un resumen de trasfondo seguido de sus reglas.
+Las **12 familias de ascendencias jugables**, con **17 opciones de Ascendencia registrables** según las variantes mecánicas de cada familia, están definidas de forma completa en **3. Creación de personaje > Paso 1 — Concepto, Ascendencia, Origen y Trasfondo**. Esa es la sección operativa para crear un PJ y contiene, para cada pueblo, un resumen de trasfondo seguido de sus reglas.
 
-Los paquetes raciales se equilibran aparte de los **25 PD** y los **3 PR generales**. Representan anatomía, fisiología, sentidos, movimiento, adaptaciones y relaciones sobrenaturales innatas. No conceden rangos gratuitos de Habilidad ni aumentos generales de Atributo salvo que una regla futura lo diga expresamente.
+Los paquetes raciales se equilibran aparte de los **25 PD** y los **3 PR generales**. Representan anatomía, fisiología, sentidos, movimiento, adaptaciones y relaciones sobrenaturales innatas. No conceden rangos gratuitos de Habilidad ni aumentos generales de Atributo salvo indicación expresa de su ficha.
 
-La lista jugable base actual es: **Humanos, Enanos, Élficos, Orcos, Goblinoides, Terios/Anihombres, Feéricos, Ankar, Cristálidos, Verdantes, Micelios y Coralios**.
+Los pueblos jugables son: **Humanos, Enanos, Élficos, Orcos, Goblinoides, Terios/Anihombres, Feéricos, Ankar, Cristálidos, Verdantes, Micelios y Coralios**.
 
 ### Raza, cultura y origen son capas distintas
 
@@ -15282,7 +15262,7 @@ Las variantes internas —como Altos Elfos, Silvanos y Oscuros; Enanos de Monta�
 
 ### Trasfondo ampliado
 
-Los resúmenes incluidos en creación permiten elegir una raza sin tener que abandonar el procedimiento de creación. El trasfondo cosmológico e histórico más amplio se desarrolla en las secciones de la **Primera Semilla, Primera Forja, Primera Guerra, Primera Elección y Primer Tránsito**, además del canon integrado de las Partes II y III.
+Los resúmenes incluidos en creación permiten elegir una raza sin tener que abandonar el procedimiento de creación. El trasfondo cosmológico e histórico más amplio se desarrolla en las secciones de la **Primera Semilla, Primera Forja, Primera Guerra, Primera Elección y Primer Tránsito**, además de las Partes II y III.
 
 Ese material narrativo amplía contexto, mitos, linajes y relaciones entre pueblos, pero no crea bonificadores ocultos ni sustituye las reglas del paquete racial de creación.
 
@@ -15294,7 +15274,7 @@ Cada Origen concede Familiaridad Cultural, un Perfil Lingüístico cerrado y una
 
 La cultura concreta del personaje puede ser más estrecha que el Origen —un barrio, clan, comunidad religiosa, familia migrante o minoría regional— y se describe libremente mientras no altere el paquete mecánico.
 
-Los detalles operativos y la tabla de idiomas están unificados en **3. Creación de personaje > Paso 1** y no se duplican aquí.
+Consultá la tabla de idiomas y las reglas de Origen en el Paso 1 del capítulo 3.
 
 ### Profesiones
 
@@ -15302,7 +15282,7 @@ La profesión u oficio describe la trayectoria del personaje. No constituye una 
 
 ### Herencias mixtas
 
-Una herencia mixta debe ser coherente con la anatomía, biología, magia y ficción establecidas. No sirve para sumar gratuitamente todos los beneficios de dos paquetes. La compatibilidad reproductiva o mágica entre determinados pueblos continúa abierta allí donde el canon no la haya definido; no se asumen automáticamente semielfos, semiorcos u otros linajes hasta que esa compatibilidad sea consolidada.
+Una herencia mixta debe ser coherente con la anatomía, biología, magia y ficción establecidas. No sirve para sumar gratuitamente todos los beneficios de dos paquetes. La compatibilidad reproductiva o mágica entre determinados pueblos no puede darse por supuesta cuando no está establecida; una herencia mixta no implica necesariamente la existencia de semielfos, semiorcos u otros linajes.
 
 
 ### Cómo consultar la historia de tu pueblo
@@ -15349,7 +15329,7 @@ Elegí una comunidad de crianza, una relación que todavía importe y una razón
 
 **Una Coralio de vida caravanera.** Registra Coralio, Origen Solenario (caravanas y rutas), Trasfondo Vida Caravanera (campamentos y animales; Lengua de trabajo: Nacarielense), Común de Concordia, Solenario y Nacarielense. Puede haber viajado por rutas compatibles con sus necesidades fisiológicas, que siguen rigiéndose por su ficha de Ascendencia. Su pasado no elimina esas necesidades ni le concede montura, dinero o equipo adicional.
 
-Son personajes ilustrativos, no PNJ históricos ni afirmaciones sobre la distribución demográfica de los pueblos. Cada uno registra una Ascendencia, un Origen, un Trasfondo, una Faceta de Origen y dos de Trasfondo; Lengua de trabajo sustituye una de estas últimas.
+Estos ejemplos muestran cómo combinar procedencia, cultura y Ascendencia sin confundirlas. Cada uno registra una Ascendencia, un Origen, un Trasfondo, una Faceta de Origen y dos de Trasfondo; Lengua de trabajo sustituye una de estas últimas.
 
 #### Llevar la pertenencia a la mesa
 
@@ -15374,7 +15354,7 @@ El jinete conserva su Acción y la montura proporciona su Movimiento cuando est�
 
 Un autómata puede ser una herramienta automatizada o un actor independiente según su diseño. Automatizar una tarea no concede por sí mismo acciones adicionales al propietario. Un autómata auxiliar sigue las restricciones de su programa, órdenes, Energía/Caudal y perfil; uno verdaderamente independiente se trata como PNJ con criterio y economía propia según corresponda.
 
-El juego no incorpora un subsistema de combate masivo preventivo. Batallas de gran escala se resuelven con las herramientas normales, escenas y objetivos relevantes hasta que una necesidad de juego reproducible justifique reglas adicionales.
+Las batallas de gran escala se resuelven mediante escenas y objetivos relevantes para los personajes, utilizando las reglas normales.
 
 ### Elegir el procedimiento de transporte
 
@@ -15403,7 +15383,7 @@ Manejo y Pilotaje no sustituyen el conocimiento de una ruta, combustible, Energ�
 
 Separá la ficha del vehículo de las fichas de ocupantes, pasajeros o animales de tiro. Cuando una amenaza afecta a uno de ellos, identificá el objetivo real de la resolución y aplicá las reglas pertinentes de alcance, cobertura, protección, Escala y oposición. Transportarse en un vehículo no transmite automáticamente todas sus defensas a sus ocupantes.
 
-Si un Perfil no establece determinada cifra, capacidad o interacción, no existe un valor universal por el mero nombre del medio. CRAFT-09 no define recetas generales para vehículos, artillería o autómatas independientes. Esos diseños necesitan un Perfil específico y, si representan conocimiento nuevo en el mundo, el procedimiento de investigación de CRAFT-10.
+Si un Perfil no establece determinada cifra, capacidad o interacción, no existe un valor universal por el mero nombre del medio. El apartado «Ingeniería y dispositivos» del capítulo 18 no define recetas generales para vehículos, artillería o autómatas independientes. Esos diseños necesitan un Perfil específico y, si representan conocimiento nuevo en el mundo, el procedimiento de investigación de «Investigación, prototipos y estabilización de diseños» (capítulo 18).
 
 ### Ejemplos de aplicación
 
@@ -15413,13 +15393,13 @@ Si un Perfil no establece determinada cifra, capacidad o interacción, no existe
 
 **Dirigible en una emergencia.** Un piloto con INT 2 y Pilotaje Experto (+4) intenta interpretar sus instrumentos para conservar el rumbo. Si el Director fija hipotéticamente DF 17 por las circunstancias, una suma de 11 en 2d10 da total 17 y alcanza el éxito. La maniobra no repara los sistemas averiados ni concede Defensa adicional. La resolución y las consecuencias deben corresponder al peligro declarado y al Perfil del dirigible; no se deducen de la velocidad de un caballo ni se inventa una tabla universal de averías.
 
-**Autómata auxiliar de taller.** El Perfil de CRAFT-09 dispone de una función profesional estrecha. Con una Celda menor compatible cargada a 4 E, puede sufragar hasta cuatro bloques de trabajo de una hora o fracción a Consumo/Caudal 1/1, siempre que los demás requisitos se cumplan. Para una misma etapa aporta Ayuda de trabajo o Ayuda técnica, no ambas. Es equipo: no sustituye al profesional obligatorio, no tiene turno, no ataca ni concede Acciones gratuitas. Un constructo verdaderamente independiente se resuelve conforme a su propio Perfil de PNJ, no como mejora automática de ese equipo.
+**Autómata auxiliar de taller.** El perfil del autómata auxiliar del capítulo 18 dispone de una función profesional estrecha. Con una Celda menor compatible cargada a 4 E, puede sufragar hasta cuatro bloques de trabajo de una hora o fracción a Consumo/Caudal 1/1, siempre que los demás requisitos se cumplan. Para una misma etapa aporta Ayuda de trabajo o Ayuda técnica, no ambas. Es equipo: no sustituye al profesional obligatorio, no tiene turno, no ataca ni concede Acciones gratuitas. Un constructo verdaderamente independiente se resuelve conforme a su propio Perfil de PNJ, no como mejora automática de ese equipo.
 
 ### Escenas de gran escala
 
 En una persecución, convoy, abordaje o batalla, delimitá primero el objetivo relevante para los PJ: alcanzar un punto, proteger pasajeros, mantener un paso abierto o inutilizar un sistema. Resolvé las acciones y condiciones conforme a las reglas vigentes. Una descripción narrativa de numerosas unidades no vuelve disponible una economía de acciones adicional ni establece un subsistema de combate masivo.
 
-El capítulo cierra el tratamiento de los medios de transporte como herramientas, vehículos o entidades con Perfil. Los perfiles de PNJ y criaturas se consultan en el capítulo 23; los proyectos de construcción, alimentación energética y reparación en el 18.
+Los perfiles de PNJ y criaturas se consultan en el capítulo 23; los proyectos de construcción, alimentación energética y reparación en el 18.
 
 ## 23. PNJ y criaturas
 
