@@ -7504,6 +7504,44 @@ Un ataque ordinario sigue el procedimiento del capítulo de Combate:
 
 El daño se calcula después del impacto. Una Habilidad alta no cambia por sí sola el Daño, la Penetración, el número de ataques ni las propiedades físicas del arma.
 
+#### Del catálogo a la ficha de personaje
+
+Una entrada de catálogo describe el objeto; la ficha del personaje indica cómo lo utiliza su portador. Antes de registrar un arma o utilizarla durante una escena, identificá su perfil de referencia, la Habilidad correspondiente y los Atributos que realmente intervienen. Comprobá también sus requisitos físicos, su Escala y anatomía compatibles, las manos necesarias, el acceso al objeto y, si corresponde, la munición disponible.
+
+No confundas el precio con una estadística de combate: pagar más por un objeto no mejora Daño, Protección, Penetración ni las tiradas por sí mismo. Una variante de nombre, apariencia o procedencia no concede estadísticas distintas si utiliza el mismo perfil. Las mejoras de manufactura y demás propiedades especiales sólo producen los efectos que sus propias reglas establecen. La adquisición, Disponibilidad y precios se desarrollan en el capítulo 19; los requisitos de fabricación y mejoras, en sus apartados correspondientes.
+
+#### Qué valor utilizar en cada momento
+
+| Campo de la ficha | Cómo se aplica |
+|---|---|
+| Habilidad y Atributo de ataque | Se suman a 2d10 al efectuar la prueba de ataque. |
+| Daño base y Atributo de daño | Sólo se utilizan al resolver un impacto; se añade el Atributo cuando el perfil lo autoriza. |
+| Penetración | Reduce la Protección efectiva, hasta un mínimo de 0; no mejora la tirada de ataque ni reduce Resistencia. |
+| FUE mínima | Se compara con la FUE del usuario como requisito del equipo. No es un bono al Daño ni a la tirada. |
+| Alcance | Determina la viabilidad del ataque según la geometría y regla aplicable. No equivale a un bono automático. |
+| Manos y munición | Se comprueban antes del uso; no basta poseer el arma en el inventario. |
+| Recarga y propiedades | Se aplican conforme al perfil y sus condiciones. No conceden capacidades o ataques adicionales sin una regla expresa. |
+
+La Habilidad de arma no sustituye un requisito físico que el personaje no cumpla. No traslades automáticamente a un arma las consecuencias numéricas específicas de no cumplir los requisitos de una armadura. Si un valor no aparece en la tabla resumida, consultá el perfil completo y las reglas pertinentes, en vez de inventarlo.
+
+#### Ejemplo: tres armas, un mismo personaje
+
+Un aventurero ilustrativo posee FUE 3, PER 2, Armas Marciales Entrenada (+2) y Armas a Distancia Entrenada (+2). Puede utilizar las siguientes armas por separado, con sus requisitos y munición compatibles. Supongamos daño ordinario, sin Técnicas, mejoras ni otros modificadores.
+
+| Arma | Atributo + Habilidad de ataque | Daño bruto | Pen |
+|---|---|---:|---:|
+| Lanza | FUE 3 + Armas Marciales 2 = +5 | 5 + 3 = 8 | 0 |
+| Arco largo | PER 2 + Armas a Distancia 2 = +4 | 5 + min(3, 3) = 8 | 1 |
+| Ballesta | PER 2 + Armas a Distancia 2 = +4 | 6 | 1 |
+
+Si cada arma impacta en una situación independiente contra un objetivo con Protección 2 y sin otras mitigaciones, la lanza causa 6 de daño final, el arco largo 7 y la ballesta 5. Es una comparación de valores después del impacto, no una autorización para realizar esos tres ataques durante una misma Acción.
+
+El ataque cuerpo a cuerpo con lanza requiere la lanza preparada y ambas manos, además de cumplir FUE mínima 1. El arco largo requiere ambas manos, una flecha por disparo y aplica Potencia 3 como límite de FUE incorporada al daño. La ballesta utiliza un virote y su Recarga 1 exige una Acción de Recarga después de disparar antes del siguiente disparo, salvo una regla específica que modifique ese coste.
+
+No extrapoles PER a todos los proyectiles: la sección «Proyectiles convencionales» establece AGI para las hondas y armas arrojadizas allí enumeradas. Tampoco añadas FUE al daño de la ballesta sólo porque el personaje sea fuerte. Una mejora hipotética de la Habilidad de ataque a +4 aumentaría el total de ataque en 2 respecto de Entrenada (+2), pero no cambiaría por sí sola el Daño de ninguno de esos perfiles.
+
+La elección del arma depende del objetivo, el alcance, el equipo preparado y sus costes. Un arma que cause más daño al impactar puede resultar menos útil si no hay línea válida, no está preparada o necesita Recarga. El capítulo 8 determina la resolución concreta del ataque.
+
 ### Propiedades de armas
 
 Algunas propiedades poseen una función mecánica expresa; otras describen construcción o compatibilidad y sólo producen un efecto cuando otra regla las menciona.
