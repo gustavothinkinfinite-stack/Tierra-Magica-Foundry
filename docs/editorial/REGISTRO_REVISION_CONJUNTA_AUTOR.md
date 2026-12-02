@@ -5026,3 +5026,55 @@ Preparar resulta útil cuando esperar un acontecimiento ofrece una ventaja táct
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo a6d55e48ed32f04680660de042c6534a78148846; nuevo 82f45f1009d3b578ee447b959c18ab301b7942c0; commit 2c9f9e94551a38d053ec41fcf4660fa87904fb58. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-059 cerrada; I.8 abierto. Próxima unidad RJ-060: «Retrasar», hasta antes de «Maniobras: Derribar, Empujar, Agarrar y Desarmar». Balance y maquetación definitiva pendientes.
+
+
+## RJ-060 — Retrasar
+
+- Fecha: 2026-12-01. Alcance exclusivo: «Retrasar» hasta antes de «Maniobras: Derribar, Empujar, Agarrar y Desarmar». Texto previo íntegro; añadidas aproximadamente 653 unidades por espacios incluyendo Markdown.
+- Consejo: Interrogador delimita turno/orden e intervención; Investigador coteja capítulos 6, 8 y 10; Creador desarrolla orden ejemplificado de dos rondas y recursos; Auditor comprueba que no haya duplicación de turnos, Reacciones, Acción o efectos de inicio/fin, ni nueva tirada de Iniciativa; Estratega mantiene la economía prevista. Contraargumento: Retrasar podría interpretarse como guardar una Acción o permitir una interrupción universal; se aclara que desplaza el turno completo y no sustituye Preparar.
+- Siete comprobaciones de orden/aritmética: orden reubicado, cuatro posiciones, cuatro criaturas únicas, Iria una sola vez; MOV 6−2−4=0; Sangrado 8−1=7; totales originales ordenados 18/15/12/10. Sin pruebas empíricas de balance.
+- Texto incorporado:
+
+#### Cambiar el momento de actuar
+
+Retrasar significa posponer tu turno completo antes de realizarlo, no ejecutar una parte y reservar el resto para después. Registrá la nueva posición en el orden de la ronda. No requiere volver a tirar Iniciativa ni cambia por sí mismo las posiciones físicas de los combatientes.
+
+Puede resultar útil si querés que un aliado despeje una trayectoria, que una amenaza se revele o que un adversario se acerque antes de intervenir. A cambio, los demás combatientes que ahora te preceden pueden actuar antes que vos. Retrasar no impide que te ataquen mientras esperás ni te garantiza que la situación que esperabas vaya a ocurrir.
+
+#### Ejemplo de cambio de iniciativa
+
+Cuatro combatientes obtienen los siguientes totales de Iniciativa: Iria 18, Darek 15, Rival A 12 y Rival B 10. En la primera ronda, Iria decide Retrasar antes de realizar su turno, para actuar después de Rival A y antes de Rival B.
+
+| Posición | Orden inicial | Ronda 1, tras Retrasar | Ronda 2, sin otros cambios |
+|---:|---|---|---|
+| 1 | Iria | Darek | Darek |
+| 2 | Darek | Rival A | Rival A |
+| 3 | Rival A | Iria | Iria |
+| 4 | Rival B | Rival B | Rival B |
+
+Darek y Rival A realizan sus turnos. Después llega el único turno de Iria en esa ronda. Si Iria tiene Movimiento 6 y puede actuar normalmente, puede avanzar 2 espacios, realizar una Acción de ataque válida y avanzar otros 4 espacios de su presupuesto. No recibe una segunda Acción por haber retrasado el turno. Rival B actúa después y, al comenzar la segunda ronda, el orden registrado se conserva.
+
+No se modifican los totales originales de Iniciativa para inventar un nuevo resultado de dados. El orden de actuación cambia mediante Retrasar; no se vuelve a ordenar por aquellos totales en cada ronda.
+
+#### Recursos y efectos durante la espera
+
+Diferenciá el antiguo lugar en el orden de iniciativa del momento en que realmente comienza el turno retrasado. Retrasar no crea dos inicios o dos finales de turno.
+
+Si un combatiente tenía su Reacción gastada antes de retrasar, no obtiene una Reacción nueva al decidir esperar y otra cuando llega su turno. La recuperación o reemplazo ordinario se realiza al comienzo de su turno propio. Durante la espera sólo puede utilizar Reacciones que realmente estén disponibles, con sus disparadores y requisitos.
+
+Del mismo modo, los efectos vinculados al inicio o final del turno propio se resuelven en esos momentos conforme a sus reglas. Guardia y las preparaciones expiran al inicio del siguiente turno propio; Sangrado ordinario reduce 1 Vida al final del turno mientras siga activo. Por ejemplo, un combatiente con 8 Vida y Sangrado ordinario que completa su único turno retrasado sin detener el Sangrado ni recibir otros efectos termina con 7 Vida. No elimina el Sangrado por cambiar de posición en la iniciativa ni se le aplica dos veces por haber retrasado.
+
+#### Diferenciar Retrasar de otras decisiones
+
+| Intención | Opción y consecuencia |
+|---|---|
+| Actuar en una posición posterior de la ronda. | Retrasar mueve el turno completo y conserva el nuevo orden. |
+| Responder a un acontecimiento concreto. | Preparar consume la Acción y exige la Reacción disponible al cumplirse el disparador. |
+| Protegerse durante el intervalo siguiente. | Guardia consume la Acción y mejora Defensa según sus reglas. |
+
+Retrasar no funciona como un disparador de Preparar. No concede un turno intercalado dentro de la resolución de un ataque enemigo ni permite interrumpir cualquier actividad a voluntad. Cualquier intervención reactiva sigue dependiendo de su propia regla.
+
+Antes de cerrar la ronda, comprobá que cada combatiente haya realizado sólo el turno que le corresponde y que el nuevo orden esté registrado. Si un personaje ya realizó su turno, Retrasar no le permite actuar nuevamente en esa misma ronda.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo 82f45f1009d3b578ee447b959c18ab301b7942c0; nuevo 2733571b29c5877b734d79eed6b03dcb1f7950ae; commit 326f3ffdde6a5f10e9babf14a7f95d3e70c486a6. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-060 cerrada; I.8 abierto. Próxima unidad RJ-061: «Maniobras: Derribar, Empujar, Agarrar y Desarmar», hasta antes de «Intimidar o Amenazar en combate». Balance y maquetación definitiva pendientes.
