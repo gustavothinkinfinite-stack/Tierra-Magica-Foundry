@@ -6358,3 +6358,61 @@ La Lámpara arcana portátil no ilumina automáticamente un radio determinado po
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo b44f082951d931c26c11f81849cfbf09d5e07acd; nuevo d664f34625359f1e67d87dc3782ff562eb2dc966; commit 477d63c2f8877a6d5a28d0c545c1515de1635531. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-085 cerrada; I.9 abierto. Próxima unidad RJ-086: «Consumibles, pociones y fórmulas», hasta el siguiente encabezado de igual nivel o capítulo. Balance y maquetación definitiva pendientes.
+
+
+## RJ-086 — Consumibles, pociones y fórmulas
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Consumibles, pociones y fórmulas» hasta antes de «Dispositivos arcano-industriales». Texto previo íntegro; 868 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador distingue Fórmula, dosis y Activación; Investigador coteja ocho REF-ALQ, capítulo 16 y Saturación; Creador incorpora tabla, recuperación, resistencias y presupuesto; Auditor preserva límites, familias, duración, máximo y no acumulación; Estratega remite a perfiles CRAFT-11 y evita inventar componentes.
+- Contraargumento: unificar todas las activaciones o permitir beneficios simultáneos al mezclar dosis simplificaría el uso, pero modificaría el balance y los requisitos; mantener especificaciones independientes. C09 no se ratifica ni se completan componentes por inferencia.
+- 13 controles locales conformes: ocho entradas, correspondencia de códigos/nombres/precios, dos recuperaciones de Vida, Maná, familias, Respiro, tiempo, presupuesto, inventario, receta, texto anterior y reversibilidad. No constituyen prueba empírica de balance ni ejecución Foundry.
+- Texto incorporado:
+#### Consultar la Fórmula y su dosis
+
+Conocer una Fórmula, preparar una dosis y activar esa dosis son tres cuestiones diferentes. Los requisitos de conocimiento, competencia, componentes, herramientas, instalación y tiempo de preparación se consultan en el capítulo 16 y CRAFT-11. Para utilizar un consumible ya preparado, se verifica su vía, Activación, objetivo compatible, duración y Saturación, si corresponde.
+
+| Consumible | Referencia | Precio por unidad preparada | Activación de referencia | Familia saturante |
+|---|---|---:|---|---|
+| Bálsamo Restaurador | REF-ALQ-01 | 5 p | 1 minuto de aplicación tópica | Restaurativa |
+| Poción Restauradora | REF-ALQ-02 | 8 p | Acción; oral | Restaurativa |
+| Poción de Recuperación Arcana | REF-ALQ-03 | 1 o 5 p | Acción; oral | Arcana |
+| Tónico de Vigor | REF-ALQ-04 | 8 p | 1 minuto; oral | Potenciador |
+| Supresor del Dolor | REF-ALQ-05 | 8 p | Acción; oral | Analgésica |
+| Neutralizante Común | REF-ALQ-06 | 1 o | Acción si la vía preparada permite administrarlo en combate | Antitóxica |
+| Toxina Debilitante | REF-ALQ-07 | 1 o 5 p | Aplicación válida por vía Sangre, según su regla | — |
+| Bomba Incendiaria | REF-ALQ-08 | 3 o | Colocación/lanzamiento según reglas de explosivos | — |
+
+La tabla es una referencia de consulta; los perfiles CRAFT-11 prevalecen para resolver cada caso completo. El precio de una dosis preparada no equivale al coste de materiales de prepararla y no determina por sí solo Disponibilidad o acceso.
+
+Un Bálsamo Restaurador no se convierte en una aplicación de una Acción por utilizarlo durante un combate: exige su minuto de aplicación. El Tónico de Vigor también exige un minuto y su Ventaja se limita a la prueba compatible prevista por su Fórmula durante la duración correspondiente. No amplía toda prueba física ni modifica permanentemente VIG.
+
+#### Ejemplo de recuperación y Saturación
+
+Una aventurera posee Vida 8/14 y Maná 10/12, sin restricciones de lesión adicionales ni Saturación previa. Tiene dos dosis de Poción Restauradora, una dosis de Bálsamo Restaurador y una de Poción de Recuperación Arcana, todas disponibles y compatibles.
+
+| Intervención independiente o sucesiva según se indica | Resultado |
+|---|---|
+| Utiliza una Poción Restauradora mediante Acción. | Vida 12/14; queda una dosis de Poción Restauradora y registra Saturación Restaurativa. |
+| Considera aplicar inmediatamente el Bálsamo Restaurador. | La Saturación Restaurativa impide otra aplicación beneficiosa de esa familia antes de un Respiro efectivo. |
+| En otra Acción válida utiliza la Poción de Recuperación Arcana. | Maná 12/12, no 13/12; consume esa dosis y registra Saturación Arcana. |
+| Realiza un Respiro efectivo. | Se limpian las Saturaciones compatibles; el Respiro por sí solo no recupera Vida ni Maná. |
+| Después, usa válidamente la segunda Poción Restauradora. | Vida 14/14, no 16/14; consume la dosis y vuelve a registrar Saturación Restaurativa. |
+
+Las familias distintas no eliminan las condiciones de cada Fórmula ni permiten activar ambas pociones con una sola Acción. El Respiro no cura por sí mismo las lesiones y una preparación restaurativa no reduce Trauma ni repara una Herida Grave. La vida recuperada sigue su máximo y los límites de lesión pertinentes.
+
+#### Preparación, resistencias y efectos específicos
+
+El Supresor del Dolor ignora una Desventaja causada por dolor compatible durante la Escena, pero no detiene Sangrado ni elimina otras Desventajas por causas distintas. El Neutralizante Común sólo concede una nueva resistencia con Ventaja cuando la dosis preparada es compatible con la toxina; no cancela automáticamente el efecto, y su Saturación Antitóxica limita nuevas aplicaciones beneficiosas hasta un Respiro efectivo.
+
+Para Toxina Debilitante se consulta la vía, resistencia VIG DF 14 y duración de Escena del perfil REF-ALQ-07. La Desventaja indicada por el fallo afecta las acciones físicas dependientes de fuerza muscular, no todas las tiradas. Una sola exposición válida no se convierte en varias resistencias por acumular dosis en un vehículo.
+
+La Bomba Incendiaria se resuelve con su área pequeña, Daño 6 de Fuego y Penetración 1 conforme a las reglas de colocación, posición y línea pertinente. No se inventa un radio más amplio ni una segunda tirada defensiva genérica. Estas preparaciones son objetos ficticios del juego y sus componentes se definen únicamente mediante las categorías de ficción de las recetas.
+
+#### Diferenciar coste, fabricación e inventario
+
+Un personaje con acceso válido compra dos Pociones Restauradoras (8 p cada una) y una Poción de Recuperación Arcana (1 o 5 p). Paga 31 p, equivalentes a 3 o 1 p o 310 c, y recibe tres dosis físicas independientes. Si emplea una de las restauradoras, conserva una restauradora y una arcana. Conocer sus Fórmulas no modifica el saldo ni repone las dosis consumidas.
+
+Fabricar una Poción Restauradora por la receta REF-ALQ-02, en cambio, exige CM de 4 p, Alquimia Entrenada con Medicinales, instalación Adecuada y 2 horas, además de las demás condiciones de preparación. El CM no es un precio de venta garantizado y no sustituye el coste de conocer la Fórmula. La preparación conocida en condiciones apropiadas es rutinaria; la improvisación o investigación sigue sus propias reglas. Consultá CRAFT-11 para las ocho recetas y no completes por inferencia componentes que todavía requieran una definición más precisa.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo d664f34625359f1e67d87dc3782ff562eb2dc966; nuevo 690a06350f7ea8739e58ccedc92aa07ba1937d16; commit 199a9cc9befaeb5cb65a39e28dcbb8ea386338db. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-086 cerrada; I.9 abierto. Próxima unidad RJ-087: «Dispositivos arcano-industriales», hasta antes de «Llevar, guardar y acceder al equipo». Balance y maquetación definitiva pendientes.
