@@ -2368,6 +2368,24 @@ La historia coralina no quedó confinada al mar. Su fisiología anfibia permiti�
 
 La Fractura del Cielo alteró territorios y corrientes mágicas del mundo. En las regiones marinas afectadas, reconstruir rutas, identificar áreas peligrosas y conservar comunidades dependientes de condiciones ambientales concretas planteó desafíos que no podían resolverse únicamente por la capacidad de respirar bajo el agua. Las historias locales específicas de reubicación y pérdida siguen abiertas; no se atribuye a todos los Coralios un único éxodo.
 
+###### La Vigilia de las Aguas Turbias
+
+Entre las historias conservadas por comunidades coralinas se encuentra la Vigilia de las Aguas Turbias, un episodio de la reconstrucción posterior a la Fractura del Cielo. En una región litoral cuyo emplazamiento exacto no se conserva, varias familias de arrecife descubrieron que las corrientes que alimentaban sus hogares habían cambiado. Los lugares donde antes crecían estructuras vivas comenzaron a deteriorarse y los canales conocidos dejaron de ofrecer un tránsito seguro.
+
+Las primeras respuestas fueron contradictorias. Algunos habitantes defendieron permanecer y restaurar los canales; otros propusieron trasladar a las familias antes de perder los refugios. Los asentamientos vecinos de superficie ofrecieron alojamiento y materiales, pero no todos disponían de recursos suficientes. Durante varias estaciones, grupos mixtos mantuvieron puestos de observación, transportaron suministros y buscaron lugares donde establecer nuevos hogares.
+
+La Vigilia no terminó con el regreso de todos los desplazados. Algunas familias reconstruyeron sus viviendas cerca del arrecife original; otras permanecieron en la costa y formaron hogares duraderos junto a sus anfitriones. Los vínculos entre ambos grupos sobrevivieron al traslado. El episodio explica el origen de ciertas tradiciones de acogida coralinas, no el de todas las comunidades litorales.
+
+###### Los Cuadernos de Dos Orillas
+
+De aquella experiencia surgió, en algunas comunidades descendientes de los participantes, la práctica de conservar dos registros de un mismo viaje: uno en el lugar de partida y otro en el de llegada. Los llamados **Cuadernos de Dos Orillas** recogían nombres de viajeros, compromisos de ayuda, pérdidas y noticias de familiares. Cuando los relatos discrepaban, se conservaban ambas versiones hasta poder contrastarlas.
+
+Con el tiempo, algunos cuadernos se convirtieron en archivos familiares; otros quedaron bajo custodia de asociaciones portuarias o de personas dedicadas a preservar la memoria de los viajes. No constituyen un registro centralizado ni un documento que otorgue ciudadanía, propiedad o derecho de paso. Una familia puede negar acceso a sus recuerdos, mientras otra considera que compartirlos ayuda a prevenir nuevas desapariciones.
+
+La tradición también tiene un lado conflictivo. Un registro incompleto puede perjudicar a quien busca demostrar un compromiso antiguo; un comerciante puede intentar apropiarse de información sobre una ruta; y una comunidad puede considerar que publicar la ubicación de un refugio pone en riesgo a sus habitantes. En la era arcano-industrial, la copia y circulación de documentos han ampliado estas disputas sin resolverlas.
+
+Para un personaje coralio, un cuaderno puede ser el último testimonio de un antepasado, una obligación familiar que no desea asumir o el punto de partida de una búsqueda. Un personaje de cualquier otra Ascendencia puede participar de esta tradición por sus vínculos personales. La costumbre no concede capacidades raciales, contactos automáticos ni acceso gratuito a información.
+
 ###### El mar en la era de la Concordia
 
 Durante la expansión comercial y tecnológica, las rutas marítimas adquirieron una importancia nueva. Los Coralios participan en ellas junto con otros pueblos: no poseen por nacimiento el derecho a controlar puertos o aguas, ni conocimientos exclusivos del océano.
