@@ -19666,6 +19666,30 @@ En una escena religiosa se deben distinguir la convicción del personaje, los me
 
 **Situación de juego:** tras hallar una cámara sellada, un investigador puede intentar caracterizar sus fenómenos; un religioso puede reconocer relaciones con determinados ámbitos divinos, y un habitante del lugar puede conservar una tradición sobre ella. Estos testimonios pueden complementarse sin demostrar automáticamente qué entidad creó la cámara. Si se necesita una operación arcana concreta, se emplean sus requisitos y límites de la Parte I.
 
+### Las casas de la última lámpara
+
+Durante la expansión de los corredores de transporte de Edria, algunos santuarios y asociaciones de vecinos comenzaron a reservar una habitación para custodiar los efectos personales de quienes morían lejos de su hogar. La costumbre recibió el nombre de última lámpara: una luz encendida mientras se preparaba el aviso a los allegados. No nació de un decreto común ni constituye una orden religiosa continental. En ciertos lugares la sostienen devotos de Nemor; en otros, familias, trabajadores de estaciones o comunidades de distinta fe.
+
+La habitación suele contener un armario, una mesa de escritura y un lugar donde recibir a los visitantes. Los objetos se guardan separados de los testimonios sobre su procedencia. Una carta sin destinatario conocido puede permanecer allí durante años. La custodia no concede por sí misma derechos de herencia, y las disputas sobre pertenencias se resuelven conforme a las autoridades y costumbres locales.
+
+#### La memoria y el tránsito
+
+Entre los devotos de Nemor, conservar el nombre de una persona fallecida puede ser una expresión de respeto por su memoria. Quienes veneran a Vaelun pueden interpretar la despedida como reconocimiento del tránsito, sin identificar al Guardián del Último Umbral con la Luminaria. Ambas tradiciones pueden compartir un espacio sin compartir todas sus creencias. Las familias que no profesan ninguna de ellas también pueden recurrir a estas casas.
+
+En los puertos, la ausencia prolongada de un navegante plantea dificultades distintas de una muerte confirmada. Algunas comunidades mantienen registros separados para desaparecidos y fallecidos, precisamente para evitar que una despedida simbólica se confunda con una certeza. La práctica no permite conocer sobrenaturalmente el destino de una persona.
+
+#### Los desacuerdos de la custodia
+
+El crecimiento del comercio hizo que la conservación de efectos personales adquiriera una importancia material. Una herramienta especializada puede representar el sustento de una familia; un cuaderno puede contener conocimientos reclamados por un taller; una carta puede revelar obligaciones que nadie conocía. Los custodios no siempre coinciden sobre cuánto debe hacerse público para localizar a los allegados. Algunos defienden la reserva de los documentos privados; otros consideran que ocultar toda información favorece a quienes desean apropiarse de los bienes.
+
+En 612 C., las casas de la última lámpara son una tradición reconocible, pero desigual. Su presencia depende de los recursos y decisiones de cada comunidad. No sustituyen hospitales, autoridades civiles ni servicios de transporte, y no garantizan que un mensaje llegue a su destino.
+
+#### Historias de la última lámpara
+
+Una campaña puede comenzar cuando dos familias reclaman los efectos de un viajero que utilizaba nombres diferentes. Otra posibilidad es que un custodio solicite ayuda para devolver una caja de herramientas a una comunidad aislada. En una tercera historia, un registro de desaparición contradice un testimonio reciente y obliga a distinguir la memoria de los hechos comprobados.
+
+Estas situaciones admiten personajes de cualquier ascendencia y convicción religiosa. La custodia, la despedida y el testimonio son prácticas sociales: no conceden Vínculos Divinos, hechizos ni ventajas automáticas, ni modifican las condiciones canónicas de la muerte y la recuperación.
+
 ## 8. Tecnología, comercio y vida material
 Nivel tecnológico
 La tecnología civil de Edria corresponde a una industrialización temprana desigual. Hay zonas con
