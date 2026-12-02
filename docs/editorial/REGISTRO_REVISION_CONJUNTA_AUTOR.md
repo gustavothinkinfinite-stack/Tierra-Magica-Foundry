@@ -5122,3 +5122,56 @@ Si la maniobra falla, no recuperás la Acción ni ganás un segundo intento por 
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo 2733571b29c5877b734d79eed6b03dcb1f7950ae; nuevo b7440b2eaa4a7dd7733b7f86719e62473ea8e453; commit b8fedc764a77850add7dbfd88794022341ee0e09. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-061 cerrada; I.8 abierto. Próxima unidad RJ-062: «Intimidar o Amenazar en combate», hasta el siguiente apartado de igual nivel. Balance y maquetación definitiva pendientes.
+
+
+## RJ-062 — Intimidar o Amenazar en combate
+
+- Fecha: 2026-12-01. Alcance exclusivo: «Intimidar o Amenazar en combate» hasta antes de «Técnicas ofensivas y defensivas frecuentes». Texto previo íntegro; añadidas aproximadamente 711 unidades por espacios incluyendo Markdown.
+- Consejo: Interrogador distingue intención, método y objetivo; Investigador coteja capítulo 2, Habilidad Intimidación, capítulos 8, 12 y B5-I07; Creador aporta ejemplo de amenaza y cinco alternativas de uso/expiración; Auditor comprueba Defensa Mental, ámbito de la próxima prueba hostil, Ventaja/Desventaja, protecciones y repetición; Estratega mantiene efectos limitados. Contraargumento: el éxito social podría interpretarse como control obligatorio del objetivo o penalización indefinida; se aclara la duración, objetivo concreto y consumo sin alterar reglas.
+- Doce comprobaciones aritméticas/relacionales seleccionadas: Defensa Mental 14, bono +5, resultados 13/14/18, Defensa modificada 16 y comparaciones, dados conservados suman 10, total 14 frente a 15. Sin pruebas empíricas de balance.
+- Texto incorporado:
+
+#### Determinar si la amenaza es viable
+
+Una amenaza puede ser verbal, gestual o una demostración física inmediata, siempre que el objetivo pueda percibirla y comprender su significado. La competencia Intimidación no crea una consecuencia inexistente ni vuelve temible cualquier situación. Si el método depende de una demostración real de fuerza, puede corresponder FUE + Intimidación en lugar de PRE + Intimidación; no se suman ambos Atributos.
+
+Imaginá que una guardiana intenta contener al adversario mientras sus aliados se retiran. Le hace saber que sigue armada, dispuesta a defender la posición y capaz de oponerse a su avance. Si la amenaza resulta creíble y el adversario se resiste, procede la prueba. La demostración no concede simultáneamente un ataque, una maniobra ni daño gratuito.
+
+#### Ejemplo de resolución
+
+La guardiana tiene PRE 3 e Intimidación Entrenada (+2). El rival tiene VOL 3, por lo que su Defensa Mental ordinaria es 11 + 3 = 14. Sin otros modificadores, la guardiana gasta su Acción y tira 2d10 + 5.
+
+| Dados sumados | Total | Resultado contra Defensa Mental 14 |
+|---:|---:|---|
+| 8 | 13 | Fallo. |
+| 9 | 14 | Éxito. |
+| 13 | 18 | Éxito. |
+
+El éxito no reduce Vida, no aumenta Trauma y no aplica una penalización fija a todas las pruebas del adversario. Genera el efecto táctico concreto de Intimidar: Desventaja para la próxima prueba hostil dirigida directamente contra la guardiana, hasta el final del siguiente turno propio del rival.
+
+Si el objetivo está protegido por Valor Inspirado y el efecto es compatible con esa protección mental, el hechizo puede elevar su Defensa Mental a 16. Los mismos totales 13 y 14 fallan, y 18 tiene éxito. Los modificadores se verifican antes de resolver la prueba; protecciones mentales mágicas equivalentes no se acumulan entre sí, conforme al capítulo 12.
+
+#### Registrar y consumir el efecto
+
+Supongamos que la guardiana tuvo éxito. Anotá quién intimidó, quién quedó afectado y cuándo vence el efecto. Estos casos son alternativas independientes:
+
+| Decisión del rival antes de que expire el efecto | Aplicación |
+|---|---|
+| Ataca directamente a la guardiana. | La prueba hostil recibe Desventaja; tras aplicarla termina el efecto. |
+| Intenta Derribar a la guardiana mediante una prueba válida. | Es una prueba hostil dirigida contra ella; recibe Desventaja y consume el efecto. |
+| Ataca únicamente a otro aliado. | No recibe esa Desventaja por este efecto; no se consume por dicha prueba. |
+| Se desplaza, usa Guardia o realiza una actividad que no constituye una prueba hostil contra la guardiana. | Conserva su capacidad de actuar; el efecto no impone una acción concreta. |
+| Termina su siguiente turno sin realizar una prueba hostil directamente contra la guardiana. | El efecto expira sin aplicarse a una prueba. |
+
+**Ejemplo con Desventaja.** El rival tiene un bono de ataque +4 y dirige su próxima prueba hostil contra la guardiana, de Defensa 15 hipotética. Si obtiene 9, 7 y 3 en sus tres dados, conserva los dos menores, 7 y 3. El total es 10 + 4 = 14: falla por no alcanzar 15. No se le aplica nuevamente esta misma Desventaja en su siguiente prueba por esa intimidación.
+
+Si la prueba también recibe Ventaja, aplicá la regla general del capítulo 2: se cancelan y se tira normalmente con 2d10. La Desventaja de Intimidar corresponde a esa próxima prueba, no queda almacenada porque otra fuente la contrarreste. Cuando una capacidad como Voluntad del Colmillo resulte aplicable, respetá sus requisitos: B5-I07 exige que todas las fuentes de Desventaja sean de dolor, miedo o agotamiento físico y sólo permite ignorar una fuente elegible.
+
+#### Límites de la presión
+
+Una amenaza fallida no se vuelve automáticamente más creíble repitiéndola en el turno siguiente. La misma amenaza contra quien ya la resistió o fue afectado necesita un cambio material de circunstancias durante la misma Escena. Cambiar solamente las palabras o el Atributo utilizado no constituye por sí solo ese cambio.
+
+Un adversario puede decidir negociar, replegarse o rendirse de forma coherente con sus intereses; esa decisión no es una consecuencia mecánica obligatoria de Intimidar. En una negociación o interrogatorio se aplican los principios sociales del capítulo de Habilidades, sin trasladar automáticamente la penalización táctica de combate.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo b7440b2eaa4a7dd7733b7f86719e62473ea8e453; nuevo c0bed1d8d397cf0421273516c7824189ac6a9985; commit 765382bb07cca4f3ec1b43e4170a05205310345d. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-062 cerrada; I.8 abierto. Próxima unidad RJ-063: «Técnicas ofensivas y defensivas frecuentes», hasta antes de «Magia durante el combate». Balance y maquetación definitiva pendientes.
