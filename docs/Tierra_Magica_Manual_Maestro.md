@@ -7551,11 +7551,11 @@ Las propiedades pueden establecer requisitos de uso, modificar una resolución m
 
 **Empuñadura.** Si un personaje sostiene un objeto separable con ambas manos y tiene Defensa de Maniobra 14, su Defensa de Maniobra frente al intento de Desarmar ese objeto es 16. No aumenta a 16 contra Derribar o Empujar por el mero hecho de sostenerlo así. La regla depende de cómo se sostiene efectivamente el objeto, no sólo de que su nombre o ficha mencione dos manos.
 
-**Potencia y Recarga.** Un arco de Daño base 5 con Potencia 3 causa daño bruto 7 con FUE 2 y 8 con FUE 4, sin otros bonos. Una ballesta pesada con Recarga 2 requiere dos Acciones de Recarga tras disparar; Recarga Experta puede reducirlas a una. Las reducciones descritas en CRAFT-04 y la Técnica no pueden llevar la Recarga por debajo de una Acción mediante esas fuentes. Esto no modifica el daño del disparo ni concede otra Acción.
+**Potencia y Recarga.** Un arco de Daño base 5 con Potencia 3 causa daño bruto 7 con FUE 2 y 8 con FUE 4, sin otros bonos. Una ballesta pesada con Recarga 2 requiere dos Acciones de Recarga tras disparar; Recarga Experta puede reducirlas a una. Las reducciones de la sección «Calidad y modificaciones» (capítulo 18) y de la Técnica no pueden llevar la Recarga por debajo de una Acción mediante esas fuentes. Esto no modifica el daño del disparo ni concede otra Acción.
 
 Si un equipo combina varias propiedades, se comprueba cada una según sus condiciones. Por ejemplo, una alabarda reúne Alcance, Pesada y 2 manos: las tres etiquetas no crean tres bonificaciones independientes. Las capacidades adquiridas, requisitos, costes y disparadores se siguen verificando por separado. Consultá los perfiles canónicos de la sección siguiente antes de asignar cifras a un arma.
 
-### Armas canónicas
+### Perfiles de armas
 
 | Arma | Daño | Pen | FUE mín. | Precio | Propiedades principales |
 |---|---:|---:|---:|---:|---|
@@ -7651,7 +7651,6 @@ Los siguientes perfiles utilizan **Armas a Distancia** y **AGI** para la tirada 
 
 Estos perfiles no poseen **Recarga** ni **Repetición** y no producen ataques adicionales. Tampoco convierten una Azagaya o Jabalina en una Lanza cuerpo a cuerpo gratuita: si un objeto se utiliza de otra forma, debe existir un perfil apropiado o resolverse como uso improvisado conforme a la ficción.
 
-
 #### Calcular un ataque con proyectiles convencionales
 
 Un explorador tiene AGI 3, FUE 2 y Armas a Distancia Entrenada (+2). Utiliza por separado cualquiera de estos seis perfiles, con el arma preparada, la munición o el objeto disponible, las manos necesarias y los demás requisitos cumplidos. Su bono de ataque es +5 (AGI 3 + Habilidad 2). La FUE 2 se añade al Daño, no al ataque, y no se aplica una segunda bonificación de FUE por utilizar un proyectil.
@@ -7699,7 +7698,6 @@ Cadena corta de combate, Látigo y Látigo reforzado usan **Armas Ligeras** y **
 
 Una cadena o látigo puede ser un método ficcional válido para intentar Desarmar, Derribar, sujetar un objeto u otra maniobra cuando la posición y el objetivo lo permitan. Esa justificación no concede Ventaja, modificadores, alcance extra ni cambia la Defensa de Maniobra. La maniobra sigue usando las reglas universales y el Atributo/Habilidad apropiados.
 
-
 #### Ataque ordinario con un arma flexible
 
 Una combatiente posee AGI 3, FUE 2 y Armas Ligeras Entrenada (+2). En situaciones independientes utiliza una Cadena corta de combate, un Látigo o un Látigo reforzado, cada uno preparado y compatible con su anatomía y posición. Su bono habitual de ataque es +5. AGI contribuye al ataque y FUE al daño; no se suma la FUE dos veces.
@@ -7732,13 +7730,13 @@ Son alternativas independientes. En ninguna se aplica automáticamente el Daño 
 
 Un Látigo tiene menor Daño base y precio que una Cadena corta de combate, pero eso no le concede mayor alcance ni una capacidad de control automática como compensación. La elección puede responder a la naturaleza del objeto que se desea manipular, su accesibilidad, el equipo del personaje o las circunstancias de la escena.
 
-Recibir Carga exige un arma con la propiedad Alcance, no sólo un objeto largo o flexible. Una capacidad de Enganche, sujeción o ataque múltiple debe estar definida por una regla que permita utilizarla. No se deduce del nombre del arma. Si no existe una regla específica para un uso propuesto, el Director evalúa su posibilidad física mediante las reglas generales, sin adjudicar bonos numéricos ni condiciones adicionales por defecto.
+Recibir Carga exige un arma con la propiedad Alcance, no sólo un objeto largo o flexible. Una capacidad de Enganche, sujeción o ataque múltiple debe estar definida por una regla que permita utilizarla. No se deduce del nombre del arma. Si no existe una regla específica para el uso intentado, el Director evalúa su posibilidad física mediante las reglas generales, sin adjudicar bonos numéricos ni condiciones adicionales por defecto.
 
-### Catálogo ampliado aprobado de armas
+### Variantes de armas
 
-Además de los **29 perfiles canónicos** de la tabla anterior, el catálogo oficial de Foundry contiene **171 variantes de perfil aprobadas**. Cada variante usa **exactamente** las estadísticas, Habilidad, Atributos, Daño, Penetración, FUE mínima, Alcance, Recarga, Potencia, propiedades y precio de su perfil de referencia, salvo que una regla posterior la convierta explícitamente en un perfil distinto.
+Además de los **29 perfiles de armas** anteriores, existen **171 variantes** con denominaciones históricas, culturales o regionales. Cada variante usa **exactamente** las estadísticas, Habilidad, Atributos, Daño, Penetración, FUE mínima, Alcance, Recarga, Potencia, propiedades y precio de su perfil de referencia, salvo que una regla posterior la convierta explícitamente en un perfil distinto.
 
-El nombre histórico, cultural, regional o funcional **no crea un modificador adicional**. Esta lista forma parte del catálogo oficial del Manual:
+El nombre histórico, cultural, regional o funcional **no crea un modificador adicional**. Las variantes se agrupan por perfil de referencia:
 
 - **Daga:** Cuchillo de combate, Cuchillo de monte, Cuchillo de marinero, Puñal ancho, Daga curva, Daga de abordaje, Estilete, Daga de parada, Daga de misericordia, Garra de combate, Katar, Pico de combate corto.
 - **Espada corta:** Espada de caza, Gladio, Falcata corta, Kukri, Machete, Seax, Garrote corto, Cachiporra, Porra reforzada, Martillo ligero, Tonfa reforzada, Bastón corto, Hachuela, Hoz de guerra, Hoja de bosque de Erelia.
@@ -7763,11 +7761,9 @@ El nombre histórico, cultural, regional o funcional **no crea un modificador ad
 
 Las variantes regionales mantienen su procedencia como dato de catálogo, pero la región no concede por sí sola bonos de ataque, daño, Defensa, Penetración, disponibilidad automática o descuento de precio.
 
-**Estado de expansión no canónica.** Permanecen fuera del Compendio **44 propuestas**: 7 Armas Ligeras arrojadizas que requieren separar modo de ataque y Habilidad; 10 armas de varios cañones o dispersión; 2 armas que necesitan un Perfil de Material explícito; y 25 armas arcano-industriales que necesitan un Perfil explícito de Host/Módulo/Device/arma vinculada. CRAFT-13 ya cerró la infraestructura de Materiales, fabricación y Energía, pero no autoriza inferir esos perfiles por el nombre.
-
 #### Cómo utilizar el catálogo ampliado
 
-El catálogo permite elegir una identidad concreta para el arma sin tener que aprender un perfil mecánico nuevo para cada denominación. Las 171 variantes se distribuyen entre 20 de los 29 perfiles de referencia. Los nueve perfiles restantes (Cadena corta de combate, Látigo, Látigo reforzado, Honda, Honda de guerra, Fustíbalo, Azagaya, Jabalina y Jabalina pesada) siguen siendo canónicos aunque esta lista no les asigne variantes.
+El catálogo permite elegir una identidad concreta para el arma sin tener que aprender un perfil mecánico nuevo para cada denominación. Las 171 variantes se distribuyen entre 20 de los 29 perfiles de referencia. Los nueve perfiles restantes (Cadena corta de combate, Látigo, Látigo reforzado, Honda, Honda de guerra, Fustíbalo, Azagaya, Jabalina y Jabalina pesada) también están disponibles aunque esta lista no les asigne variantes.
 
 | Grupo de consulta del catálogo | Perfiles de referencia con variantes | Variantes |
 |---|---|---:|
@@ -7778,7 +7774,7 @@ El catálogo permite elegir una identidad concreta para el arma sin tener que ap
 | Armas de fuego | Pistola temprana, Pistola repetidora, Rifle temprano, Rifle repetidor | 28 |
 | **Total** | **20 perfiles de referencia** | **171** |
 
-Estas agrupaciones son únicamente una ayuda para consultar la lista anterior. No determinan Habilidades, requisitos o compatibilidades por sí solas. El conjunto comprende 200 denominaciones aprobadas (29 perfiles de referencia y 171 variantes), no 200 configuraciones mecánicas distintas.
+Estas agrupaciones son únicamente una ayuda para consultar la lista anterior. No determinan Habilidades, requisitos o compatibilidades por sí solas. El conjunto comprende 200 denominaciones disponibles (29 perfiles de referencia y 171 variantes), no 200 configuraciones mecánicas distintas.
 
 **Procedimiento de consulta.** Buscá el nombre exacto del arma en la lista, identificá el perfil que encabeza su grupo y utilizá la ficha completa de ese perfil. Anotá en la ficha del personaje tanto la denominación elegida como su referencia mecánica cuando resulte útil. Comprobá por separado los requisitos de uso, disponibilidad, munición, estado y mejoras que realmente posea ese ejemplar.
 
@@ -7797,11 +7793,9 @@ La tabla ilustra campos de los perfiles, no sustituye sus especificaciones compl
 
 Dos personajes que usen una Daga y una Daga de abordaje con idénticos Atributos, Habilidad, condiciones y mejoras obtienen los mismos valores mecánicos. Si ambos poseen FUE 2, el daño bruto ordinario es 3 + 2 = 5 para cada arma; contra Protección 2, Pen 0 y sin otras mitigaciones, cada impacto causa 3. Elegir la variante no concede una segunda arma ni una segunda aplicación de sus propiedades.
 
-#### Procedencia, mejoras y propuestas
+#### Procedencia y mejoras
 
 Una variante puede tener un aspecto, historia o procedencia propios sin recibir efectos adicionales. Las diferencias mecánicas entre ejemplares deben proceder de una regla expresa, como una mejora de fabricación realmente incorporada, y aplicarse con sus costes y límites correspondientes. La mera elección de una denominación no prueba que exista esa mejora, un material especial, una reserva de Energía o una licencia comercial.
-
-Una propuesta no aprobada no se incorpora al catálogo por parecido histórico o semejanza visual. Las 44 propuestas señaladas arriba mantienen su estado separado: contar 7 + 10 + 2 + 25 permite identificar el total pendiente, pero no convierte sus nombres en perfiles disponibles. Una eventual incorporación exige definir y ratificar lo que falte antes de utilizarla como arma nueva del catálogo.
 
 ### Munición y Recarga
 
@@ -7873,7 +7867,7 @@ Una Ballesta pesada empieza preparada, con munición suficiente y en condiciones
 
 El Movimiento disponible del turno se rige por sus propias reglas: no paga Acciones de Recarga. Si una circunstancia deshace físicamente el proceso, se comprueba qué avance sigue siendo válido, en lugar de conservarlo o borrarlo automáticamente por el mero paso de una ronda.
 
-Con Recarga Experta y sus requisitos satisfechos, esa misma arma exige una Acción de Recarga en vez de dos. Si además dispone de un Mecanismo de recarga refinado compatible según CRAFT-04, el mínimo aplicable mediante ambas reducciones sigue siendo una Acción. No se transforma en un arma capaz de disparar otra vez sin recargar por aplicar esas dos fuentes.
+Con Recarga Experta y sus requisitos satisfechos, esa misma arma exige una Acción de Recarga en vez de dos. Si además dispone de un Mecanismo de recarga refinado compatible según «Calidad y modificaciones» (capítulo 18), el mínimo aplicable mediante ambas reducciones sigue siendo una Acción. No se transforma en un arma capaz de disparar otra vez sin recargar por aplicar esas dos fuentes.
 
 Los perfiles con Repetición siguen sus condiciones y munición física; esa propiedad no autoriza inferir un tamaño de cargador, una ráfaga o varios ataques dentro de la misma Acción. Cualquier capacidad adicional debe proceder de una regla expresa.
 
@@ -7924,7 +7918,7 @@ Supongamos una Armadura pesada ordinaria, sin mejoras ni reglas especiales aplic
 
 Cumplir el requisito no elimina restricciones de Carga, anatomía, ruido o situación que tengan otra causa. Superarlo no concede Protección adicional. Estar un punto por debajo tampoco reduce por sí solo el valor de Protección de la pieza; aplica las consecuencias de insuficiencia establecidas arriba. Una capacidad concreta que modifique alguna consecuencia se resuelve conforme a su propio texto, no como excepción general a todos los requisitos.
 
-**Ejemplo de mejora.** Una Malla ordinaria requiere FUE 1 y ofrece Protección 3. Si un ejemplar obtiene legalmente la propiedad Aligerada de CRAFT-04, su FUE mínima pasa a 0 y mantiene Protección 3. Esto no autoriza atribuir la mejora a toda Malla ni omitir sus requisitos, costes o límites de fabricación. Una pieza ordinaria no la posee por llamarse ligera o estar adaptada al usuario.
+**Ejemplo de mejora.** Una Malla ordinaria requiere FUE 1 y ofrece Protección 3. Si un ejemplar obtiene legalmente la propiedad Aligerada descrita en «Calidad y modificaciones» (capítulo 18), su FUE mínima pasa a 0 y mantiene Protección 3. Esto no autoriza atribuir la mejora a toda Malla ni omitir sus requisitos, costes o límites de fabricación. Una pieza ordinaria no la posee por llamarse ligera o estar adaptada al usuario.
 
 #### Protección Natural y capas de armadura
 
@@ -7934,15 +7928,15 @@ Frente a un impacto hipotético de Daño bruto 6 y Penetración 1, la Protecció
 
 #### Armaduras en situaciones no marciales
 
-**Sigilo.** Una armadura puede producir ruido al moverse. Si ese ruido es relevante para evitar que alguien advierta al personaje, se comprueba la Desventaja correspondiente. No es una penalización universal de todas las armaduras en todas las pruebas: una situación sin ruido pertinente se resuelve por las condiciones reales de la escena. Una mejora Silenciosa legítima cuenta según CRAFT-04, no elimina otras fuentes de ruido.
+**Sigilo.** Una armadura puede producir ruido al moverse. Si ese ruido es relevante para evitar que alguien advierta al personaje, se comprueba la Desventaja correspondiente. No es una penalización universal de todas las armaduras en todas las pruebas: una situación sin ruido pertinente se resuelve por las condiciones reales de la escena. Una mejora Silenciosa legítima cuenta según «Calidad y modificaciones» (capítulo 18), no elimina otras fuentes de ruido.
 
 **Magia.** Una canalizadora con FUE 2 lleva una Armadura pesada ordinaria. Por la insuficiencia de un punto sufre Movimiento -1, Carga Pesada y Desventaja en las acciones físicas relevantes. Si lanza un hechizo que puede realizar normalmente con su equipo, esas consecuencias no aplican automáticamente Desventaja a Canalización ni provocan fallo mágico. En cambio, si una exigencia concreta del hechizo requiere manipular un objeto y no tiene cómo hacerlo, debe resolver esa limitación antes de realizar el lanzamiento. La misma distinción se aplica al Ritualismo según las exigencias del ritual.
 
 La elección de armadura depende del personaje, su presupuesto y la situación. Comprobá el perfil y sus requisitos, después cualquier mejora real, y finalmente las condiciones de la escena. No conviertas la descripción narrativa de la pieza en bonificaciones, penalizaciones o inmunidades no publicadas.
 
-### Catálogo ampliado aprobado de armaduras
+### Variantes de armaduras
 
-Los cinco perfiles anteriores son las únicas anclas mecánicas de armadura del catálogo actual. El Compendio añade **89 variantes aprobadas**, todas copias mecánicas exactas de uno de esos cinco perfiles:
+Las **89 variantes de armadura** emplean las mismas reglas que los cinco perfiles anteriores:
 
 - **Armadura ligera:** Gambesón, Aketón, Jubón acolchado, Chaqueta acolchada, Cota de cuero, Chaleco de cuero, Cuero de cazador, Cuero de explorador, Casaca de guardia ligera, Peto de cuero ligero, Armadura de viajero, Armadura de montañés, Cuero de jinete, Vestidura de campaña acolchada, Chaqueta de escaramuzador, Gambesón de galería Kharum, Casaca portuaria de Cobravia, Cuero de Verdelinde, Jubón de campo de Lys, Casaca de caravana solenaria.
 - **Armadura reforzada:** Gambesón reforzado, Cuero hervido, Cota de cuero reforzada, Brigantina ligera, Jack de placas, Casaca claveteada, Coselete de láminas, Coraza de escamas ligera, Lamelar ligera, Chaqueta de anillas, Armadura de guardia, Coraza de frontera, Peto segmentado ligero, Casaca de combate reforzada, Armadura de mercenario, Coselete de Auraval, Brigantina de Kar-Dur, Brigantina cobravia, Coraza forestal reforzada, Coselete académico de Lys, Coraza de peregrino de Heliara.
@@ -7952,13 +7946,11 @@ Los cinco perfiles anteriores son las únicas anclas mecánicas de armadura del 
 
 Dentro de esas variantes hay **24 armaduras regionales**, cuatro por cada región principal: Valdoria, Kharum, Liga de Bronce, Erelia, Lysendra y Solenar. La procedencia regional no modifica Protección, FUE mínima, precio, Sigilo, resistencia elemental ni Capacidad Rúnica.
 
-**No canónicas todavía:** Armadura de cristal, Placas de cristal y Coraza de madera viva necesitan un Perfil de Material explícito; Armadura resonante, Arnés de acumulador y Placas cinéticas necesitan un Perfil Host/Módulo/energético explícito. CRAFT-13 ya cerró esas autoridades, pero los nombres no conceden propiedades por inferencia.
-
 #### Identificar el perfil de referencia
 
 Las denominaciones del catálogo permiten representar técnicas de construcción, vestimentas y tradiciones diferentes sin multiplicar las reglas de armadura. Para consultar una pieza, localizá su nombre exacto y utilizá el perfil que encabeza su grupo. Si anotás una variante en la ficha, también podés indicar entre paréntesis el perfil de referencia para facilitar la resolución durante la partida.
 
-| Perfil de referencia | Variantes | Protección | FUE mínima | Precio canónico |
+| Perfil de referencia | Variantes | Protección | FUE mínima | Precio |
 |---|---:|---:|---:|---:|
 | Armadura ligera | 20 | 1 | 0 | 1 o 5 p |
 | Armadura reforzada | 21 | 2 | 0 | 4 o |
@@ -7967,7 +7959,7 @@ Las denominaciones del catálogo permiten representar técnicas de construcción
 | Placas | 15 | 5 | 3 | 40 o |
 | **Total** | **89** | — | — | — |
 
-El catálogo reúne 94 denominaciones aprobadas: cinco perfiles y 89 variantes. No son 94 configuraciones mecánicas distintas. Las 24 variantes regionales forman parte de las 89, no constituyen un conjunto adicional. Las cinco categorías conservan los requisitos y las consecuencias de insuficiencia de FUE de la sección precedente.
+El catálogo reúne 94 denominaciones disponibles: cinco perfiles y 89 variantes. No son 94 configuraciones mecánicas distintas. Las 24 variantes regionales forman parte de las 89, no constituyen un conjunto adicional. Las cinco categorías conservan los requisitos y las consecuencias de insuficiencia de FUE de la sección precedente.
 
 #### Ejemplos de equivalencia entre denominaciones
 
@@ -7991,9 +7983,9 @@ La procedencia puede ser relevante para interpretar quién fabricó, reconoce o 
 
 #### Distinguir aspecto, calidad y capacidad especial
 
-Una denominación no certifica que una armadura tenga una propiedad de manufactura. Armadura articulada de placas es una variante de Placas: el nombre no otorga por sí solo la propiedad Articulada de CRAFT-04. Cualquier mejora debe figurar expresamente en el ejemplar, con sus requisitos y costes autorizados. La calidad de fabricación, las Runas y la Capacidad Rúnica se comprueban en sus reglas correspondientes.
+Una denominación no certifica que una armadura tenga una propiedad de manufactura. Armadura articulada de placas es una variante de Placas: el nombre no otorga por sí solo la propiedad Articulada descrita en «Calidad y modificaciones» (capítulo 18). Cualquier mejora debe figurar expresamente en el ejemplar, con sus requisitos y costes autorizados. La calidad de fabricación, las Runas y la Capacidad Rúnica se comprueban en sus reglas correspondientes.
 
-Tampoco se deducen de un nombre efectos de material, energía o magia. Las tres propuestas de armaduras de material especial y las tres propuestas energéticas enumeradas arriba continúan sin perfil canónico aprobado. No se incorporan al catálogo por semejanza con una variante existente ni por disponer de la infraestructura de fabricación CRAFT-13. Para añadirlas como perfiles nuevos debe definirse y ratificarse expresamente lo que falte.
+Tampoco se deducen del nombre efectos de material, energía o magia. Una armadura dotada de estas propiedades debe cumplir las reglas específicas del material, encantamiento o dispositivo correspondiente.
 
 ### Escudos
 
@@ -8007,13 +7999,13 @@ La Defensa pasiva de escudo sólo se aplica cuando el ataque entra por un frente
 
 Un personaje no suma la Defensa pasiva de varios escudos a la vez. Se usa el escudo pertinente.
 
-La calidad Defectuosa/Común/Superior/Excepcional describe fabricación y propiedades concretas; no concede un +1/+2/+3 universal. **CRAFT-04 — Calidad y modificaciones** define sus costes, requisitos, Capacidad de Modificación y propiedades concretas.
+La calidad Defectuosa/Común/Superior/Excepcional describe fabricación y propiedades concretas; no concede un +1/+2/+3 universal. El apartado «Calidad y modificaciones» (capítulo 18) define sus costes, requisitos, Capacidad de Modificación y propiedades concretas.
 
-**CRAFT-07 — Runas, piedras y engarces** define la Capacidad Rúnica de equipo Superior/Excepcional, las Runas inscritas y las Piedras de Impronta. Sus efectos no aparecen automáticamente por Calidad.
+«Runas, piedras y engarces» (capítulo 18) define la Capacidad Rúnica de equipo Superior/Excepcional, las Runas inscritas y las Piedras de Impronta. Sus efectos no aparecen automáticamente por Calidad.
 
-**CRAFT-08 — Objetos mágicos, encantamientos y sintonización** define Encantamientos autónomos, Reserva Encantada, Hechizos Vinculados, accesorios mágicos y el límite universal de Sintonización.
+«Objetos mágicos, encantamientos y sintonización» (capítulo 18) define Encantamientos autónomos, Reserva Encantada, Hechizos Vinculados, accesorios mágicos y el límite universal de Sintonización.
 
-Las recetas de fabricación de armas, armaduras, escudos, munición y herramientas del catálogo vigente se encuentran en **CRAFT-03 — Armas, armaduras y herramientas**, dentro del capítulo 18.
+Las recetas de fabricación de armas, armaduras, escudos, munición y herramientas se encuentran en el apartado «Armas, armaduras y herramientas» del capítulo 18.
 
 #### Elegir y emplear un escudo
 
@@ -8047,13 +8039,13 @@ Comprobá que el escudo pueda emplearse junto con el resto del equipo. Sostener 
 
 Los tres escudos cuestan 5 p, 1 o 5 p y 3 o respectivamente. Elegí según el presupuesto y las necesidades de defensa, movilidad y reacción, comprobando además Disponibilidad y acceso. El precio por sí solo no determina Calidad.
 
-**Ejemplos de fabricación.** Un Escudo estándar legítimamente modificado con Bloqueo afinado concede +3 en su Reacción en vez de +2; un usuario con Defensa 14 tendría 15 pasivamente y 18 al usar ese Bloqueo válido. Esta propiedad no añade un Bloqueo a un Broquel que carece de él. Un Escudo pesado que tenga Bastidor móvil elimina su Movimiento -1 intrínseco mientras el usuario cumpla su FUE mínima; no reduce el requisito de FUE. Las dos mejoras obedecen sus requisitos, costes y límites de CRAFT-04, no aparecen por adquirir un escudo ordinario.
+**Ejemplos de fabricación.** Un Escudo estándar legítimamente modificado con Bloqueo afinado concede +3 en su Reacción en vez de +2; un usuario con Defensa 14 tendría 15 pasivamente y 18 al usar ese Bloqueo válido. Esta propiedad no añade un Bloqueo a un Broquel que carece de él. Un Escudo pesado que tenga Bastidor móvil elimina su Movimiento -1 intrínseco mientras el usuario cumpla su FUE mínima; no reduce el requisito de FUE. Las dos mejoras obedecen sus requisitos, costes y límites de «Calidad y modificaciones» (capítulo 18), no aparecen por adquirir un escudo ordinario.
 
 No deduzcas Protección adicional, cobertura, barreras, Energía o Runas por la forma o nombre del escudo. Los efectos especiales deben estar definidos en la regla o pieza que efectivamente los concede.
 
-### Catálogo ampliado aprobado de escudos
+### Variantes de escudos
 
-Los tres perfiles anteriores siguen siendo las únicas anclas mecánicas de escudo. El Compendio añade **51 variantes aprobadas**, todas copias exactas de Broquel, Escudo estándar o Escudo pesado:
+Las **51 variantes de escudo** utilizan los perfiles de Broquel, Escudo estándar o Escudo pesado:
 
 - **Broquel:** Rodela pequeña, Broquel de duelo, Broquel de infantería, Broquel redondo, Broquel de jinete, Broquel de abordaje, Escudo de antebrazo, Broquel con umbo, Broquel de guardia, Broquel de Auraval, Broquel de Kar-Dur, Broquel de Cobravia, Broquel de Verdelinde, Broquel académico de Lys, Broquel solar de Heliara.
 - **Escudo estándar:** Escudo redondo, Escudo cometa, Escudo calefactor, Escudo oval, Escudo de caballería, Escudo de infantería, Escudo de abordaje, Escudo de guardia, Escudo de campaña, Escudo de madera forrada, Escudo de cuero tensado, Rodela de guerra, Escudo del Camino Real, Escudo del Espinazo, Escudo portuario de Bronce, Escudo forestal de Erelia, Escudo de custodio de Lys, Escudo del Sol.
@@ -8061,13 +8053,11 @@ Los tres perfiles anteriores siguen siendo las únicas anclas mecánicas de escu
 
 Hay **18 variantes regionales**, tres por cada región principal. La forma, nombre o procedencia no concede Defensa pasiva adicional, un Bloqueo extra, una Reacción adicional ni cobertura automática.
 
-En particular, **Pavés**, **Escudo torre** y nombres equivalentes usan el perfil de Escudo pesado: no generan cobertura total por el nombre del Item. La cobertura sólo aparece cuando la posición, terreno u otra regla la producen.
-
-**No canónicos todavía:** Escudo de cristal, Escudo de madera viva y Pavés de piedra viva necesitan un Perfil de Material explícito; Escudo resonante, Escudo de acumulador y Escudo cinético necesitan un Perfil Host/Módulo/energético explícito. CRAFT-13 ya cerró esas autoridades, pero los nombres no conceden Defensa, cobertura ni Energía por inferencia.
+En particular, **Pavés**, **Escudo torre** y nombres equivalentes usan el perfil de Escudo pesado: no generan cobertura total por el nombre del escudo. La cobertura sólo aparece cuando la posición, terreno u otra regla la producen.
 
 #### Consultar una variante de escudo
 
-El nombre de la pieza permite representar su forma, tradición o procedencia, pero su grupo establece las reglas que debe anotar el jugador. Las 51 variantes y sus tres referencias constituyen 54 denominaciones aprobadas, no 54 perfiles mecánicos distintos.
+El nombre de la pieza permite representar su forma, tradición o procedencia, pero su grupo establece las reglas que debe anotar el jugador. Las 51 variantes y sus tres referencias constituyen 54 denominaciones disponibles, no 54 perfiles mecánicos distintos.
 
 | Perfil de referencia | Variantes | Defensa pasiva frontal | Bloqueo | FUE mínima | Precio |
 |---|---:|---:|---:|---:|---|
@@ -8101,9 +8091,7 @@ Un escudo utilizado de otra manera debe tener una justificación física y una r
 
 Podés elegir un Broquel de Auraval, un Escudo forestal de Erelia o un Pavés solar de Heliara para representar la procedencia del equipo sin alterar el perfil. La denominación tampoco establece automáticamente reputación, licencia, Disponibilidad o precio regional distinto.
 
-Una mejora como Bloqueo afinado o Bastidor móvil sólo se aplica cuando el ejemplar realmente la posee y cumple la especificación de CRAFT-04. El nombre de catálogo no convierte una pieza ordinaria en Superior o Excepcional, no le concede Capacidad Rúnica y no reemplaza las reglas para dispositivos o encantamientos.
-
-Las seis propuestas especiales enumeradas arriba no son variantes aprobadas. Tres requieren perfil de material y tres requieren perfil Host/Módulo/energético. Una futura incorporación exige definir y ratificar los datos pendientes: no se concede Protección, Defensa, cobertura o Energía por analogía con el nombre.
+Una mejora como Bloqueo afinado o Bastidor móvil sólo se aplica cuando el ejemplar realmente la posee y cumple las reglas de «Calidad y modificaciones» (capítulo 18). El nombre de catálogo no convierte una pieza ordinaria en Superior o Excepcional, no le concede Capacidad Rúnica y no reemplaza las reglas para dispositivos o encantamientos.
 
 ### Equipo de aventura y herramientas
 
@@ -8165,7 +8153,7 @@ El total equivale a 270 c. Si dispone de 3 o, tras una compra válida conserva 3
 
 El equipo reutilizable se registra como objeto; los consumibles se registran en la cantidad determinada por su entrada. Por ejemplo, un repuesto médico proporciona cinco usos por 5 p. Si una intervención efectivamente consume uno de esos usos conforme a su regla, quedan cuatro. El consumo de materiales de escritura depende del uso concreto: el precio publicado no define una cantidad universal de páginas, mapas o copias.
 
-La fabricación de herramientas sigue CRAFT-03, incluyendo sus requisitos de oficio y materiales. Comprar, encontrar o fabricar una pieza no concede automáticamente Calidad superior, propiedades especiales ni una Habilidad profesional. Consultá el capítulo 19 para compra, Disponibilidad y acceso, y el capítulo 18 para fabricación.
+La fabricación de herramientas sigue las reglas de «Armas, armaduras y herramientas» (capítulo 18), incluyendo sus requisitos de oficio y materiales. Comprar, encontrar o fabricar una pieza no concede automáticamente Calidad superior, propiedades especiales ni una Habilidad profesional. Consultá el capítulo 19 para compra, Disponibilidad y acceso, y el capítulo 18 para fabricación.
 
 ### Kits profesionales
 
@@ -8219,9 +8207,9 @@ No todas las situaciones de una misma profesión exigen el mismo Kit. Por ejempl
 
 #### Competencias, instalaciones y métodos alternativos
 
-Un personaje que posee un Kit de Ingeniería de campo no adquiere por ello Ingeniería Aprendiz ni obtiene acceso a cualquier proyecto. Primero identifica el trabajo, comprueba la competencia y las herramientas exigidas, su instalación y materiales; después resuelve la intervención según CRAFT-01 y la receta aplicable, cuando corresponda.
+Un personaje que posee un Kit de Ingeniería de campo no adquiere por ello Ingeniería Aprendiz ni obtiene acceso a cualquier proyecto. Primero identifica el trabajo, comprueba la competencia y las herramientas exigidas, su instalación y materiales; después resuelve la intervención según las reglas generales de fabricación del capítulo 18 y la receta aplicable, cuando corresponda.
 
-Un Kit de Alquimia de campo no equivale automáticamente a un laboratorio de grado Adecuada. Si la Fórmula requiere una instalación concreta, debe existir o ser aplicable una excepción expresa. Por ejemplo, la propiedad de fabricación Preparada para campo de CRAFT-04 sólo opera sobre la operación registrada y dentro de sus límites. Un Kit ordinario no posee esa propiedad gratuitamente.
+Un Kit de Alquimia de campo no equivale automáticamente a un laboratorio de grado Adecuada. Si la Fórmula requiere una instalación concreta, debe existir o ser aplicable una excepción expresa. Por ejemplo, la propiedad de fabricación Preparada para campo de «Calidad y modificaciones» (capítulo 18) sólo opera sobre la operación registrada y dentro de sus límites. Un Kit ordinario no posee esa propiedad gratuitamente.
 
 En una tarea viable sin el Kit completo, el Director puede admitir una herramienta alternativa conforme a la regla específica y a las condiciones reales. No se impone una penalización fija universal por omitir un Kit, ni se permite el trabajo imposible por aumentar la DF.
 
@@ -8235,7 +8223,7 @@ Como ejemplo independiente de presupuesto, un grupo adquiere Kit Médico (2 o), 
 
 #### Comprar o fabricar un Kit
 
-CRAFT-03 contiene una receta de referencia para cada uno de los quince Kits. Sus competencias principales y auxiliares regulan la fabricación, no conceden automáticamente competencia a quien vaya a utilizar el resultado. Por ejemplo, la receta del Kit Cartográfico requiere Artesanía Entrenada con especialización de Carpintería o Vidrio y cristal, y Supervivencia o Investigación Aprendiz como auxiliar esencial, instalación Adecuada y una Jornada. Esos requisitos pertenecen al Proyecto de fabricación: el uso posterior se rige por la tarea concreta.
+El apartado «Armas, armaduras y herramientas» (capítulo 18) contiene una receta de referencia para cada uno de los quince Kits. Sus competencias principales y auxiliares regulan la fabricación, no conceden automáticamente competencia a quien vaya a utilizar el resultado. Por ejemplo, la receta del Kit Cartográfico requiere Artesanía Entrenada con especialización de Carpintería o Vidrio y cristal, y Supervivencia o Investigación Aprendiz como auxiliar esencial, instalación Adecuada y una Jornada. Esos requisitos pertenecen al Proyecto de fabricación: el uso posterior se rige por la tarea concreta.
 
 Una pieza fabricada de acuerdo con la receta ordinaria habilita los mismos métodos que la adquirida comercialmente. El Kit no incorpora de manera gratuita piezas extraordinarias que requieran su propio proyecto, ni adquiere propiedades especiales por haber sido fabricado por un personaje jugador.
 
@@ -8292,7 +8280,7 @@ La quinta jornada de reserva es una decisión de preparación del ejemplo, no un
 
 La disponibilidad de alimento ordinario no implica que exista agua utilizable o apropiada para todas las criaturas. Verificá los puntos de abastecimiento, los recipientes, el clima y las necesidades de quienes integran la expedición. Si la ruta lleva monturas, su alimento o pasto y su agua se gestionan según las condiciones del trayecto y el capítulo 6, sin utilizar automáticamente el lote personal como alimento para el animal.
 
-Las necesidades de sustento específicas de una Ascendencia o de una criatura se resuelven con sus propias reglas y B5-I09. No se fija aquí una cantidad universal de agua ni se deducen necesidades por Escala o apariencia. Si una necesidad relevante no se satisface, el Director aplica las consecuencias ambientales y de Fatiga pertinentes; no se introduce una pérdida fija de Vida. Comer y beber no sustituyen el Descanso ni el tratamiento de lesiones del capítulo 10.
+Las necesidades de sustento específicas de una Ascendencia o de una criatura se resuelven con sus propias reglas y «Sustento y biomas» (capítulo 3). No se fija aquí una cantidad universal de agua ni se deducen necesidades por Escala o apariencia. Si una necesidad relevante no se satisface, el Director aplica las consecuencias ambientales y de Fatiga pertinentes; no se introduce una pérdida fija de Vida. Comer y beber no sustituyen el Descanso ni el tratamiento de lesiones del capítulo 10.
 
 #### Iluminación durante el viaje
 
@@ -8302,70 +8290,13 @@ Si la expedición anterior utiliza dos fuentes compatibles durante cuatro noches
 
 La referencia de cinco noches no define horas exactas de combustión, radio de luz, capacidad de un depósito, consumo de un dispositivo industrial ni funcionamiento de un objeto mágico. Para cualquier uso distinto del ordinario personal, consultá el perfil de la fuente y las condiciones que realmente se apliquen. La iluminación se comprueba además conforme a las reglas de percepción y exploración.
 
-### Estado del catálogo EQP-01
+### Otros objetos durante la aventura
 
-Los **25 objetos** ya enumerados en las tablas de Equipo, Kits y Suministros de este capítulo son Items canónicos del Compendio y conservan exactamente sus precios y usos publicados.
+Las tablas de equipo de aventura, Kits profesionales y suministros reúnen 25 referencias de objetos con precio y uso definidos. Para comprarlos, consultá su unidad comercial y precio; una unidad de Provisiones para 7 días contiene siete raciones y un Repuesto médico contiene cinco usos, no cinco Kits.
 
-Además existe una expansión estructurada de **75 propuestas que todavía no son equipo canónico**. Su presencia en el catálogo de diseño no autoriza compra, precio, bono o efecto hasta que la auditoría correspondiente las promueva.
+Una escena también puede incluir cuerdas, lámparas, recipientes u otras herramientas ordinarias que no tengan un perfil de catálogo. El Director de Juego aplica las reglas generales y las condiciones físicas del objeto realmente presente, sin atribuirle un precio fijo o beneficio que no esté definido. La Disponibilidad y el acceso se resuelven según el capítulo 19.
 
-Las **65 propuestas mundanas** pendientes de precio y uso fino son:
-
-- **Campamento:** Mochila de viaje, Saco de dormir, Manta de lana, Tienda individual, Tienda para cuatro, Lona impermeable, Utensilios de cocina, Olla de campaña, Cantimplora, Odre, Pedernal y acero, Mosquitero.
-- **Escalada y carga:** Cuerda de cáñamo 10 m, Cuerda de cáñamo 20 m, Arnés de escalada, Pitones, 10, Martillo de pitones, Polea simple, Polea doble, Escalera de cuerda, Red de carga, Correa de aseguramiento.
-- **Iluminación y señalización:** Antorcha, Farol cerrado, Farol de mano, Lámpara de aceite, Velas, 10, Mecha de repuesto, Espejo de señales, Brasero portátil.
-- **Navegación y cartografía:** Brújula magnética, Astrolabio, Sextante, Regla y compás cartográfico, Cuaderno de campo, Plomada de sondaje, Reloj de arena, Banderines de señal, Silbato de señales, Baliza reflectante.
-- **Medicina e higiene:** Vendas limpias, 5 usos, Férulas de campaña, Tijeras médicas, Aguja e hilo quirúrgico, Jabón, Toalla, Mascarilla de tela, Guantes de trabajo.
-- **Contenedores y acceso:** Bolsa de cinturón, Saco de lona, Cofre pequeño, Cofre mediano, Tubo portaplanos, Carcaj, Bandolera de herramientas, Estuche de arma corta, Funda impermeable grande.
-- **Herramientas:** Martillo, Serrucho, Hacha de leñador, Cincel, Tenazas, Barrena, Lima, Azada.
-
-Las **10 propuestas especiales bloqueadas** son: Lámpara arcana portátil, Visor espectral, Brújula de Trama, Herramienta motorizada de campo, Polea cinética, Mochila de acumulador, Baliza arcana de navegación, Caja de conservación rúnica, Lámpara de cristal resonante, Kit de reparación de cristal vivo.
-
-Las propuestas mundanas anteriores no tienen precio oficial todavía. Las especiales tampoco reciben Energía, Caudal, Estabilidad, capacidad rúnica, propiedades mágicas o efectos de material por inferencia. CRAFT-13 ya aporta la infraestructura necesaria; cada propuesta especial sigue requiriendo un Perfil explícito antes de entrar al runtime.
-
-#### Leer el estado del catálogo
-
-EQP-01 distingue las entradas de equipo ordinario que ya tienen ficha canónica de las que aún son propuestas de diseño. No es un catálogo de todos los objetos posibles del mundo: armas, armaduras, escudos, munición y otros objetos regulados en sus apartados conservan sus propias autoridades.
-
-| Estado dentro de EQP-01 | Entradas | Tratamiento |
-|---|---:|---|
-| Herramientas y equipo de aventura aprobados | 8 | Precio y uso de la tabla correspondiente |
-| Kits profesionales aprobados | 15 | Precio y uso de su perfil; consumibles separados |
-| Suministros aprobados | 2 | Provisiones y combustible en sus unidades publicadas |
-| **Subtotal canónico** | **25** | Referencias oficiales de equipo EQP-01 |
-| Propuestas mundanas | 65 | Pendientes de precio y uso definitivo |
-| Propuestas especiales | 10 | Pendientes de perfil explícito |
-| **Subtotal pendiente** | **75** | No son fichas canónicas aprobadas |
-
-Las cien denominaciones entre ambos estados no equivalen a cien objetos comprables del catálogo vigente. La existencia de un elemento en la ficción tampoco demuestra que tenga una ficha comercial oficial.
-
-#### Orientación sobre las propuestas mundanas
-
-| Familia pendiente | Propuestas | Aspectos por definir antes de aprobar fichas |
-|---|---:|---|
-| Campamento | 12 | Unidad comercial, uso, capacidad o alcance cuando corresponda |
-| Escalada y carga | 10 | Unidad, dimensiones declaradas, compatibilidad física y uso |
-| Iluminación y señalización | 8 | Fuente, consumibles, duración o alcance cuando proceda |
-| Navegación y cartografía | 10 | Función, requisitos y límites de observación o registro |
-| Medicina e higiene | 8 | Unidad, empleo, consumos y relación con Medicina o los Kits |
-| Contenedores y acceso | 9 | Capacidad, compatibilidad, cierre y uso ordinario |
-| Herramientas | 8 | Aplicación de oficio y límites de la herramienta |
-| **Total** | **65** | Precio y uso concretos pendientes |
-
-Estas son materias de desarrollo, no estadísticas nuevas. Por ejemplo, Pitones, 10 designa una propuesta de lote y no diez entradas independientes. Lo mismo sucede con Velas, 10 y Vendas limpias, 5 usos. La cantidad indicada en el nombre debe conservarse al definir su eventual unidad comercial.
-
-Un Kit Médico y el Repuesto médico de cinco usos ya tienen precio y uso aprobados. La propuesta Vendas limpias, 5 usos no se convierte automáticamente en un repuesto de idéntico valor. De igual modo, el Gancho de escalada es una ficha aprobada, pero una propuesta de cuerda o polea no hereda su precio. Una Caja pequeña asegurada tampoco fija el precio de un Cofre pequeño por semejanza de función.
-
-#### Emplear las referencias durante la partida
-
-Para comprar equipo de EQP-01, comprobá el nombre exacto, su unidad publicada y su precio en la tabla canónica. Por ejemplo, una unidad comercial de Provisiones 7 días representa siete raciones; una unidad de Repuesto médico representa cinco usos, no cinco Kits. El precio corresponde a esa unidad comercial, y la Disponibilidad y el acceso se resuelven por separado en el capítulo 19.
-
-En una escena puede existir una cuerda, una lámpara o un recipiente ordinario sin que su presencia ratifique una propuesta comercial del catálogo. El Director aplica los requisitos físicos y reglas generales al objeto realmente presente; no debe presentar como precio o beneficio oficial un valor aún no aprobado. Tampoco incorporar al inventario una ficha propuesta como si ya hubiera sido ratificada.
-
-#### Requisitos para incorporar equipo especial
-
-Cada una de las diez propuestas especiales necesita su propio perfil compatible con las reglas aplicables. Una eventual entrada debe distinguir qué es el objeto, qué recursos y requisitos necesita, cómo se activa y qué efecto puede producir. Si depende de un material especial, Host, Módulo, Device, Energía, Caudal, Runas o Sintonización, se consultan las autoridades correspondientes de fabricación y magia. La infraestructura general no sustituye los datos específicos de la pieza.
-
-La Lámpara arcana portátil no ilumina automáticamente un radio determinado por su nombre; la Mochila de acumulador tampoco acredita una reserva de Energía, y el Kit de reparación de cristal vivo no recibe una capacidad de reparación por analogía. Estos ejemplos permanecen pendientes. La incorporación de cualquiera exige su aprobación explícita y una especificación suficiente, no un cambio de rótulo.
+Los objetos especiales necesitan un perfil que indique sus requisitos, recursos, activación y efectos. Si emplean materiales especiales, Energía, Caudal, Runas, Módulos o Sintonización, consultá las reglas correspondientes del capítulo 18. El nombre o aspecto de un objeto por sí solo no concede una capacidad.
 
 ### Consumibles, pociones y fórmulas
 
@@ -8393,24 +8324,24 @@ Fórmulas de referencia:
 | Toxina Debilitante | VIG DF14; con fallo, Desventaja en acciones físicas dependientes de fuerza muscular |
 | Bomba Incendiaria | área pequeña; Daño 6, Pen 1; requiere colocación válida |
 
-Sus precios monetarios están **ratificados en CRAFT-11 — Catálogo de proyectos y recetas de referencia**. Un precio histórico no se convierte por inferencia cuando una entrada distinta siga sin valoración vigente.
+Los precios corresponden a dosis preparadas y se complementan con el «Catálogo de proyectos y recetas de referencia» del capítulo 18.
 
 #### Consultar la Fórmula y su dosis
 
-Conocer una Fórmula, preparar una dosis y activar esa dosis son tres cuestiones diferentes. Los requisitos de conocimiento, competencia, componentes, herramientas, instalación y tiempo de preparación se consultan en el capítulo 16 y CRAFT-11. Para utilizar un consumible ya preparado, se verifica su vía, Activación, objetivo compatible, duración y Saturación, si corresponde.
+Conocer una Fórmula, preparar una dosis y activar esa dosis son tres cuestiones diferentes. Los requisitos de conocimiento, competencia, componentes, herramientas, instalación y tiempo de preparación se consultan en el capítulo 16 y el catálogo de recetas del capítulo 18. Para utilizar un consumible ya preparado, se verifica su vía, Activación, objetivo compatible, duración y Saturación, si corresponde.
 
-| Consumible | Referencia | Precio por unidad preparada | Activación de referencia | Familia saturante |
-|---|---|---:|---|---|
-| Bálsamo Restaurador | REF-ALQ-01 | 5 p | 1 minuto de aplicación tópica | Restaurativa |
-| Poción Restauradora | REF-ALQ-02 | 8 p | Acción; oral | Restaurativa |
-| Poción de Recuperación Arcana | REF-ALQ-03 | 1 o 5 p | Acción; oral | Arcana |
-| Tónico de Vigor | REF-ALQ-04 | 8 p | 1 minuto; oral | Potenciador |
-| Supresor del Dolor | REF-ALQ-05 | 8 p | Acción; oral | Analgésica |
-| Neutralizante Común | REF-ALQ-06 | 1 o | Acción si la vía preparada permite administrarlo en combate | Antitóxica |
-| Toxina Debilitante | REF-ALQ-07 | 1 o 5 p | Aplicación válida por vía Sangre, según su regla | — |
-| Bomba Incendiaria | REF-ALQ-08 | 3 o | Colocación/lanzamiento según reglas de explosivos | — |
+| Consumible | Precio por unidad preparada | Activación de referencia | Familia saturante |
+|---|---:|---|---|
+| Bálsamo Restaurador | 5 p | 1 minuto de aplicación tópica | Restaurativa |
+| Poción Restauradora | 8 p | Acción; oral | Restaurativa |
+| Poción de Recuperación Arcana | 1 o 5 p | Acción; oral | Arcana |
+| Tónico de Vigor | 8 p | 1 minuto; oral | Potenciador |
+| Supresor del Dolor | 8 p | Acción; oral | Analgésica |
+| Neutralizante Común | 1 o | Acción si la vía preparada permite administrarlo en combate | Antitóxica |
+| Toxina Debilitante | 1 o 5 p | Aplicación válida por vía Sangre, según su regla | — |
+| Bomba Incendiaria | 3 o | Colocación/lanzamiento según reglas de explosivos | — |
 
-La tabla es una referencia de consulta; los perfiles CRAFT-11 prevalecen para resolver cada caso completo. El precio de una dosis preparada no equivale al coste de materiales de prepararla y no determina por sí solo Disponibilidad o acceso.
+La tabla es una referencia de consulta; los perfiles completos del catálogo de recetas del capítulo 18 prevalecen para resolver cada caso completo. El precio de una dosis preparada no equivale al coste de materiales de prepararla y no determina por sí solo Disponibilidad o acceso.
 
 Un Bálsamo Restaurador no se convierte en una aplicación de una Acción por utilizarlo durante un combate: exige su minuto de aplicación. El Tónico de Vigor también exige un minuto y su Ventaja se limita a la prueba compatible prevista por su Fórmula durante la duración correspondiente. No amplía toda prueba física ni modifica permanentemente VIG.
 
@@ -8432,7 +8363,7 @@ Las familias distintas no eliminan las condiciones de cada Fórmula ni permiten 
 
 El Supresor del Dolor ignora una Desventaja causada por dolor compatible durante la Escena, pero no detiene Sangrado ni elimina otras Desventajas por causas distintas. El Neutralizante Común sólo concede una nueva resistencia con Ventaja cuando la dosis preparada es compatible con la toxina; no cancela automáticamente el efecto, y su Saturación Antitóxica limita nuevas aplicaciones beneficiosas hasta un Respiro efectivo.
 
-Para Toxina Debilitante se consulta la vía, resistencia VIG DF 14 y duración de Escena del perfil REF-ALQ-07. La Desventaja indicada por el fallo afecta las acciones físicas dependientes de fuerza muscular, no todas las tiradas. Una sola exposición válida no se convierte en varias resistencias por acumular dosis en un vehículo.
+Para Toxina Debilitante se consulta la vía, resistencia VIG DF 14 y duración de Escena de su receta del capítulo 18. La Desventaja indicada por el fallo afecta las acciones físicas dependientes de fuerza muscular, no todas las tiradas. Una sola exposición válida no se convierte en varias resistencias por acumular dosis en un vehículo.
 
 La Bomba Incendiaria se resuelve con su área pequeña, Daño 6 de Fuego y Penetración 1 conforme a las reglas de colocación, posición y línea pertinente. No se inventa un radio más amplio ni una segunda tirada defensiva genérica. Estas preparaciones son objetos ficticios del juego y sus componentes se definen únicamente mediante las categorías de ficción de las recetas.
 
@@ -8440,7 +8371,7 @@ La Bomba Incendiaria se resuelve con su área pequeña, Daño 6 de Fuego y Penet
 
 Un personaje con acceso válido compra dos Pociones Restauradoras (8 p cada una) y una Poción de Recuperación Arcana (1 o 5 p). Paga 31 p, equivalentes a 3 o 1 p o 310 c, y recibe tres dosis físicas independientes. Si emplea una de las restauradoras, conserva una restauradora y una arcana. Conocer sus Fórmulas no modifica el saldo ni repone las dosis consumidas.
 
-Fabricar una Poción Restauradora por la receta REF-ALQ-02, en cambio, exige CM de 4 p, Alquimia Entrenada con Medicinales, instalación Adecuada y 2 horas, además de las demás condiciones de preparación. El CM no es un precio de venta garantizado y no sustituye el coste de conocer la Fórmula. La preparación conocida en condiciones apropiadas es rutinaria; la improvisación o investigación sigue sus propias reglas. Consultá CRAFT-11 para las ocho recetas y no completes por inferencia componentes que todavía requieran una definición más precisa.
+Fabricar una Poción Restauradora según su receta del capítulo 18, en cambio, exige CM de 4 p, Alquimia Entrenada con Medicinales, instalación Adecuada y 2 horas, además de las demás condiciones de preparación. El CM no es un precio de venta garantizado y no sustituye el coste de conocer la Fórmula. La preparación conocida en condiciones apropiadas es rutinaria; la improvisación o investigación sigue sus propias reglas. Consultá el catálogo de proyectos y recetas del capítulo 18 para los ocho perfiles completos; no deduzcas componentes que la receta no especifica.
 
 ### Dispositivos arcano-industriales
 
@@ -8457,11 +8388,11 @@ Para activarlo deben cumplirse:
 
 La activación reduce Energía. Un dispositivo no concede Acciones adicionales salvo regla expresa.
 
-Ejemplos: lámparas arcanas, herramientas motorizadas, visor espectral, estabilizador de tiro, cámara de penetración, propulsor de impacto, prótesis motorizadas, escudo de campo, arnés de carga y autómatas auxiliares. **CRAFT-09 — Ingeniería y dispositivos** completa sus perfiles de fabricación, Energía, Caudal, recarga y módulos; el marco conceptual permanece en **Ingeniería arcano-industrial**.
+Ejemplos: lámparas arcanas, herramientas motorizadas, visor espectral, estabilizador de tiro, cámara de penetración, propulsor de impacto, prótesis motorizadas, escudo de campo, arnés de carga y autómatas auxiliares. Consultá «Ingeniería y dispositivos» (capítulo 18) para sus perfiles de fabricación, Energía, Caudal, recarga y módulos, y el capítulo 17 para los principios de ingeniería arcano-industrial.
 
 #### Identificar la fuente y el efecto
 
-La Energía disponible indica cuántas unidades conserva la fuente. El Caudal efectivo determina cuánta puede entregar en una activación; la Estabilidad regula la recepción segura durante una recarga, no el Consumo ordinario. Consultá CRAFT-09 para distinguir las tres magnitudes.
+La Energía disponible indica cuántas unidades conserva la fuente. El Caudal efectivo determina cuánta puede entregar en una activación; la Estabilidad regula la recepción segura durante una recarga, no el Consumo ordinario. Consultá «Ingeniería y dispositivos» (capítulo 18) para distinguir las tres magnitudes.
 
 | Acumulador de referencia | Energía máxima | Caudal | Estabilidad |
 |---|---:|---:|---:|
@@ -8471,7 +8402,7 @@ La Energía disponible indica cuántas unidades conserva la fuente. El Caudal ef
 
 La Energía actual puede ser inferior a la máxima. Comprar un acumulador no garantiza que esté cargado: su valoración ordinaria corresponde al hardware vacío. Por defecto, un dispositivo portátil se alimenta de un acumulador activo compatible; no suma automáticamente la Energía o el Caudal de otros que el personaje transporta.
 
-Antes de activar un dispositivo, identificá su efecto, fuente, Activación, Consumo, Caudal exigido, duración, estado y requisitos. Un estado que permite funcionar no es necesariamente Operativo: CRAFT-09 admite el funcionamiento ordinario de un dispositivo Dañado cuando su perfil lo permite, pero impide Sobrecarga Controlada o Carga forzada. Un dispositivo Deshabilitado no se activa hasta su reparación cuando corresponda.
+Antes de activar un dispositivo, identificá su efecto, fuente, Activación, Consumo, Caudal exigido, duración, estado y requisitos. Un estado que permite funcionar no es necesariamente Operativo: las reglas de «Ingeniería y dispositivos» (capítulo 18) permiten el funcionamiento ordinario de un dispositivo Dañado cuando su perfil lo permite, pero impide Sobrecarga Controlada o Carga forzada. Un dispositivo Deshabilitado no se activa hasta su reparación cuando corresponda.
 
 #### Ejemplo de gasto de Energía
 
@@ -8489,7 +8420,7 @@ Como contraste, un dispositivo hipotético compatible que requiera Consumo 3 no 
 
 #### Elegir el dispositivo según la tarea
 
-| Perfil de referencia CRAFT-09 | Consumo / Caudal | Aplicación y límite |
+| Dispositivo | Consumo / Caudal | Aplicación y límite |
 |---|---|---|
 | Lámpara arcana | 1/1 | Acción, luz personal durante una Escena; no detecta magia ni invisibilidad. |
 | Herramienta motorizada | 1/1 por hora o fracción de trabajo efectivo | Operación registrada; reducción del 25% del tiempo base pertinente, con pisos de fabricación. |
@@ -8502,11 +8433,11 @@ Como contraste, un dispositivo hipotético compatible que requiera Consumo 3 no 
 | Prótesis motorizada | 1/1 por Escena de uso exigente | Función mecánica ordinaria para la que fue diseñada; no añade miembros ni ataques. |
 | Autómata auxiliar | 1/1 por hora o fracción de trabajo profesional efectivo | Ayuda profesional compatible con su función; no tiene turno propio ni ataca. |
 
-Las funciones anteriores pertenecen a los perfiles de referencia completos de CRAFT-09. No ratifican por semejanza las propuestas especiales pendientes de EQP-01 ni crean un objeto adicional con idéntico nombre y precio.
+Consultá las entradas completas de «Ingeniería y dispositivos» (capítulo 18). Los efectos y precios de un dispositivo no se transfieren a otro por semejanza de nombre.
 
 #### Módulos y recarga
 
-Un Módulo técnico necesita un Host compatible y alimentación válida. Por ejemplo, una Cámara de penetración correctamente instalada en un Rifle temprano de Pen 3 puede elevarla a 5 para un disparo válido, comprometiendo 2 E antes de tirar y respetando sus límites de apilamiento. El disparo sigue necesitando una Acción y munición. Un efecto equivalente no se suma por defecto; el módulo no se aplica automáticamente a un hechizo vinculado emitido desde el mismo Host.
+Un Módulo técnico necesita un soporte (Host) compatible y alimentación válida. Por ejemplo, una Cámara de penetración correctamente instalada en un Rifle temprano de Pen 3 puede elevarla a 5 para un disparo válido, comprometiendo 2 E antes de tirar y respetando sus límites de apilamiento. El disparo sigue necesitando una Acción y munición. Un efecto equivalente no se suma por defecto; el módulo no se aplica automáticamente a un hechizo vinculado emitido desde el mismo Host.
 
 Para recuperar Energía hace falta una fuente de carga compatible. Un Acumulador estándar con 7 E de 8, Estabilidad 2 y conectado a una estación capaz de entregar 4 E por intervalo de diez minutos sólo admite 1 E adicional: el espacio libre limita la transferencia. En el servicio comercial estable de referencia, esa recarga de 1 E cuesta 1 c si existe acceso válido. Una estación no crea Energía, ni una poción de recuperación de Maná recarga un acumulador. El Caudal de carga de una fuente se distribuye entre sus receptores; no se duplica al añadir una conexión.
 
@@ -8561,7 +8492,7 @@ Una aventurera tiene una Poción Restauradora preparada en la mano y una interve
 
 En una situación independiente, la misma poción se encuentra al fondo de una mochila cerrada y la aventurera está en combate. El Director considera, dadas las circunstancias concretas, que recuperarla exige su Acción. Puede emplear esa Acción para acceder a la poción; no puede beberla pagando una segunda Acción inexistente durante ese mismo turno. Si conserva la dosis y dispone de una Acción válida en su siguiente turno, podrá utilizarla entonces. El coste de recuperar esa poción es una adjudicación del ejemplo, no una tarifa de inventario aplicable a todos los contenedores.
 
-Si un objeto tiene una regla particular, ésta prevalece. Por ejemplo, cambiar un acumulador portátil accesible durante combate consume normalmente una Acción conforme a CRAFT-09; uno cuyo acceso exige abrir una carcasa o realizar una calibración puede requerir más tiempo. Ninguna de estas reglas convierte el cambio de todo objeto del inventario en una Acción universal.
+Si un objeto tiene una regla particular, ésta prevalece. Por ejemplo, cambiar un acumulador portátil accesible durante combate consume normalmente una Acción conforme a «Ingeniería y dispositivos» (capítulo 18); uno cuyo acceso exige abrir una carcasa o realizar una calibración puede requerir más tiempo. Ninguna de estas reglas convierte el cambio de todo objeto del inventario en una Acción universal.
 
 El objetivo es que el equipo elegido tenga consecuencias comprensibles sin administrar una tabla universal de pesos. Antes de un encuentro, conviene ordenar los artículos que el personaje pueda necesitar; durante el encuentro, se comprueba su ubicación real y se pagan los recursos de uso que cada regla establece.
 
@@ -8575,13 +8506,13 @@ La moneda usa:
 
 Precio, Disponibilidad y acceso son independientes. Tener dinero suficiente no garantiza encontrar un objeto Raro, Restringido o Excepcional.
 
-La **venta rápida** utiliza 25% del Valor Aplicable definido por CRAFT-02. La venta directa no tiene una tasa universal; alrededor de 50% del Valor Aplicable es sólo una referencia posible cuando existe comprador. Estado, reparación, Encargos y desmantelamiento se resuelven en el capítulo 18.
+La **venta rápida** utiliza 25% del Valor Aplicable definido en «Economía de fabricación» (capítulo 18). La venta directa no tiene una tasa universal; alrededor de 50% del Valor Aplicable es sólo una referencia posible cuando existe comprador. Estado, reparación, Encargos y desmantelamiento se resuelven en el capítulo 18.
 
 Durante creación, PEI es presupuesto y **no dinero**. Después de comenzar el juego, el equipo se compra con moneda, fabricación, recompensa u otra fuente física válida.
 
 #### Calcular una compra
 
-Convertí los importes a cobres para calcular el total y después expresá el resultado en oro, plata y cobre. Las tres denominaciones representan un único saldo, no fondos independientes. Las divisas regionales o registros antiguos que no tengan equivalencia ratificada se gestionan según el capítulo 19; no se convierten por analogía.
+Convertí los importes a cobres para calcular el total y después expresá el resultado en oro, plata y cobre. Las tres denominaciones representan un único saldo, no fondos independientes. Las divisas regionales o las monedas de registros antiguos sin equivalencia establecida se gestionan según el capítulo 19; no se convierten por analogía.
 
 Un viajero dispone de 3 o 4 p 5 c (345 c). En una localidad donde existe acceso válido al equipo, compra un Sable y las siguientes cantidades de suministros a precio canónico:
 
@@ -8597,15 +8528,15 @@ El total es 330 c. Después de la compra válida queda un saldo de 15 c, que pue
 
 El precio de catálogo no garantiza existencias ni autorización. Antes de adquirir, comprobá si el bien está disponible, si existe un vendedor o una fuente legítima y si el personaje cumple los requisitos de acceso. Por ejemplo, disponer de 45 o no garantiza comprar un Rifle repetidor, cuya disponibilidad está catalogada como Rara. Los detalles de mercado y acceso se resuelven con las reglas del capítulo 19.
 
-#### Precio conocido, variable o pendiente
+#### Precios exactos, variables y no establecidos
 
-Un precio Exacto permite consultar el importe publicado por unidad comercial. Un precio Variable depende de la valoración u oferta aplicable. Sin precio establecido significa que todavía falta esa valoración: no representa un precio de cero. Una entrega gratuita explícita es distinta de una ficha que carece de precio oficial.
+Un precio Exacto permite consultar el importe publicado por unidad comercial. Un precio Variable depende de la valoración u oferta aplicable. Sin precio establecido significa que el objeto carece de una valoración fija: no representa un precio de cero. Una entrega gratuita explícita es distinta de una ficha que carece de precio oficial.
 
-Tampoco deduzcas el precio de una variante todavía no aprobada a partir de la semejanza de su nombre con otro objeto. En los catálogos ampliados ya ratificados, en cambio, las variantes conservan el precio de su perfil de referencia salvo modificación expresa del ejemplar.
+No deduzcas el precio de un objeto a partir de la semejanza de su nombre con otro. Las variantes enumeradas en este capítulo conservan el precio de su perfil de referencia salvo modificación expresa del ejemplar.
 
 #### Estimar el valor de reventa
 
-Para vender un objeto, identificá su Valor de Referencia y las capas de valor aplicables según CRAFT-02 y las reglas de Calidad, Materiales y componentes integrados. Después calculá el Valor Aplicable (VA) por su estado. La venta rápida es el 25% del VA redondeado hacia abajo al cobre; la venta directa requiere un comprador y su importe concreto puede diferir de la referencia del 50%.
+Para vender un objeto, identificá su Valor de Referencia y las capas de valor aplicables según «Economía de fabricación» (capítulo 18) y las reglas de Calidad, Materiales y componentes integrados. Después calculá el Valor Aplicable (VA) por su estado. La venta rápida es el 25% del VA redondeado hacia abajo al cobre; la venta directa requiere un comprador y su importe concreto puede diferir de la referencia del 50%.
 
 Consideremos cinco estados independientes de un Sable ordinario de VR 1 o 5 p (150 c), sin capas de valor especiales.
 
@@ -8625,7 +8556,7 @@ Un objeto fabricado para un Encargo preacordado se remunera por las reglas del E
 
 #### Presupuesto inicial y moneda durante la campaña
 
-En la creación estándar, una persona jugadora utiliza 20 o (2.000 c) de PEI como presupuesto de equipo. Si gasta 12 o durante esa preparación, los 8 o restantes del PEI no se convierten en moneda. Al cerrar el proceso recibe una sola vez la Reserva líquida inicial de 2 o conforme a CREA-14. Su saldo inicial de campaña es esa Reserva, no 10 o obtenidos al sumar un remanente de PEI.
+En la creación estándar, una persona jugadora utiliza 20 o (2.000 c) de PEI como presupuesto de equipo. Si gasta 12 o durante esa preparación, los 8 o restantes del PEI no se convierten en moneda. Al cerrar el proceso recibe una sola vez la Reserva líquida inicial de 2 o según las reglas de equipo inicial del capítulo 3. Su saldo inicial de campaña es esa Reserva, no 10 o obtenidos al sumar un remanente de PEI.
 
 Fuera de la creación, una compra se paga con moneda disponible o se adquiere equipo mediante fabricación, intercambio, recompensa u otra fuente válida. Los PD y PR no son dinero. Registrá por separado el saldo, los objetos realmente adquiridos, su estado y las unidades físicas restantes.
 
@@ -8659,7 +8590,7 @@ Para comprobar el total, expresá las compras en cobres:
 | Estuche impermeable de mapas | 50 |
 | **Total** | **660** |
 
-Si esta selección forma parte de la creación estándar, consume 660 c de los 2.000 c de PEI. Quedan **13 o 4 p** de presupuesto para completar el equipo inicial. El remanente no se transforma en dinero; la Reserva líquida inicial de 2 o se entrega por separado conforme a CREA-14. Si compra durante la campaña, debe disponer del dinero y encontrar los bienes en condiciones válidas de adquisición.
+Si esta selección forma parte de la creación estándar, consume 660 c de los 2.000 c de PEI. Quedan **13 o 4 p** de presupuesto para completar el equipo inicial. El remanente no se transforma en dinero; la Reserva líquida inicial de 2 o se entrega por separado según las reglas de equipo inicial del capítulo 3. Si compra durante la campaña, debe disponer del dinero y encontrar los bienes en condiciones válidas de adquisición.
 
 Esta lista no pretende ser un equipo completo para toda expedición. Antes de partir, la exploradora comprueba si dispone de agua potable, una lámpara o farol compatible con el combustible, mapas o materiales de escritura y medios de refugio adecuados. También comprueba los requisitos físicos de la ruta. Estos recursos no aparecen automáticamente por haber adquirido los Kits o el estuche.
 
@@ -8693,7 +8624,7 @@ El capítulo de equipo permite elegir herramientas y administrar existencias. No
 
 ## 10. Vida, heridas, Trauma y recuperación
 
-La Vida máxima ordinaria es 10 + 2xVIG, antes de los modificadores expresamente autorizados. Llegar a 0 Vida causa **Incapacitado**, no muerte automática. Para un personaje orgánico, la primera caída pertinente desde Vida positiva a 0 mientras tiene Trauma 0 eleva Trauma a 1. Golpear repetidamente a una criatura ya en 0 no incrementa Trauma de manera automática. Una lesión deliberadamente grave, una ejecución o una fuerza devastadora pueden producir consecuencias mayores según la ficción.
+La Vida máxima ordinaria es 10 + 2 × VIG, antes de los modificadores expresamente autorizados. Llegar a 0 Vida causa **Incapacitado**, no muerte automática. Para un personaje orgánico, la primera caída pertinente desde Vida positiva a 0 mientras tiene Trauma 0 eleva Trauma a 1. Golpear repetidamente a una criatura ya en 0 no incrementa Trauma de manera automática. Una lesión deliberadamente grave, una ejecución o una fuerza devastadora pueden producir consecuencias mayores según la ficción.
 
 El **umbral de Daño Grave = 5 + VIG**, exactamente la mitad de la Vida máxima ordinaria. Es una señal para evaluar una lesión, no una orden de crearla automáticamente.
 
@@ -8716,7 +8647,7 @@ Considerá por separado la pérdida de Vida, la Incapacitación, la lesión conc
 
 1. Identificá el Tipo y Modo de Daño y calculá el daño final aplicable después de las mitigaciones correspondientes.
 2. Descontá ese daño de la Vida actual. Si alcanza 0, aplicá Incapacitado inmediatamente.
-3. Si un personaje orgánico que tenía Trauma 0 pasa de Vida positiva a 0 por una caída pertinente, registra Trauma 1.
+3. Si un personaje orgánico que tenía Trauma 0 pasa de Vida positiva a 0 por una caída pertinente, registrá Trauma 1.
 4. Evaluá si corresponde una Herida Grave según el umbral, la naturaleza de la lesión o una regla expresa. Un impacto que alcanza el umbral no impone automáticamente una lesión, y una lesión justificada por una capacidad no depende necesariamente de alcanzarlo.
 5. Registrá los estados y efectos que realmente se hayan producido, sin sumar consecuencias automáticas inexistentes.
 
@@ -8739,7 +8670,7 @@ Si en el segundo caso el personaje recibe otro golpe mientras permanece a 0, no 
 
 #### Qué registrar al quedar Incapacitado
 
-La Incapacitación se registra en el momento en que la Vida alcanza 0. Desde ese instante, el personaje no declara nuevas Acciones ni Reacciones voluntarias, aunque aún las tuviera disponibles, y sus Sostenimientos demandantes terminan. Los efectos pasivos o autónomos se rigen por sus condiciones particulares (B5-I10).
+La Incapacitación se registra en el momento en que la Vida alcanza 0. Desde ese instante, el personaje no declara nuevas Acciones ni Reacciones voluntarias, aunque aún las tuviera disponibles, y sus Sostenimientos demandantes terminan. Los efectos pasivos o autónomos se rigen por sus condiciones particulares (véase «0 Vida y simultaneidad», capítulo 3).
 
 No anotes muerte ni Inconsciente como consecuencia universal de llegar a 0 Vida. Revisá el estado efectivo, las lesiones y las reglas particulares de la criatura. El apartado de Trauma desarrolla el deterioro sistémico; el de Medicina, su atención. Recuperar puntos de Vida no implica automáticamente eliminar Trauma ni curar una Herida Grave.
 
@@ -8946,7 +8877,7 @@ Los efectos restaurativos se resuelven conforme a sus perfiles, no mediante una 
 
 | Intervención de referencia | Efecto pertinente |
 |---|---|
-| Poción Restauradora (REF-ALQ-02) | Recupera 4 Vida hasta máximo y límites de lesión; requiere Acción, dosis y aplicación válida. |
+| Poción Restauradora | Recupera 4 Vida hasta máximo y límites de lesión; requiere Acción, dosis y aplicación válida. |
 | Cierre Restaurador | Recupera 4 Vida y detiene Sangrado ordinario compatible; no reduce Trauma ni repara automáticamente Herida Grave. |
 | Regeneración | Ritual que puede reparar una Herida Grave orgánica compatible, con sus requisitos de Medicina y Ritualismo. |
 | Restauración Funcional | Suspende una penalización mecánica compatible durante su Sostenimiento; no cura la lesión. |
@@ -9011,7 +8942,7 @@ Un personaje con Movimiento 6 que pasa a Exhausto tiene Movimiento 4 antes de co
 | Agarrado | Movimiento 0 para alejarse de la Presa; acciones restantes según posibilidad física, capítulo 7. |
 | Desprevenido | Pierde el Bono Defensivo y la defensa de escudo dependiente de orientación frente a la amenaza; conserva AGI y las respuestas válidas según capítulo 8. |
 | Desorientado | Registrá el efecto que lo establece y sus consecuencias concretas; no deduzcas un penalizador numérico universal de la denominación. |
-| Incapacitado | Se aplica a 0 Vida; no permite nuevas Acciones ni Reacciones voluntarias, conforme a B5-I10. |
+| Incapacitado | Se aplica a 0 Vida; no permite nuevas Acciones ni Reacciones voluntarias. |
 | Inconsciente | No equivale necesariamente a Incapacitado por 0 Vida; se aplican las consecuencias pertinentes, incluido el fin de Sostenimientos demandantes. |
 | Estabilizado | Estado positivo resultante de una intervención válida; no implica curación completa ni recuperación automática de Trauma. |
 
@@ -9023,7 +8954,7 @@ Antes de dar por concluida la recuperación, comprobá Vida y Maná actuales, Tr
 
 ## 11. Magia
 
-La magia usa las mismas reglas fundamentales de Acción, Reacción, objetivos y oposición que el resto del sistema, pero añade **Maná, competencia mágica, Método y Sostenimiento**.
+La magia permite alterar el entorno, defenderse, restaurar la Vida y confrontar amenazas sobrenaturales. Al invocar un poder, su resultado depende de la competencia del personaje y de los recursos que compromete. Se utilizan las mismas reglas de Acción, Reacción, objetivos y oposición que en el resto del juego, además de **Maná, competencia mágica, Método y Sostenimiento**.
 
 No existe un Atributo de Magia separado. Sus Fuentes son **Alma, Divina, Ambiental y Externa**. Sus seis Disciplinas son **Evocación, Alteración, Restauración, Percepción, Influencia y Conjuración**.
 
@@ -9031,7 +8962,7 @@ No existe un Atributo de Magia separado. Sus Fuentes son **Alma, Divina, Ambient
 
 El Maná máximo es:
 
-**6 + 3xVOL.**
+**6 + 3 × VOL.**
 
 Costes de referencia:
 
@@ -9068,7 +8999,7 @@ Los requisitos adicionales del hechizo —por ejemplo Medicina, un Ancla o un v�
 
 La mayoría de los hechizos Directos de combate consumen **la Acción**.
 
-Un hechizo que indique **Reacción** consume la Reacción en lugar de la Acción y sólo puede utilizarse cuando ocurre su disparador válido. Barrera Cinética es el ejemplo canónico.
+Un hechizo que indique **Reacción** consume la Reacción en lugar de la Acción y sólo puede utilizarse cuando ocurre su disparador válido. Barrera Cinética es un ejemplo.
 
 Un hechizo de Método **Ritual** conserva el procedimiento y Tiempo de Ritualismo. No se comprime en una Acción de combate salvo que una regla lo diga expresamente.
 
@@ -9110,7 +9041,7 @@ El jugador indica:
 
 No se puede esperar al resultado de la tirada para decidir retrospectivamente el objetivo o una opción que debía declararse antes.
 
-#### 2. Comprueba que el lanzamiento sea válido
+#### 2. Comprobá que el lanzamiento sea válido
 
 Antes de gastar recursos se comprueba:
 
@@ -9125,7 +9056,7 @@ Antes de gastar recursos se comprueba:
 
 Si cualquiera de estas condiciones invalida el lanzamiento, el intento se detiene antes de pagar Maná.
 
-#### 3. Comprueba y paga el Maná
+#### 3. Comprobá y pagá el Maná
 
 Si el personaje posee Maná suficiente, paga el coste completo.
 
@@ -9156,7 +9087,7 @@ Contramagia:
 - no cancela automáticamente cualquier hechizo;
 - no devuelve automáticamente el Maná ya comprometido.
 
-El sistema todavía no posee una fórmula universal de tirada/DF para Contramagia. Su interferencia concreta sigue siendo contextual salvo que una capacidad o escenario establezca una resolución específica.
+Contramagia no tiene una tirada ni DF universal: su interferencia se resuelve según la situación, salvo que una capacidad o escenario establezca una resolución específica.
 
 #### 5. Determina si hace falta una tirada
 
@@ -9271,7 +9202,7 @@ Consecuencias:
 
 - algunas criaturas pueden ser afectadas y otras no;
 - los aliados también son afectados salvo discriminación explícita;
-- un Actor sólo recibe una vez la misma resolución aunque esté representado por varios tokens;
+- cada criatura queda sujeta una sola vez a esa resolución, aunque ocupe varios espacios o tenga más de una representación en el tablero;
 - el Maná se paga una sola vez por el lanzamiento, no por objetivo.
 
 ### Daño mágico, Protección y Penetración
@@ -9436,14 +9367,14 @@ Su ventana es:
 
 Contramagia consume la Reacción del usuario.
 
-No existe todavía una fórmula universal de:
+No existe una fórmula universal de:
 
 - tirada;
 - DF;
 - modificador;
 - cancelación automática.
 
-Por tanto, sólo se utiliza cuando la ficción y la compatibilidad mágica permiten una interferencia adjudicable. Una futura regla más precisa debe incorporarse primero a este Manual.
+Por tanto, sólo se utiliza cuando la situación y la compatibilidad mágica permiten resolver la interferencia.
 
 ### Rituales y combate
 
@@ -9591,9 +9522,9 @@ Un espacio adicional de Sostenimiento no permite acumular efectos equivalentes p
 
 Con VOL 2 y Canalización Experta, el bono a la prueba de Sobrecarga es +6. Si los dados suman 10, el total 16 falla contra DF 17: no hay hechizo, el Maná comprometido se pierde y se registra la Fatiga correspondiente. Con dados que sumen 11 llega a 17 y puede continuar con la resolución normal del hechizo. En ambos casos termina Exhausto, o Colapsado si ya estaba Exhausto. No confundir esta prueba específica con la oposición del objetivo.
 
-## 12. Grimorio canónico
+## 12. Grimorio
 
-El catálogo mecánico canónico está formado por **60 hechizos**. Nombres históricos, variantes de diseño, trucos no ratificados o entradas antiguas no crean hechizos adicionales ni versiones gratuitas. Un efecto nuevo sólo entra en el catálogo cuando se define aquí con coste, objetivo, alcance, duración, resistencia y límites suficientes.
+El Grimorio reúne **60 hechizos**. Cada hechizo tiene su propio coste, objetivo, alcance, duración, oposición y límites. Conocer un efecto narrativo no concede un hechizo adicional ni una versión gratuita.
 
 Los costes de PD por Grado son los definidos en el capítulo 4 (Desarrollo y subida de nivel): Menor 1 PD, Básico 2 PD, Avanzado 3 PD, Maestro 5 PD y Legendario 8+ PD. La competencia operativa mínima sigue dependiendo del Método: Directo usa Canalización y Ritual usa Ritualismo.
 
@@ -9606,7 +9537,7 @@ Los costes de PD por Grado son los definidos en el capítulo 4 (Desarrollo y sub
 | Onda de Choque | Básico | 4 | Área frontal corta; Daño 4, Pen 0; una tirada se compara con la Defensa de cada objetivo. Empuja 1 espacio cuando corresponda; aliados incluidos salvo discriminación expresa. |
 | Barrera Cinética | Básico | 3 | Reacción; +2 Defensa normal sólo contra el ataque declarado; se consume al resolverlo. |
 | Aguja Gélida | Avanzado | 5 | INT + Canalización contra Defensa; alcance Medio; Daño 5, Pen 2. Si impacta, Movimiento -2 hasta el final del siguiente turno del objetivo, mínimo 1. No se acumula; repetir refresca. |
-| Arco Fulminante | Avanzado | 6 | INT + Canalización contra Defensa; Daño 4, Pen 1. Cadena selectiva de hasta 3 objetivos; cada objetivo posterior debe estar a 3 espacios o menos del anterior. Un Actor sólo recibe un impacto. |
+| Arco Fulminante | Avanzado | 6 | INT + Canalización contra Defensa; Daño 4, Pen 1. Cadena selectiva de hasta 3 objetivos; cada objetivo posterior debe estar a 3 espacios o menos del anterior. Cada criatura sólo recibe un impacto. |
 | Martillo Cinético | Avanzado | 5 | INT + Canalización contra Defensa Corporal; alcance Medio; Daño 3. Desplaza 2 espacios a Escala igual/menor, 1 a una categoría mayor y 0 a dos o más categorías mayor o anclada. |
 | Pantalla Cinética | Maestro | 8 | Sostenida, máximo una Escena. Pantalla de hasta 3 espacios que cuenta como cobertura cinética +2 Defensa contra ataques que la atraviesan. No se acumula con cobertura equivalente y no es pared física. |
 | Rayo de Ruptura | Maestro | 10 | Línea de 8 espacios; Daño 8, Pen 4. Afecta a todas las criaturas de la línea, aliados incluidos. |
@@ -9641,7 +9572,7 @@ Los costes de PD por Grado son los definidos en el capítulo 4 (Desarrollo y sub
 | Matriz Vital | Maestro | 9 | Objetivo único; Sostenida, máximo 3 rondas. Recupera 2 Vida al final de cada ronda, hasta 3 pulsos. No pulsa al lanzar, no gana pulsos al reaplicar, termina a 0 Vida y no levanta desde 0. |
 | Renovación Integral | Legendario | 14 | Método Ritual; INT + Ritualismo; DF 23; requiere Medicina Experta. Recupera 10 Vida y repara hasta 2 Heridas Graves orgánicas compatibles. No reduce Trauma ni resucita. |
 
-### Percepción e Ilusión
+### Percepción (incluye ilusión)
 
 Una ilusión engaña la percepción; no modifica físicamente aquello que representa. Una ilusión persistente usa una potencia determinista:
 
@@ -9704,7 +9635,7 @@ Influencia modifica estados emocionales, atención, disposición y decisiones de
 - **Potencia Sobrenatural** cambia qué magnitud física puede afrontar el personaje, no sus valores de FUE, daño, Defensa, tamaño o alcance.
 - **Cierre Restaurador**, Círculo Restaurador, Matriz Vital y Renovación Integral respetan máximo de Vida y límites de lesión. Ninguno reduce Trauma salvo regla posterior expresa.
 - **Regeneración**, Reconstrucción, Restauración Funcional y Renovación Integral requieren la adjudicación médica y anatómica descrita; no crean efectos adicionales no escritos.
-- El requisito de Medicina de **Reconstrucción** permanece canónico sin rango mínimo cuantificado; Foundry no inventa uno.
+- **Reconstrucción** exige Medicina; no establece un rango mínimo numérico para esa Habilidad.
 - **Pantalla Cinética** comparte grupo de apilamiento con cobertura equivalente.
 - **Cuerpo Mineral**, Piel Alterada y armadura equivalente no crean capas acumulativas equivalentes.
 - **Valor Inspirado** y **Mente Anclada** comparten grupo de protección mental mágica.
@@ -9714,20 +9645,18 @@ Influencia modifica estados emocionales, atención, disposición y decisiones de
 - **Paso Breve, Trasposición, Salto Vinculado, Umbral, Portal y Gran Traslación** no son compatibles con Origen Remoto.
 - Teletransporte voluntario exige destinos válidos y libres. Ninguno de estos hechizos ordinarios puede colocar a una criatura involuntaria en un destino inválido o inmediatamente letal.
 - Los efectos idénticos no se acumulan salvo regla expresa.
-- Las salvaguardas generales de Acción/Reacción, objetivos, Defensas, Protección, Sostenimiento, Sobrecarga, línea de efecto y autoridad multiusuario se aplican a todo el catálogo.
+- Las reglas generales de Acción y Reacción, objetivos, Defensas, Protección, Sostenimiento, Sobrecarga y línea de efecto se aplican a todo el Grimorio.
 
-### Archivo de nombres históricos
+Si un uso narrativo reproduce el efecto mecánico de un hechizo del Grimorio, debe pagar su coste y respetar sus requisitos.
 
-Nombres como Chispa, Pulso, Descarga, Lanza, Impulso, Paso Ligero, Molde, Ajuste, Adaptación, Alterar Forma, Forma Adaptativa, Alivio, Estabilización, Purificación, Diagnóstico, Realce, Marca, Eco, Lectura de Huella, Matiz, Susurro, Impulso Emocional, Silencio Mental, Señal, Mano, Ancla o Restauración Profunda pertenecen al **archivo de diseño**, no al catálogo mecánico canónico. Si un uso narrativo reproduce un efecto mecánico de uno de los 60 hechizos, debe pagar y respetar el hechizo correspondiente.
-
-#### Referencia del catálogo y selección de hechizos
+### Referencia del catálogo y selección de hechizos
 
 | Disciplina | Hechizos del catálogo |
 |---|---:|
 | Evocación | 10 |
 | Alteración | 10 |
 | Restauración | 9 |
-| Percepción e Ilusión | 11 |
+| Percepción | 11 |
 | Influencia | 10 |
 | Conjuración | 10 |
 | **Total** | **60** |
@@ -9740,7 +9669,7 @@ Nombres como Chispa, Pulso, Descarga, Lanza, Impulso, Paso Ligero, Molde, Ajuste
 | Maestro | 10 | 5 | 8–11 | Maestro |
 | Legendario | 5 | 8+ | 12+ | Gran Maestro |
 
-La tabla sintetiza el catálogo vigente; no agrega Trucos al listado ni concede hechizos por alcanzar un rango. Los cuatro perfiles que declaran expresamente Método Ritual son Regeneración, Renovación Integral, Llamada Mayor y Gran Traslación. Portal exige Anclas compatibles y normalmente preparación prolongada; no conviertas esa preparación en una activación instantánea ni deduzcas un Método Ritual sólo por su nombre o duración.
+La tabla resume los hechizos del Grimorio: no incluye Trucos ni concede hechizos automáticamente al alcanzar un rango. Los cuatro perfiles que declaran expresamente Método Ritual son Regeneración, Renovación Integral, Llamada Mayor y Gran Traslación. Portal exige Anclas compatibles y normalmente preparación prolongada; no conviertas esa preparación en una activación instantánea ni deduzcas un Método Ritual sólo por su nombre o duración.
 
 #### Cómo leer las restricciones de un perfil
 
@@ -9752,7 +9681,7 @@ La tabla sintetiza el catálogo vigente; no agrega Trucos al listado ni concede 
 - **Desplazamiento espacial:** si una Trasposición válida que normalmente usa DF 14 cruza la frontera de una Jaula Dimensional, usa DF efectiva 18 (max(14, 18)), no dos pruebas. Se conservan voluntariedad, posiciones válidas, requisitos y demás límites. Si la DF normal fuese 21, seguiría siendo 21.
 - **Invocaciones:** presencia no equivale a obediencia; se respetan los modos y límites del capítulo 14. El Sostenimiento demandante pertenece al lanzador y una invocación no recibe automáticamente los beneficios de un Familiar.
 
-Cuando una entrada requiere una condición contextual o aún no cuantifica un parámetro —por ejemplo el rango de Medicina de Reconstrucción—, no conviertas una interpretación en regla universal ni inventes un valor fijo. Las reglas generales resuelven lo que ya está definido; una ampliación mecánica futura debe registrarse explícitamente antes de incorporarse al catálogo.
+Cuando una entrada exige una condición contextual o no especifica un valor numérico —como el rango de Medicina de Reconstrucción—, resolvé esa condición según las reglas generales y la situación, sin añadir un requisito universal.
 
 ## 13. Técnicas
 
