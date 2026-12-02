@@ -5535,3 +5535,50 @@ El ejemplo termina después de resolver ese disparo; no implica que finalice el 
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo ff738b92371dea40589dd52528636c833f84f5a6; nuevo 2508efb5660c53a008d2c8becf743d44c62dba6a; commit 0fd9df053ebc872b98622b5912594ec3b00cff2e. Sin modificación de reglas, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-069 cerrada; I.8 abierto. Próxima unidad RJ-070: «Resumen rápido del flujo», hasta antes de «9. Armas, armaduras, equipo y suministros». Balance y maquetación definitiva pendientes.
+
+
+## RJ-070 — Resumen rápido del flujo de combate
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.8, desde «Resumen rápido del flujo» hasta antes de «9. Armas, armaduras, equipo y suministros». Texto previo íntegro; 567 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo: Interrogador identifica las comprobaciones de cada fase; Investigador coteja secuencia, mitigaciones, economía, condiciones y remisiones; Creador organiza dos tablas y una secuencia de tres pasos; Auditor comprueba excepciones y evita convertir la guía en una regla alternativa; Estratega consolida la referencia de mesa y cierra el capítulo.
+- Contraargumento: duplicar reglas en una referencia rápida añade riesgo de divergencia futura. La guía se identifica expresamente como recordatorio subordinado a las entradas completas, sin inventar procedimientos.
+- 23 comprobaciones estructurales superadas: presencia de las 19 unidades RJ-051 a RJ-069 en el registro y de los cuatro capítulos a los que remite la referencia. Con esta unidad, cobertura editorial I.8 de 20/20 unidades registradas. No implica una auditoría independiente de balance ni pruebas empíricas.
+- Texto incorporado:
+#### Referencia de mesa: comprobar y resolver
+
+Usá esta guía como recordatorio; las reglas completas y las excepciones se encuentran en los apartados de este capítulo y en las entradas específicas de cada capacidad.
+
+| Momento | Qué comprobar antes de continuar |
+|---|---|
+| Inicio del combate | Posición, percepción, cobertura, equipo preparado, condiciones y posible iniciación no percibida. Iniciativa: 2d10 + PER + modificadores; no hay ronda universal de sorpresa. |
+| Inicio del turno propio | Reemplazar la Reacción anterior, disponer de Acción y Movimiento permitidos, resolver efectos de inicio de turno. |
+| Declaración | Elegir intervención, objetivo, alcance, línea válida, requisitos, costes y modificadores previos a la tirada. |
+| Resolución | Comprobar disparadores y Reacciones válidas; resolver contra la Defensa o DF correspondiente. Igualar la Defensa es suficiente para impactar. |
+| Impacto | Calcular daño, mitigaciones, Vida y consecuencias; aplicar Incapacitado inmediatamente al llegar a 0 Vida. |
+| Fin del turno propio | Resolver Sangrado y demás efectos que indiquen ese momento; conservar únicamente la Reacción todavía disponible. |
+| Cambio de ronda | Mantener el orden de Iniciativa salvo cambios válidos, sin repetir turnos ni renovar Reacciones por el solo cambio de ronda. |
+| Fin del combate | Confirmar que no queda oposición activa que requiera resolución secuenciada. Mantener los efectos persistentes y resolver la recuperación según sus reglas. |
+
+#### Resolver el daño ordinario en tres pasos
+
+1. **Daño bruto:** daño base más Atributo de daño autorizado y demás bonos aplicables.
+2. **Protección efectiva:** max(0, Protección - Penetración). Restarla del daño bruto sin dejar el daño tras Protección por debajo de 0.
+3. **Daño final:** si existe Inmunidad al tipo, 0; en caso contrario, max(0, daño tras Protección + Vulnerabilidad - Resistencia), con los valores aplicables y sin sumar fuentes equivalentes indebidamente.
+
+Sólo después aplicá la pérdida de Vida y evaluá las consecuencias. El umbral de Daño Grave (5 + VIG) indica evaluar la lesión, no adjudicarla automáticamente. El Modo No letal conserva sus excepciones. Una caída pertinente de Vida positiva a 0 con Trauma 0 en un personaje orgánico eleva Trauma a 1 según el capítulo 10; recibir daño repetido a 0 no lo eleva automáticamente.
+
+#### Decisiones que suelen confundirse
+
+| Si querés… | Recordá… |
+|---|---|
+| Moverte y actuar | El Movimiento puede dividirse; Correr consume la Acción y la retirada tiene su presupuesto propio. |
+| Defenderte durante el intervalo | Guardia consume la Acción; Parada consume la Reacción contra un ataque parable. |
+| Responder fuera del turno | Necesitás disparador válido, capacidad correspondiente y Reacción disponible. Contraataque forma parte de una Parada que convierte impacto en fallo. |
+| Esperar una oportunidad | Preparar compromete Acción y luego Reacción; Retrasar cambia la posición del turno completo. No duplican intervenciones. |
+| Usar magia, medicina o tecnología | Consultá sus requisitos, costes, tiempo de uso y efectos; no conviertas Maná, Energía o acciones de Familiares en recursos gratuitos. |
+| Resolver una maniobra o influencia | Utilizá la Defensa que corresponda al efecto y sus requisitos físicos o narrativos; no elijas libremente la más baja. |
+
+Esta guía no sustituye las reglas particulares. Ante un efecto con un orden explícito de resolución, respetá ese orden. Para equipo consultá el capítulo 9; para heridas, Trauma y recuperación, el capítulo 10; para magia, el capítulo 11; y para Técnicas, el capítulo 13.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo 2508efb5660c53a008d2c8becf743d44c62dba6a; nuevo 4f0607208fbc2dbd98f652bffc490e75ac8dcbb6; commit 863d01c6d9a2548a7b28a53fee18794b434a9256. Sin modificación de reglas, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-070 cerrada; I.8 cerrado editorialmente (RJ-051 a RJ-070). Próxima unidad RJ-071: apertura de I.9 «Armas, armaduras, equipo y suministros» y «Cómo leer un arma», hasta antes de «Propiedades de armas». Balance y maquetación definitiva pendientes.
