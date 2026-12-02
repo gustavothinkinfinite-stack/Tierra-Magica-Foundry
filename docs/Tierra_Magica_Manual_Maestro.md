@@ -6686,6 +6686,52 @@ Guardia es una opción universal y no requiere Técnica.
 
 Por tanto, una criatura en Guardia todavía puede usar Parada, Bloqueo u otra Reacción válida durante el intervalo. Los bonos sólo se acumulan cuando las reglas de apilamiento permiten que procedan de fuentes distintas.
 
+
+#### Elegir Guardia como intervención del turno
+
+Guardia representa concentrar la intervención principal en protegerte durante el intervalo siguiente. No requiere una tirada, una Técnica adquirida ni un escudo. Consume la Acción ordinaria, no los puntos de Movimiento: podés desplazarte antes o después de emplearla si la situación y las reglas de movimiento lo permiten.
+
+Resulta útil al esperar refuerzos, cubrir una retirada, mantener una posición amenazada o reducir el riesgo de varios ataques antes de poder actuar nuevamente. No obliga a los enemigos a atacarte, no protege automáticamente a los aliados y no concede un ataque gratuito.
+
+Si necesitás atacar, recargar, Correr, prestar Primeros Auxilios o lanzar un hechizo que requiere Acción, debés elegir entre esa intervención y Guardia, salvo una capacidad expresa que permita otra economía.
+
+#### Duración y recursos
+
+Mara tiene Defensa 14 y Movimiento 6. En su turno avanza 2 espacios ordinarios, emplea su Acción en Guardia y conserva 4 puntos de Movimiento y su Reacción disponible. Su Defensa pasa a 16.
+
+| Momento | Defensa ante un ataque ordinario sin otros modificadores | Acción y Reacción |
+|---|---:|---|
+| Antes de emplear Guardia | 14 | Acción y Reacción disponibles en este ejemplo. |
+| Después de emplear Guardia | 16 | Acción gastada; Reacción disponible. |
+| Un adversario ataca y la Defensa basta sin reacción activa | 16 | La Reacción sigue disponible. |
+| Comienza una nueva ronda, pero todavía no llega su siguiente turno | 16 | No recupera la Reacción por el comienzo de la ronda. |
+| Comienza el siguiente turno de Mara | 14 | Termina Guardia y recupera/reemplaza su Reacción normal. |
+
+La Guardia no se consume al recibir el primer ataque ni se renueva automáticamente. Su bonificación permanece durante el intervalo indicado. Si la Reacción ya estaba gastada cuando se eligió Guardia, sigue gastada: conservar una Reacción disponible no significa recuperarla.
+
+#### Guardia y respuestas defensivas
+
+Supongamos que Mara posee Parada, tiene un arma válida y se enfrenta a un ataque cuerpo a cuerpo parable. Los beneficios de Guardia y Parada son distintos y compatibles en este ejemplo, sin otros modificadores ni restricciones de apilamiento.
+
+Su Defensa sin Guardia es 14; con Guardia es 16. Si declara además Parada, gasta su Reacción y alcanza Defensa 18 exclusivamente contra ese ataque.
+
+| Total enemigo | Con Guardia, sin Parada | Con Guardia y Parada |
+|---:|---|---|
+| 15 | Fallo. | Fallo que ya se producía sin Parada. |
+| 16 | Impacto. | Fallo convertido por Parada. |
+| 17 | Impacto. | Fallo convertido por Parada. |
+| 18 | Impacto. | Impacto. |
+
+Si también posee Contraataque, los totales 16 y 17 habilitan esa Técnica dentro de la misma Reacción, siempre que pueda realizar un ataque válido. El total 15 ya falla contra la Defensa con Guardia y por eso no la habilita. La comparación usa la Defensa aplicable antes de Parada (16), no el valor de ficha anterior a Guardia (14).
+
+Parada debe declararse antes de resolver el ataque; esta tabla compara posibles resultados y no autoriza a decidir después de ver los dados. Tras resolverla, Mara sigue en Guardia con Defensa 16, pero su Reacción está gastada hasta el inicio de su turno siguiente.
+
+#### Límites del beneficio
+
+Guardia aumenta Defensa normal, no Protección, Vida, Escala, Defensa Corporal, Defensa Mental ni Defensa de Maniobra. Diferenciá esta Acción universal de las capacidades de nombre parecido: Guardia Rúnica I, por ejemplo, es una Impronta reactiva con su propio coste, disparador y reglas de apilamiento. Los efectos mágicos o tecnológicos equivalentes no se acumulan entre sí por tener nombres diferentes. Consultá CRAFT-07 a CRAFT-09 y la entrada de cada efecto antes de combinar bonificaciones.
+
+Guardia puede reducir la probabilidad de recibir un impacto, pero no garantiza evitarlo. Elegila cuando protegerte durante el intervalo sea más importante que la intervención que sacrificarías al gastar tu Acción.
+
 ### Preparar
 
 Preparar permite cambiar **cuándo** se resuelve una respuesta sin crear una Acción adicional.
