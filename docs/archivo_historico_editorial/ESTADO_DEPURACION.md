@@ -15,8 +15,9 @@ Orden del autor: 02-12-2026. Fuente oficial única: `docs/Tierra_Magica_Manual_M
 | DE-005 | I.13–I.16 | Técnicas, Familiares, Ritualismo y Alquimia; referencias a reglas y recetas por nombre; armonización del Familiar a 0 Vida con los Perfiles Iniciales. | `74af386f261585a3018d40ef5926b6eb365df801` |
 | DE-006 | I.17–I.18 | Ingeniería arcano-industrial y sistema completo de fabricación; referencias convertidas en títulos y nombres de receta; auditoría trasladada al archivo e interacciones vigentes integradas en guía de consulta. | `16fecd21bbe6e5014ffbb5c6dfae5ccfa345b021` |
 | DE-007 | I.19–I.22 | Economía, pueblos, pertenencia y transporte; auditoría digital archivada, referencias por nombre y reglas conservadas. | `6129a00e0297c1a65c2bcfbb516bca0e492d28d1` |
+| DE-008 | I.23–I.26 | Perfiles, dirección, cosmología y Eïra; auditoría Foundry archivada, referencias editoriales depuradas. | `f57cc912172404594c2f590a6ee0151ed0de7b1a` |
 
-- Progreso: 22 de 52 capítulos principales, más apertura.
+- Progreso: 26 de 52 capítulos principales, más apertura.
 - Archivo literal de origen: [DE-001_apertura_I.1-I.2.md](DE-001_apertura_I.1-I.2.md).
 - Blob anterior: `acb617c20bc1274fdee7b79d5b3a1375b3fd25f8`.
 - Blob posterior: `5fd8dc197568b7dc0bd816b9911fac7f9c768b82`.
@@ -44,4 +45,6 @@ Orden del autor: 02-12-2026. Fuente oficial única: `docs/Tierra_Magica_Manual_M
 - Títulos de referencia para capítulos siguientes: CRAFT-10 = «Investigación, prototipos y estabilización de diseños»; CRAFT-11 = «Catálogo de proyectos y recetas de referencia»; CRAFT-12 = «Interacciones y límites de los proyectos»; CRAFT-01 = «Reglas generales de proyectos»; CRAFT-02 = «Economía de fabricación»; CRAFT-03 = «Armas, armaduras y herramientas»; CRAFT-04 = «Calidad y modificaciones»; CRAFT-05 = «Materiales especiales»; CRAFT-06 = «Trampas y construcciones»; CRAFT-07 = «Runas, piedras y engarces»; CRAFT-08 = «Objetos mágicos, encantamientos y sintonización»; CRAFT-09 = «Ingeniería y dispositivos». Los 41 códigos de receta y sus nombres originales se localizan en el archivo literal DE-006, en los encabezados del antiguo catálogo; utilizar el nombre de la receta en el texto publicable.
 - Archivo literal DE-007: [DE-007_I.19-I.22.md](DE-007_I.19-I.22.md).
 - Blob origen: `35dc251b4e071df277d26dbb7b8ecc141f71eb70`; blob depurado: `03b84d0d057da8093cf060f7f10b666b26d873c7`. Lectura posterior idéntica, fuera del bloque intacto. Conservadas 62 filas de tablas. Auditoría digital y moneda de registros antiguos archivadas; no se asignaron rarezas ni equivalencias nuevas.
-- Próximo bloque: I.23–I.26 (PNJ y criaturas, Dirección de juego, Cosmología, Eïra y la Primera Semilla).
+- Archivo literal DE-008: [DE-008_I.23-I.26.md](DE-008_I.23-I.26.md).
+- Blob origen: `03b84d0d057da8093cf060f7f10b666b26d873c7`; blob depurado: `66348ce35d38fed9b3f88abdea8eb0422bf5ccd5`. Lectura posterior idéntica; fuera del bloque intacto. Conservadas 142 filas de tablas, once perfiles y encuentros, siete Primordiales y cinco Luminarias. Sin cambios de reglas ni expansión de lore.
+- Próximo bloque: I.27–I.30.
