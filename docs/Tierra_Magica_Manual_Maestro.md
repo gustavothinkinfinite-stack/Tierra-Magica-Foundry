@@ -8165,6 +8165,49 @@ Precios canónicos de referencia:
 
 Un objeto no reemplaza la Habilidad pertinente. Una palanca no convierte automáticamente en posible mover una estructura demasiado pesada; un Kit Médico no sustituye Medicina; un Catalejo no permite ver a través de paredes.
 
+#### Seleccionar herramientas según el obstáculo
+
+Antes de una expedición, conviene revisar las tareas previsibles: acceder a lugares difíciles, mover objetos, observar a distancia, conservar documentos y reponer materiales consumibles. El equipo ordinario amplía los métodos disponibles; no reemplaza ni la capacidad física del personaje ni la competencia necesaria.
+
+| Herramienta | Ejemplo de uso durante una aventura | Límite que debe comprobarse |
+|---|---|---|
+| Gancho de escalada | Buscar un punto apto para asegurar una cuerda antes de ascender. | Deben existir cuerda, anclaje y condiciones físicamente válidas; no concede escalada automática. |
+| Palanca | Intentar desplazar una tapa de piedra parcialmente atascada. | El peso, la posición y la resistencia del obstáculo deben permitir el método. |
+| Pico o pala | Abrir una zanja o retirar tierra ante una entrada sepultada. | El terreno, tiempo y esfuerzo necesarios siguen siendo relevantes. |
+| Caja pequeña asegurada | Guardar una prueba delicada, documentos pequeños u objetos de valor. | Debe caber el contenido; el cierre no vuelve la caja inviolable ni concede inmunidad a daños. |
+| Catalejo | Examinar un camino visible desde una posición distante. | Requiere línea visual; no atraviesa obstáculos ni elimina ocultación por sí solo. |
+| Estuche impermeable | Transportar mapas durante una jornada de lluvia. | Protege frente a humedad ordinaria; no garantiza resistencia a toda inmersión, presión o daño. |
+| Materiales de escritura | Registrar observaciones, dibujar un mapa o copiar datos accesibles. | Requiere los materiales consumibles y la competencia pertinente cuando corresponda. |
+| Repuesto médico | Reponer cinco usos de consumibles asociados a un Kit Médico. | No reemplaza el Kit, Medicina, los requisitos de tratamiento ni el tiempo necesario. |
+
+Las situaciones son ejemplos de método, no capacidades especiales adicionales. El Director establece si una intervención puede realizarse, si requiere una prueba y qué Atributo y Habilidad corresponden a la tarea. Si una herramienta sólo hace posible la acción, no recibe automáticamente un segundo beneficio como Ventaja.
+
+#### Ejemplo de resolución: acceder a una posición elevada
+
+Un explorador con FUE 2 y Atletismo Entrenado (+2) necesita alcanzar una cornisa. Dispone de gancho, cuerda compatible y un punto de anclaje apto; el Director considera que la escalada es viable y exige una prueba hipotética de FUE + Atletismo contra DF 14, sin modificadores adicionales.
+
+Con dos dados que sumen 10, obtiene 10 + 2 + 2 = 14 y consigue el éxito. Con dados que sumen 9, obtiene 13 y falla. El gancho no añade por sí solo +1, +2 ni Ventaja a la prueba. La dificultad del terreno, el movimiento y las consecuencias de un fallo se resuelven mediante las reglas pertinentes.
+
+Si no hay un anclaje válido, sumar una bonificación no soluciona el problema físico. Puede buscar otra ruta o utilizar un método alternativo realmente viable. Del mismo modo, tras un intento fallido, conseguir una herramienta o cambiar el método puede modificar la situación; repetir exactamente una intervención no garantiza una nueva prueba.
+
+#### Presupuesto e inventario
+
+Supongamos que un personaje quiere preparar una expedición de reconocimiento y encuentra disponibles los artículos siguientes, a sus precios canónicos:
+
+| Artículos | Coste |
+|---|---:|
+| Gancho de escalada y palanca | 5 p |
+| Catalejo | 1 o |
+| Estuche impermeable y materiales de escritura | 7 p |
+| Caja pequeña asegurada | 5 p |
+| **Total** | **2 o 7 p** |
+
+El total equivale a 270 c. Si dispone de 3 o, tras una compra válida conserva 3 p. La cuerda, el equipo de campaña y cualquier otro artículo no incluido deben registrarse y adquirirse por separado si hacen falta. No se supone que el gancho incluya automáticamente un Kit Escalada.
+
+El equipo reutilizable se registra como objeto; los consumibles se registran en la cantidad determinada por su entrada. Por ejemplo, un repuesto médico proporciona cinco usos por 5 p. Si una intervención efectivamente consume uno de esos usos conforme a su regla, quedan cuatro. El consumo de materiales de escritura depende del uso concreto: el precio publicado no define una cantidad universal de páginas, mapas o copias.
+
+La fabricación de herramientas sigue CRAFT-03, incluyendo sus requisitos de oficio y materiales. Comprar, encontrar o fabricar una pieza no concede automáticamente Calidad superior, propiedades especiales ni una Habilidad profesional. Consultá el capítulo 19 para compra, Disponibilidad y acceso, y el capítulo 18 para fabricación.
+
 ### Kits profesionales
 
 Los Kits reúnen herramientas ordinarias para un campo de trabajo.
