@@ -6302,3 +6302,59 @@ La referencia de cinco noches no define horas exactas de combustión, radio de l
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo 490a92a7800d2837ee90f79d89610bac1272e744; nuevo b44f082951d931c26c11f81849cfbf09d5e07acd; commit 3397a5e2d2dd20d6c61f5fef326dd233c80dd4a3. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-084 cerrada; I.9 abierto. Próxima unidad RJ-085: «Estado del catálogo EQP-01», hasta antes de «Consumibles, pociones y fórmulas». Balance y maquetación definitiva pendientes.
+
+
+## RJ-085 — Estado del catálogo EQP-01
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Estado del catálogo EQP-01» hasta antes de «Consumibles, pociones y fórmulas». Texto previo íntegro; 715 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador separa objeto, unidad comercial y estado; Investigador coteja 25 nombres/precios con scripts/catalog/equipment-canonical.mjs, blob 75a78236dbb56b3dcb17e2a1cf9d49668f21f0db, y cuenta las propuestas; Creador incorpora guía y matriz de familias; Auditor impide promover perfiles o inferir precios/energía y trata cantidades con comas como unidades; Estratega preserva la autoridad de EQP-01 y delimita decisiones de diseño pendientes.
+- Contraargumento: aprobar las 75 propuestas ahora ampliaría el catálogo disponible, pero sin especificación y comprobación generaría precios y efectos arbitrarios; se mantiene la expansión como pendiente. No se afirma que una propuesta no pueda existir como elemento narrativo.
+- 13 controles locales conformes: 25 fichas, descomposición 8+15+2, coincidencia 25/25 nombres y precios en cobre, recuentos por familia, 65 mundanas, 10 especiales, 75 pendientes, 100 denominaciones, unicidad, tres lotes con coma tratados como una entrada, ejemplos especiales, conservación de texto y reversibilidad. No certifica disponibilidad, ejecución Foundry ni balance.
+- Texto incorporado:
+#### Leer el estado del catálogo
+
+EQP-01 distingue las entradas de equipo ordinario que ya tienen ficha canónica de las que aún son propuestas de diseño. No es un catálogo de todos los objetos posibles del mundo: armas, armaduras, escudos, munición y otros objetos regulados en sus apartados conservan sus propias autoridades.
+
+| Estado dentro de EQP-01 | Entradas | Tratamiento |
+|---|---:|---|
+| Herramientas y equipo de aventura aprobados | 8 | Precio y uso de la tabla correspondiente |
+| Kits profesionales aprobados | 15 | Precio y uso de su perfil; consumibles separados |
+| Suministros aprobados | 2 | Provisiones y combustible en sus unidades publicadas |
+| **Subtotal canónico** | **25** | Referencias oficiales de equipo EQP-01 |
+| Propuestas mundanas | 65 | Pendientes de precio y uso definitivo |
+| Propuestas especiales | 10 | Pendientes de perfil explícito |
+| **Subtotal pendiente** | **75** | No son fichas canónicas aprobadas |
+
+Las cien denominaciones entre ambos estados no equivalen a cien objetos comprables del catálogo vigente. La existencia de un elemento en la ficción tampoco demuestra que tenga una ficha comercial oficial.
+
+#### Orientación sobre las propuestas mundanas
+
+| Familia pendiente | Propuestas | Aspectos por definir antes de aprobar fichas |
+|---|---:|---|
+| Campamento | 12 | Unidad comercial, uso, capacidad o alcance cuando corresponda |
+| Escalada y carga | 10 | Unidad, dimensiones declaradas, compatibilidad física y uso |
+| Iluminación y señalización | 8 | Fuente, consumibles, duración o alcance cuando proceda |
+| Navegación y cartografía | 10 | Función, requisitos y límites de observación o registro |
+| Medicina e higiene | 8 | Unidad, empleo, consumos y relación con Medicina o los Kits |
+| Contenedores y acceso | 9 | Capacidad, compatibilidad, cierre y uso ordinario |
+| Herramientas | 8 | Aplicación de oficio y límites de la herramienta |
+| **Total** | **65** | Precio y uso concretos pendientes |
+
+Estas son materias de desarrollo, no estadísticas nuevas. Por ejemplo, Pitones, 10 designa una propuesta de lote y no diez entradas independientes. Lo mismo sucede con Velas, 10 y Vendas limpias, 5 usos. La cantidad indicada en el nombre debe conservarse al definir su eventual unidad comercial.
+
+Un Kit Médico y el Repuesto médico de cinco usos ya tienen precio y uso aprobados. La propuesta Vendas limpias, 5 usos no se convierte automáticamente en un repuesto de idéntico valor. De igual modo, el Gancho de escalada es una ficha aprobada, pero una propuesta de cuerda o polea no hereda su precio. Una Caja pequeña asegurada tampoco fija el precio de un Cofre pequeño por semejanza de función.
+
+#### Emplear las referencias durante la partida
+
+Para comprar equipo de EQP-01, comprobá el nombre exacto, su unidad publicada y su precio en la tabla canónica. Por ejemplo, una unidad comercial de Provisiones 7 días representa siete raciones; una unidad de Repuesto médico representa cinco usos, no cinco Kits. El precio corresponde a esa unidad comercial, y la Disponibilidad y el acceso se resuelven por separado en el capítulo 19.
+
+En una escena puede existir una cuerda, una lámpara o un recipiente ordinario sin que su presencia ratifique una propuesta comercial del catálogo. El Director aplica los requisitos físicos y reglas generales al objeto realmente presente; no debe presentar como precio o beneficio oficial un valor aún no aprobado. Tampoco incorporar al inventario una ficha propuesta como si ya hubiera sido ratificada.
+
+#### Requisitos para incorporar equipo especial
+
+Cada una de las diez propuestas especiales necesita su propio perfil compatible con las reglas aplicables. Una eventual entrada debe distinguir qué es el objeto, qué recursos y requisitos necesita, cómo se activa y qué efecto puede producir. Si depende de un material especial, Host, Módulo, Device, Energía, Caudal, Runas o Sintonización, se consultan las autoridades correspondientes de fabricación y magia. La infraestructura general no sustituye los datos específicos de la pieza.
+
+La Lámpara arcana portátil no ilumina automáticamente un radio determinado por su nombre; la Mochila de acumulador tampoco acredita una reserva de Energía, y el Kit de reparación de cristal vivo no recibe una capacidad de reparación por analogía. Estos ejemplos permanecen pendientes. La incorporación de cualquiera exige su aprobación explícita y una especificación suficiente, no un cambio de rótulo.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo b44f082951d931c26c11f81849cfbf09d5e07acd; nuevo d664f34625359f1e67d87dc3782ff562eb2dc966; commit 477d63c2f8877a6d5a28d0c545c1515de1635531. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-085 cerrada; I.9 abierto. Próxima unidad RJ-086: «Consumibles, pociones y fórmulas», hasta el siguiente encabezado de igual nivel o capítulo. Balance y maquetación definitiva pendientes.
