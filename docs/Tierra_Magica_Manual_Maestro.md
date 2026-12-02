@@ -6856,6 +6856,40 @@ Resumen:
 
 Una maniobra no causa daño salvo que una regla, el entorno o una capacidad lo indique expresamente.
 
+
+#### Elegir una maniobra durante el combate
+
+Una maniobra universal no necesita una Técnica comprada para intentarse, pero requiere una Acción disponible y un método físicamente viable. El capítulo 7 establece sus límites de Escala, oposición, márgenes y efectos. No confundas la intención de combatir con la autorización para conseguir varias consecuencias mediante una sola Acción.
+
+| Objetivo táctico | Maniobra apropiada | Pregunta clave antes de actuar |
+|---|---|---|
+| Quitarle al rival una postura estable. | Derribar | ¿Puede perder el apoyo mediante el método declarado? |
+| Abrir espacio o separar al rival de una posición. | Empujar | ¿Qué distancia y dirección permite la trayectoria y la Escala? |
+| Impedir que se aleje libremente. | Agarrar | ¿Puede el personaje sujetarlo y mantener físicamente la Presa? |
+| Separarlo de su arma u otro objeto sostenido. | Desarmar | ¿El objeto puede desprenderse y es accesible al método elegido? |
+
+Las cuatro maniobras utilizan normalmente Defensa de Maniobra, no Defensa ordinaria. Comprobá modificadores específicos, como el +2 frente a Desarmar un objeto sostenido con dos manos. La tirada utiliza un Atributo y una Habilidad coherentes con el método, sin añadir el Bono Defensivo del atacante.
+
+#### Una escena, cuatro alternativas tácticas
+
+Un combatiente Mediano protege una entrada por la que se retiran sus compañeros. Tiene Movimiento 6, FUE 3, AGI 2, Atletismo Entrenado (+2) y Armas Marciales Experta (+4). Está equipado con un arma apropiada para el método de Desarmar. Su rival Mediano tiene Defensa de Maniobra 14 y se encuentra en una posición que permite las intervenciones descritas. Todas las situaciones de abajo son alternativas independientes: el combatiente dispone de una Acción en cada una, no de cuatro en el mismo turno.
+
+**Derribar.** Si intenta quitarle el apoyo mediante fuerza directa y los dados suman 9, obtiene 9 + 3 + 2 = 14. Iguala la Defensa de Maniobra y deja al rival Derribado, sin causar daño por sí mismo. Si ese rival tiene Movimiento 6 y decide levantarse en su turno, consume normalmente 2 puntos y conserva 4. No queda Incapacitado ni pierde su Acción automáticamente.
+
+**Empujar.** Si necesita despejar la entrada y los dados suman 14, obtiene 19 frente a Defensa de Maniobra 14: margen 5, éxito Claro. Desplaza al rival Mediano 2 espacios por una trayectoria válida. Si se tratara en cambio de un objetivo Grande, con la misma Defensa de Maniobra hipotética y una interacción posible, el desplazamiento se reduce a 1 espacio. Un obstáculo sólido puede detener el recorrido; la maniobra no añade daño por la distancia que no se completó. Si el objetivo pierde una superficie de apoyo y cae, consultá el capítulo 10.
+
+**Agarrar.** Si intenta retener al rival y obtiene dados que suman 10, su total 15 supera la Defensa de Maniobra 14. Con una extremidad apropiada y una Presa viable, deja al objetivo Agarrado y registra DF de Presa 11 + 3 + 1 = 15. Usa el bono reducido de Atletismo, no +2 ni el total de la tirada inicial como método de cálculo. Si el rival, con AGI 3 y Acrobacia Entrenada (+2), dedica su Acción a escapar mediante un método viable, necesitará que los dados sumen al menos 10 para igualar esa DF. El agarre no le impide automáticamente toda otra acción físicamente posible ni causa daño periódico.
+
+**Desarmar.** Si el rival sostiene con dos manos un arma separable y el combatiente intenta desviarla mediante su arma y AGI, la Defensa de Maniobra aplicable al intento es 14 + 2 = 16. Con dados que suman 15, obtiene 15 + 2 + 4 = 21: margen 5, éxito Claro. Puede hacer caer el objeto en un espacio adyacente válido dentro de su alcance. No lo toma automáticamente ni obtiene un ataque gratuito; apoderarse del objeto mediante la maniobra exige un éxito Dominante, una mano libre y posibilidad física.
+
+#### Qué registrar después de la maniobra
+
+Anotá la Acción gastada, el resultado concreto, el estado y la posición finales; para Agarrar, también la DF de Presa y quién mantiene el agarre. Las consecuencias posteriores respetan los capítulos correspondientes. Un arma caída accesible puede recogerse normalmente con 2 puntos de Movimiento; una criatura Derribada puede levantarse con su propio Movimiento; una criatura Agarrada necesita cumplir las condiciones de liberación.
+
+Una capacidad como Cuerpo de Piedra, Enraizar o Potencia Sobrenatural puede modificar la interacción funcional de Escala o una defensa específica según su regla. No sustituyas esas condiciones por un bono general a todas las maniobras.
+
+Si la maniobra falla, no recuperás la Acción ni ganás un segundo intento por cambiar el nombre de la Habilidad. Si tiene éxito, aplica únicamente el resultado previsto. Para dañar, controlar o desplazar adicionalmente al enemigo se necesita la autorización de otra regla, capacidad o consecuencia pertinente del entorno.
+
 ### Intimidar o Amenazar en combate
 
 **Amenazar** describe la intención. **Intimidación** es la Habilidad usada para imponer presión mediante miedo, coerción o una consecuencia creíble.
