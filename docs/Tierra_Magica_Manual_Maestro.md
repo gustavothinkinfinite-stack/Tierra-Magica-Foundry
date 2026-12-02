@@ -17505,6 +17505,14 @@ Aurea no concede por defecto inmunidad al fuego, curación ilimitada, resurrecci
 
 Los milagros, Vínculos específicos, consecuencias de juramentos y demás efectos sobrenaturales concretos permanecen abiertos hasta su desarrollo mecánico.
 
+### Aurea en una historia de campaña
+
+El Primer Reencendido expresa la continuidad de una comunidad que decide sostenerse. Las Llamas Domésticas, Casas de la Llama y Guardianes de la Llama son distintas formas de participar en esa tradición y no exigen que todo fiel pertenezca a una organización sacerdotal.
+
+**Situación ilustrativa — un refugio durante una crisis.** Los habitantes de un barrio organizan el alojamiento de personas desplazadas, distribuyen provisiones y protegen a quienes necesitan ayuda. Alguien acepta un compromiso de custodia. El desafío puede consistir en establecer sus límites y mantenerlo ante circunstancias difíciles. El juramento no convierte el refugio en una posesión sobre sus huéspedes ni garantiza recursos ilimitados. Fracasar pese al esfuerzo genuino tampoco equivale a abandonarlo deliberadamente.
+
+El cuidado comunitario de Aurea puede coincidir con la responsabilidad moral de Ilyr y la preservación de los ciclos vivos de Eïra sin que esas deidades sean equivalentes. Ni los juramentos ni los refugios conceden poderes por sí mismos. La naturaleza exacta de la catástrofe del Primer Reencendido permanece abierta.
+
 ## 34. Nemor, el Guardián
 
 **Nemor, el Guardián** es una de las Cinco Luminarias, Dioses Menores reales surgidos después de los siete Primordiales.
@@ -17713,6 +17721,14 @@ Un Vínculo con Nemor no permite automáticamente convocar muertos, conocer toda
 
 Los milagros, Vínculos específicos, ritos sobrenaturales y demás efectos mecánicos permanecen abiertos hasta su desarrollo posterior.
 
+### Nemor en una historia de campaña
+
+La Primera Piedra de Memoria expresa la conservación de una existencia frente al borrado deliberado. Nemor atiende la relación de los vivos con los muertos, no el destino de las almas.
+
+**Situación ilustrativa — nombres que faltan en un registro.** Después de un accidente, varias familias intentan identificar a quienes no regresaron. Los personajes pueden contrastar testimonios y listas de pasajeros, custodiar restos cuando existan y preservar el recuerdo de los desaparecidos. Un registro incompleto no demuestra intención de borrar una historia; una inscripción tampoco prueba que alguien haya muerto o que exista un alma retenida.
+
+La investigación documental puede involucrar las tradiciones de Oria; la custodia del tránsito, las de Vaelun; la privacidad de los datos, las de Selene. Preservar un nombre no exige divulgar todos los detalles de su vida ni impedir su tránsito. Si aparece un No Muerto consciente cuya muerte ya fue registrada, las consecuencias sobre herencia, propiedad o ciudadanía se resuelven en su contexto, pues no existe una solución universal ratificada.
+
 ## 35. Oria, la Balanza
 
 **Oria, la Balanza** es una de las Cinco Luminarias, Dioses Menores reales surgidos después de los siete Primordiales.
@@ -17920,6 +17936,14 @@ Estos ámbitos no conceden capacidades mecánicas por sí mismos.
 Un Vínculo con Oria no proporciona automáticamente detección universal de mentiras, lectura de intenciones, conocimiento perfecto de toda ley, compulsión a obedecer contratos ni creación de obligaciones sobrenaturales sin consentimiento.
 
 Los milagros, Vínculos específicos, ritos contractuales y demás efectos mecánicos permanecen abiertos hasta desarrollo posterior.
+
+### Oria en una historia de campaña
+
+La Medida Acordada inspira preguntas concretas: qué entrega cada parte, qué recibe, qué se registró y qué ocurre si las condiciones cambian. El Primer Acuerdo Registrado no fija un contrato universal para Edria.
+
+**Situación ilustrativa — una reclamación de transporte.** Una carga asegurada no llega a destino. El comprador, transportista y asegurador poseen documentos aparentemente incompatibles. Los personajes pueden contrastar versiones, fechas, términos y hechos, investigar posibles alteraciones y distinguir lo prometido de lo esperado. La existencia de un contrato firmado no demuestra que sus términos sean justos ni que todas las partes hayan consentido libremente.
+
+Vael aporta la perspectiva del viaje incierto; Ilyr, la responsabilidad moral; Selene, los límites de acceso a información reservada. Ni la Concordia ni las instituciones mercantiles civiles se convierten por ello en organizaciones religiosas. El conflicto utiliza las Habilidades y reglas comerciales vigentes, no una detección automática de fraude ni una compulsión sobrenatural derivada de la devoción.
 
 ## 36. Vael, el Navegante
 
@@ -18133,6 +18157,14 @@ Estos ámbitos no conceden capacidades mecánicas por sí mismos.
 Un Vínculo con Vael no permite automáticamente conocer la ruta correcta, predecir el futuro, ignorar tormentas, teletransportarse sin límites, manipular la fortuna de manera universal ni saber qué existe más allá de un territorio desconocido.
 
 Los milagros, Vínculos específicos, ritos de viaje y efectos relacionados con fortuna permanecen abiertos hasta su desarrollo posterior.
+
+### Vael en una historia de campaña
+
+La Ley del Camino comprende costumbres de auxilio, señales y refugios importantes para quienes dependen de lo que otros viajeros dejaron atrás. No constituye un código jurídico universal.
+
+**Situación ilustrativa — una ruta que dejó de existir.** Una expedición encuentra un paso alterado y una señal antigua que ya no describe el terreno. Puede buscar una alternativa, advertir a quienes vengan después o regresar antes de comprometer sus provisiones. La decisión prudente puede ser no continuar. La incertidumbre no autoriza a ignorar terreno, tiempo, monturas, combustible, instrumental o capacidad de carga.
+
+Aster expresa la posibilidad de escoger otro rumbo; Vael, la incertidumbre y transformación del trayecto. Los capítulos 6 y 22 establecen los procedimientos de viaje, Manejo y Pilotaje. La devoción no concede mapas correctos, éxito garantizado ni información no obtenida. El descubrimiento de la Primera Ruta Perdida y las incógnitas de la Crisis de Nacre conservan su estado abierto.
 
 ## 37. Selene, la Velada
 
@@ -18398,6 +18430,14 @@ Un Vínculo con Selene no permite automáticamente detectar mentiras, leer pensa
 
 Los milagros, Vínculos específicos, ritos oníricos, capacidades de custodia y efectos relacionados con Umbrales permanecen abiertos hasta su desarrollo posterior.
 
+### Selene en una historia de campaña
+
+El Velo permite distinguir la búsqueda de conocimiento de la decisión de divulgarlo. Custodiar información no justifica ocultar indefinidamente una transgresión; revelar algo tampoco exige hacerlo público indiscriminadamente.
+
+**Situación ilustrativa — un expediente de acceso limitado.** Una investigación sobre una anomalía contiene observaciones útiles y un procedimiento cuya reproducción puede poner a otros en peligro. Los personajes examinan qué datos permiten advertir del riesgo y quién necesita conocer el método completo. Un testimonio onírico coincidente con otros relatos puede ser una pista, pero no demuestra por sí solo profecía, contacto planar ni intervención divina.
+
+Oria ofrece criterios de registro y responsabilidad; Selene plantea límites de conocimiento y revelación responsable. Vaelun custodia el tránsito de las almas, no toda frontera entre mundos. Las reglas de percepción, investigación, ilusión y magia se aplican según corresponda, sin acceso automático a secretos. La Primera Veladura y el Problema de los Umbrales mantienen sus incógnitas.
+
 ## 38. Relaciones del Panteón y límites de canon
 
 Los siete Primordiales y las cinco Luminarias forman los **Doce del Panteón Central canónico conocido**.
@@ -18427,6 +18467,30 @@ Las deidades pueden actuar como **Fuente Divina** para personajes con un Víncul
 La construcción, geometría, color, variantes, pruebas y activos maestros se rigen por el **Estándar Universal de Símbolos Canónicos** del registro técnico. Esta corrección sincroniza un resumen editorial desactualizado con fichas y menciones canónicas ya existentes; **no aprueba símbolos nuevos**. Sigue pendiente una auditoría de coherencia conjunta de los Doce del Panteón Central, sin suponer que los siete Primordiales ya posean símbolos religiosos completos.
 
 Permanecen abiertos para desarrollo futuro los elementos que el canon vigente mantiene expresamente sin fijar: avatares y manifestaciones no definidas, estructuras universales de culto, calendarios exactos de festividades, milagros detallados, Vínculos Divinos específicos, planos, destino último de las almas, Archidemonios concretos, mecánicas completas de corrupción/posesión/Necromancia y numerosos paquetes jugables de pueblos primordiales. El Manual Maestro no rellena esos huecos por inferencia.
+
+### Consultar el Panteón en una escena
+
+Una situación puede relacionarse con varias deidades sin asumir que son una sola, que exista una jerarquía entre ellas o que sus cultos deban cooperar.
+
+| Situación | Distinciones relevantes |
+|---|---|
+| Reconstrucción de una comunidad | Eïra: continuidad de la Vida; Khorun: materia y obra; Aurea: cuidado y hogar. |
+| Protección y justicia | Ilyr: responsabilidad moral; Aurea: compromiso de cuidado; Oria: ley y acuerdos; Varkor: oposición y resistencia. |
+| Muerte y recuerdo | Eïra: ciclo natural; Vaelun: tránsito; Nemor: memoria y restos; Nereth: apropiación profanatoria. |
+| Viaje y descubrimiento | Aster: elección de caminos; Vael: incertidumbre del recorrido; Oria: obligaciones ante el riesgo; Selene: límites de la percepción. |
+| Conocimiento y secretos | Oria: conservación y contraste del registro; Selene: custodia y revelación; Aster: posibilidad de buscar y comprender. |
+
+La existencia real de los Doce no garantiza la interpretación correcta de sus fieles. Los casos ilustrativos de estos capítulos permiten al Director utilizar las tradiciones como contexto para las decisiones de los personajes sin introducir dogmas, hechos históricos ni poderes nuevos.
+
+#### Símbolos y límites de desarrollo
+
+Los cinco símbolos completos de las Luminarias deben reproducirse conforme a sus fichas y al Estándar Universal de Símbolos Canónicos. No se rediseñan por analogía ni se considera aprobada la iconografía de todos los Doce por disponer de cinco fichas cerradas. La revisión visual conjunta sigue siendo una tarea específica de producción.
+
+Los acontecimientos confirmados, las interpretaciones religiosas y las cuestiones expresamente abiertas son categorías diferentes. La pertenencia a un culto no equivale a un Vínculo Divino, y una representación visual no concede un Perfil mecánico.
+
+### Del Panteón al mundo habitado
+
+Con este capítulo termina la Parte I. La Parte II presenta la historia, el presente de Edria, sus ciudades, instituciones, sociedades y conflictos. La cosmología explica el contexto de distintas creencias sin determinar automáticamente leyes, culturas, profesiones o conductas de sus habitantes.
 
 ---
 

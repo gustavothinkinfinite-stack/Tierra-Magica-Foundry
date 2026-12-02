@@ -7589,3 +7589,97 @@ La muerte natural pertenece también al ciclo de Eïra; la apropiación profanat
 
 
 - Estado: RJ-101 cerrada editorialmente. Próximo bloque acelerado propuesto RJ-102: I.33 a I.38, las Cinco Luminarias y las relaciones del Panteón y límites de canon. Sin cambios de mecánicas, canon, perfiles, Foundry, anexos ni maquetación.
+
+
+## RJ-102 — Cinco Luminarias y relaciones del Panteón; cierre de I.33 a I.38
+
+- Fecha: 2026-12-02 (Argentina). Modo acelerado. Alcance exclusivo I.33–I.38, antes de la Parte II. Seis inserciones, 1145 unidades separadas por espacios (incluidos marcadores Markdown). Se conserva íntegro el contenido anterior.
+- Consejo (cinco perspectivas internas): Interrogador, separar dominios, tradición y poder mecánico; Investigador, contrastar los cinco relatos religiosos, límites y cinco identificadores de símbolos con el registro técnico; Creador, incorporar cinco situaciones ilustrativas y mapa de relaciones; Auditor, impedir identificación de dioses por dominios comunes, poderes gratuitos y modificaciones de símbolo o incógnitas; Estratega, cerrar la Parte I y pasar al canon del mundo.
+- Contraargumento: resolver orígenes metafísicos, calendarios, cultos universales o milagros no ratificados introduciría canon no autorizado. No se modifica ninguno de los cinco símbolos ni se declara completa la iconografía de los Doce.
+- Ocho comprobaciones locales conformes: reversión exacta de las inserciones, unicidad, conservación fuera de alcance, seis capítulos, preservación de los cinco capítulos completos de cada Luminaria, coincidencia de los cinco identificadores con docs/visual/SIMBOLOS_CANONICOS.md, secuencia completa de la Parte I (capítulo introductorio 0 y capítulos 1–38) y separador antes de la Parte II. Blob anterior 1f738ddcd14b8843e7f32108fd6003196b43ecef; nuevo ee3ee44fccc49f033fbc5a18df8f4a79915fcd81. El cambio se prepara en un commit conjunto de Manual y Registro mediante avance fast-forward con cabeza esperada; la lectura posterior de ambos archivos verificará su integración.
+- Texto incorporado:
+
+#### I.33
+
+### Aurea en una historia de campaña
+
+El Primer Reencendido expresa la continuidad de una comunidad que decide sostenerse. Las Llamas Domésticas, Casas de la Llama y Guardianes de la Llama son distintas formas de participar en esa tradición y no exigen que todo fiel pertenezca a una organización sacerdotal.
+
+**Situación ilustrativa — un refugio durante una crisis.** Los habitantes de un barrio organizan el alojamiento de personas desplazadas, distribuyen provisiones y protegen a quienes necesitan ayuda. Alguien acepta un compromiso de custodia. El desafío puede consistir en establecer sus límites y mantenerlo ante circunstancias difíciles. El juramento no convierte el refugio en una posesión sobre sus huéspedes ni garantiza recursos ilimitados. Fracasar pese al esfuerzo genuino tampoco equivale a abandonarlo deliberadamente.
+
+El cuidado comunitario de Aurea puede coincidir con la responsabilidad moral de Ilyr y la preservación de los ciclos vivos de Eïra sin que esas deidades sean equivalentes. Ni los juramentos ni los refugios conceden poderes por sí mismos. La naturaleza exacta de la catástrofe del Primer Reencendido permanece abierta.
+
+
+#### I.34
+
+### Nemor en una historia de campaña
+
+La Primera Piedra de Memoria expresa la conservación de una existencia frente al borrado deliberado. Nemor atiende la relación de los vivos con los muertos, no el destino de las almas.
+
+**Situación ilustrativa — nombres que faltan en un registro.** Después de un accidente, varias familias intentan identificar a quienes no regresaron. Los personajes pueden contrastar testimonios y listas de pasajeros, custodiar restos cuando existan y preservar el recuerdo de los desaparecidos. Un registro incompleto no demuestra intención de borrar una historia; una inscripción tampoco prueba que alguien haya muerto o que exista un alma retenida.
+
+La investigación documental puede involucrar las tradiciones de Oria; la custodia del tránsito, las de Vaelun; la privacidad de los datos, las de Selene. Preservar un nombre no exige divulgar todos los detalles de su vida ni impedir su tránsito. Si aparece un No Muerto consciente cuya muerte ya fue registrada, las consecuencias sobre herencia, propiedad o ciudadanía se resuelven en su contexto, pues no existe una solución universal ratificada.
+
+
+#### I.35
+
+### Oria en una historia de campaña
+
+La Medida Acordada inspira preguntas concretas: qué entrega cada parte, qué recibe, qué se registró y qué ocurre si las condiciones cambian. El Primer Acuerdo Registrado no fija un contrato universal para Edria.
+
+**Situación ilustrativa — una reclamación de transporte.** Una carga asegurada no llega a destino. El comprador, transportista y asegurador poseen documentos aparentemente incompatibles. Los personajes pueden contrastar versiones, fechas, términos y hechos, investigar posibles alteraciones y distinguir lo prometido de lo esperado. La existencia de un contrato firmado no demuestra que sus términos sean justos ni que todas las partes hayan consentido libremente.
+
+Vael aporta la perspectiva del viaje incierto; Ilyr, la responsabilidad moral; Selene, los límites de acceso a información reservada. Ni la Concordia ni las instituciones mercantiles civiles se convierten por ello en organizaciones religiosas. El conflicto utiliza las Habilidades y reglas comerciales vigentes, no una detección automática de fraude ni una compulsión sobrenatural derivada de la devoción.
+
+
+#### I.36
+
+### Vael en una historia de campaña
+
+La Ley del Camino comprende costumbres de auxilio, señales y refugios importantes para quienes dependen de lo que otros viajeros dejaron atrás. No constituye un código jurídico universal.
+
+**Situación ilustrativa — una ruta que dejó de existir.** Una expedición encuentra un paso alterado y una señal antigua que ya no describe el terreno. Puede buscar una alternativa, advertir a quienes vengan después o regresar antes de comprometer sus provisiones. La decisión prudente puede ser no continuar. La incertidumbre no autoriza a ignorar terreno, tiempo, monturas, combustible, instrumental o capacidad de carga.
+
+Aster expresa la posibilidad de escoger otro rumbo; Vael, la incertidumbre y transformación del trayecto. Los capítulos 6 y 22 establecen los procedimientos de viaje, Manejo y Pilotaje. La devoción no concede mapas correctos, éxito garantizado ni información no obtenida. El descubrimiento de la Primera Ruta Perdida y las incógnitas de la Crisis de Nacre conservan su estado abierto.
+
+
+#### I.37
+
+### Selene en una historia de campaña
+
+El Velo permite distinguir la búsqueda de conocimiento de la decisión de divulgarlo. Custodiar información no justifica ocultar indefinidamente una transgresión; revelar algo tampoco exige hacerlo público indiscriminadamente.
+
+**Situación ilustrativa — un expediente de acceso limitado.** Una investigación sobre una anomalía contiene observaciones útiles y un procedimiento cuya reproducción puede poner a otros en peligro. Los personajes examinan qué datos permiten advertir del riesgo y quién necesita conocer el método completo. Un testimonio onírico coincidente con otros relatos puede ser una pista, pero no demuestra por sí solo profecía, contacto planar ni intervención divina.
+
+Oria ofrece criterios de registro y responsabilidad; Selene plantea límites de conocimiento y revelación responsable. Vaelun custodia el tránsito de las almas, no toda frontera entre mundos. Las reglas de percepción, investigación, ilusión y magia se aplican según corresponda, sin acceso automático a secretos. La Primera Veladura y el Problema de los Umbrales mantienen sus incógnitas.
+
+
+#### I.38
+
+### Consultar el Panteón en una escena
+
+Una situación puede relacionarse con varias deidades sin asumir que son una sola, que exista una jerarquía entre ellas o que sus cultos deban cooperar.
+
+| Situación | Distinciones relevantes |
+|---|---|
+| Reconstrucción de una comunidad | Eïra: continuidad de la Vida; Khorun: materia y obra; Aurea: cuidado y hogar. |
+| Protección y justicia | Ilyr: responsabilidad moral; Aurea: compromiso de cuidado; Oria: ley y acuerdos; Varkor: oposición y resistencia. |
+| Muerte y recuerdo | Eïra: ciclo natural; Vaelun: tránsito; Nemor: memoria y restos; Nereth: apropiación profanatoria. |
+| Viaje y descubrimiento | Aster: elección de caminos; Vael: incertidumbre del recorrido; Oria: obligaciones ante el riesgo; Selene: límites de la percepción. |
+| Conocimiento y secretos | Oria: conservación y contraste del registro; Selene: custodia y revelación; Aster: posibilidad de buscar y comprender. |
+
+La existencia real de los Doce no garantiza la interpretación correcta de sus fieles. Los casos ilustrativos de estos capítulos permiten al Director utilizar las tradiciones como contexto para las decisiones de los personajes sin introducir dogmas, hechos históricos ni poderes nuevos.
+
+#### Símbolos y límites de desarrollo
+
+Los cinco símbolos completos de las Luminarias deben reproducirse conforme a sus fichas y al Estándar Universal de Símbolos Canónicos. No se rediseñan por analogía ni se considera aprobada la iconografía de todos los Doce por disponer de cinco fichas cerradas. La revisión visual conjunta sigue siendo una tarea específica de producción.
+
+Los acontecimientos confirmados, las interpretaciones religiosas y las cuestiones expresamente abiertas son categorías diferentes. La pertenencia a un culto no equivale a un Vínculo Divino, y una representación visual no concede un Perfil mecánico.
+
+### Del Panteón al mundo habitado
+
+Con este capítulo termina la Parte I. La Parte II presenta la historia, el presente de Edria, sus ciudades, instituciones, sociedades y conflictos. La cosmología explica el contexto de distintas creencias sin determinar automáticamente leyes, culturas, profesiones o conductas de sus habitantes.
+
+
+
+- Estado: RJ-102 cierra editorialmente I.33–I.38 y concluye esta pasada de revisión de la Parte I (capítulos 1–38 más introducción 0). Próximo bloque acelerado propuesto RJ-103: II.1 «Los pilares canónicos», II.2 «Historia de Tierra Mágica» y II.3 «La edad moderna y la Concordia». Sin modificaciones de canon, símbolos, reglas, perfiles, Foundry, anexos ni maquetación definitiva. Balance empírico y producción visual pendientes.
