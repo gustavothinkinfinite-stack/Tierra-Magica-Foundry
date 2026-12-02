@@ -7806,6 +7806,44 @@ Las variantes regionales mantienen su procedencia como dato de catálogo, pero l
 
 **Estado de expansión no canónica.** Permanecen fuera del Compendio **44 propuestas**: 7 Armas Ligeras arrojadizas que requieren separar modo de ataque y Habilidad; 10 armas de varios cañones o dispersión; 2 armas que necesitan un Perfil de Material explícito; y 25 armas arcano-industriales que necesitan un Perfil explícito de Host/Módulo/Device/arma vinculada. CRAFT-13 ya cerró la infraestructura de Materiales, fabricación y Energía, pero no autoriza inferir esos perfiles por el nombre.
 
+#### Cómo utilizar el catálogo ampliado
+
+El catálogo permite elegir una identidad concreta para el arma sin tener que aprender un perfil mecánico nuevo para cada denominación. Las 171 variantes se distribuyen entre 20 de los 29 perfiles de referencia. Los nueve perfiles restantes (Cadena corta de combate, Látigo, Látigo reforzado, Honda, Honda de guerra, Fustíbalo, Azagaya, Jabalina y Jabalina pesada) siguen siendo canónicos aunque esta lista no les asigne variantes.
+
+| Grupo de consulta del catálogo | Perfiles de referencia con variantes | Variantes |
+|---|---|---:|
+| Armas compactas y manejables | Daga, Espada corta, Sable | 35 |
+| Armas marciales y lanza | Espada larga, Hacha, Maza, Martillo de guerra, Lanza | 53 |
+| Armamento pesado y alabarda | Mandoble, Gran hacha, Gran martillo, Alabarda | 32 |
+| Arcos y ballestas | Arco corto, Arco largo, Ballesta, Ballesta pesada | 23 |
+| Armas de fuego | Pistola temprana, Pistola repetidora, Rifle temprano, Rifle repetidor | 28 |
+| **Total** | **20 perfiles de referencia** | **171** |
+
+Estas agrupaciones son únicamente una ayuda para consultar la lista anterior. No determinan Habilidades, requisitos o compatibilidades por sí solas. El conjunto comprende 200 denominaciones aprobadas (29 perfiles de referencia y 171 variantes), no 200 configuraciones mecánicas distintas.
+
+**Procedimiento de consulta.** Buscá el nombre exacto del arma en la lista, identificá el perfil que encabeza su grupo y utilizá la ficha completa de ese perfil. Anotá en la ficha del personaje tanto la denominación elegida como su referencia mecánica cuando resulte útil. Comprobá por separado los requisitos de uso, disponibilidad, munición, estado y mejoras que realmente posea ese ejemplar.
+
+#### Ejemplos de equivalencia
+
+| Variante elegida | Perfil de referencia | Daño base | Pen | Precio | Propiedades principales heredadas |
+|---|---|---:|---:|---|---|
+| Daga de abordaje | Daga | 3 | 0 | 6 p | Ligera, Ocultable |
+| Garrote corto | Espada corta | 4 | 0 | 1 o | Ligera |
+| Pica larga | Alabarda | 7 | 1 | 3 o | Alcance, Pesada, 2 manos |
+| Ballesta de mano | Ballesta | 6 | 1 | 3 o | Recarga 1 |
+| Revólver pesado | Pistola repetidora | 6 | 1 | 35 o | Repetición |
+| Rifle de palanca | Rifle repetidor | 7 | 2 | 45 o | Repetición, 2 manos |
+
+La tabla ilustra campos de los perfiles, no sustituye sus especificaciones completas. Por ejemplo, una Pica larga conserva FUE mínima 2 y no obtiene distancia adicional por llamarse larga. Una Ballesta de mano conserva la Recarga 1 de Ballesta y no adquiere una regla de ocultación por su nombre. Un Revólver pesado no pasa a utilizar Armas Pesadas ni aumenta su Daño por esa denominación.
+
+Dos personajes que usen una Daga y una Daga de abordaje con idénticos Atributos, Habilidad, condiciones y mejoras obtienen los mismos valores mecánicos. Si ambos poseen FUE 2, el daño bruto ordinario es 3 + 2 = 5 para cada arma; contra Protección 2, Pen 0 y sin otras mitigaciones, cada impacto causa 3. Elegir la variante no concede una segunda arma ni una segunda aplicación de sus propiedades.
+
+#### Procedencia, mejoras y propuestas
+
+Una variante puede tener un aspecto, historia o procedencia propios sin recibir efectos adicionales. Las diferencias mecánicas entre ejemplares deben proceder de una regla expresa, como una mejora de fabricación realmente incorporada, y aplicarse con sus costes y límites correspondientes. La mera elección de una denominación no prueba que exista esa mejora, un material especial, una reserva de Energía o una licencia comercial.
+
+Una propuesta no aprobada no se incorpora al catálogo por parecido histórico o semejanza visual. Las 44 propuestas señaladas arriba mantienen su estado separado: contar 7 + 10 + 2 + 25 permite identificar el total pendiente, pero no convierte sus nombres en perfiles disponibles. Una eventual incorporación exige definir y ratificar lo que falte antes de utilizarla como arma nueva del catálogo.
+
 ### Munición y Recarga
 
 Un ataque con un arma que utiliza munición consume normalmente **1 unidad de munición** cuando el disparo se realiza, acierte o falle.
