@@ -5175,3 +5175,51 @@ Un adversario puede decidir negociar, replegarse o rendirse de forma coherente c
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo b7440b2eaa4a7dd7733b7f86719e62473ea8e453; nuevo c0bed1d8d397cf0421273516c7824189ac6a9985; commit 765382bb07cca4f3ec1b43e4170a05205310345d. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-062 cerrada; I.8 abierto. Próxima unidad RJ-063: «Técnicas ofensivas y defensivas frecuentes», hasta antes de «Magia durante el combate». Balance y maquetación definitiva pendientes.
+
+
+## RJ-063 — Técnicas ofensivas y defensivas frecuentes
+
+- Fecha: 2026-12-01. Alcance exclusivo: «Técnicas ofensivas y defensivas frecuentes» hasta antes de «Magia durante el combate». Texto previo íntegro; añadidas aproximadamente 769 unidades por espacios incluyendo Markdown.
+- Consejo: Interrogador diferencia modificadores, intervenciones múltiples, disparadores y costes; Investigador coteja capítulos 8, 9, 13 y CRAFT-04; Creador desarrolla comparativas y ejemplos; Auditor comprueba daño, Penetración, resolución individual, no duplicación de modificadores y mínimo de Recarga; Estratega mantiene capítulo 13 como catálogo de referencia. Contraargumento: ejemplos podrían sugerir combinación irrestricta de Técnicas o Acciones adicionales; se presentan alternativas independientes y requisitos expresos.
+- Diecinueve comprobaciones aritméticas seleccionadas: comparación de ataque ordinario/Golpe Potente/Estocada, Combate Dual y Barrido, daño tras Protección y piso de Recarga 1. No son pruebas empíricas de balance.
+- Texto incorporado:
+
+#### Elegir una Técnica y comprobar sus requisitos
+
+La tabla anterior resume el uso durante el combate; el capítulo 13 contiene el catálogo de Técnicas, sus grados, costes en PD y requisitos. Tener una Habilidad de armas no equivale a poseer todas las Técnicas asociadas. Antes de declarar una Técnica, verificá que esté adquirida, que el arma y el método sean compatibles y que tengas los recursos necesarios.
+
+| Tipo de intervención | Ejemplos | Qué modifica |
+|---|---|---|
+| Modificar un ataque | Golpe Potente, Estocada Perforante | Valores del ataque concreto y sus consecuencias si impacta. |
+| Resolver varias intervenciones autorizadas en una Acción | Combate Dual, Barrido | Número de ataques o de objetivos según la Técnica, sin crear Acciones adicionales. |
+| Responder a un disparador | Parada, Contraataque, Intercepción, Recibir Carga, Contramagia | La respuesta concreta y su economía de Reacción. |
+| Cambiar momento o coste | Tirador Preparado, Recarga Experta | Cuándo se realiza el disparo o cuántas Acciones requiere la Recarga. |
+
+#### Golpe Potente y Estocada Perforante
+
+Un combatiente hipotético con FUE 2, Armas Marciales Entrenada (+2) y espada larga tiene bono de ataque +4, daño bruto 7 (base 5 + FUE 2) y Penetración 0. Supongamos que el arma, el método, la posición y las Técnicas adquiridas permiten las alternativas siguientes, y que el rival tiene Defensa 14 y Protección 4 aplicable, sin otras mitigaciones.
+
+| Alternativa independiente, declarada antes de tirar | Total con dados que suman 12 | Daño bruto / Penetración | Daño tras Protección |
+|---|---:|---|---:|
+| Ataque ordinario | 16 | 7 / 0 | 3 |
+| Golpe Potente | 14 | 9 / 0 | 5 |
+| Estocada Perforante | 15 | 6 / 2 | 4 |
+
+En los tres casos se alcanza la Defensa. Si los dados sumaran 11, los totales serían 15, 13 y 14 respectivamente: Golpe Potente fallaría y no causaría su daño adicional. Estocada Perforante mejora la Penetración, no reduce Resistencia al tipo de daño. Estas alternativas muestran decisiones diferentes, no una autorización para acumular modificaciones sin comprobar la compatibilidad expresa.
+
+#### Combate Dual y Barrido
+
+**Combate Dual.** Una combatiente posee la Técnica, dos espadas cortas compatibles y ambas manos disponibles. Con AGI 3, FUE 2 y Armas Ligeras Entrenada (+2), su bono ordinario de ataque es +5 y el daño bruto de cada espada es 6 (4 + 2). La Técnica utiliza una Acción y resuelve dos ataques separados con -2 a cada uno, dejando bono +3. Contra un rival hipotético de Defensa 14 y Protección 1, los dados del primer ataque suman 10 y los del segundo 11: los totales son 13 y 14. El primero falla y el segundo causa 5 de daño tras Protección, sin otras mitigaciones. Un modificador de ataque completo, cuando sea compatible con Combate Dual, se aplica sólo a uno de los ataques; no se duplica automáticamente en ambos.
+
+**Barrido.** El combatiente de espada larga del ejemplo anterior posee Barrido y tiene dos objetivos adyacentes válidos para su arma. Su bono ordinario +4 pasa a +2. Con dados que sumen 13 obtiene un único total 15, que se compara por separado con Defensa 14 del primer objetivo y Defensa 15 del segundo. Ambos impactos se resuelven individualmente: con Protección 1 y 3, respectivamente, reciben 6 y 4 de daño tras Protección si no existen otras mitigaciones. Con dados que sumaran 12 obtendría 14: alcanzaría al primero, no al segundo. Barrido no es un ataque de área universal, no selecciona objetivos adicionales por proximidad y no suma el daño de ambos sobre una sola criatura.
+
+#### Economía de recursos y respuestas
+
+Recarga Experta reduce el coste en una Acción: una Ballesta pesada con Recarga 2 pasa a requerir una Acción de Recarga. CRAFT-04 permite además Mecanismo de recarga refinado en armas compatibles con Recarga 2+, pero la combinación de estas fuentes conserva el mínimo de una Acción de Recarga. No permite disparar y recargar gratuitamente ni ignora munición, manos o estado del arma.
+
+Para las Técnicas reactivas, consultá las reglas de Reacciones de combate de este capítulo. Contraataque forma parte de la misma Reacción de Parada exitosa; Recibir Carga exige su propio disparador y arma de Alcance; Intercepción exige trayectoria posible y no interviene contra áreas; Contramagia exige compatibilidad sin garantizar cancelación. Tirador Preparado requiere además la Acción previa de Preparar.
+
+Antes de cerrar la resolución, anotá qué Técnica se empleó, qué recursos consumió, qué ataques u objetivos fueron afectados y qué consecuencias se aplicaron. Comprar una Técnica o llevar equipo compatible no concede por sí solo economía adicional.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo c0bed1d8d397cf0421273516c7824189ac6a9985; nuevo f1b224ce670738fa5969eac77269c6ffdf18778e; commit 71c03edd0610e630d8599aaea94f759897cb742e. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-063 cerrada; I.8 abierto. Próxima unidad RJ-064: «Magia durante el combate», hasta el siguiente apartado de igual nivel. Balance y maquetación definitiva pendientes.
