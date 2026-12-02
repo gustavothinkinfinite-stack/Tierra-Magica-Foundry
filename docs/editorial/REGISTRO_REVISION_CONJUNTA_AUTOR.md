@@ -5223,3 +5223,65 @@ Antes de cerrar la resolución, anotá qué Técnica se empleó, qué recursos c
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo c0bed1d8d397cf0421273516c7824189ac6a9985; nuevo f1b224ce670738fa5969eac77269c6ffdf18778e; commit 71c03edd0610e630d8599aaea94f759897cb742e. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-063 cerrada; I.8 abierto. Próxima unidad RJ-064: «Magia durante el combate», hasta el siguiente apartado de igual nivel. Balance y maquetación definitiva pendientes.
+
+
+## RJ-064 — Magia durante el combate
+
+- Fecha: 2026-12-01. Alcance exclusivo: «Magia durante el combate» hasta antes de «Primeros Auxilios, fórmulas, dispositivos y Familiares». Texto previo íntegro; añadidas aproximadamente 796 unidades por espacios incluyendo Markdown.
+- Consejo: Interrogador distingue Método, activación y oposición; Investigador coteja capítulos 8, 11, 12 y 13; Creador desarrolla ejemplos de validación, costes, área y Sostenimiento; Auditor comprueba interrupciones, aliados, daño, límite de Sostenimiento y Sobrecarga; Estratega conserva la normativa del capítulo 11 y datos del Grimorio. Contraargumento: los ejemplos podrían implicar que todo hechizo pide tirada o que los aliados son inmunes a áreas; se explicitan condiciones y costes. No se crea fórmula nueva de Contramagia.
+- Dieciséis comprobaciones aritméticas/relacionales seleccionadas: Proyectil Ígneo, Defensa, Protección/Penetración, Onda de Choque y Sobrecarga DF 17. Sin pruebas empíricas de balance.
+- Texto incorporado:
+
+#### Elegir el hechizo y la oposición
+
+En combate, un hechizo no se elige únicamente por su daño. Comprobá su Método, activación, alcance, objetivos y efecto previsto. El capítulo 11 establece el procedimiento completo; el Grimorio del capítulo 12 indica los valores específicos de cada entrada.
+
+| Ejemplo del Grimorio | Qué debe resolverse |
+|---|---|
+| Proyectil Ígneo | Una tirada contra Defensa normal del objetivo válido. |
+| Martillo Cinético | Una tirada contra Defensa Corporal; daño y desplazamiento según su entrada. |
+| Temor | Una tirada contra Defensa Mental; aplica sólo la influencia descrita. |
+| Barrera Cinética | Reacción y 3 Maná ante su disparador válido; +2 Defensa normal contra ese ataque. |
+| Piel Alterada | Hechizo Sostenido; Protección contra la categoría declarada y límites de apilamiento. |
+
+Un efecto ofensivo que supera la Defensa pertinente no exige por defecto otra tirada de resistencia. Conocer un Ritual no permite ejecutarlo como una Acción Directa. La competencia mínima se verifica según el Método y Grado, además de los requisitos particulares.
+
+#### Lanzamientos inválidos, fallos e interrupciones
+
+Una canalizadora con INT 3, Canalización Entrenada (+2) y 10 Maná conoce Proyectil Ígneo. Su bono es +5 y el coste del hechizo es 3 Maná. Estas situaciones son alternativas independientes:
+
+| Situación | Resolución del coste y del efecto |
+|---|---|
+| El objetivo no está a alcance válido. | La declaración no inicia un lanzamiento válido; no paga Maná ni consume la Acción por lanzarlo. |
+| Objetivo válido de Defensa 14, dados que suman 8. | Paga 3 Maná (quedan 7); obtiene 13 y falla. La Acción y el Maná permanecen gastados. |
+| El mismo objetivo, dados que suman 9. | Paga 3 Maná; obtiene 14 e impacta. Aplica el daño conforme a su perfil y las mitigaciones. |
+| Una interrupción válida la deja Incapacitada después del pago y antes de terminar el hechizo. | El efecto no se produce; los costes ya comprometidos no se recuperan. |
+
+Si impacta con Proyectil Ígneo contra Protección aplicable 3 y sin otras mitigaciones, la Penetración 2 deja Protección efectiva 1; Daño 6 menos 1 produce 5. No se añade INT al daño sólo por haberla usado en la tirada.
+
+Una Contramagia válida se resuelve dentro de su ventana y consume la Reacción de quien la utiliza. No cancela automáticamente cualquier lanzamiento ni devuelve el Maná comprometido. La regla de Contramagia del capítulo 11 todavía no establece una tirada o DF universal de interferencia.
+
+#### Efectos simultáneos sobre varios objetivos
+
+Una canalizadora con INT 3 y Canalización Experta (+4) utiliza Onda de Choque, de coste 4 Maná y área frontal corta. Todos los objetivos y la geometría son válidos. Con dados que sumen 9 obtiene un único total 16.
+
+| Criatura en el área | Defensa aplicable | Protección aplicable | Resultado |
+|---|---:|---:|---|
+| Enemigo A | 14 | 1 | Impacta; 3 de daño tras Protección. |
+| Enemigo B | 17 | 0 | No impacta. |
+| Aliado | 15 | 2 | Impacta; 2 de daño tras Protección. |
+
+El coste se paga una vez, no por criatura. Se aplican individualmente las demás mitigaciones y el desplazamiento de Onda de Choque cuando corresponda. El aliado no queda excluido automáticamente. Un hechizo selectivo como Arco Fulminante tiene su propio límite y requisitos de encadenamiento; no se trata como un área universal.
+
+#### Sostenimiento y Sobrecarga: decisiones durante el combate
+
+Mantener un hechizo Sostenido demandante no consume automáticamente una Acción por turno. Con el límite ordinario de uno, una canalizadora que sostiene Piel Alterada y consigue lanzar válidamente Cuerpo Mineral debe abandonar el efecto anterior para respetar el límite. Si el nuevo lanzamiento falla, no ocupa otro Sostenimiento ni elimina por ese solo motivo el anterior. Doble Sostenimiento permite dos, pero no acumula protecciones equivalentes ni duplica instancias del mismo hechizo.
+
+Si una Reacción válida o un ataque la deja Incapacitada, sus Sostenimientos demandantes terminan inmediatamente. Recibir daño sin quedar Incapacitada no impone una tirada universal de concentración.
+
+Para un hechizo de 4 Maná y una reserva restante de 3, Sobrecarga puede ser posible si cumple las demás condiciones. Gasta primero sus 3 Maná restantes. Con VOL 2 y Canalización Experta (+4), unos dados que sumen 11 producen total 17 y alcanzan la DF 17. Todavía debe resolver la oposición ordinaria del hechizo. Queda Exhausta si no lo estaba; si ya estaba Exhausta, queda Colapsada después de resolver. Con 2 Maná o estando Colapsada no puede utilizar ese procedimiento para pagar el hechizo de 4 Maná.
+
+Registrá por separado el Maná, la Acción o Reacción utilizada, los efectos inmediatos, el Sostenimiento y las condiciones resultantes. Un lanzamiento no permite omitir estos costes por describirse de otro modo durante el combate.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo f1b224ce670738fa5969eac77269c6ffdf18778e; nuevo 56943d5476b51e9bc50a6b0446bbfebbad45db2a; commit 89ac28f9048d45cd2f79b7e8d0534f4942f609f4. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-064 cerrada; I.8 abierto. Próxima unidad RJ-065: «Primeros Auxilios, fórmulas, dispositivos y Familiares», hasta antes de «Desprevenido». Balance y maquetación definitiva pendientes.
