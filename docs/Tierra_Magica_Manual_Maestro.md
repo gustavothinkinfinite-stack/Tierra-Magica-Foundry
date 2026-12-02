@@ -6147,6 +6147,20 @@ El Movimiento no es una Acción separada. Puede dividirse antes y después de la
 
 Una capacidad sólo concede Acciones, Reacciones, ataques o Movimiento adicionales cuando lo dice expresamente. Tener varias armas, varios miembros, un Familiar, un dispositivo o varios hechizos disponibles no crea por sí mismo economía adicional.
 
+#### Qué ocurre en una ronda
+
+Imaginá tres combatientes, Iria, un rival y Darek, que actúan en ese orden. La ronda es la vuelta completa por los tres turnos; no es el turno de cada uno por separado. En el turno de Iria, ella puede moverse y realizar su Acción conforme a sus recursos. Los demás conservan la posibilidad de resolver Reacciones válidas cuando corresponda, pero no reciben su turno entero por intervenir de esa manera.
+
+| Recurso ordinario | Cuándo se utiliza | Qué no concede |
+|---|---|---|
+| Movimiento | Durante el turno propio, salvo una capacidad que autorice otra intervención. | Un ataque, una Acción o una reserva nueva por dividirlo. |
+| Acción | Durante el turno propio para una actividad que la requiera. | Otra Acción por tener varias capacidades disponibles. |
+| Reacción | Ante un disparador válido, incluso entre turnos propios. | Un turno extra o la posibilidad de repetir una respuesta con una Reacción ya gastada. |
+
+Si el rival declara un ataque parable contra Iria durante su turno, ella puede usar Parada si conserva su Reacción y satisface sus requisitos. Esa respuesta no le otorga el Movimiento y la Acción de otro turno. Si luego Darek u otro combatiente realiza una actividad, se resuelve según su propio turno y las Reacciones que estén realmente disponibles.
+
+Un combatiente no tiene que gastar todos sus recursos antes de ceder el turno. La Acción o el Movimiento no utilizados no constituyen una reserva que se sume ordinariamente a los recursos del turno siguiente. Preparar y Retrasar siguen sus reglas específicas del capítulo 6: ninguno equivale a almacenar turnos adicionales.
+
 ### Cómo comienza un combate
 
 Cuando una situación deja de poder resolverse cómodamente en conversación libre y pasa a requerir un orden preciso de acciones, comienza el combate.
@@ -6159,6 +6173,26 @@ Procedimiento:
 4. **Establece el orden.** Los resultados de Iniciativa determinan el orden de los turnos de la ronda. Un resultado mayor actúa antes. El Manual no establece un modificador universal adicional para empates; si ocurre uno, la mesa o el DJ fija un orden consistente sin conceder turnos extra.
 5. **Comienza la primera ronda.** El primer combatiente toma su turno completo; después actúa el siguiente y así sucesivamente.
 6. **Comienza una nueva ronda** cuando todos los combatientes que debían actuar completaron su turno. Se mantiene el orden salvo Retrasar u otra regla que lo modifique.
+
+#### Establecer una situación de combate
+
+Por ejemplo, dos exploradores encuentran a un guardia armado dentro de una sala. El hecho de que lleve un arma no obliga a iniciar combate: pueden conversar mientras no sea necesario ordenar intervenciones simultáneas. Si se produce un enfrentamiento que requiere precisión táctica, el Director fija la posición, el alcance, la cobertura y las capacidades preparadas antes de aplicar el procedimiento de Iniciativa. Si ambos grupos se perciben y pueden reaccionar, no se inventa una iniciación inesperada.
+
+Una iniciación que no pudo percibirse se resuelve mediante el disparador y las condiciones pertinentes, no mediante una ronda universal de sorpresa. Si Iria, de AGI 3 y Bono Defensivo +1, se encuentra Desprevenida frente a una amenaza y no tiene otros modificadores aplicables, su Defensa ordinaria 15 se reduce a 14 por perder ese Bono Defensivo, no por perder AGI. Si no pudo percibir el ataque ni reaccionar a él, tampoco se le concede automáticamente Parada contra ese ataque. La situación se comprueba para cada amenaza pertinente; no se declara a todo un grupo Desprevenido por el simple hecho de que un integrante no haya advertido al atacante.
+
+#### Calcular y registrar la Iniciativa
+
+La Iniciativa ordena cuándo actúa cada combatiente. No es una tirada de ataque, una prueba de Supervivencia, una acción de detección ni una autorización para utilizar cualquier modificador que mejore una prueba de PER.
+
+| Combatiente | Dados de ejemplo | PER y otros modificadores aplicables | Iniciativa |
+|---|---|---:|---:|
+| Iria | 9 y 5 | +2 | 16 |
+| Darek | 6 y 5 | +2 | 13 |
+| Rival de ejemplo | 8 y 4 | +1 | 13 |
+
+Iria actúa primero. Darek y el Rival tienen un empate: para este ejemplo la mesa decide que Darek actúa antes que el Rival. No se establece un desempate universal por PER, rango, tirada natural u otro valor. El orden ilustrativo es Iria → Darek → Rival. Una propiedad como Sentido Agudo no concede su +1 a Iniciativa, porque su entrada lo excluye expresamente.
+
+El orden se conserva de una ronda a la siguiente. Si Darek utiliza Retrasar antes de realizar su turno y actúa después del Rival, su nueva posición queda registrada según la regla correspondiente. No vuelve a actuar en su posición original ni recibe un segundo turno en esa ronda. No se vuelve a tirar Iniciativa sólo porque empezó otra ronda.
 
 ### Estructura de un turno, paso a paso
 
@@ -6183,6 +6217,39 @@ Al terminar tu turno:
 1. resuelve efectos que indiquen **fin de turno**;
 2. aplica Sangrado u otros estados que especifiquen ese momento;
 3. conserva cualquier Reacción que no hayas gastado hasta que aparezca un disparador o comience tu próximo turno.
+
+#### Ejemplo de seguimiento de recursos
+
+Iria tiene Movimiento 6. Supongamos que empieza su turno en condiciones ordinarias, sin efectos que restrinjan sus recursos. Realiza un desplazamiento de 2 espacios, ataca mediante su Acción y recorre otros 4 espacios válidos. El siguiente registro muestra los recursos durante el intervalo completo:
+
+| Momento | Movimiento restante del turno | Acción | Reacción |
+|---|---:|---|---|
+| Inicio del turno de Iria | 6 | Disponible | Disponible |
+| Después de los primeros 2 espacios | 4 | Disponible | Disponible |
+| Después de atacar | 4 | Gastada | Disponible |
+| Después de los últimos 4 espacios | 0 | Gastada | Disponible |
+| Turno de otro combatiente, tras utilizar Parada válida | — | — | Gastada |
+| Hasta el siguiente turno propio | — | — | Gastada |
+| Inicio del siguiente turno de Iria | 6 | Disponible | Disponible |
+
+El guion indica que no está utilizando el presupuesto ordinario de su turno. Si recibe dos ataques después de gastar Parada, no puede responder al segundo con la misma Reacción salvo que exista una regla expresa que le conceda otro recurso válido. La Defensa base y la Protección que correspondan siguen aplicándose.
+
+La recuperación de Reacción depende del inicio del siguiente turno propio, no del comienzo de la siguiente ronda. Por ejemplo, si un combatiente actúa segundo en el orden y gastó su Reacción después de su turno, cuando el primero comience la ronda siguiente todavía no habrá recuperado la suya. Si aparece otro disparador antes de su próximo turno, no puede utilizar una Reacción inexistente.
+
+#### Efectos que se resuelven al inicio o al final
+
+Leé la duración y el momento indicado por cada efecto. Guardia y las preparaciones que expiran al inicio del siguiente turno propio terminan en ese momento, no al final de la ronda. Sangrado y otros efectos que indiquen fin de turno se resuelven cuando corresponde, aunque el personaje haya terminado antes su desplazamiento o decidido no atacar.
+
+Si una resolución lleva a una criatura a 0 Vida, aplica Incapacitado inmediatamente y no puede declarar nuevas Acciones o Reacciones voluntarias. Una respuesta que estaba disponible no impide por sí misma esa consecuencia. Los efectos pasivos, anclajes, dispositivos autónomos o Sostenimientos se resuelven según sus propias condiciones y B5-I10. El capítulo de Vida, heridas, Trauma y recuperación desarrolla las consecuencias de 0 Vida.
+
+#### Comprobación de un turno
+
+- Al inicio: comprobá los recursos, condiciones y efectos que correspondan a ese momento.
+- Durante el turno: declara las acciones válidas, paga sus costes y registra el Movimiento que realmente consumís.
+- Entre turnos: verifica el disparador y la disponibilidad de la Reacción antes de resolver una respuesta.
+- Al cierre: aplica los efectos de fin de turno y conserva únicamente los recursos o efectos cuya regla lo permite.
+
+Si la posición o una condición cambia durante una resolución, comprobá qué sigue siendo posible antes de declarar otra actividad. Esta secuencia permite seguir el combate sin añadir recursos no concedidos; los apartados siguientes detallan el movimiento, las opciones de Acción y la resolución de ataques.
 
 ### Movimiento en combate
 
