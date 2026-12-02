@@ -6135,3 +6135,57 @@ Las seis propuestas especiales enumeradas arriba no son variantes aprobadas. Tre
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo c3cb91807d27c25b7557222e8d38e41b26854bcd; nuevo 0fd876e0248583865ace8e2ed6846ed5d92cb2e2; commit b114eb8759394c1732291908a9d9b092cb42c380. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-081 cerrada; I.9 abierto. Próxima unidad RJ-082: «Equipo de aventura y herramientas», hasta antes de «Kits profesionales». Balance y maquetación definitiva pendientes.
+
+
+## RJ-082 — Equipo de aventura y herramientas
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Equipo de aventura y herramientas» hasta antes de «Kits profesionales». Texto previo íntegro; 736 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador separa método, requisito, prueba y consumible; Investigador coteja catálogo, Atletismo, reglas de repetición, economía y CRAFT-03; Creador incorpora ocho usos, ejemplo de escalada y presupuesto; Auditor evita bonos universales, consumibles infinitos y disponibilidad automática; Estratega prioriza herramientas por tarea y coste.
+- Contraargumento: un modificador fijo por herramienta facilitaría la resolución, pero alteraría el equilibrio y ocultaría requisitos físicos; se mantiene el método viable y las reglas específicas.
+- 13 controles locales conformes: ocho entradas, precios, subtotales, presupuesto, conversión, saldo, éxito, fallo, repuesto, regla de herramienta, competencia Atletismo, texto original y reversibilidad. No constituyen prueba empírica de balance ni ejecución Foundry.
+- Texto incorporado:
+#### Seleccionar herramientas según el obstáculo
+
+Antes de una expedición, conviene revisar las tareas previsibles: acceder a lugares difíciles, mover objetos, observar a distancia, conservar documentos y reponer materiales consumibles. El equipo ordinario amplía los métodos disponibles; no reemplaza ni la capacidad física del personaje ni la competencia necesaria.
+
+| Herramienta | Ejemplo de uso durante una aventura | Límite que debe comprobarse |
+|---|---|---|
+| Gancho de escalada | Buscar un punto apto para asegurar una cuerda antes de ascender. | Deben existir cuerda, anclaje y condiciones físicamente válidas; no concede escalada automática. |
+| Palanca | Intentar desplazar una tapa de piedra parcialmente atascada. | El peso, la posición y la resistencia del obstáculo deben permitir el método. |
+| Pico o pala | Abrir una zanja o retirar tierra ante una entrada sepultada. | El terreno, tiempo y esfuerzo necesarios siguen siendo relevantes. |
+| Caja pequeña asegurada | Guardar una prueba delicada, documentos pequeños u objetos de valor. | Debe caber el contenido; el cierre no vuelve la caja inviolable ni concede inmunidad a daños. |
+| Catalejo | Examinar un camino visible desde una posición distante. | Requiere línea visual; no atraviesa obstáculos ni elimina ocultación por sí solo. |
+| Estuche impermeable | Transportar mapas durante una jornada de lluvia. | Protege frente a humedad ordinaria; no garantiza resistencia a toda inmersión, presión o daño. |
+| Materiales de escritura | Registrar observaciones, dibujar un mapa o copiar datos accesibles. | Requiere los materiales consumibles y la competencia pertinente cuando corresponda. |
+| Repuesto médico | Reponer cinco usos de consumibles asociados a un Kit Médico. | No reemplaza el Kit, Medicina, los requisitos de tratamiento ni el tiempo necesario. |
+
+Las situaciones son ejemplos de método, no capacidades especiales adicionales. El Director establece si una intervención puede realizarse, si requiere una prueba y qué Atributo y Habilidad corresponden a la tarea. Si una herramienta sólo hace posible la acción, no recibe automáticamente un segundo beneficio como Ventaja.
+
+#### Ejemplo de resolución: acceder a una posición elevada
+
+Un explorador con FUE 2 y Atletismo Entrenado (+2) necesita alcanzar una cornisa. Dispone de gancho, cuerda compatible y un punto de anclaje apto; el Director considera que la escalada es viable y exige una prueba hipotética de FUE + Atletismo contra DF 14, sin modificadores adicionales.
+
+Con dos dados que sumen 10, obtiene 10 + 2 + 2 = 14 y consigue el éxito. Con dados que sumen 9, obtiene 13 y falla. El gancho no añade por sí solo +1, +2 ni Ventaja a la prueba. La dificultad del terreno, el movimiento y las consecuencias de un fallo se resuelven mediante las reglas pertinentes.
+
+Si no hay un anclaje válido, sumar una bonificación no soluciona el problema físico. Puede buscar otra ruta o utilizar un método alternativo realmente viable. Del mismo modo, tras un intento fallido, conseguir una herramienta o cambiar el método puede modificar la situación; repetir exactamente una intervención no garantiza una nueva prueba.
+
+#### Presupuesto e inventario
+
+Supongamos que un personaje quiere preparar una expedición de reconocimiento y encuentra disponibles los artículos siguientes, a sus precios canónicos:
+
+| Artículos | Coste |
+|---|---:|
+| Gancho de escalada y palanca | 5 p |
+| Catalejo | 1 o |
+| Estuche impermeable y materiales de escritura | 7 p |
+| Caja pequeña asegurada | 5 p |
+| **Total** | **2 o 7 p** |
+
+El total equivale a 270 c. Si dispone de 3 o, tras una compra válida conserva 3 p. La cuerda, el equipo de campaña y cualquier otro artículo no incluido deben registrarse y adquirirse por separado si hacen falta. No se supone que el gancho incluya automáticamente un Kit Escalada.
+
+El equipo reutilizable se registra como objeto; los consumibles se registran en la cantidad determinada por su entrada. Por ejemplo, un repuesto médico proporciona cinco usos por 5 p. Si una intervención efectivamente consume uno de esos usos conforme a su regla, quedan cuatro. El consumo de materiales de escritura depende del uso concreto: el precio publicado no define una cantidad universal de páginas, mapas o copias.
+
+La fabricación de herramientas sigue CRAFT-03, incluyendo sus requisitos de oficio y materiales. Comprar, encontrar o fabricar una pieza no concede automáticamente Calidad superior, propiedades especiales ni una Habilidad profesional. Consultá el capítulo 19 para compra, Disponibilidad y acceso, y el capítulo 18 para fabricación.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo 0fd876e0248583865ace8e2ed6846ed5d92cb2e2; nuevo 55580dede87d097e97bd35f8706f68acfb5cc0c1; commit f652be2dff8f692183ae4c9b7684de7648f256fe. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-082 cerrada; I.9 abierto. Próxima unidad RJ-083: «Kits profesionales», hasta antes de «Raciones, provisiones y combustible». Balance y maquetación definitiva pendientes.
