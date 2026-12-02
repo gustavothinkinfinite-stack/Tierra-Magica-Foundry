@@ -7096,6 +7096,47 @@ Estas opciones utilizan la misma economía de combate:
 - **Orden táctica compleja:** cambiarla consume normalmente la Acción del personaje.
 - **Coordinación Reactiva:** permite un disparador observable, pero no concede Reacciones extra.
 
+
+#### Elegir una intervención de apoyo
+
+Las ayudas de combate no forman una reserva separada de actividades gratuitas. Usar Medicina, administrar una dosis, activar un equipo o coordinar un Familiar exige comprobar tanto la economía del turno como las reglas de cada subsistema. El acceso al objetivo, la vía de aplicación y el estado de los recursos importan tanto como la competencia del personaje.
+
+#### Primeros Auxilios y preparaciones alquímicas
+
+Un aliado tiene 8 Vida de un máximo de 14 y Sangrado ordinario. Un compañero con Medicina y equipo apropiados puede acceder a él. Las siguientes intervenciones son alternativas independientes, salvo que disponga de nuevos recursos en turnos posteriores.
+
+| Intervención | Coste y consecuencia en el ejemplo |
+|---|---|
+| Primeros Auxilios bajo presión | Consume una Acción. Si la resolución detiene el Sangrado, evita su pérdida posterior de 1 Vida al fin de turno; el aliado conserva 8 Vida, sin recuperar por sí mismo lo perdido. |
+| Poción Restauradora | Consume una Acción y una dosis que pueda administrarse por vía oral. Si no hay Saturación Restaurativa ni otros límites de lesión, pasa de 8 a 12 Vida. No detiene automáticamente el Sangrado ni reduce Trauma. |
+| Poción de Recuperación Arcana | Consume una Acción y una dosis válida. Si el receptor tiene 10/12 Maná y no está Saturado en familia Arcana, pasa a 12/12, no a 13/12. No elimina Fatiga ni Sobrecarga. |
+
+La intervención médica no concede una tirada o una DF universal para todas las lesiones: se utiliza la resolución pertinente del capítulo 10 y la Habilidad Medicina. Estabilizar, controlar una lesión y curarla son resultados distintos. No se presume que una Poción sustituya cualquier tratamiento.
+
+**Saturación y dosis.** CRAFT-11 establece que Bálsamo Restaurador y Poción Restauradora comparten Saturación Restaurativa. Si una criatura se benefició de una aplicación de esa familia, otra aplicación beneficiosa de la misma familia queda bloqueada hasta un Respiro efectivo. La Poción de Recuperación Arcana pertenece a la familia Arcana y tiene su propio límite. No se multiplican efectos colocando varias dosis en un solo recipiente o vehículo, ni se convierten preparaciones con tiempo de activación mayor en una Acción por estar en combate. Consultá el capítulo 16 y la receta pertinente.
+
+#### Activar dispositivos con recursos reales
+
+Un Escudo de campo operativo exige una Reacción ante un ataque perceptible, Consumo 2 y Caudal suficiente. Su efecto es +2 Defensa normal contra ese ataque.
+
+| Energía disponible | Caudal efectivo | ¿Cumple los requisitos energéticos ordinarios? |
+|---:|---:|---|
+| 8 E | 2 | Sí; una activación válida deja 6 E. |
+| 1 E | 2 | No; falta Energía. |
+| 8 E | 1 | No; falta Caudal, aunque exista Energía almacenada. |
+
+Los valores de alimentación de la tabla son ilustrativos; también deben cumplirse compatibilidad, conexión, condición y activación. Una Sobrecarga Controlada sólo se utiliza en una construcción compatible y conforme al capítulo 17 y CRAFT-09; no crea Energía. El Escudo de campo no se acumula con Barrera Cinética equivalente. Las reservas de Energía, Maná y Reserva Encantada (RE) no son intercambiables por defecto.
+
+#### Coordinar un Familiar durante el conflicto
+
+Una exploradora tiene un Familiar de perfil Guardián, con Ataque +3 y Daño 3. Si el vínculo, posición y modo Vinculado permiten una intervención táctica significativa válida, puede coordinar su ataque mediante Acción Vinculada, consumiendo normalmente su Reacción. Con dados que sumen 11 obtiene 14 contra la Defensa 14 hipotética de un objetivo válido. Si la Protección aplicable es 1, causa 2 de daño tras Protección, sin otras mitigaciones.
+
+Si la exploradora ya utilizó su Reacción en otra respuesta, no tiene disponible esa misma Reacción para coordinar el ataque. Una orden táctica compleja nueva consume su Acción; no puede sustituirla por una orden gratuita de «atacar cada ronda». Coordinación Reactiva exige Vínculo III y adquirir la Técnica correspondiente; establece un disparador simple y observable, sin otorgar recursos adicionales. Los modos Autónomo, Vinculado y Reactivo se desarrollan en el capítulo 14.
+
+El Familiar conserva personalidad, condiciones y capacidad física propias. Una criatura Incapacitada no realiza nuevas intervenciones voluntarias; la coordinación no restaura capacidad ni permite actuar desde una posición inválida.
+
+Al cerrar la intervención de apoyo, registrá el recurso gastado, dosis y Saturación si corresponden, Energía y estado del dispositivo o respuesta del Familiar. Una intervención válida no crea una segunda Acción o Reacción por pertenecer a otro subsistema.
+
 ### Desprevenido
 
 Una criatura Desprevenida pierde su Bono Defensivo y cualquier defensa pasiva de escudo que dependa de orientarse frente a la amenaza. También puede perder Reacciones defensivas frente a un ataque que no pudo percibir o al que no pudo reaccionar. No pierde AGI de su Defensa.
