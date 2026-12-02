@@ -7565,6 +7565,37 @@ Algunas propiedades poseen una función mecánica expresa; otras describen const
 
 Cuando una propiedad descriptiva deba producir un modificador numérico concreto, esa regla debe aparecer en el arma, Técnica o subsistema pertinente.
 
+#### Identificar qué aporta una propiedad
+
+Las propiedades pueden establecer requisitos de uso, modificar una resolución mediante una regla expresa o describir posibilidades físicas del objeto. La distinción no las convierte en categorías excluyentes: una misma propiedad puede ser relevante para la ficción y para una Técnica. Leé siempre el perfil concreto y verificá qué efecto está autorizado.
+
+| Propiedad | Ejemplo de aplicación | Lo que no concede por sí sola |
+|---|---|---|
+| Ligera | Dos espadas cortas compatibles permiten cumplir el requisito de armamento de Combate Dual si el personaje posee la Técnica. | Dos ataques gratuitos ni acceso automático a la Técnica. |
+| Ocultable | Una daga puede guardarse discretamente bajo ropa apropiada si su tamaño y posición lo permiten. | Invisibilidad ni un +2 universal a ocultación. |
+| Ágil | Un sable puede representar un arma fácil de manejar en la ficción. | Un bono automático a AGI, Defensa, ataque o Iniciativa. |
+| Versátil | La espada larga puede emplearse mediante un método compatible con su construcción y la Técnica correspondiente. | Un segundo perfil de daño, una Penetración distinta o una bonificación automática por empuñarla de otro modo. |
+| Impactante | Una maza puede justificar una lesión de naturaleza contundente cuando corresponde evaluar el impacto. | Derribar, Sangrado o daño adicional automáticos. |
+| Flexible | El látigo puede justificar un método físicamente válido para intentar una maniobra. | Alcance, Enganche o éxito automático al Desarmar. |
+| Proyectil | Una honda necesita el proyectil físico apropiado para efectuar su ataque. | Munición ilimitada ni recuperación garantizada. |
+| Arrojadiza | Una jabalina se utiliza con su perfil de ataque lanzado y deja de estar en la mano cuando se arroja. | Otro ataque inmediato con el mismo objeto ni el perfil de una lanza cuerpo a cuerpo. |
+| Alcance | Una lanza preparada satisface el requisito de arma de Alcance de Recibir Carga. | Reacción ofensiva gratuita ni una distancia universal adicional. |
+| Pesada | Un mandoble exige su Habilidad y requisitos físicos propios. | Un multiplicador adicional de daño por la etiqueta. |
+| 2 manos | El arco largo requiere ambas manos disponibles para usarse normalmente. | Un ataque adicional ni el doble de FUE al daño. |
+| Potencia N | Un arco largo con Potencia 3 incorpora como máximo 3 puntos de FUE al daño. | Sumar 3 además de la FUE del usuario. |
+| Recarga N | Una ballesta pesada con Recarga 2 necesita dos Acciones de Recarga entre disparos en condiciones ordinarias. | Descargar el coste sobre el Movimiento o recargar gratuitamente. |
+| Repetición | Un rifle repetidor posee un mecanismo de repetición conforme a su perfil. | Ráfaga universal, ataques extra ni un cargador infinito. |
+
+#### Cuando una propiedad interactúa con otras reglas
+
+**Compatibilidad no equivale a adquisición.** Un personaje que sostiene dos espadas cortas no obtiene dos ataques ordinarios por poseer armas Ligeras. Si posee Combate Dual y cumple sus requisitos, la Técnica le permite efectuar dos ataques a -2 dentro de una Acción. Del mismo modo, Alcance permite satisfacer el requisito de armamento de Recibir Carga, pero se necesitan la Técnica, una Reacción disponible y su disparador válido.
+
+**Empuñadura.** Si un personaje sostiene un objeto separable con ambas manos y tiene Defensa de Maniobra 14, su Defensa de Maniobra frente al intento de Desarmar ese objeto es 16. No aumenta a 16 contra Derribar o Empujar por el mero hecho de sostenerlo así. La regla depende de cómo se sostiene efectivamente el objeto, no sólo de que su nombre o ficha mencione dos manos.
+
+**Potencia y Recarga.** Un arco de Daño base 5 con Potencia 3 causa daño bruto 7 con FUE 2 y 8 con FUE 4, sin otros bonos. Una ballesta pesada con Recarga 2 requiere dos Acciones de Recarga tras disparar; Recarga Experta puede reducirlas a una. Las reducciones descritas en CRAFT-04 y la Técnica no pueden llevar la Recarga por debajo de una Acción mediante esas fuentes. Esto no modifica el daño del disparo ni concede otra Acción.
+
+Si un equipo combina varias propiedades, se comprueba cada una según sus condiciones. Por ejemplo, una alabarda reúne Alcance, Pesada y 2 manos: las tres etiquetas no crean tres bonificaciones independientes. Las capacidades adquiridas, requisitos, costes y disparadores se siguen verificando por separado. Consultá los perfiles canónicos de la sección siguiente antes de asignar cifras a un arma.
+
 ### Armas canónicas
 
 | Arma | Daño | Pen | FUE mín. | Precio | Propiedades principales |
