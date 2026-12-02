@@ -5582,3 +5582,52 @@ Esta guía no sustituye las reglas particulares. Ante un efecto con un orden exp
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo 2508efb5660c53a008d2c8becf743d44c62dba6a; nuevo 4f0607208fbc2dbd98f652bffc490e75ac8dcbb6; commit 863d01c6d9a2548a7b28a53fee18794b434a9256. Sin modificación de reglas, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-070 cerrada; I.8 cerrado editorialmente (RJ-051 a RJ-070). Próxima unidad RJ-071: apertura de I.9 «Armas, armaduras, equipo y suministros» y «Cómo leer un arma», hasta antes de «Propiedades de armas». Balance y maquetación definitiva pendientes.
+
+
+## RJ-071 — Apertura de equipo y cómo leer un arma
+
+- Fecha: 2026-12-01. Alcance exclusivo: apertura de I.9 y «Cómo leer un arma», hasta antes de «Propiedades de armas». Texto previo íntegro; 738 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo: Interrogador separa campos de catálogo y ficha; Investigador coteja Habilidades, requisitos, equipo, daño, Potencia y Recarga; Creador desarrolla dos tablas y comparación de lanza, arco largo y ballesta; Auditor evita inferir atributos, acumular bonos o trasladar reglas de armadura a armas; Estratega diferencia selección de equipo de optimización de daño.
+- Contraargumento: una comparación de daño aislada puede inducir a elegir sólo por daño final; se explicitan alcance, recarga, requisitos y disponibilidad, sin evaluar probabilidades ni establecer una clasificación de armas.
+- 9 comprobaciones aritméticas y relacionales superadas; no constituyen pruebas empíricas de balance.
+- Texto incorporado:
+#### Del catálogo a la ficha de personaje
+
+Una entrada de catálogo describe el objeto; la ficha del personaje indica cómo lo utiliza su portador. Antes de registrar un arma o utilizarla durante una escena, identificá su perfil de referencia, la Habilidad correspondiente y los Atributos que realmente intervienen. Comprobá también sus requisitos físicos, su Escala y anatomía compatibles, las manos necesarias, el acceso al objeto y, si corresponde, la munición disponible.
+
+No confundas el precio con una estadística de combate: pagar más por un objeto no mejora Daño, Protección, Penetración ni las tiradas por sí mismo. Una variante de nombre, apariencia o procedencia no concede estadísticas distintas si utiliza el mismo perfil. Las mejoras de manufactura y demás propiedades especiales sólo producen los efectos que sus propias reglas establecen. La adquisición, Disponibilidad y precios se desarrollan en el capítulo 19; los requisitos de fabricación y mejoras, en sus apartados correspondientes.
+
+#### Qué valor utilizar en cada momento
+
+| Campo de la ficha | Cómo se aplica |
+|---|---|
+| Habilidad y Atributo de ataque | Se suman a 2d10 al efectuar la prueba de ataque. |
+| Daño base y Atributo de daño | Sólo se utilizan al resolver un impacto; se añade el Atributo cuando el perfil lo autoriza. |
+| Penetración | Reduce la Protección efectiva, hasta un mínimo de 0; no mejora la tirada de ataque ni reduce Resistencia. |
+| FUE mínima | Se compara con la FUE del usuario como requisito del equipo. No es un bono al Daño ni a la tirada. |
+| Alcance | Determina la viabilidad del ataque según la geometría y regla aplicable. No equivale a un bono automático. |
+| Manos y munición | Se comprueban antes del uso; no basta poseer el arma en el inventario. |
+| Recarga y propiedades | Se aplican conforme al perfil y sus condiciones. No conceden capacidades o ataques adicionales sin una regla expresa. |
+
+La Habilidad de arma no sustituye un requisito físico que el personaje no cumpla. No traslades automáticamente a un arma las consecuencias numéricas específicas de no cumplir los requisitos de una armadura. Si un valor no aparece en la tabla resumida, consultá el perfil completo y las reglas pertinentes, en vez de inventarlo.
+
+#### Ejemplo: tres armas, un mismo personaje
+
+Un aventurero ilustrativo posee FUE 3, PER 2, Armas Marciales Entrenada (+2) y Armas a Distancia Entrenada (+2). Puede utilizar las siguientes armas por separado, con sus requisitos y munición compatibles. Supongamos daño ordinario, sin Técnicas, mejoras ni otros modificadores.
+
+| Arma | Atributo + Habilidad de ataque | Daño bruto | Pen |
+|---|---|---:|---:|
+| Lanza | FUE 3 + Armas Marciales 2 = +5 | 5 + 3 = 8 | 0 |
+| Arco largo | PER 2 + Armas a Distancia 2 = +4 | 5 + min(3, 3) = 8 | 1 |
+| Ballesta | PER 2 + Armas a Distancia 2 = +4 | 6 | 1 |
+
+Si cada arma impacta en una situación independiente contra un objetivo con Protección 2 y sin otras mitigaciones, la lanza causa 6 de daño final, el arco largo 7 y la ballesta 5. Es una comparación de valores después del impacto, no una autorización para realizar esos tres ataques durante una misma Acción.
+
+El ataque cuerpo a cuerpo con lanza requiere la lanza preparada y ambas manos, además de cumplir FUE mínima 1. El arco largo requiere ambas manos, una flecha por disparo y aplica Potencia 3 como límite de FUE incorporada al daño. La ballesta utiliza un virote y su Recarga 1 exige una Acción de Recarga después de disparar antes del siguiente disparo, salvo una regla específica que modifique ese coste.
+
+No extrapoles PER a todos los proyectiles: la sección «Proyectiles convencionales» establece AGI para las hondas y armas arrojadizas allí enumeradas. Tampoco añadas FUE al daño de la ballesta sólo porque el personaje sea fuerte. Una mejora hipotética de la Habilidad de ataque a +4 aumentaría el total de ataque en 2 respecto de Entrenada (+2), pero no cambiaría por sí sola el Daño de ninguno de esos perfiles.
+
+La elección del arma depende del objetivo, el alcance, el equipo preparado y sus costes. Un arma que cause más daño al impactar puede resultar menos útil si no hay línea válida, no está preparada o necesita Recarga. El capítulo 8 determina la resolución concreta del ataque.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo 4f0607208fbc2dbd98f652bffc490e75ac8dcbb6; nuevo 01972398d58747aaeb629c084442775a6b645ef5; commit 1a28a325bc42261c489f930d80a731e0166a809b. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-071 cerrada; I.9 abierto. Próxima unidad RJ-072: «Propiedades de armas», hasta antes de «Armas canónicas». Balance y maquetación definitiva pendientes.
