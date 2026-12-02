@@ -8687,6 +8687,51 @@ Total: **6 o 6 p**.
 
 Ese equipo no concede bonos ocultos. El arco usa sus estadísticas; la armadura concede Protección 1; los Kits habilitan sus métodos apropiados; las flechas, provisiones y combustible se consumen físicamente cuando se utilizan.
 
+#### Del presupuesto al inventario
+
+Para comprobar el total, expresá las compras en cobres:
+
+| Concepto | Coste en c |
+|---|---:|
+| Arco largo y 20 flechas ordinarias | 220 |
+| Armadura ligera | 150 |
+| Kit Cartográfico y Kit de Escalada | 200 |
+| Provisiones y combustible | 40 |
+| Estuche impermeable de mapas | 50 |
+| **Total** | **660** |
+
+Si esta selección forma parte de la creación estándar, consume 660 c de los 2.000 c de PEI. Quedan **13 o 4 p** de presupuesto para completar el equipo inicial. El remanente no se transforma en dinero; la Reserva líquida inicial de 2 o se entrega por separado conforme a CREA-14. Si compra durante la campaña, debe disponer del dinero y encontrar los bienes en condiciones válidas de adquisición.
+
+Esta lista no pretende ser un equipo completo para toda expedición. Antes de partir, la exploradora comprueba si dispone de agua potable, una lámpara o farol compatible con el combustible, mapas o materiales de escritura y medios de refugio adecuados. También comprueba los requisitos físicos de la ruta. Estos recursos no aparecen automáticamente por haber adquirido los Kits o el estuche.
+
+#### Tres jornadas de exploración
+
+Supongamos que viaja sola durante tres jornadas ordinarias, utiliza una fuente de luz compatible durante dos noches y realiza tres disparos ordinarios, dos de los cuales fallan. No encuentra nuevos suministros ni recupera proyectiles.
+
+- **Orientación:** con el Kit Cartográfico puede medir y registrar referencias observadas cuando dispone del método y los materiales adecuados. El Kit no revela rutas desconocidas ni le concede éxito automático en una prueba.
+- **Obstáculo:** ante una pared que puede ascender, emplea el Kit de Escalada si existen anclajes y condiciones físicas válidas. Resuelve la prueba de Atletismo pertinente cuando corresponda; disponer del Kit no garantiza superar el obstáculo.
+- **Enfrentamiento:** su arco largo requiere dos manos y usa Pen 1 con flechas ordinarias. Si tiene FUE 2, un impacto ordinario utiliza Daño bruto 7 (5 + 2 por Potencia 3), antes de las demás reglas aplicables. Su armadura ligera aporta Protección 1 cuando corresponde, no un punto adicional de Defensa.
+- **Transporte:** guarda sus mapas en el estuche impermeable, que los protege de humedad ordinaria, no necesariamente de una inmersión prolongada o de daños físicos graves.
+
+| Recurso | Al partir | Consumido | Restante |
+|---|---:|---:|---:|
+| Flechas ordinarias | 20 | 3 | 17 |
+| Raciones personales | 7 | 3 | 4 |
+| Combustible (noches de uso ordinario) | 5 | 2 | 3 |
+
+Los dos disparos fallidos también consumen munición. Los Kits, el arco, la armadura y el estuche siguen en el inventario mientras se conserven físicamente; su uso ordinario no implica descontar una unidad por jornada. Si hubiese pérdidas, deterioro, reparaciones o reposición, registralos cuando ocurran según las reglas pertinentes.
+
+#### Comprobación al cerrar la preparación
+
+Antes de salir o prolongar un viaje, comprobá cuatro cosas:
+
+1. Qué equipo posee realmente el personaje y qué puede utilizar en las condiciones previstas.
+2. Cuántos recursos consumibles quedan y para cuántas personas, jornadas o usos alcanzan.
+3. Qué necesidades físicas siguen sin resolver y qué alternativas existen si se agotan los suministros o cambia la ruta.
+4. Qué reglas resuelven la acción: viaje y campamento en el capítulo 6, combate en el capítulo 8, heridas y recuperación en el capítulo 10, fabricación y mantenimiento en el capítulo 18, y adquisición y comercio en el capítulo 19.
+
+El capítulo de equipo permite elegir herramientas y administrar existencias. No sustituye la resolución de las acciones ni elimina los riesgos del terreno, del combate o de las lesiones.
+
 ## 10. Vida, heridas, Trauma y recuperación
 
 La Vida máxima es 10 + 2xVIG. Llegar a 0 Vida causa **Incapacitado**, no muerte automática. Para un personaje orgánico, la primera caída pertinente desde Vida positiva a 0 mientras tiene Trauma 0 eleva Trauma a 1. Golpear repetidamente a una criatura ya en 0 no incrementa Trauma de manera automática. Una lesión deliberadamente grave, una ejecución o una fuerza devastadora pueden producir consecuencias mayores según la ficción.
