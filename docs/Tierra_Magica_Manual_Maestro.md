@@ -4881,13 +4881,13 @@ Los 3 PR iniciales no se renuevan por alcanzar un nuevo nivel. Los costes en PR 
 
 Familiar Mágico constituye una excepción cuantificada: cuesta 3 PR durante creación, o 6 PD si se adquiere posteriormente mediante progresión con justificación narrativa de vínculo. Su desarrollo comienza en Vínculo I y utiliza las reglas del capítulo 14. No extrapoles esa relación para calcular el precio de otros Rasgos. Para el presupuesto de desarrollo y el recálculo posterior, consultá el capítulo 4.
 
-### Regla de autosuficiencia
+### Cómo anotar los efectos de tus Rasgos
 
-Una opción de Rasgo presentada como **Disponible en creación** debe indicar coste, elección obligatoria cuando corresponda, efecto, límites y apilamiento suficientes para escribirla en la ficha sin inventar una regla adicional.
+Al elegir un Rasgo **Disponible en creación**, consultá su coste, las elecciones obligatorias, el efecto, los límites y la compatibilidad con otras capacidades.
 
 Cuando un Rasgo exige elegir un sentido, peligro, afinidad, deidad, juramento, entidad o forma corporal, esa elección se registra al adquirirlo y no puede cambiarse entre escenas. Un mismo Rasgo no puede adquirirse dos veces salvo que su entrada diga que posee grados. Los grados no deben sumarse cuando la entrada establece que se reemplazan; cualquier desarrollo posterior requiere su propia regla. Un paquete racial y un Rasgo que describan exactamente la misma propiedad no se acumulan.
 
-Para comprobar que la entrada queda resuelta, registrá:
+En la ficha, registrá:
 
 - **Nombre, tipo y procedencia:** Rasgo General, paquete racial u otra fuente expresa.
 - **Coste y grado:** PR realmente gastados durante creación o coste de progresión expresamente establecido cuando corresponda.
@@ -4897,9 +4897,9 @@ Para comprobar que la entrada queda resuelta, registrá:
 
 Por ejemplo, escribir sólo «Resistencia Ambiental» no basta: falta definir exposición y grado. Registrar «Resistencia Ambiental Menor — frío — 1 PR; +1 a pruebas de VIG para resistir esa exposición, sin inmunidad» identifica la elección, el coste y su efecto operativo. Si otra propiedad también protege del frío, consultá las reglas de apilamiento aplicables antes de combinar los beneficios.
 
-El catálogo siguiente fija las opciones y sus efectos. Si una idea de personaje no tiene una entrada que la habilite, su descripción narrativa no crea por sí sola un nuevo efecto mecánico ni un coste. No confundir la posibilidad de narrar una propiedad con la autorización para utilizarla como capacidad de juego.
+El catálogo presenta las opciones y sus efectos. Podés describir libremente las características de tu personaje, pero sólo las capacidades expresamente definidas por las reglas conceden efectos mecánicos.
 
-### Catálogo operativo de Rasgos
+### Catálogo de Rasgos
 
 #### Sentido Agudo — 1 PR
 **Tipo:** Innato. **Disponible en creación.**
@@ -5061,7 +5061,7 @@ Al adquirirlo elige una **afinidad sobrenatural estrecha y concreta**, por ejemp
 
 **Aplicación en juego.** Una investigadora de PER 2 elige Afinidad Sobrenatural (espíritus) por 1 PR. Ante una manifestación espiritual directamente perceptible, el Director establece una prueba de PER para advertirla. Si los dados suman 11 y no hay otra competencia aplicable, obtiene 11 + 2 + 1 = **14**, frente a una DF 14 de ejemplo. El éxito permite advertir esa manifestación; no revela por sí mismo quién es el espíritu ni qué desea.
 
-**Frontera y compatibilidad.** Una puerta cerrada, un ocultamiento efectivo o una manifestación que no puede percibirse directamente no se convierten en un canal de detección por este Rasgo. Detectar indicios y explicar su naturaleza son tareas distintas; Arcana, Religión u otras competencias se aplican si corresponde. Afinidad con espíritus no concede el +1 a toda magia. Si otra fuente otorga una prestación equivalente en la misma prueba, se usa la regla de efectos equivalentes (B5-I11), no dos bonos idénticos.
+**Frontera y compatibilidad.** Una puerta cerrada, un ocultamiento efectivo o una manifestación que no puede percibirse directamente no se convierten en un canal de detección por este Rasgo. Detectar indicios y explicar su naturaleza son tareas distintas; Arcana, Religión u otras competencias se aplican si corresponde. Afinidad con espíritus no concede el +1 a toda magia. Si otra fuente otorga una prestación equivalente en la misma prueba, se usa la regla «Rasgos equivalentes» del capítulo 3, no dos bonos idénticos.
 
 #### Resistencia Ambiental — 1 o 2 PR
 **Tipo:** Innato. **Disponible en creación. Rasgo con grados.**
@@ -5082,7 +5082,7 @@ Al adquirirlo elige **una exposición ambiental concreta**: frío, calor, gran a
 
 Ambos superan la prueba, pero el grado Significativo utiliza Ventaja en lugar del +1; no añade ese bono. La Ventaja se rige por las reglas generales, incluida la cancelación con Desventaja.
 
-**Frontera y compatibilidad.** Resistir el frío ambiental durante un viaje no protege automáticamente de un ataque de hielo mágico, ni evita todas las consecuencias del clima, ni sustituye abrigo, descanso o sustento. Una adaptación racial con el mismo efecto y exposición no se acumula con su equivalente general; compará el alcance de ambas entradas según B5-I11. No se deduce un coste de progresión por la diferencia de PR de los grados.
+**Frontera y compatibilidad.** Resistir el frío ambiental durante un viaje no protege automáticamente de un ataque de hielo mágico, ni evita todas las consecuencias del clima, ni sustituye abrigo, descanso o sustento. Una adaptación racial con el mismo efecto y exposición no se acumula con su equivalente general; compará el alcance de ambas entradas según «Rasgos equivalentes» del capítulo 3. No se deduce un coste de progresión por la diferencia de PR de los grados.
 
 #### Vuelo Natural — 4 PR
 **Tipo:** Innato, Excepcional.
@@ -5091,9 +5091,9 @@ El personaje posee anatomía capaz de vuelo sostenido y puede volar hasta su Mov
 
 **Límites:** no concede Movimiento adicional, Acción o Reacción extra, maniobrabilidad perfecta ni inmunidad a caídas. Carga Pesada o Excesiva impide utilizarlo. Debe existir anatomía capaz de sostener el vuelo.
 
-**Disponibilidad:** un personaje estándar sólo posee 3 PR en creación, por lo que **no puede comprar Vuelo Natural con su presupuesto ordinario de nivel 1**. Puede existir si un paquete racial, concesión expresa de campaña o futura regla de progresión lo habilita.
+**Disponibilidad:** un personaje estándar sólo posee 3 PR en creación, por lo que **no puede comprar Vuelo Natural con su presupuesto ordinario de nivel 1**. Sólo puede obtenerse mediante una capacidad racial, una concesión expresa de campaña o una regla de progresión que autorice su adquisición.
 
-**Aplicación en juego.** Supongamos un personaje con Movimiento 6 y anatomía apta cuyo acceso a Vuelo Natural está expresamente habilitado por una regla válida. En condiciones ordinarias y sin sobrecostes puede recorrer 2 espacios en tierra y 4 por el aire dentro del mismo Movimiento: 2/6 + 4/6 = 1. Si tiene velocidades distintas, utiliza el presupuesto fraccional del cierre normativo (B5-I01). No dispone de otros 6 espacios de vuelo después de agotar su Movimiento terrestre.
+**Aplicación en juego.** Supongamos un personaje con Movimiento 6 y anatomía apta cuyo acceso a Vuelo Natural está expresamente habilitado por una regla válida. En condiciones ordinarias y sin sobrecostes puede recorrer 2 espacios en tierra y 4 por el aire dentro del mismo Movimiento: 2/6 + 4/6 = 1. Si tiene velocidades distintas, utiliza el presupuesto compartido descrito en «Combinar medios de desplazamiento» (capítulo 6). No dispone de otros 6 espacios de vuelo después de agotar su Movimiento terrestre.
 
 **Frontera y compatibilidad.** La capacidad de volar no elimina obstáculos ni condiciones físicas que impidan sustentarse. Con Carga Pesada o Excesiva no puede utilizar este Rasgo; si existe una caída efectiva se aplican las reglas correspondientes. Una Ascendencia que concede su propia capacidad de vuelo se rige por su entrada, sin tener que pagar nuevamente una propiedad equivalente. El ejemplo no habilita la compra ordinaria de los 4 PR con los 3 disponibles, no concede un precio posterior en PD ni amplía el catálogo de Don sin Forma.
 
@@ -5164,7 +5164,7 @@ Los ejemplos presuponen pasos físicamente posibles y no interrumpidos. Si un pe
 
 #### Combinar medios de desplazamiento
 
-El cierre normativo B5-I01 establece un presupuesto compartido cuando un personaje dispone de velocidades distintas. Para cada tramo, dividí los puntos gastados en ese medio por su Movimiento efectivo en ese medio, incluyendo antes los sobrecostes. Sumá las fracciones exactas; el total del Movimiento ordinario no puede exceder 1. No redondees cada tramo por separado.
+Cuando un personaje dispone de velocidades distintas, todas comparten un presupuesto de Movimiento. Para cada tramo, dividí los puntos gastados en ese medio por su Movimiento efectivo en ese medio, incluyendo antes los sobrecostes. Sumá las fracciones exactas; el total del Movimiento ordinario no puede exceder 1. No redondees cada tramo por separado.
 
 Un Coralio con Movimiento terrestre 5 y acuático 6 puede recorrer 2 espacios ordinarios en tierra y 3 en agua si las condiciones lo permiten:
 
@@ -5219,7 +5219,7 @@ Salir del alcance cuerpo a cuerpo no provoca por sí mismo un Ataque de Oportuni
 
 **Retirada y Correr.** En una alternativa independiente, el mismo personaje consume los 3 puntos de retirada por terreno ordinario. A continuación usa su Acción para Correr y dispone del tramo adicional normal de 6 puntos. En condiciones ordinarias y sin interrupciones puede recorrer 3 + 6 = **9 espacios**. No conserva la Acción para atacar después de Correr. La ampliación no convierte la retirada inicial en 6 puntos ni concede 12 puntos de desplazamiento.
 
-**Retirada entre medios.** Si el personaje dispone de Movimiento terrestre 5 y acuático 6, el cierre B5-I01 exige que la suma de las fracciones de la retirada no supere 1/2 y que cada tramo homogéneo respete además la mitad de su Movimiento efectivo, redondeada hacia abajo. Un punto en tierra y otro en agua cuestan 1/5 + 1/6 = **11/30**, dentro del límite. Dos en tierra y uno en agua cuestan 2/5 + 1/6 = **17/30**, superiores a 1/2, aunque ninguno de los tramos aislados exceda su máximo. En ambos casos se presupone un cambio de medio físicamente posible sin sobrecostes.
+**Retirada entre medios.** Si el personaje dispone de Movimiento terrestre 5 y acuático 6, la regla de retirada exige que la suma de las fracciones de la retirada no supere 1/2 y que cada tramo homogéneo respete además la mitad de su Movimiento efectivo, redondeada hacia abajo. Un punto en tierra y otro en agua cuestan 1/5 + 1/6 = **11/30**, dentro del límite. Dos en tierra y uno en agua cuestan 2/5 + 1/6 = **17/30**, superiores a 1/2, aunque ninguno de los tramos aislados exceda su máximo. En ambos casos se presupone un cambio de medio físicamente posible sin sobrecostes.
 
 **Reacciones y amenazas.** Una retirada no provoca automáticamente un ataque. Si un adversario dispone de una Técnica con un disparador que efectivamente se cumple y conserva su Reacción, puede resolverla según su texto. Recibir Carga, por ejemplo, tiene como disparador una aproximación voluntaria directa hacia quien emplea un arma de Alcance; alejarse de ese adversario no satisface ese disparador por sí solo.
 
@@ -5371,7 +5371,7 @@ Un Descanso Completo efectivo trata la Fatiga conforme a las reglas normales. El
 
 **Ejemplo a pie.** Una viajera de VIG 2 y Atletismo Entrenado (+2) completa una jornada a ritmo Rápido. Su prueba de esfuerzo contra DF 14 suma 2d10 + 4. Si los dados suman 9, obtiene 13 y falla: si estaba Fresca, pasa a Fatigada. Si en otra prueba pertinente los dados suman 10, obtiene 14 y tiene éxito; esa prueba no añade un paso de Fatiga, pero tampoco elimina uno previo. Aplicá los modificadores que corresponda en cada situación.
 
-**Ejemplo con montura sin perfil detallado.** Un jinete con AGI 3 y Manejo Entrenado (+2) administra el esfuerzo durante una jornada Rápida. Con dados que suman 8, obtiene 13 contra DF 14 y falla; el fallo se registra como Fatiga del animal cuyo esfuerzo administra, no automáticamente como Fatiga personal del jinete. Si hay un perfil detallado con resistencia apropiada, se utiliza la vía prevista en la regla original.
+**Ejemplo con montura sin perfil detallado.** Un jinete con AGI 3 y Manejo Entrenado (+2) administra el esfuerzo durante una jornada Rápida. Con dados que suman 8, obtiene 13 contra DF 14 y falla; el fallo se registra como Fatiga del animal cuyo esfuerzo administra, no automáticamente como Fatiga personal del jinete. Si hay un perfil detallado con resistencia apropiada, se utiliza la resistencia apropiada del perfil.
 
 No confundas la prueba de Viaje del guía con estas pruebas de esfuerzo. La Desventaja concedida por el ritmo Rápido se refiere a la prueba de Viaje; no se traslada automáticamente a todas las demás tiradas de la jornada. Las consecuencias de Fatiga y su recuperación se consultan en el capítulo 10; la llegada a un lugar no garantiza un Descanso Completo efectivo.
 
@@ -5569,7 +5569,7 @@ Las provisiones humanas no incluyen automáticamente alimento para monturas. Un 
 
 Si todo el grupo se detuvo dos horas para esa búsqueda durante una jornada normal a pie por camino mantenido, su progreso previsto pasa de 24 km a aproximadamente 18 km (24 × 0,75). La reducción representa el tiempo perdido; no se aplica además otro descuento idéntico por esas mismas dos horas. Un explorador que forrajea sin retrasar la expedición no reduce automáticamente su distancia, pero debe poder realizar realmente la búsqueda y reunirse con el grupo.
 
-No confundas las DF de disponibilidad de alimento con las DF de Viaje: un territorio con ruta evidente puede tener escaso alimento, y encontrar una ruta segura no crea raciones gratuitas. Tampoco supongas que el alimento apropiado para un viajero lo es para su montura o para toda Ascendencia. Las necesidades específicas de sustento se rigen por el paquete aplicable y B5-I09.
+No confundas las DF de disponibilidad de alimento con las DF de Viaje: un territorio con ruta evidente puede tener escaso alimento, y encontrar una ruta segura no crea raciones gratuitas. Tampoco supongas que el alimento apropiado para un viajero lo es para su montura o para toda Ascendencia. Las necesidades específicas de sustento se rigen por la Ascendencia correspondiente y «Sustento y biomas» (capítulo 3).
 
 #### Agua
 
@@ -5583,7 +5583,7 @@ No disponer de agua suficiente puede producir Fatiga, impedir una marcha rápida
 
 Por ejemplo, una caravana encuentra un arroyo en una ruta conocida. Si es accesible y el agua es adecuada, puede abastecerse sin una tirada innecesaria. En cambio, localizar una fuente en un terreno árido puede exigir Supervivencia; si la fuente encontrada está contaminada, reconocer su peligro o hacerla utilizable puede requerir otro método, recursos o conocimientos pertinentes. Hallar agua no equivale a disponer de agua segura y compatible.
 
-**Frontera con capacidades raciales.** Anfibio permite respirar aire y agua ordinarios, pero no satisface por sí solo la hidratación; Locomoción Especializada tampoco lo hace. Los Coralios necesitan hidratación razonable para su respiración racial y los Verdantes necesitan agua, luz y nutrientes. Consultá la Ascendencia correspondiente y B5-I05/I09. No deduzcas un reloj universal de daño o una inmunidad ambiental de una adaptación. Si falta agua suficiente, el Director aplica las consecuencias coherentes de exposición y Fatiga, conforme a los capítulos 6 y 10.
+**Frontera con capacidades raciales.** Anfibio permite respirar aire y agua ordinarios, pero no satisface por sí solo la hidratación; Locomoción Especializada tampoco lo hace. Los Coralios necesitan hidratación razonable para su respiración racial y los Verdantes necesitan agua, luz y nutrientes. Consultá la Ascendencia correspondiente y los apartados «Respiración Teria, Coralios y Anfibio» y «Sustento y biomas» (capítulo 3). Una adaptación no concede inmunidad ambiental ni establece un plazo universal de daño. Si falta agua suficiente, el Director aplica las consecuencias coherentes de exposición y Fatiga, conforme a los capítulos 6 y 10.
 
 #### Campamento y descanso
 
@@ -5731,7 +5731,7 @@ En este ejemplo se presupone que las raciones locales se aprovechan a tiempo, la
 
 ### Guardia, Preparar y Retrasar
 
-**Guardia** es universal: Acción, +2 Defensa hasta el inicio del siguiente turno propio y conserva la Reacción.
+**Guardia:** gastá tu Acción para obtener +2 Defensa hasta el inicio de tu siguiente turno. Conservás la Reacción si está disponible.
 
 **Preparar** consume la Acción para declarar una respuesta y un disparador observable. Cuando el disparador ocurre, se utiliza la Reacción para resolver la respuesta. Preparar un ataque requiere una capacidad que lo habilite, como Tirador Preparado. La preparación expira al inicio del siguiente turno propio. Una respuesta reactiva no dispara otra respuesta ofensiva reactiva salvo regla expresa.
 
@@ -5770,7 +5770,7 @@ Iria realiza su único turno de esa ronda en la nueva posición y conserva ese o
 | Reservar una respuesta concreta a un disparador | Preparar: consume Acción, y Reacción al resolverla si el disparador ocurre. |
 | Actuar más adelante en la ronda | Retrasar: cambia la posición de iniciativa, sin duplicar turno ni Acción. |
 
-Comprobá siempre qué recurso sigue disponible y cuándo termina el efecto. El capítulo 8 desarrolla la secuencia de combate, los disparadores y sus interacciones; el capítulo 7 explica Escala y maniobras.
+Comprobá siempre qué recurso sigue disponible y cuándo termina el efecto. Para resolver situaciones de combate, consultá los apartados correspondientes de Guardia, Preparar y Retrasar del capítulo 8. El capítulo 7 explica Escala y maniobras.
 
 ## 7. Escala y maniobras
 
@@ -5839,10 +5839,10 @@ Las combinaciones no son opciones intercambiables sólo para obtener el mayor bo
 
 Procedimiento:
 
-1. gasta la Acción;
-2. declara cómo intentas derribar al objetivo;
-3. tira contra su Defensa de Maniobra;
-4. con éxito, el objetivo queda **Derribado**.
+1. Declará cómo intentás derribar al objetivo;
+2. Gastá la Acción;
+3. Tirá contra su Defensa de Maniobra;
+4. Con éxito, el objetivo queda **Derribado**.
 
 Una criatura Derribada:
 
@@ -5864,13 +5864,13 @@ Una criatura no puede acumular varias instancias de Derribado.
 
 #### Escala efectiva para resistir Derribar
 
-El cierre normativo B5-I02 establece que una capacidad expresa que eleve la Escala efectiva **para resistir Derribar** concede además +1 circunstancial a Defensa de Maniobra exclusivamente contra esa maniobra, una sola vez por mejora equivalente. Aplicá la capacidad según sus condiciones, sin cambiar la Escala real.
+Una capacidad que eleva expresamente la Escala efectiva **para resistir Derribar** concede además +1 circunstancial a Defensa de Maniobra exclusivamente contra esa maniobra, una sola vez por mejora equivalente. Aplicá la capacidad según sus condiciones, sin cambiar la Escala real.
 
 Por ejemplo, un Enano de AGI 2 y rango marcial Entrenado tiene Defensa de Maniobra ordinaria 14. Cuerpo de Piedra le permite resistir Derribar como Mediano y eleva su Defensa de Maniobra contra ese intento a **15**. Un total de ataque de 14 que alcanzaría el valor ordinario falla contra ese valor específico. No se aplica ese +1 a Empujar, Agarrar, Desarmar ni ataques ordinarios; para Empujar se utiliza la diferencia funcional de Escala conforme a su regla.
 
 Una Dríade o Verdante que haya gastado una Acción en Enraizar y conserve el contacto con suelo apto recibe el mismo beneficio específico previsto para su capacidad. Si el soporte desaparece antes del ataque, no hay anclaje. Si desaparece como efecto de esa misma resolución, se conserva el estado de soporte inicial para resistir y después se deshace el anclaje o se aplican Caídas cuando proceda. Liberarse voluntariamente consume 1 punto de Movimiento, y una criatura Incapacitada no puede liberarse voluntariamente.
 
-**Comprobación final.** Para cada intento de Derribar, confirmá la posibilidad física y Escala aplicable, declara el método, consume la Acción, verifica la Defensa de Maniobra específica y resuelve el efecto. Un personaje ya Derribado no acumula otra instancia de la condición. Una capacidad o Técnica puede modificar la maniobra únicamente dentro de sus propios requisitos y efectos.
+**Comprobación final.** Para cada intento de Derribar, confirmá la posibilidad física y Escala aplicable, declará el método, consumí la Acción, verificá la Defensa de Maniobra específica y resolvé el efecto. Un personaje ya Derribado no acumula otra instancia de la condición. Una capacidad o Técnica puede modificar la maniobra únicamente dentro de sus propios requisitos y efectos.
 
 ### Empujar
 
@@ -5917,7 +5917,7 @@ Contra un objetivo Grande con la misma Defensa de Maniobra hipotética, los tres
 
 #### Escala efectiva, obstáculos y caídas
 
-Un atacante Pequeño consigue un éxito Claro al Empujar a un Enano. Cuerpo de Piedra permite al Enano resistir como Mediano: la distancia de 2 espacios se reduce a 1 si el trayecto lo permite. Su Escala real continúa siendo Pequeña. No recibe el +1 circunstancial de Defensa de Maniobra propio de Derribar, conforme a B5-I02. Enraizar también altera la Escala efectiva contra Empujar sólo cuando se cumplen sus condiciones específicas; no crea inmunidad general ni concede el +1 de Derribar en esta maniobra.
+Un atacante Pequeño consigue un éxito Claro al Empujar a un Enano. Cuerpo de Piedra permite al Enano resistir como Mediano: la distancia de 2 espacios se reduce a 1 si el trayecto lo permite. Su Escala real continúa siendo Pequeña. No recibe el +1 circunstancial de Defensa de Maniobra propio de Derribar, conforme a «Derribar». Enraizar también altera la Escala efectiva contra Empujar sólo cuando se cumplen sus condiciones específicas; no crea inmunidad general ni concede el +1 de Derribar en esta maniobra.
 
 Si un objetivo Mediano debería desplazarse 3 espacios y un muro infranqueable detiene su trayectoria después del primero, se detiene en la posición válida alcanzada. El muro no le causa automáticamente daño por los dos espacios que faltaron ni permite convertirlos en desplazamiento hacia otra dirección.
 
@@ -5967,7 +5967,7 @@ Agarrar tiene dos valores distintos. La prueba inicial normalmente utiliza el bo
 | Maestro | +6 | +3 |
 | Gran Maestro | +8 | +4 |
 
-Presa Entrenada añade +1 a la DF conforme a la regla original sólo cuando una capacidad la concede expresamente. No se obtiene por tener Atletismo Entrenado ni por gastar PD en una opción cuyo acceso no esté definido.
+Presa Entrenada añade +1 a la DF sólo cuando una capacidad la concede expresamente. No se obtiene por tener Atletismo Entrenado ni por gastar PD en una opción cuyo acceso no esté definido.
 
 **Ejemplo de agarre inicial.** Un personaje Mediano de FUE 3 y Atletismo Entrenado (+2) intenta sujetar a un rival Mediano de Defensa de Maniobra 15. Tiene una extremidad apropiada y posición válida. Gasta su Acción y los dados suman 10: total 10 + 3 + 2 = **15**. El rival queda Agarrado y se registra una DF de Presa 11 + 3 + 1 = **15**.
 
@@ -6066,7 +6066,7 @@ Contra una criatura Colosal, la misma mejora reduce una diferencia de tres categ
 | FUE, daño, Defensa y alcance | No cambian. |
 | Posibilidad de una maniobra | Sigue exigiendo anatomía, alcance, método y posición válidos. |
 
-No confundas esta potencia con el +1 de Defensa de Maniobra que B5-I02 reserva a capacidades expresas de resistencia a Derribar. La entrada de Potencia Sobrenatural no concede un aumento numérico de Defensa. Cuerpo de Piedra y Enraizar se aplican según sus condiciones propias. Una capacidad equivalente no permite sumar varias categorías funcionales por apilamiento.
+No confundas esta potencia con el +1 de Defensa de Maniobra reservado a capacidades expresas de resistencia a Derribar. La entrada de Potencia Sobrenatural no concede un aumento numérico de Defensa. Cuerpo de Piedra y Enraizar se aplican según sus condiciones propias. Una capacidad equivalente no permite sumar varias categorías funcionales por apilamiento.
 
 ### Comprobación final de las maniobras
 
@@ -6126,12 +6126,12 @@ Cuando una situación deja de poder resolverse cómodamente en conversación lib
 
 Procedimiento:
 
-1. **Fija la situación inicial.** Determina posiciones, distancias, cobertura, armas preparadas, quién puede percibir a quién y cualquier condición ya activa.
-2. **Resuelve una iniciación no percibida, si existe.** No hay una ronda universal de sorpresa. Si alguien inicia una acción que un objetivo no pudo percibir, se resuelve el disparador pertinente y se aplican las reglas de Desprevenido cuando corresponda.
-3. **Tira Iniciativa.** Cada combatiente realiza **2d10 + PER + modificadores**.
-4. **Establece el orden.** Los resultados de Iniciativa determinan el orden de los turnos de la ronda. Un resultado mayor actúa antes. El Manual no establece un modificador universal adicional para empates; si ocurre uno, la mesa o el DJ fija un orden consistente sin conceder turnos extra.
-5. **Comienza la primera ronda.** El primer combatiente toma su turno completo; después actúa el siguiente y así sucesivamente.
-6. **Comienza una nueva ronda** cuando todos los combatientes que debían actuar completaron su turno. Se mantiene el orden salvo Retrasar u otra regla que lo modifique.
+1. **Fijá la situación inicial.** Determiná posiciones, distancias, cobertura, armas preparadas, quién puede percibir a quién y cualquier condición ya activa.
+2. **Resolvé una iniciación no percibida, si existe.** No hay una ronda universal de sorpresa. Si alguien inicia una acción que un objetivo no pudo percibir, se resuelve el disparador pertinente y se aplican las reglas de Desprevenido cuando corresponda.
+3. **Tirá Iniciativa.** Cada combatiente realiza **2d10 + PER + modificadores**.
+4. **Establecé el orden.** Los resultados de Iniciativa determinan el orden de los turnos de la ronda. Un resultado mayor actúa antes. En caso de empate, la mesa o el DJ establece un orden consistente sin conceder turnos extra; no se aplica ningún modificador universal de desempate.
+5. **Comenzá la primera ronda.** El primer combatiente toma su turno completo; después actúa el siguiente y así sucesivamente.
+6. **Comenzá una nueva ronda** cuando todos los combatientes que debían actuar completaron su turno. Se mantiene el orden salvo Retrasar u otra regla que lo modifique.
 
 #### Establecer una situación de combate
 
@@ -6157,25 +6157,25 @@ El orden se conserva de una ronda a la siguiente. Si Darek utiliza Retrasar ante
 
 Al comenzar tu turno:
 
-1. **Recuperas tu Reacción.** La Reacción anterior, usada o no, es reemplazada por la nueva.
-2. **Dispones de tu Acción y Movimiento del turno**, salvo que una condición o regla diga lo contrario.
-3. **Resuelve efectos de inicio de turno** que indiquen expresamente ese momento.
+1. **Recuperás tu Reacción.** La Reacción anterior, usada o no, es reemplazada por la nueva.
+2. **Disponés de tu Acción y Movimiento del turno**, salvo que una condición o regla diga lo contrario.
+3. **Resolvé efectos de inicio de turno** que indiquen expresamente ese momento.
 
-Durante el turno puedes combinar Movimiento y Acción en el orden permitido por la situación. Por ejemplo:
+Durante el turno podés combinar Movimiento y Acción en el orden permitido por la situación. Por ejemplo:
 
 - mover 2 espacios;
 - atacar;
 - mover los 4 espacios restantes.
 
-También puedes gastar toda tu Acción antes de moverte o no moverte en absoluto.
+También podés gastar toda tu Acción antes de moverte o no moverte en absoluto.
 
 La Reacción no necesita usarse durante tu propio turno. Puede quedar disponible para responder a un ataque, un movimiento enemigo, un lanzamiento o cualquier otro disparador válido antes de que vuelva a comenzar tu turno.
 
 Al terminar tu turno:
 
-1. resuelve efectos que indiquen **fin de turno**;
-2. aplica Sangrado u otros estados que especifiquen ese momento;
-3. conserva cualquier Reacción que no hayas gastado hasta que aparezca un disparador o comience tu próximo turno.
+1. resolvé efectos que indiquen **fin de turno**;
+2. aplicá Sangrado u otros estados que especifiquen ese momento;
+3. conservá cualquier Reacción que no hayas gastado hasta que aparezca un disparador o comience tu próximo turno.
 
 #### Ejemplo de seguimiento de recursos
 
@@ -6199,14 +6199,14 @@ La recuperación de Reacción depende del inicio del siguiente turno propio, no 
 
 Leé la duración y el momento indicado por cada efecto. Guardia y las preparaciones que expiran al inicio del siguiente turno propio terminan en ese momento, no al final de la ronda. Sangrado y otros efectos que indiquen fin de turno se resuelven cuando corresponde, aunque el personaje haya terminado antes su desplazamiento o decidido no atacar.
 
-Si una resolución lleva a una criatura a 0 Vida, aplica Incapacitado inmediatamente y no puede declarar nuevas Acciones o Reacciones voluntarias. Una respuesta que estaba disponible no impide por sí misma esa consecuencia. Los efectos pasivos, anclajes, dispositivos autónomos o Sostenimientos se resuelven según sus propias condiciones y B5-I10. El capítulo de Vida, heridas, Trauma y recuperación desarrolla las consecuencias de 0 Vida.
+Si una resolución lleva a una criatura a 0 Vida, aplica Incapacitado inmediatamente y no puede declarar nuevas Acciones o Reacciones voluntarias. Una respuesta que estaba disponible no impide por sí misma esa consecuencia. Los efectos pasivos, anclajes, dispositivos autónomos o Sostenimientos se resuelven según sus propias condiciones y «0 Vida y simultaneidad» (capítulo 3). El capítulo de Vida, heridas, Trauma y recuperación desarrolla las consecuencias de 0 Vida.
 
 #### Comprobación de un turno
 
 - Al inicio: comprobá los recursos, condiciones y efectos que correspondan a ese momento.
-- Durante el turno: declara las acciones válidas, paga sus costes y registra el Movimiento que realmente consumís.
-- Entre turnos: verifica el disparador y la disponibilidad de la Reacción antes de resolver una respuesta.
-- Al cierre: aplica los efectos de fin de turno y conserva únicamente los recursos o efectos cuya regla lo permite.
+- Durante el turno: declará las acciones válidas, pagá sus costes y registrá el Movimiento que realmente consumís.
+- Entre turnos: verificá el disparador y la disponibilidad de la Reacción antes de resolver una respuesta.
+- Al cierre: aplicá los efectos de fin de turno y conservá únicamente los recursos o efectos cuya regla lo permite.
 
 Si la posición o una condición cambia durante una resolución, comprobá qué sigue siendo posible antes de declarar otra actividad. Esta secuencia permite seguir el combate sin añadir recursos no concedidos; los apartados siguientes detallan el movimiento, las opciones de Acción y la resolución de ataques.
 
@@ -6244,11 +6244,11 @@ Estos ejemplos no consumen por sí solos la Acción del personaje, siempre que l
 
 **Ejemplo de elección táctica.** Un personaje de Movimiento 6 necesita abandonar una posición amenazada. Si se retira voluntariamente desde alcance cuerpo a cuerpo de un enemigo activo, el presupuesto de retirada es 3 puntos. Puede emplearlos para alejarse por terreno ordinario y conservar su Acción si no la gastó. Si elige Correr después de esa retirada y el trayecto es viable, puede recorrer 6 espacios adicionales por terreno ordinario, para un total de 9, pero consume su Acción. No puede decidir atacar después utilizando esa misma Acción. No aparece un ataque de oportunidad universal por abandonar el alcance.
 
-Una criatura Agarrada no puede usar su Movimiento ordinario para alejarse de la Presa mientras ésta siga válida; para liberarse debe resolver la Acción de escape u otra causa de terminación prevista. Una criatura Derribada paga sus propios costes y no puede Correr mientras permanece Derribada. No se suman presupuestos completos de medios distintos: se usa la fracción de Movimiento efectivo de cada medio según B5-I01. Si una Reacción válida interrumpe un trayecto, no se reembolsan los puntos ya consumidos.
+Una criatura Agarrada no puede usar su Movimiento ordinario para alejarse de la Presa mientras ésta siga válida; para liberarse debe resolver la Acción de escape u otra causa de terminación prevista. Una criatura Derribada paga sus propios costes y no puede Correr mientras permanece Derribada. No se suman presupuestos completos de medios distintos: se usa la fracción de Movimiento efectivo de cada medio según «Combinar medios de desplazamiento» (capítulo 6). Si una Reacción válida interrumpe un trayecto, no se reembolsan los puntos ya consumidos.
 
 **Posición y alcance.** Moverse para obtener una línea válida, evitar cobertura o alcanzar a un aliado es útil aunque no genere un bono numérico. La posición conseguida debe ser legal y queda registrada antes de declarar la actividad que dependa de ella. Si el personaje no puede llegar con los recursos disponibles, puede elegir otra Acción que realmente sea posible en su posición actual.
 
-### Qué puedes hacer con tu Acción
+### Qué podés hacer con tu Acción
 
 La Acción representa la intervención principal del turno. Las opciones más frecuentes son:
 
@@ -6316,24 +6316,24 @@ Estas opciones se complementan: el Movimiento cambia la posición y la Acción d
 
 Un ataque ordinario usa:
 
-**2d10 + Atributo pertinente + Habilidad de arma + modificadores >= Defensa.**
+**2d10 + Atributo pertinente + Habilidad de arma + modificadores ≥ Defensa.**
 
 El procedimiento es:
 
-1. **Declara el atacante, arma y objetivo.**
-2. **Comprueba alcance, línea válida, posición y requisitos del arma.**
-3. **Declara cualquier Técnica o modificador del ataque** que deba decidirse antes de tirar, como Golpe Potente o Estocada Perforante.
-4. **Abre la ventana de Reacción defensiva.** El defensor puede usar Parada, Bloqueo, Intercepción, Barrera Cinética, Escudo de campo u otra respuesta válida si cumple su disparador.
-5. **Calcula la Defensa aplicable** después de esos modificadores.
-6. **Tira el ataque.** Si el total iguala o supera la Defensa, impacta.
-7. **Calcula Protección efectiva:**  
+1. **Declará el atacante, el arma y el objetivo.**
+2. **Comprobá el alcance, línea válida, posición y requisitos del arma.**
+3. **Declará cualquier Técnica o modificador del ataque** que deba decidirse antes de tirar, como Golpe Potente o Estocada Perforante. Aplicá los costes y requisitos de las opciones declaradas conforme al flujo de resolución del capítulo 2.
+4. **Abrí la ventana de Reacción defensiva.** El defensor puede usar Parada, Bloqueo, Intercepción, Barrera Cinética, Escudo de campo u otra respuesta válida si cumple su disparador.
+5. **Calculá la Defensa aplicable** después de esos modificadores.
+6. **Tirá el ataque.** Si el total iguala o supera la Defensa, impacta.
+7. **Calculá la Protección efectiva:**  
    **Protección efectiva = max(0, Protección - Penetración).**
-8. **Calcula daño final:**  
-   **Daño final = max(0, daño base + un Atributo de daño cuando sea lógico + bonos - Protección efectiva).**
-9. **Aplica el daño y efectos del impacto.**
-10. **Evalúa consecuencias especiales**, como Sangrado, Derribado, una capacidad de arma o el umbral informativo de Daño Grave.
+8. **Calculá el daño tras Protección:**  
+   **Daño tras Protección = max(0, daño base + un Atributo de daño cuando sea lógico + bonos - Protección efectiva).**
+9. **Aplicá Inmunidad, Resistencia y Vulnerabilidad según el tipo de daño; descontá el daño final de Vida y resolvé los efectos del impacto.**
+10. **Evaluá las consecuencias especiales**, como Sangrado, Derribado, una capacidad de arma o el umbral informativo de Daño Grave.
 
-La Penetración nunca vuelve negativa la Protección. Si la Protección efectiva reduce el daño a 0, el impacto causa 0 daño salvo regla expresa.
+La Penetración nunca vuelve negativa la Protección. Si la Protección efectiva reduce el daño a 0, no hay daño tras Protección; comprobá las demás mitigaciones y modificaciones del tipo de daño antes de determinar el daño final.
 
 #### Antes de tirar: intención, arma y objetivo
 
@@ -6359,7 +6359,7 @@ Si la atacante posee Golpe Potente y su arma y situación cumplen los requisitos
 
 Impactar no significa necesariamente herir. La Defensa determina si el ataque alcanza al objetivo; la Protección y las demás mitigaciones determinan cuánto daño recibe. Por ejemplo, con daño bruto 6, Protección 4 y Penetración 1, la Protección efectiva es 3 y quedan 3 puntos antes de otras mitigaciones. Si la Penetración fuera 5, la Protección efectiva sería 0, no −1.
 
-La fórmula del paso 8 expresa la reducción por Protección. Antes de descontar Vida, aplicá también las reglas de tipo de daño, Inmunidad, Resistencia y Vulnerabilidad que se desarrollan en el apartado siguiente. Un impacto con daño 0 no concede automáticamente consecuencias que exijan daño; cada efecto conserva sus requisitos expresos.
+El paso 8 calcula únicamente el daño tras Protección. Antes de descontar Vida, aplicá también las reglas de tipo de daño, Inmunidad, Resistencia y Vulnerabilidad que se desarrollan en el apartado siguiente. Un impacto con daño 0 no concede automáticamente consecuencias que exijan daño; cada efecto conserva sus requisitos expresos.
 
 **Comprobación rápida:** objetivo válido → declaración de opciones → ventana defensiva → Defensa aplicable → tirada → impacto o fallo → mitigación y consecuencias. No vuelvas a tirar ni sumes un segundo Atributo de daño por haber descrito el ataque de otra manera.
 
@@ -6388,17 +6388,17 @@ La taxonomía canónica inicial es:
 
 El orden de mitigación es:
 
-1. calcula el daño bruto;
-2. calcula **Protección efectiva = max(0, Protección - Penetración)**;
-3. resta la Protección efectiva cuando corresponda;
+1. calculá el daño bruto;
+2. calculá **Protección efectiva = max(0, Protección - Penetración)**;
+3. restá la Protección efectiva cuando corresponda;
 4. si existe **Inmunidad** al tipo, el daño final es 0;
-5. si no existe Inmunidad, aplica **Resistencia** y **Vulnerabilidad** de ese tipo:  
+5. si no existe Inmunidad, aplicá **Resistencia** y **Vulnerabilidad** de ese tipo:  
    **Daño final = max(0, daño tras Protección + Vulnerabilidad - Resistencia)**;
-6. aplica Vida y consecuencias.
+6. descontá el daño final de Vida y aplicá las consecuencias.
 
 La **Penetración sólo reduce Protección**; no reduce Resistencia. Varias Resistencias del mismo tipo no se suman: se utiliza la mayor. Varias Vulnerabilidades equivalentes tampoco se suman: se utiliza la mayor. La Inmunidad prevalece sobre Resistencia y Vulnerabilidad.
 
-Foundry puede registrar tipos personalizados para una campaña. Esa capacidad es una extensión operativa: **un tipo personalizado no pasa a ser canon de Tierra Mágica hasta quedar definido en este Manual**.
+Los tipos enumerados en la tabla son los tipos de daño generales de Tierra Mágica; un tipo personalizado de una campaña no pasa a formar parte de esa lista.
 
 El **Modo No letal** no es un tipo de daño ni puede poseer una Resistencia propia. Un ataque puede ser, por ejemplo, **Contundente + No letal**. El daño no letal reduce Vida normalmente y puede llevar a 0 Vida e Incapacitado, pero esa caída no aumenta Trauma y ese impacto no activa por sí solo el umbral de Daño Grave, una Herida Grave o Sangrado. Una capacidad puede establecer una excepción expresa.
 
@@ -6525,8 +6525,8 @@ Una Reacción se gasta sólo cuando existe un disparador válido. Las respuestas
 | **Parada** | Ataque cuerpo a cuerpo parable; requiere arma apropiada y Habilidad marcial Entrenada. +2 Defensa contra ese ataque. |
 | **Bloqueo con escudo** | Un escudo estándar o pesado puede usar su Bloqueo mediante Reacción para +2 Defensa cuando corresponda; la defensa pasiva frontal del escudo se calcula por separado. |
 | **Intercepción** | Un aliado cercano es objetivo de un ataque perceptible. Te desplazas lo mínimo para interponerte y pasas a ser el objetivo. No concede Defensa extra, no excede Movimiento y no funciona contra áreas. |
-| **Recibir Carga** | Con arma de Alcance, cuando un enemigo entra voluntariamente en tu alcance mediante un desplazamiento directo hacia ti, realizas el ataque indicado antes de completar su aproximación. |
-| **Contraataque** | Si Parada convierte un impacto en fallo y posees la Técnica, realizas un ataque inmediato dentro de esa misma Reacción. No genera una cadena de Reacciones ofensivas. |
+| **Recibir Carga** | Con arma de Alcance, cuando un enemigo entra voluntariamente en tu alcance mediante un desplazamiento directo hacia vos, realizás el ataque indicado antes de completar su aproximación. |
+| **Contraataque** | Si Parada convierte un impacto en fallo y poseés la Técnica, realizás un ataque inmediato dentro de esa misma Reacción. No genera una cadena de Reacciones ofensivas. |
 | **Tirador Preparado** | Después de Preparar un disparo con la Acción, lo resuelve con la Reacción cuando ocurre el disparador. |
 | **Contramagia** | Después de declarar un lanzamiento y antes de resolverlo; requiere compatibilidad narrativa/mágica. No es una cancelación automática universal. |
 | **Barrera Cinética** | Hechizo reactivo: +2 Defensa normal contra el ataque declarado y se consume al resolverlo. |
@@ -6563,7 +6563,7 @@ Normalmente la criatura puede gastar una Reacción entre el inicio de su turno y
 
 **Barrera Cinética.** Una lanzadora con Defensa 15, 9 Maná y la Reacción disponible puede emplear este hechizo conocido y válido contra un ataque declarado: consume su Reacción y 3 Maná, queda con 6 Maná y obtiene Defensa 17 exclusivamente contra ese ataque. Una tirada de ataque total 16 falla contra esa Defensa; una de 17 impacta. El +2 no se guarda para el siguiente ataque.
 
-**Escudo de campo.** Un usuario con el dispositivo operativo, conectado a un Acumulador estándar con 8 E y Caudal suficiente, puede gastar su Reacción y 2 E ante un ataque perceptible. Le quedan 6 E y obtiene +2 Defensa contra ese ataque. No puede pagar Maná en lugar de Energía ni combinar ese bono con Barrera Cinética equivalente. Consultá CRAFT-09 para los requisitos energéticos y tecnológicos.
+**Escudo de campo.** Un usuario con el dispositivo operativo, conectado a un Acumulador estándar con 8 E y Caudal suficiente, puede gastar su Reacción y 2 E ante un ataque perceptible. Le quedan 6 E y obtiene +2 Defensa contra ese ataque. No puede pagar Maná en lugar de Energía ni combinar ese bono con Barrera Cinética equivalente. Consultá «Ingeniería y dispositivos» (capítulo 18) para los requisitos energéticos y tecnológicos.
 
 **Contramagia.** Si un hechicero posee la Técnica y existe compatibilidad mágica con un lanzamiento válido ya comprometido, puede emplear su Reacción antes de la resolución del efecto. El Director adjudica la interferencia según las reglas y la situación. No se presume una cancelación garantizada, una fórmula universal de tirada ni una devolución del Maná que gastó el lanzador.
 
@@ -6606,7 +6606,7 @@ Antes de resolver la tirada enemiga, registrá la Defensa aplicable sin Parada y
 
 El atacante impacta cuando iguala o supera la Defensa. El caso que habilita Contraataque es exactamente aquel en que el total alcanza la Defensa sin Parada pero queda por debajo de la Defensa con Parada. El +2 de la Técnica ordinaria sólo afecta esa resolución.
 
-**Excepción de equipo.** CRAFT-04 define Equilibrada para Parada, una modificación para armas válidas que sustituye el bono de +2 por +3 cuando se usa Parada con esa arma. Con Defensa original 14, la Defensa modificada es 17: los totales 14, 15 y 16 pueden convertirse en fallos por esa Parada; 17 impacta. No se suma +2 y +3, ni se obtiene Parada o Contraataque automáticamente al comprar el arma. Se aplica el mismo criterio de conversión con el bono realmente autorizado.
+**Excepción de equipo.** En «Calidad y modificaciones» (capítulo 18) se describe Equilibrada para Parada, una modificación para armas válidas que sustituye el bono de +2 por +3 cuando se usa Parada con esa arma. Con Defensa original 14, la Defensa modificada es 17: los totales 14, 15 y 16 pueden convertirse en fallos por esa Parada; 17 impacta. No se suma +2 y +3, ni se obtiene Parada o Contraataque automáticamente al comprar el arma. Se aplica el mismo criterio de conversión con el bono realmente autorizado.
 
 #### Resolver el Contraataque
 
@@ -6687,7 +6687,7 @@ Parada debe declararse antes de resolver el ataque; esta tabla compara posibles 
 
 #### Límites del beneficio
 
-Guardia aumenta Defensa normal, no Protección, Vida, Escala, Defensa Corporal, Defensa Mental ni Defensa de Maniobra. Diferenciá esta Acción universal de las capacidades de nombre parecido: Guardia Rúnica I, por ejemplo, es una Impronta reactiva con su propio coste, disparador y reglas de apilamiento. Los efectos mágicos o tecnológicos equivalentes no se acumulan entre sí por tener nombres diferentes. Consultá CRAFT-07 a CRAFT-09 y la entrada de cada efecto antes de combinar bonificaciones.
+Guardia aumenta Defensa normal, no Protección, Vida, Escala, Defensa Corporal, Defensa Mental ni Defensa de Maniobra. Diferenciá esta Acción universal de las capacidades de nombre parecido: Guardia Rúnica I, por ejemplo, es una Impronta reactiva con su propio coste, disparador y reglas de apilamiento. Los efectos mágicos o tecnológicos equivalentes no se acumulan entre sí por tener nombres diferentes. Consultá los apartados de runas, encantamientos y dispositivos del capítulo 18, además de la entrada de cada efecto, antes de combinar bonificaciones.
 
 Guardia puede reducir la probabilidad de recibir un impacto, pero no garantiza evitarlo. Elegila cuando protegerte durante el intervalo sea más importante que la intervención que sacrificarías al gastar tu Acción.
 
@@ -6695,10 +6695,10 @@ Guardia puede reducir la probabilidad de recibir un impacto, pero no garantiza e
 
 Preparar permite cambiar **cuándo** se resuelve una respuesta sin crear una Acción adicional.
 
-1. gastas tu Acción;
-2. declaras una respuesta concreta y un disparador observable;
-3. esperas;
-4. cuando ocurre el disparador, gastas tu Reacción y resuelves la respuesta;
+1. gastás tu Acción;
+2. declarás una respuesta concreta y un disparador observable;
+3. esperás;
+4. cuando ocurre el disparador, gastás tu Reacción y resolvés la respuesta;
 5. si el disparador no ocurre, la preparación expira al inicio de tu siguiente turno.
 
 Preparar un ataque requiere una capacidad que lo habilite, como Tirador Preparado.
@@ -6857,8 +6857,8 @@ En combate consume la **Acción**.
 
 Procedimiento:
 
-1. declara una amenaza concreta que el objetivo pueda percibir y comprender;
-2. si existe resistencia real, tira normalmente **PRE + Intimidación contra Defensa Mental**;
+1. declará una amenaza concreta que el objetivo pueda percibir y comprender;
+2. si existe resistencia real, tirá normalmente **PRE + Intimidación contra Defensa Mental**;
 3. otro Atributo puede sustituir PRE si el método lo justifica claramente —por ejemplo FUE para una demostración física inmediata—, pero sigue siendo una sola prueba de Intimidación;
 4. con éxito, hasta el final del siguiente turno del objetivo, **la próxima prueba hostil que realice directamente contra quien lo intimidó sufre Desventaja**;
 5. una vez aplicada esa Desventaja, el efecto termina.
@@ -6912,7 +6912,7 @@ Supongamos que la guardiana tuvo éxito. Anotá quién intimidó, quién quedó 
 
 **Ejemplo con Desventaja.** El rival tiene un bono de ataque +4 y dirige su próxima prueba hostil contra la guardiana, de Defensa 15 hipotética. Si obtiene 9, 7 y 3 en sus tres dados, conserva los dos menores, 7 y 3. El total es 10 + 4 = 14: falla por no alcanzar 15. No se le aplica nuevamente esta misma Desventaja en su siguiente prueba por esa intimidación.
 
-Si la prueba también recibe Ventaja, aplicá la regla general del capítulo 2: se cancelan y se tira normalmente con 2d10. La Desventaja de Intimidar corresponde a esa próxima prueba, no queda almacenada porque otra fuente la contrarreste. Cuando una capacidad como Voluntad del Colmillo resulte aplicable, respetá sus requisitos: B5-I07 exige que todas las fuentes de Desventaja sean de dolor, miedo o agotamiento físico y sólo permite ignorar una fuente elegible.
+Si la prueba también recibe Ventaja, aplicá la regla general del capítulo 2: se cancelan y se tira normalmente con 2d10. La Desventaja de Intimidar corresponde a esa próxima prueba, no queda almacenada porque otra fuente la contrarreste. Cuando una capacidad como Voluntad del Colmillo resulte aplicable, respetá sus requisitos: Voluntad del Colmillo exige que todas las fuentes de Desventaja sean de dolor, miedo o agotamiento físico y sólo permite ignorar una fuente elegible.
 
 #### Límites de la presión
 
@@ -6970,7 +6970,7 @@ En los tres casos se alcanza la Defensa. Si los dados sumaran 11, los totales se
 
 #### Economía de recursos y respuestas
 
-Recarga Experta reduce el coste en una Acción: una Ballesta pesada con Recarga 2 pasa a requerir una Acción de Recarga. CRAFT-04 permite además Mecanismo de recarga refinado en armas compatibles con Recarga 2+, pero la combinación de estas fuentes conserva el mínimo de una Acción de Recarga. No permite disparar y recargar gratuitamente ni ignora munición, manos o estado del arma.
+Recarga Experta reduce el coste en una Acción: una Ballesta pesada con Recarga 2 pasa a requerir una Acción de Recarga. «Calidad y modificaciones» (capítulo 18) describe además Mecanismo de recarga refinado en armas compatibles con Recarga 2+, pero la combinación de estas fuentes conserva el mínimo de una Acción de Recarga. No permite disparar y recargar gratuitamente ni ignora munición, manos o estado del arma.
 
 Para las Técnicas reactivas, consultá las reglas de Reacciones de combate de este capítulo. Contraataque forma parte de la misma Reacción de Parada exitosa; Recibir Carga exige su propio disparador y arma de Alcance; Intercepción exige trayectoria posible y no interviene contra áreas; Contramagia exige compatibilidad sin garantizar cancelación. Tirador Preparado requiere además la Acción previa de Preparar.
 
@@ -7072,7 +7072,7 @@ Un aliado tiene 8 Vida de un máximo de 14 y Sangrado ordinario. Un compañero c
 
 La intervención médica no concede una tirada o una DF universal para todas las lesiones: se utiliza la resolución pertinente del capítulo 10 y la Habilidad Medicina. Estabilizar, controlar una lesión y curarla son resultados distintos. No se presume que una Poción sustituya cualquier tratamiento.
 
-**Saturación y dosis.** CRAFT-11 establece que Bálsamo Restaurador y Poción Restauradora comparten Saturación Restaurativa. Si una criatura se benefició de una aplicación de esa familia, otra aplicación beneficiosa de la misma familia queda bloqueada hasta un Respiro efectivo. La Poción de Recuperación Arcana pertenece a la familia Arcana y tiene su propio límite. No se multiplican efectos colocando varias dosis en un solo recipiente o vehículo, ni se convierten preparaciones con tiempo de activación mayor en una Acción por estar en combate. Consultá el capítulo 16 y la receta pertinente.
+**Saturación y dosis.** Bálsamo Restaurador y Poción Restauradora comparten Saturación Restaurativa (véase también el catálogo de proyectos y recetas del capítulo 18). Si una criatura se benefició de una aplicación de esa familia, otra aplicación beneficiosa de la misma familia queda bloqueada hasta un Respiro efectivo. La Poción de Recuperación Arcana pertenece a la familia Arcana y tiene su propio límite. No se multiplican efectos colocando varias dosis en un solo recipiente o vehículo, ni se convierten preparaciones con tiempo de activación mayor en una Acción por estar en combate. Consultá el capítulo 16 y la receta pertinente.
 
 #### Activar dispositivos con recursos reales
 
@@ -7084,7 +7084,7 @@ Un Escudo de campo operativo exige una Reacción ante un ataque perceptible, Con
 | 1 E | 2 | No; falta Energía. |
 | 8 E | 1 | No; falta Caudal, aunque exista Energía almacenada. |
 
-Los valores de alimentación de la tabla son ilustrativos; también deben cumplirse compatibilidad, conexión, condición y activación. Una Sobrecarga Controlada sólo se utiliza en una construcción compatible y conforme al capítulo 17 y CRAFT-09; no crea Energía. El Escudo de campo no se acumula con Barrera Cinética equivalente. Las reservas de Energía, Maná y Reserva Encantada (RE) no son intercambiables por defecto.
+Los valores de alimentación de la tabla son ilustrativos; también deben cumplirse compatibilidad, conexión, condición y activación. Una Sobrecarga Controlada sólo se utiliza en una construcción compatible y conforme al capítulo 17 y a «Ingeniería y dispositivos» (capítulo 18); no crea Energía. El Escudo de campo no se acumula con Barrera Cinética equivalente. Las reservas de Energía, Maná y Reserva Encantada (RE) no son intercambiables por defecto.
 
 #### Coordinar un Familiar durante el conflicto
 
@@ -7133,9 +7133,9 @@ Volvé a evaluar la situación cuando cambien la información y las posiciones. 
 
 #### Caso de una trampa
 
-CRAFT-06 contiene el perfil Golpe oculto Estándar, con ataque +4 contra Defensa. Si la trampa se activa sin que la guardiana pueda percibirla y corresponde Desprevenido, se compara su ataque con Defensa 13. Con dados que sumen 8 obtiene 12 y falla; con dados que sumen 9 obtiene 13 e impacta. El daño y la Penetración serán los de su carga real, no un bono adicional por estar oculta.
+El apartado «Trampas y construcciones» del capítulo 18 contiene el perfil Golpe oculto Estándar, con ataque +4 contra Defensa. Si la trampa se activa sin que la guardiana pueda percibirla y corresponde Desprevenido, se compara su ataque con Defensa 13. Con dados que sumen 8 obtiene 12 y falla; con dados que sumen 9 obtiene 13 e impacta. El daño y la Penetración serán los de su carga real, no un bono adicional por estar oculta.
 
-Una trampa de área, un mecanismo de maniobra o una caída utiliza su propia forma de resolución; no se convierte automáticamente en Golpe mecánico. Detectar un mecanismo no lo desactiva. Consultá CRAFT-06 y el capítulo 10 según el peligro.
+Una trampa de área, un mecanismo de maniobra o una caída utiliza su propia forma de resolución; no se convierte automáticamente en Golpe mecánico. Detectar un mecanismo no lo desactiva. Consultá «Trampas y construcciones» (capítulo 18) y el capítulo 10 según el peligro.
 
 Antes de tirar, registrá qué amenaza justifica Desprevenido y qué modificadores pierde el objetivo. Al resolverla, comprobá la posibilidad de Reacción, el impacto y las mitigaciones normales. Este procedimiento conserva la competencia y los recursos que no hayan sido afectados por la situación.
 
@@ -7393,11 +7393,11 @@ El ejemplo termina después de resolver ese disparo; no implica que finalice el 
 
 **Inicio del combate:** posición y percepción -> disparador no percibido si existe -> Iniciativa -> orden de turnos.
 
-**Tu turno:** inicio de turno -> recupera Reacción -> Movimiento y Acción en el orden válido -> efectos de fin de turno.
+**Tu turno:** inicio de turno -> recuperación de Reacción -> Movimiento y Acción en el orden válido -> efectos de fin de turno.
 
 **Ataque:** declarar -> abrir Reacciones -> tirar contra Defensa -> Protección/Penetración -> daño -> consecuencias.
 
-**Entre tus turnos:** puedes gastar tu Reacción cuando aparezca un disparador válido.
+**Entre tus turnos:** podés gastar tu Reacción cuando aparezca un disparador válido.
 
 **Nueva ronda:** después de que todos hayan actuado, continúa el mismo orden salvo reglas como Retrasar.
 
