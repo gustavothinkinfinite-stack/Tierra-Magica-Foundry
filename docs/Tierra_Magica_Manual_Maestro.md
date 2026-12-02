@@ -7934,6 +7934,53 @@ Con FUE un punto por debajo del mínimo, Movimiento -1, Carga Pesada y Desventaj
 
 **Armadura y magia.** Llevar armadura no provoca fallo mágico, penalización a Canalización o penalización a Ritualismo por sí solo. Tierra Mágica no usa una restricción universal de “mago sin armadura”. Las penalizaciones por no cumplir FUE mínima se aplican a las acciones físicas para las que sean relevantes, no automáticamente a una tirada mágica. Un escudo, arma o armadura sólo dificulta un hechizo si la entrada concreta exige manipular un foco, componente, objeto o movimiento que ese equipo haga imposible.
 
+#### Elegir armadura antes de una expedición
+
+Los cinco perfiles canónicos permiten elegir entre coste, Protección y exigencia física. Una armadura debe ser compatible con la Escala y anatomía del personaje; comprarla o fabricarla a medida no reduce automáticamente su FUE mínima. La Protección tampoco constituye un aumento de Defensa: el ataque debe resolverse primero y sólo después, si impacta, se aplica la mitigación correspondiente.
+
+Consideremos un ataque válido de Daño bruto 7 y Penetración 1 contra un personaje que lleva una sola armadura ordinaria, compatible, en buen estado y cuya Protección es pertinente. Supongamos ausencia de otras mitigaciones.
+
+| Armadura | Protección | Protección efectiva | Daño tras Protección |
+|---|---:|---:|---:|
+| Armadura ligera | 1 | 0 | 7 |
+| Armadura reforzada | 2 | 1 | 6 |
+| Malla | 3 | 2 | 5 |
+| Armadura pesada | 4 | 3 | 4 |
+| Placas | 5 | 4 | 3 |
+
+El cálculo es Protección efectiva = max(0, Protección - Penetración); daño tras Protección = max(0, Daño bruto - Protección efectiva). Estos valores comparan impactos ya resueltos, no probabilidad de impacto ni eficacia contra Resistencia, Vulnerabilidad o Inmunidad.
+
+Las Placas ofrecen un punto más de Protección que la Armadura pesada. Ambas exigen FUE 3, pero cuestan 40 o y 16 o respectivamente. La diferencia de precio es de 24 o, no una segunda ventaja defensiva implícita. Una armadura de mayor precio tampoco garantiza que el personaje pueda conseguirla, repararla o utilizarla adecuadamente.
+
+#### Requisitos de Fuerza
+
+Supongamos una Armadura pesada ordinaria, sin mejoras ni reglas especiales aplicables, cuya FUE mínima es 3. Evaluamos cuatro usuarios independientes que tienen una pieza compatible con su cuerpo:
+
+| FUE del usuario | Diferencia respecto del mínimo | Consecuencia por insuficiencia de FUE |
+|---:|---:|---|
+| 4 | Cumple y supera el mínimo | Ninguna |
+| 3 | Cumple el mínimo | Ninguna |
+| 2 | Falta 1 punto | Movimiento -1, Carga Pesada y Desventaja en acciones físicas relevantes |
+| 1 | Faltan 2 puntos | No puede emplearla competentemente en combate sin capacidad específica; su material puede proteger cuando corresponda |
+
+Cumplir el requisito no elimina restricciones de Carga, anatomía, ruido o situación que tengan otra causa. Superarlo no concede Protección adicional. Estar un punto por debajo tampoco reduce por sí solo el valor de Protección de la pieza; aplica las consecuencias de insuficiencia establecidas arriba. Una capacidad concreta que modifique alguna consecuencia se resuelve conforme a su propio texto, no como excepción general a todos los requisitos.
+
+**Ejemplo de mejora.** Una Malla ordinaria requiere FUE 1 y ofrece Protección 3. Si un ejemplar obtiene legalmente la propiedad Aligerada de CRAFT-04, su FUE mínima pasa a 0 y mantiene Protección 3. Esto no autoriza atribuir la mejora a toda Malla ni omitir sus requisitos, costes o límites de fabricación. Una pieza ordinaria no la posee por llamarse ligera o estar adaptada al usuario.
+
+#### Protección Natural y capas de armadura
+
+Un personaje con Protección Natural 1 viste una Armadura reforzada con Protección 2. Ambas fuentes son pertinentes para un impacto ordinario. Se utiliza el valor mayor, 2, no la suma 3. Si llevara Malla de Protección 3 en vez de esa armadura, utilizaría 3, no 4. Añadir una capa equivalente de Armadura ligera a la Malla tampoco produce Protección 4.
+
+Frente a un impacto hipotético de Daño bruto 6 y Penetración 1, la Protección 3 de la Malla deja Protección efectiva 2 y daño tras Protección 4. Una fuente que no sea pertinente para el ataque no se elige sólo porque tenga un valor mayor. Las barreras independientes se resuelven conforme a su propia regla, sin extender automáticamente su funcionamiento a las armaduras.
+
+#### Armaduras en situaciones no marciales
+
+**Sigilo.** Una armadura puede producir ruido al moverse. Si ese ruido es relevante para evitar que alguien advierta al personaje, se comprueba la Desventaja correspondiente. No es una penalización universal de todas las armaduras en todas las pruebas: una situación sin ruido pertinente se resuelve por las condiciones reales de la escena. Una mejora Silenciosa legítima cuenta según CRAFT-04, no elimina otras fuentes de ruido.
+
+**Magia.** Una canalizadora con FUE 2 lleva una Armadura pesada ordinaria. Por la insuficiencia de un punto sufre Movimiento -1, Carga Pesada y Desventaja en las acciones físicas relevantes. Si lanza un hechizo que puede realizar normalmente con su equipo, esas consecuencias no aplican automáticamente Desventaja a Canalización ni provocan fallo mágico. En cambio, si una exigencia concreta del hechizo requiere manipular un objeto y no tiene cómo hacerlo, debe resolver esa limitación antes de realizar el lanzamiento. La misma distinción se aplica al Ritualismo según las exigencias del ritual.
+
+La elección de armadura depende del personaje, su presupuesto y la situación. Comprobá el perfil y sus requisitos, después cualquier mejora real, y finalmente las condiciones de la escena. No conviertas la descripción narrativa de la pieza en bonificaciones, penalizaciones o inmunidades no publicadas.
+
 ### Catálogo ampliado aprobado de armaduras
 
 Los cinco perfiles anteriores son las únicas anclas mecánicas de armadura del catálogo actual. El Compendio añade **89 variantes aprobadas**, todas copias mecánicas exactas de uno de esos cinco perfiles:
