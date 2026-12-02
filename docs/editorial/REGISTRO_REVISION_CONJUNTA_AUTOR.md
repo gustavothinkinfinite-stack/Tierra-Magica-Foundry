@@ -5383,3 +5383,54 @@ Antes de tirar, registrá qué amenaza justifica Desprevenido y qué modificador
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo 508f471873ea2e823de765e33c54d306661da9de; nuevo 44823dfaa031b71f86e26ee57b0483a7bcc4fc02; commit 6f2fe6dc5f10579215328039d3f785b32f443e9d. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-066 cerrada; I.8 abierto. Próxima unidad RJ-067: «0 Vida, Daño Grave y final de un combate», hasta antes de «Ejemplo completo: tres rondas». Balance y maquetación definitiva pendientes.
+
+
+## RJ-067 — 0 Vida, Daño Grave y final de un combate
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.8, desde «0 Vida, Daño Grave y final de un combate» hasta antes de «Ejemplo completo: tres rondas». Texto anterior íntegro; 751 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo: Interrogador delimita Incapacitado, Herida Grave y Trauma; Investigador coteja núcleo de Vida, Modo No letal, Medicina y B5-I10; Creador construye ejemplos independientes; Auditor comprueba excepciones, efectos persistentes y evita inventar tiradas de muerte; Estratega separa cierre táctico de recuperación. Contraargumento: repetir parte del capítulo 10 puede aumentar la extensión; se justifica por su aplicación inmediata durante combate y se remite al capítulo normativo.
+- Nueve comprobaciones aritméticas y relacionales superadas (Vida máxima, umbral, Vida restante y comparaciones). No constituyen pruebas empíricas de balance.
+- Texto incorporado:
+#### Ejemplo: distinguir Incapacitado, Herida Grave y Trauma
+
+Tomemos un personaje orgánico con VIG 2, Vida máxima 14, umbral de Daño Grave 7 y Trauma 0. Los casos siguientes son independientes entre sí. Los daños indicados son finales, después de las mitigaciones correspondientes, y no hay capacidades especiales que modifiquen el resultado.
+
+| Vida inicial | Daño final | Vida restante | Resultado inmediato |
+|---:|---:|---:|---|
+| 6 | 6 | 0 | Incapacitado y Trauma 1 si la caída es pertinente. El impacto no alcanza el umbral. |
+| 12 | 7 | 5 | Alcanza el umbral: se evalúa si corresponde una Herida Grave. No queda Incapacitado por Vida. |
+| 8 | 7 | 1 | Alcanza el umbral, aunque el personaje conserva Vida positiva. |
+| 7 | 7 | 0 | Incapacitado sin aumento de Trauma por esa caída, si el ataque es No letal. |
+
+El primer caso muestra que no hace falta alcanzar el umbral para sufrir una Incapacitación. El segundo y el tercero muestran que una Herida Grave puede justificarse sin reducir al objetivo a 0 Vida. En el cuarto caso, aunque el daño final iguala numéricamente el umbral, el Modo No letal no activa por sí solo su evaluación, una Herida Grave ni Sangrado.
+
+Una Herida Grave no es sinónimo de Trauma 1. La primera describe una lesión específica y el segundo representa el deterioro sistémico del personaje. No conviertas una cantidad de Heridas Graves en niveles de Trauma mediante una equivalencia automática.
+
+#### Ejemplo: interpretar el umbral
+
+Dos impactos independientes causan 7 de daño final a sendos personajes con VIG 2 y Vida suficiente para permanecer por encima de 0. Uno es un corte profundo en una zona expuesta; el otro es un golpe distribuido cuyo daño no presenta indicios de lesión localizada grave en la ficción.
+
+Ambos alcanzan el mismo umbral. En el primero puede justificarse una Herida Grave compatible con el daño; en el segundo puede resolverse únicamente la pérdida de Vida si no existe otra regla o circunstancia que establezca una lesión. La comparación numérica es la misma, pero la naturaleza del impacto importa.
+
+No alcanzar el umbral tampoco constituye inmunidad frente a una Herida Grave: una capacidad expresa, una Hazaña apropiada con daño significativo o una lesión severa evidente pueden justificarla según el capítulo 10. No se inflige automáticamente una lesión adicional por cada criterio satisfecho.
+
+#### Qué ocurre inmediatamente a 0 Vida
+
+Si una aventurera cae de 6 a 0 Vida por un impacto pertinente y tenía Trauma 0, queda Incapacitada y pasa a Trauma 1. Aunque todavía disponga de su Reacción, no puede declarar una nueva Reacción voluntaria después de quedar Incapacitada. Sus Sostenimientos demandantes terminan inmediatamente; las protecciones pasivas y los demás efectos ya establecidos dependen de sus requisitos y reglas específicas.
+
+Si recibe otro impacto mientras permanece a 0 Vida, no se suma otro nivel automático de Trauma por el mero hecho de recibir daño. Eso no la vuelve invulnerable: una ejecución, una lesión deliberadamente grave o una fuerza devastadora pueden tener consecuencias mayores de acuerdo con la ficción y las reglas correspondientes.
+
+Trauma 3 indica peligro inmediato y necesidad de intervención, no una muerte automática ni una tirada universal de muerte. Para criaturas con reglas particulares de Incapacitación o Trauma, se respeta su ficha específica.
+
+#### Ejemplo: cerrar el combate sin borrar sus consecuencias
+
+Dos adversarios quedan Incapacitados y un tercero se rinde efectivamente. Si ya no existe oposición activa que necesite resolución secuenciada, puede concluir la iniciativa. Si un enemigo continúa atacando o la huida todavía se disputa tácticamente, no corresponde cerrar el combate por el mero hecho de haber derribado a otro adversario.
+
+Al terminar la iniciativa, una aliada conserva Sangrado ordinario y una Herida Grave Activa. Ninguno desaparece por haber ganado el combate. El Sangrado ordinario causa 1 Vida al final del turno según su regla; la desaparición de la oposición no equivale a detenerlo ni reiniciar sus consecuencias. Si aún hay presión que haga relevante el orden de intervención, conservá el seguimiento temporal necesario para resolver los efectos correspondientes.
+
+Otro personaje puede emplear Primeros Auxilios: bajo presión requiere una Acción y puede detener el Sangrado ordinario, estabilizar y preparar la lesión para su tratamiento. No restaura automáticamente Vida ni Trauma, ni convierte una fractura en una lesión recuperada.
+
+Separá el final táctico de la recuperación: dejar de combatir no concede por sí mismo un Respiro, Descanso o Descanso Completo, ni reemplaza las reglas de Medicina del capítulo 10.
+
+- Verificación: lectura íntegra por commit coincide con el texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo 44823dfaa031b71f86e26ee57b0483a7bcc4fc02; nuevo 9da520bfe3db4296b0bba03e167ef34252320ebd; commit 944964d1103ea3c11189c40536b08f4ca5abf0b3. Sin modificaciones de reglas, canon, equilibrio, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-067 cerrada; I.8 abierto. Próxima unidad RJ-068: «Ejemplo completo: tres rondas», hasta antes de «Ejemplo breve: ataque a distancia, cobertura y Penetración». Balance y maquetación definitiva pendientes.
