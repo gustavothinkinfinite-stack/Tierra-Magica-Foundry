@@ -6037,3 +6037,50 @@ Tampoco se deducen de un nombre efectos de material, energía o magia. Las tres 
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo eb886dfaa968761a32156d69d598c80b63ccc969; nuevo 8a470f4437bf429e0d7cfd8063d68068bae1648b; commit 41a7b5fe3fc239d920b42aeb3396cab69af6e7dc. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-079 cerrada; I.9 abierto. Próxima unidad RJ-080: «Escudos», hasta antes de «Catálogo ampliado aprobado de escudos». Balance y maquetación definitiva pendientes.
+
+
+## RJ-080 — Escudos
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Escudos» hasta antes de «Catálogo ampliado aprobado de escudos». Texto previo íntegro; 769 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador separa Defensa pasiva, Bloqueo y Protección; Investigador coteja capítulo 8, compatibilidad de equipo y CRAFT-04; Creador añade tabla y ejemplos de ataque, Reacción y mejoras; Auditor comprueba ventana antes de tirar, igualdad, frente, no acumulación y gasto; Estratega conserva diferencias físicas y costes de los perfiles.
+- Contraargumento: convertir escudos grandes en cobertura automática o permitir Bloqueo retroactivo diferenciaría su utilidad, pero cambiaría la resolución y balance. Mantener frente válido y Reacción previa a la tirada.
+- 13 comprobaciones locales conformes: tres perfiles, Defensas, cinco resultados de ataque, impacto por igualdad, Movimiento, frente, daño, Bloqueo afinado, texto de Afinado, Bastidor móvil, orden de ventana defensiva, texto previo intacto y reversibilidad. No constituyen prueba de balance ni ejecución Foundry.
+- Texto incorporado:
+#### Elegir y emplear un escudo
+
+Un escudo modifica la posibilidad de recibir un impacto, no la Protección de la armadura por el mero hecho de llevarlo. Para utilizar su Defensa pasiva, comprobá que está en condiciones de emplearse y que el frente del ataque puede cubrirse. Portar un escudo en el inventario no equivale a tenerlo preparado para defenderse.
+
+Consideremos una guardiana con Defensa 14 antes de aplicar el escudo y FUE 2, equipada de manera compatible en cada situación independiente. El ataque es perceptible, procede de un frente válido y el escudo puede cubrirlo. No hay otros modificadores.
+
+| Escudo | Defensa sin gastar Reacción | Defensa con Bloqueo válido | FUE mínima |
+|---|---:|---:|---:|
+| Broquel | 15 | No dispone de Bloqueo especial | 0 |
+| Escudo estándar | 15 | 17 | 0 |
+| Escudo pesado | 16 | 18 | 2 |
+
+El Broquel y el Escudo estándar proporcionan la misma Defensa pasiva frontal; la diferencia principal de sus perfiles es que el segundo dispone de Bloqueo mediante Reacción. El Escudo pesado aumenta en un punto adicional la Defensa pasiva respecto del estándar, pero exige FUE 2 y tiene Movimiento -1 intrínseco. Si el Movimiento aplicable antes de ese modificador es 6 y no hay otros efectos, pasa a 5 incluso cuando se cumple su requisito de FUE.
+
+Los valores de la tabla se aplican sólo cuando el escudo puede defender frente a esa amenaza. No se suman dos bonos de Defensa pasiva por llevar varios escudos. Si se produce un ataque fuera del frente que el escudo puede cubrir, en el ejemplo la Defensa ordinaria permanece en 14, sin inferir Desprevenido por la posición solamente. Si la amenaza sí encuentra al personaje Desprevenido, se aplican las reglas del capítulo 8 y se recalcula la Defensa.
+
+#### Bloqueo y economía de Reacciones
+
+Bloqueo se declara en la ventana defensiva del procedimiento de ataque, antes de tirar, cuando su disparador y requisitos se cumplen. El +2 del Bloqueo se aplica a ese ataque; no permanece para toda la ronda.
+
+Si el total de ataque resulta ser 16, en las situaciones anteriores un Broquel no evita el impacto, un Escudo estándar sin Bloqueo tampoco, y un Escudo pesado sin Bloqueo es alcanzado por igualdad. En cambio, si el usuario del Escudo estándar o del Escudo pesado declaró válidamente Bloqueo antes de la tirada, sus Defensas 17 y 18 convierten ese total en fallo. No se elige retroactivamente Bloqueo después de conocer los dados.
+
+Supongamos que la guardiana con Escudo estándar gasta su Reacción en el primer ataque. Antes de recuperar una Reacción recibe un segundo ataque frontal que también puede cubrir. Sigue disponiendo del +1 pasivo, por lo que su Defensa vuelve a ser 15 en este ejemplo; no puede declarar otro Bloqueo con una Reacción ya gastada. Parada, Intercepción y las demás respuestas comparten los límites que establece el capítulo 8.
+
+Si un ataque frontal válido obtiene total 17 contra su Defensa 17 con Bloqueo, impacta igualmente. Si el Daño bruto es 6 y la guardiana lleva armadura de Protección 3, contra Penetración 1 su Protección efectiva es 2 y recibe 4 de daño tras Protección, sin otras mitigaciones. Los bonos de Defensa del escudo no se restan otra vez del Daño.
+
+#### Compatibilidad y mejoras
+
+Comprobá que el escudo pueda emplearse junto con el resto del equipo. Sostener físicamente varios objetos no concede simultáneamente todos sus beneficios: las reglas de Ascendencias y equipo no habilitan la combinación mecánica de escudo y arma de dos manos sin una autorización expresa. Ningún escudo concede otra Acción o Reacción por su mero perfil.
+
+Los tres escudos cuestan 5 p, 1 o 5 p y 3 o respectivamente. Elegí según el presupuesto y las necesidades de defensa, movilidad y reacción, comprobando además Disponibilidad y acceso. El precio por sí solo no determina Calidad.
+
+**Ejemplos de fabricación.** Un Escudo estándar legítimamente modificado con Bloqueo afinado concede +3 en su Reacción en vez de +2; un usuario con Defensa 14 tendría 15 pasivamente y 18 al usar ese Bloqueo válido. Esta propiedad no añade un Bloqueo a un Broquel que carece de él. Un Escudo pesado que tenga Bastidor móvil elimina su Movimiento -1 intrínseco mientras el usuario cumpla su FUE mínima; no reduce el requisito de FUE. Las dos mejoras obedecen sus requisitos, costes y límites de CRAFT-04, no aparecen por adquirir un escudo ordinario.
+
+No deduzcas Protección adicional, cobertura, barreras, Energía o Runas por la forma o nombre del escudo. Los efectos especiales deben estar definidos en la regla o pieza que efectivamente los concede.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo 8a470f4437bf429e0d7cfd8063d68068bae1648b; nuevo c3cb91807d27c25b7557222e8d38e41b26854bcd; commit 5a9507656a7a7c14462dc712a913aae612074938. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-080 cerrada; I.9 abierto. Próxima unidad RJ-081: «Catálogo ampliado aprobado de escudos», hasta antes de «Equipo de aventura y herramientas». Balance y maquetación definitiva pendientes.
