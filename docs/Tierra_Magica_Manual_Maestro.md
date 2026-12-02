@@ -7741,6 +7741,40 @@ Cadena corta de combate, Látigo y Látigo reforzado usan **Armas Ligeras** y **
 Una cadena o látigo puede ser un método ficcional válido para intentar Desarmar, Derribar, sujetar un objeto u otra maniobra cuando la posición y el objetivo lo permitan. Esa justificación no concede Ventaja, modificadores, alcance extra ni cambia la Defensa de Maniobra. La maniobra sigue usando las reglas universales y el Atributo/Habilidad apropiados.
 
 
+#### Ataque ordinario con un arma flexible
+
+Una combatiente posee AGI 3, FUE 2 y Armas Ligeras Entrenada (+2). En situaciones independientes utiliza una Cadena corta de combate, un Látigo o un Látigo reforzado, cada uno preparado y compatible con su anatomía y posición. Su bono habitual de ataque es +5. AGI contribuye al ataque y FUE al daño; no se suma la FUE dos veces.
+
+| Arma | Daño bruto | Pen | Daño tras Protección 2 |
+|---|---:|---:|---:|
+| Cadena corta de combate | 4 + 2 = 6 | 0 | 4 |
+| Látigo | 2 + 2 = 4 | 0 | 2 |
+| Látigo reforzado | 3 + 2 = 5 | 0 | 3 |
+
+Supongamos un objetivo válido con Defensa 14 y Protección 2, sin Reacciones ni otras mitigaciones. Con dados que sumen 9, el total de ataque es 14 e impacta. Con dados que sumen 8, totaliza 13 y falla. Las cifras de daño indicadas sólo se aplican al acertar. Los tres perfiles conservan FUE mínima 0 y Penetración 0; Impactante no agrega Daño ni Penetración a la Cadena o al Látigo reforzado.
+
+#### Una maniobra no es un ataque adicional
+
+La misma combatiente quiere separar al adversario de un objeto que sostiene. Si la posición y la naturaleza del objeto permiten un método de Desarmar mediante el Látigo, puede declarar esa maniobra como su Acción. El hecho de portar un arma Flexible no garantiza que pueda envolver, alcanzar o arrancar cualquier objeto: antes de tirar hay que comprobar su acceso, separación y método.
+
+Supongamos que este intento admite AGI + Armas Ligeras, que el objetivo tiene Defensa de Maniobra 14 y que no hay otros modificadores. Los dados suman 14, por lo que el total de la maniobra es 19.
+
+| Cómo sostiene el objeto | Defensa de Maniobra aplicable | Margen | Resultado |
+|---|---:|---:|---|
+| Una mano, objeto separable | 14 | 5 | Claro: puede hacerlo caer en un espacio adyacente válido dentro de su alcance. |
+| Dos manos, objeto separable | 16 | 3 | Ajustado: el objeto cae en el espacio del objetivo o lugar válido más cercano. |
+| Objeto asegurado de forma que no se pueda soltar | — | — | Desarmar ordinario no puede retirarlo. |
+
+Son alternativas independientes. En ninguna se aplica automáticamente el Daño del Látigo: la Acción se utilizó en Desarmar, no en un ataque ordinario. Si consigue un éxito Dominante, sólo puede apoderarse del objeto cuando dispone de una mano libre y la ficción lo permite. Consultá el capítulo 7 para la resolución completa.
+
+**Derribar.** Una cadena o látigo puede justificar un método de pérdida de apoyo cuando la situación lo permite. Se utiliza la maniobra correspondiente, con su oposición, límites de Escala y Atributo/Habilidad apropiados (por ejemplo, AGI + Acrobacia si ese método procede). No se sustituye automáticamente esa prueba por un ataque de Armas Ligeras ni se deja Derribado al objetivo simplemente por impactarlo.
+
+#### Elegir y aplicar el perfil
+
+Un Látigo tiene menor Daño base y precio que una Cadena corta de combate, pero eso no le concede mayor alcance ni una capacidad de control automática como compensación. La elección puede responder a la naturaleza del objeto que se desea manipular, su accesibilidad, el equipo del personaje o las circunstancias de la escena.
+
+Recibir Carga exige un arma con la propiedad Alcance, no sólo un objeto largo o flexible. Una capacidad de Enganche, sujeción o ataque múltiple debe estar definida por una regla que permita utilizarla. No se deduce del nombre del arma. Si no existe una regla específica para un uso propuesto, el Director evalúa su posibilidad física mediante las reglas generales, sin adjudicar bonos numéricos ni condiciones adicionales por defecto.
+
 ### Catálogo ampliado aprobado de armas
 
 Además de los **29 perfiles canónicos** de la tabla anterior, el catálogo oficial de Foundry contiene **171 variantes de perfil aprobadas**. Cada variante usa **exactamente** las estadísticas, Habilidad, Atributos, Daño, Penetración, FUE mínima, Alcance, Recarga, Potencia, propiedades y precio de su perfil de referencia, salvo que una regla posterior la convierta explícitamente en un perfil distinto.
