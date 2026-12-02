@@ -6246,3 +6246,59 @@ Una pieza fabricada de acuerdo con la receta ordinaria habilita los mismos méto
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo 55580dede87d097e97bd35f8706f68acfb5cc0c1; nuevo 490a92a7800d2837ee90f79d89610bac1272e744; commit f4347f93d37568d91fa8d5322ddd2a6d59a27bc3. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-083 cerrada; I.9 abierto. Próxima unidad RJ-084: «Raciones, provisiones y combustible», hasta antes de «Estado del catálogo EQP-01». Balance y maquetación definitiva pendientes.
+
+
+## RJ-084 — Raciones, provisiones y combustible
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Raciones, provisiones y combustible» hasta antes de «Estado del catálogo EQP-01». Texto previo íntegro; 799 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador separa provisiones, agua, monturas y luz; Investigador coteja capítulo 6, B5-I09, descanso y economía; Creador incorpora tablas y ejemplos de expedición y combustible; Auditor impide inferir daño fijo, litros universales, recuperación automática o uso industrial; Estratega orienta planificación por cantidades físicas sin fijar margen obligatorio.
+- Contraargumento: una tabla universal de litros, hambre y horas de luz simplificaría ciertos registros, pero ignoraría fisiología, clima y perfiles, además de cambiar las reglas. Se conserva la gestión de recursos contextual.
+- 13 controles locales conformes: cantidades de lotes, costes, secuencia de raciones, forraje, una fuente, dos fuentes, reserva de combustible, coste agregado, regla de forraje, agua, ración ordinaria, texto anterior intacto y reversibilidad. No constituyen prueba empírica de balance ni ejecución Foundry.
+- Texto incorporado:
+#### Preparar reservas para la expedición
+
+Calculá primero cuántas criaturas consumen las provisiones ordinarias y cuántas jornadas prevé el grupo. Después comprobá qué otras necesidades deberán atenderse, cuáles son las posibilidades reales de abastecimiento y qué margen resulta razonable para las demoras. Para la compra de lotes completos, dividí las raciones previstas por siete y redondeá hacia arriba al número entero de lotes; esto sirve para presupuestar, no obliga a un comerciante a ofrecer una fracción de lote ni fija su Disponibilidad.
+
+| Grupo de viajeros ordinarios | Jornadas previstas | Raciones necesarias | Lotes completos de 7 | Coste de los lotes |
+|---|---:|---:|---:|---:|
+| 1 viajero | 3 | 3 | 1 | 2 p |
+| 2 viajeros | 7 | 14 | 2 | 4 p |
+| 3 viajeros | 4 | 12 | 2 | 4 p |
+| 3 viajeros | 5 | 15 | 3 | 6 p |
+| 5 viajeros | 7 | 35 | 5 | 1 o |
+
+Los ejemplos suponen integrantes con consumo ordinario, sin pérdidas ni reposición, compras a precio canónico y lotes completos. Los sobrantes siguen siendo raciones físicas si se conservan en condiciones apropiadas. No se convierten automáticamente en reservas de agua o alimento para monturas.
+
+#### Ejemplo de una travesía
+
+Tres aventureros planean recorrer un trayecto de cuatro jornadas. Quieren reservar además una posible quinta jornada de demora y disponen de medios para transportar los recursos. Adquieren tres lotes de provisiones: 21 raciones por 6 p. Su consumo ordinario es de tres raciones por jornada.
+
+| Momento | Raciones restantes |
+|---|---:|
+| Partida | 21 |
+| Fin de la primera jornada | 18 |
+| Fin de la segunda jornada | 15 |
+| Fin de la tercera jornada | 12 |
+| Fin de la cuarta jornada | 9 |
+| Si necesitan una quinta jornada ordinaria | 6 |
+
+Si después de la cuarta jornada pueden abastecerse en una localidad, registran las nuevas provisiones adquiridas por separado. En una situación independiente, si al comienzo de una quinta jornada tienen nueve raciones y una búsqueda de alimento válida produce dos raciones útiles y compatibles, al consumir las tres correspondientes a esa jornada conservan ocho, suponiendo que no hubo pérdidas. El alimento obtenido por forraje puede requerir consumo pronto: no adquiere por sí solo la conservación de las provisiones comerciales. El capítulo 6 fija la prueba PER + Supervivencia, el tiempo, los resultados de forraje y sus posibles efectos sobre la distancia recorrida.
+
+La quinta jornada de reserva es una decisión de preparación del ejemplo, no una regla que imponga un margen fijo para todos los viajes.
+
+#### Agua, monturas y necesidades particulares
+
+La disponibilidad de alimento ordinario no implica que exista agua utilizable o apropiada para todas las criaturas. Verificá los puntos de abastecimiento, los recipientes, el clima y las necesidades de quienes integran la expedición. Si la ruta lleva monturas, su alimento o pasto y su agua se gestionan según las condiciones del trayecto y el capítulo 6, sin utilizar automáticamente el lote personal como alimento para el animal.
+
+Las necesidades de sustento específicas de una Ascendencia o de una criatura se resuelven con sus propias reglas y B5-I09. No se fija aquí una cantidad universal de agua ni se deducen necesidades por Escala o apariencia. Si una necesidad relevante no se satisface, el Director aplica las consecuencias ambientales y de Fatiga pertinentes; no se introduce una pérdida fija de Vida. Comer y beber no sustituyen el Descanso ni el tratamiento de lesiones del capítulo 10.
+
+#### Iluminación durante el viaje
+
+Anotá el combustible como reserva de uso personal ordinario y comprobá que exista una fuente compatible en condiciones de funcionar. Un viajero que comienza con un lote para cinco noches y utiliza su lámpara durante tres noches ordinarias conserva combustible para dos noches de ese uso, si no hay pérdidas ni consumos adicionales.
+
+Si la expedición anterior utiliza dos fuentes compatibles durante cuatro noches ordinarias cada una, necesita ocho noches de uso personal, no cuatro. Dos lotes de combustible proporcionan diez noches por 4 p; después del uso quedan dos noches equivalentes de esa reserva. Sumados a los tres lotes de provisiones, el coste de ambos tipos de suministros es 6 p + 4 p = 1 o. No incluye el precio o la adquisición de las fuentes de luz ni el resto del equipo.
+
+La referencia de cinco noches no define horas exactas de combustión, radio de luz, capacidad de un depósito, consumo de un dispositivo industrial ni funcionamiento de un objeto mágico. Para cualquier uso distinto del ordinario personal, consultá el perfil de la fuente y las condiciones que realmente se apliquen. La iluminación se comprueba además conforme a las reglas de percepción y exploración.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo 490a92a7800d2837ee90f79d89610bac1272e744; nuevo b44f082951d931c26c11f81849cfbf09d5e07acd; commit 3397a5e2d2dd20d6c61f5fef326dd233c80dd4a3. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-084 cerrada; I.9 abierto. Próxima unidad RJ-085: «Estado del catálogo EQP-01», hasta antes de «Consumibles, pociones y fórmulas». Balance y maquetación definitiva pendientes.
