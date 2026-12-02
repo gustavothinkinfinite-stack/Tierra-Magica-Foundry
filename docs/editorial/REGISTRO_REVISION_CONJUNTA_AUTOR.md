@@ -7807,8 +7807,8 @@ La interpretación de estos casos debe respetar las seis potencias y sus depende
 - Auditoría adversarial: especialización no equivale a monopolio, certificación no equivale a permiso universal, religión no equivale a ascendencia, automatización no equivale a Alma, y disponibilidad tecnológica no equivale a acceso garantizado.
 - Investigación: contraste interno con los capítulos II.1–II.14, geografía ratificada de Lysendra, Concordia, Panteón Central y referencias a las reglas de Parte I.
 - Interrogación metódica: alcance geográfico, soberanía de Puerto Umbral, geometría de lago Lys, conciencia de autómatas y precios concretos no se fijan sin evidencia canónica.
-- Alcance: cinco bloques, 5 palabras contadas por separación de espacios, incluidos encabezados y tablas. El texto fuente se conserva íntegramente; las situaciones añadidas son ilustrativas, no hechos históricos.
-- Verificación local: cinco anclajes únicos; inversión exacta de las inserciones y conservación del resto del documento. Se verificará en GitHub la publicación conjunta.
+- Alcance: cinco bloques, 2516 palabras contadas por separación de espacios, incluidos encabezados y tablas. El texto fuente se conserva íntegramente; las situaciones añadidas son ilustrativas, no hechos históricos.
+- Verificación local: cinco anclajes únicos; inversión exacta de las inserciones y conservación del resto del documento. Publicación conjunta verificada en main (commit `a677f3fe55c556d2823852b3d8968d4549cf70ca`); ambas rutas devolvieron los blobs esperados.
 - Blob anterior del Manual: `4c947ad029f16c09d5f169260c0c54a743023ee8`; blob de consolidación: `199328533dd993f3023a5c109989fe6b8b620af7`.
 
 ### Texto integrado en II.4
