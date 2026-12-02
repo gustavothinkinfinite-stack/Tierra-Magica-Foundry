@@ -7995,6 +7995,47 @@ Dentro de esas variantes hay **24 armaduras regionales**, cuatro por cada regió
 
 **No canónicas todavía:** Armadura de cristal, Placas de cristal y Coraza de madera viva necesitan un Perfil de Material explícito; Armadura resonante, Arnés de acumulador y Placas cinéticas necesitan un Perfil Host/Módulo/energético explícito. CRAFT-13 ya cerró esas autoridades, pero los nombres no conceden propiedades por inferencia.
 
+#### Identificar el perfil de referencia
+
+Las denominaciones del catálogo permiten representar técnicas de construcción, vestimentas y tradiciones diferentes sin multiplicar las reglas de armadura. Para consultar una pieza, localizá su nombre exacto y utilizá el perfil que encabeza su grupo. Si anotás una variante en la ficha, también podés indicar entre paréntesis el perfil de referencia para facilitar la resolución durante la partida.
+
+| Perfil de referencia | Variantes | Protección | FUE mínima | Precio canónico |
+|---|---:|---:|---:|---:|
+| Armadura ligera | 20 | 1 | 0 | 1 o 5 p |
+| Armadura reforzada | 21 | 2 | 0 | 4 o |
+| Malla | 18 | 3 | 1 | 10 o |
+| Armadura pesada | 15 | 4 | 3 | 16 o |
+| Placas | 15 | 5 | 3 | 40 o |
+| **Total** | **89** | — | — | — |
+
+El catálogo reúne 94 denominaciones aprobadas: cinco perfiles y 89 variantes. No son 94 configuraciones mecánicas distintas. Las 24 variantes regionales forman parte de las 89, no constituyen un conjunto adicional. Las cinco categorías conservan los requisitos y las consecuencias de insuficiencia de FUE de la sección precedente.
+
+#### Ejemplos de equivalencia entre denominaciones
+
+| Variante elegida | Perfil aplicable | Protección | FUE mínima | Precio |
+|---|---|---:|---:|---:|
+| Cota de cuero | Armadura ligera | 1 | 0 | 1 o 5 p |
+| Jack de placas | Armadura reforzada | 2 | 0 | 4 o |
+| Malla de guardia | Malla | 3 | 1 | 10 o |
+| Malla con placas | Armadura pesada | 4 | 3 | 16 o |
+| Arnés completo | Placas | 5 | 3 | 40 o |
+
+La Malla con placas pertenece al perfil Armadura pesada, no a Malla ni a Placas por el parecido de sus nombres. Un personaje de FUE 2 que la vista, sin otras reglas o mejoras pertinentes, queda un punto por debajo de su FUE mínima: aplica Movimiento -1, Carga Pesada y Desventaja en las acciones físicas relevantes. Una Malla de guardia, en cambio, exige FUE 1.
+
+Supongamos dos personajes equipados respectivamente con Malla ordinaria y Malla de guardia, ambas compatibles con sus cuerpos, en idénticas condiciones y sin efectos particulares. Frente a un impacto de Daño bruto 6, Penetración 1 y sin otras mitigaciones, Protección 3 deja Protección efectiva 2: ambos sufren 4 de daño tras Protección. No se suma un beneficio por la denominación de guardia.
+
+#### Procedencia e identidad regional
+
+Las variantes regionales permiten presentar la pieza como parte del mundo, conservar su denominación de catálogo y describir su aspecto según la escena. Por ejemplo, un personaje puede registrar un Gambesón de galería Kharum en vez de Armadura ligera, o una Malla de guardabosques de Erelia en vez de Malla. No adquiere por ello competencias de minería, Sigilo, familiaridad cultural ni facultades de una Ascendencia.
+
+La procedencia puede ser relevante para interpretar quién fabricó, reconoce o puede comerciar un ejemplar, cuando exista evidencia o una condición concreta establecida en la campaña. No fija por sí sola la Disponibilidad de una localidad, una licencia, una reputación, la afiliación de quien la lleva o un descuento. El Director resuelve esos asuntos conforme a las reglas de economía y a la ficción, sin modificar automáticamente el perfil.
+
+#### Distinguir aspecto, calidad y capacidad especial
+
+Una denominación no certifica que una armadura tenga una propiedad de manufactura. Armadura articulada de placas es una variante de Placas: el nombre no otorga por sí solo la propiedad Articulada de CRAFT-04. Cualquier mejora debe figurar expresamente en el ejemplar, con sus requisitos y costes autorizados. La calidad de fabricación, las Runas y la Capacidad Rúnica se comprueban en sus reglas correspondientes.
+
+Tampoco se deducen de un nombre efectos de material, energía o magia. Las tres propuestas de armaduras de material especial y las tres propuestas energéticas enumeradas arriba continúan sin perfil canónico aprobado. No se incorporan al catálogo por semejanza con una variante existente ni por disponer de la infraestructura de fabricación CRAFT-13. Para añadirlas como perfiles nuevos debe definirse y ratificarse expresamente lo que falte.
+
 ### Escudos
 
 | Escudo | Defensa pasiva | Bloqueo | FUE mín. | Precio | Propiedades |
