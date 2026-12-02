@@ -6055,11 +6055,79 @@ Resultados:
 
 Recoger del suelo un objeto accesible dentro del propio alcance cuesta normalmente **2 puntos de Movimiento**. Si el objeto está bajo control físico de otra criatura, detrás de un obstáculo o en un espacio inaccesible, recuperarlo puede requerir otra Acción o ser imposible.
 
+#### Resolver un Desarmar
+
+Antes de tirar, identificá el objeto que se pretende retirar y cómo lo sostiene el objetivo. La maniobra debe poder separar físicamente ese objeto; el alcance del método y las condiciones de la mano o extremidad que lo controla importan.
+
+| Situación del objeto | Aplicación de la regla |
+|---|---|
+| Sostenido con una mano, separable | Defensa de Maniobra aplicable. |
+| Sostenido con dos manos, separable | Defensa de Maniobra aplicable +2 exclusivamente contra ese Desarmar. |
+| Asegurado de modo que no pueda soltarse | Desarmar ordinario no puede retirarlo. |
+| Arma natural, miembro corporal u objeto integrado | No es objetivo válido de Desarmar. |
+
+El atacante declara el método y gasta la Acción. Si desvía el arma rival mediante su propia arma, usa normalmente FUE o AGI con la Habilidad marcial pertinente; si intenta arrancar un objeto por fuerza física, puede corresponder Atletismo. No suma ambas Habilidades ni añade el Bono Defensivo a su ataque. El modificador de +2 por sostener el objeto con ambas manos no aumenta la Defensa general ni se aplica contra otras maniobras.
+
+**Ejemplo de grados de éxito.** Una combatiente con AGI 3 y la Habilidad de arma pertinente en Experto (+4) intenta separar el arma de un rival de Defensa de Maniobra 14. La posición, el arma empleada y el objeto elegido permiten la maniobra. Estos resultados son alternativas independientes:
+
+| Dados | Total | Margen contra 14 | Resultado |
+|---|---:|---:|---|
+| 4 y 3 | 14 | 0 | Ajustado: el arma cae en el espacio del rival o lugar válido más cercano. |
+| 7 y 5 | 19 | 5 | Claro: puede hacerla caer en un espacio adyacente válido dentro de su alcance. |
+| 9 y 8 | 24 | 10 | Dominante: puede tomarla si tiene una mano libre y es físicamente posible. |
+
+Si el rival sostiene esa arma con dos manos, su Defensa para el intento es 14 + 2 = **16**. Los mismos totales producen, respectivamente, fallo, éxito Ajustado (margen 3) y éxito Claro (margen 8). Para obtener Dominante contra 16 se necesita un total de al menos 26. Sin mano libre o posibilidad física, un Dominante no autoriza apoderarse del objeto; se respeta la condición de caída en lugar de inventar una extremidad libre.
+
+Retirar un arma no causa daño automáticamente, no destruye el objeto ni elimina por sí solo todas las capacidades del rival. Una propiedad descriptiva del arma utilizada, como Flexible, puede ayudar a justificar el método, pero no concede por inferencia un bono o Desarmar mejorado. Consultá las reglas de equipo del capítulo 9.
+
+#### Recuperar el objeto
+
+Por ejemplo, un personaje con Movimiento 6 debe recorrer 2 espacios ordinarios para ponerse al alcance de un arma caída que no está bajo el control físico de otra criatura. Gasta otros 2 puntos para recogerla: le quedan **2 puntos de Movimiento**. El hecho de recogerla no otorga otra Acción ni ignora los requisitos para utilizar el arma. Si está detrás de una barrera, asegurada o bajo control físico de un adversario, no se aplica automáticamente ese mismo procedimiento.
+
+Si quien desarma se apodera del objeto mediante el resultado Dominante, esa adquisición forma parte del resultado de la maniobra; no concede además un ataque inmediato. Debe seguir contando con los recursos y requisitos ordinarios para usarlo.
+
 ### Potencia Sobrenatural y maniobras
 
 **Potencia Sobrenatural** no cambia la Escala real: permite interactuar físicamente como una categoría mayor. No aumenta FUE, tamaño, alcance, Defensa, armas ni resistencias y no se acumula con equivalentes.
 
 Para Derribar, Empujar o Agarrar puede reducir en una categoría la diferencia funcional de Escala cuando el efecto sea compatible. No convierte automáticamente en posible una maniobra contra algo anclado, inmóvil o anatómicamente imposible.
+
+#### Aplicar la Escala funcional
+
+Potencia Sobrenatural figura en el Grimorio como un Hechizo Básico de Alteración, de 4 Maná y Sostenido. Para obtener su efecto hay que cumplir las condiciones de aprendizaje, Fuente, competencia, lanzamiento y Sostenimiento de los capítulos 11 y 12. El efecto actúa mientras esté válidamente activo; el gasto de Maná no sustituye la Acción de la maniobra posterior.
+
+**Ejemplo de Empujar.** Un personaje Mediano desea desplazar a una criatura Enorme mediante fuerza corporal. Ordinariamente hay dos categorías de diferencia, por lo que el intento no resulta viable por fuerza convencional sin un medio apropiado. Con Potencia Sobrenatural activa puede interactuar como Grande a los efectos compatibles: la diferencia funcional frente al objetivo Enorme pasa a una categoría. Si la maniobra es físicamente posible y logra un margen Claro, su distancia de Empujar es 2 − 1 = **1 espacio**, siempre que el recorrido sea válido.
+
+Contra una criatura Colosal, la misma mejora reduce una diferencia de tres categorías a dos, pero no basta por sí sola para imponer fuerza corporal directa. Tampoco aumenta los valores de FUE utilizados en una tirada, el alcance de sus brazos ni la DF de Presa por el mero hecho de actuar como una categoría mayor. Si su Escala real era Mediana, sigue ocupando el espacio de referencia de una Mediana.
+
+| Propiedad | Efecto de Potencia Sobrenatural |
+|---|---|
+| Interacción física compatible | Trata funcionalmente al personaje como una categoría mayor. |
+| Escala real y ocupación | No cambian. |
+| FUE, daño, Defensa y alcance | No cambian. |
+| Posibilidad de una maniobra | Sigue exigiendo anatomía, alcance, método y posición válidos. |
+
+No confundas esta potencia con el +1 de Defensa de Maniobra que B5-I02 reserva a capacidades expresas de resistencia a Derribar. La entrada de Potencia Sobrenatural no concede un aumento numérico de Defensa. Cuerpo de Piedra y Enraizar se aplican según sus condiciones propias. Una capacidad equivalente no permite sumar varias categorías funcionales por apilamiento.
+
+### Comprobación final de las maniobras
+
+| Maniobra | Defensa o dificultad | Qué se obtiene con éxito |
+|---|---|---|
+| Derribar | Defensa de Maniobra con modificadores específicos | Condición Derribado. |
+| Empujar | Defensa de Maniobra | Desplazamiento según margen, Escala y trayectoria. |
+| Agarrar | Defensa de Maniobra al iniciar | Condición Agarrado y DF de Presa. |
+| Escapar de una Presa | DF de Presa | Termina el agarre. |
+| Desarmar | Defensa de Maniobra; +2 si el objeto se sostiene con dos manos | Separación del objeto según margen y condiciones. |
+
+Antes de resolver cada maniobra:
+
+- Comprobá que el objetivo y el método sean físicamente válidos. Distinguí Escala real de Escala funcional y aplicá solamente las modificaciones expresas.
+- Identificá la Acción consumida y la combinación de un Atributo y una Habilidad; verificá el valor de oposición aplicable.
+- Aplicá el margen cuando la maniobra lo utiliza y registrá sólo su resultado previsto. No concedas daño, condiciones, desplazamientos o ataques adicionales sin autorización de una regla expresa.
+- Registrá la posición final legal y los recursos que queden disponibles. Si un agarre pierde sus condiciones físicas, se termina; si una caída es efectiva, se resuelve conforme al capítulo 10.
+- Si una Técnica, Hechizo o propiedad cambia el procedimiento, comprobá sus requisitos, coste, duración y límites antes de aplicar su efecto.
+
+Una maniobra aporta una decisión táctica distinta de causar daño: controlar la posición, limitar desplazamiento o separar un objeto. El capítulo 8 integra estas decisiones dentro de la secuencia completa del combate.
 
 ## 8. Combate
 
