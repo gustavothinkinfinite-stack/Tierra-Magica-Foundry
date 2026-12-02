@@ -8106,6 +8106,46 @@ En particular, **Pavés**, **Escudo torre** y nombres equivalentes usan el perfi
 
 **No canónicos todavía:** Escudo de cristal, Escudo de madera viva y Pavés de piedra viva necesitan un Perfil de Material explícito; Escudo resonante, Escudo de acumulador y Escudo cinético necesitan un Perfil Host/Módulo/energético explícito. CRAFT-13 ya cerró esas autoridades, pero los nombres no conceden Defensa, cobertura ni Energía por inferencia.
 
+#### Consultar una variante de escudo
+
+El nombre de la pieza permite representar su forma, tradición o procedencia, pero su grupo establece las reglas que debe anotar el jugador. Las 51 variantes y sus tres referencias constituyen 54 denominaciones aprobadas, no 54 perfiles mecánicos distintos.
+
+| Perfil de referencia | Variantes | Defensa pasiva frontal | Bloqueo | FUE mínima | Precio |
+|---|---:|---:|---:|---:|---|
+| Broquel | 15 | +1 | — | 0 | 5 p |
+| Escudo estándar | 18 | +1 | +2 | 0 | 1 o 5 p |
+| Escudo pesado | 18 | +2 | +2 | 2 | 3 o |
+| **Total** | **51** | — | — | — | — |
+
+Las 18 variantes regionales están incluidas en ese total. La Defensa pasiva y el Bloqueo se aplican conforme a los requisitos del perfil y el capítulo 8; el Escudo pesado y sus variantes conservan Movimiento -1 intrínseco salvo modificación expresa.
+
+| Variante elegida | Perfil aplicable | Particularidad que no debe inferirse del nombre |
+|---|---|---|
+| Escudo de antebrazo | Broquel | No otorga Bloqueo especial ni libera automáticamente una mano para utilizar otro equipo. |
+| Broquel de guardia | Broquel | No mejora por sí solo la Acción Guardia ni concede una Acción o Reacción adicional. |
+| Rodela de guerra | Escudo estándar | No se transforma en Broquel por compartir una denominación histórica con una rodela pequeña. |
+| Escudo calefactor | Escudo estándar | No concede calor, resistencia elemental ni una reserva de Energía. |
+| Pavés de ballestero | Escudo pesado | No permite utilizar simultáneamente el escudo y un arma de dos manos por el mero nombre. |
+| Escudo torre valdoriano | Escudo pesado | No concede cobertura automática ni afiliación a una organización. |
+
+Cuando dos nombres se parecen, consultá la entrada exacta: Rodela pequeña pertenece a Broquel y Rodela de guerra a Escudo estándar. Por ejemplo, con Defensa ordinaria 14 y un ataque perceptible que ambos pueden cubrir frontalmente, los dos llegan a Defensa 15 sin gastar Reacción. La Rodela de guerra puede alcanzar 17 mediante un Bloqueo válido declarado antes de tirar; la Rodela pequeña no posee Bloqueo especial.
+
+#### Pavés, escudo torre y cobertura
+
+La forma grande de un escudo no sustituye la comprobación de geometría del combate. Una criatura con Pavés preparado utiliza el perfil de Escudo pesado. Si tiene Defensa 14 antes del escudo y cumple las condiciones de su Defensa pasiva frontal, alcanza 16 contra esa amenaza; con Bloqueo válido alcanza 18. No recibe cobertura parcial adicional sólo por el tamaño de la denominación y no puede declarar que un ataque directo sea imposible sin comprobar la línea válida.
+
+En otra situación, sin escudo aplicable, un personaje con Defensa 14 puede estar detrás de un obstáculo que conceda cobertura parcial real frente a una amenaza. La Defensa normalmente pasa a 16 por esa cobertura. Si un obstáculo elimina toda línea válida, no se realiza un ataque directo a través de él. Esta segunda situación se resuelve por la posición y el terreno, no por llevar un escudo determinado. Las áreas se resuelven conforme a sus propias reglas.
+
+Un escudo utilizado de otra manera debe tener una justificación física y una regla pertinente. El catálogo no establece por sí solo un procedimiento para desplegar un Pavés como fortificación, ni un permiso para combinar sus beneficios con los de un arma incompatible.
+
+#### Procedencia y fabricación
+
+Podés elegir un Broquel de Auraval, un Escudo forestal de Erelia o un Pavés solar de Heliara para representar la procedencia del equipo sin alterar el perfil. La denominación tampoco establece automáticamente reputación, licencia, Disponibilidad o precio regional distinto.
+
+Una mejora como Bloqueo afinado o Bastidor móvil sólo se aplica cuando el ejemplar realmente la posee y cumple la especificación de CRAFT-04. El nombre de catálogo no convierte una pieza ordinaria en Superior o Excepcional, no le concede Capacidad Rúnica y no reemplaza las reglas para dispositivos o encantamientos.
+
+Las seis propuestas especiales enumeradas arriba no son variantes aprobadas. Tres requieren perfil de material y tres requieren perfil Host/Módulo/energético. Una futura incorporación exige definir y ratificar los datos pendientes: no se concede Protección, Defensa, cobertura o Energía por analogía con el nombre.
+
 ### Equipo de aventura y herramientas
 
 El equipo ordinario permite realizar tareas que de otro modo serían difíciles o imposibles. Poseer la herramienta apropiada **no concede un bono universal**: habilita el método, satisface un requisito o evita una penalización cuando corresponda.
