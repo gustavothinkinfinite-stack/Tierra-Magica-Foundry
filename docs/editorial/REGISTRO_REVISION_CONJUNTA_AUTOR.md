@@ -6839,3 +6839,111 @@ El registro debe permitir saber qué queda por resolver: Vida actual, grado de T
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo 9d6ac25e00cebc230013dd7ce784e5079d7693ce; nuevo ea115dfccdc87a32ac8718f027b1311dee78367d; commit fa57be60618c65d91fa699bb7bf846e32d508c42. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-093 cerrada editorialmente; I.10 abierto. Próxima unidad RJ-094: «Medicina», hasta antes de «Descanso». Balance y maquetación definitiva pendientes.
+
+
+## RJ-094 — Medicina, Descanso, Fatiga y condiciones; cierre de I.10
+
+- Fecha: 2026-12-01. Por indicación del autor se adopta modo acelerado por capítulos completos o bloques temáticamente coherentes. Alcance: desde «Medicina» hasta antes de I.11, preservando el contenido precedente y posterior. 1447 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador, distinguir intervención, recuperación y condiciones; Investigador, contrastar Medicina, Kits, Restauración, alquimia, Fatiga y economía de turno; Creador, integrar procedimientos, tablas y ejemplo de recuperación entre expediciones; Auditor, evitar recuperación reiterada, penalizadores nuevos o tratamiento automático; Estratega, cerrar todo I.10 en una sola unidad y acelerar los bloques restantes.
+- Contraargumento: una revisión por bloques aumenta el alcance y exige más control de referencias cruzadas; se mantiene una verificación completa del contenido por commit y se evita reabrir unidades cerradas sin motivo concreto.
+- 21 controles locales conformes: orden, conservación, inversión, Medicina, Acción, rutina, Poción, Cierre, Regeneración, Restauración Funcional, Renovación, máximos, Descanso, límite de Descanso, Respiro, Fatiga, Derribado, Agarrado, Desprevenido, Sobrecarga y alcance. No constituyen prueba empírica de balance ni ejecución Foundry.
+- Texto incorporado en Medicina:
+
+#### Elegir la intervención médica
+
+Antes de resolver una intervención, identificá el problema que se pretende atender. La Habilidad Medicina no produce el mismo resultado ante todas las lesiones.
+
+| Objetivo | Resultado que se busca | Límite |
+|---|---|---|
+| Diagnosticar | Identificar signos, naturaleza y gravedad de la lesión según la información disponible. | No cura ni determina por sí solo una causa inaccesible. |
+| Primeros Auxilios | Detener Sangrado ordinario, estabilizar o preparar una lesión cuando el procedimiento permita ese resultado. | No restaura automáticamente Vida ni Trauma. |
+| Tratamiento | Atender una lesión concreta con el método adecuado. | No equivale necesariamente a recuperación completa. |
+| Cirugía | Intervenir una lesión que requiere condiciones, competencia e instrumental apropiados. | No reemplaza requisitos físicos ni regenera miembros por sí sola. |
+
+Utilizá INT + Medicina para la resolución habitual. PER + Medicina puede servir para detectar signos clínicos, y AGI + Medicina para una intervención manual de precisión cuando el conocimiento pertinente ya esté establecido. La elección depende de la dificultad real, no de cuál Atributo resulte más alto (capítulo 4).
+
+#### Primeros Auxilios en una escena bajo presión
+
+1. Identificá al paciente, el problema que se pretende atender y la posibilidad real de acceder a él.
+2. Comprobá competencia, instrumental, consumibles y condiciones físicas pertinentes. Un Kit Médico es reutilizable; el Repuesto médico se registra por separado y se descuenta cuando realmente se consume.
+3. Gastá la Acción que requiere la intervención bajo presión. Si existe una prueba, aplicá el procedimiento general y la DF o la oposición que corresponda a la situación. No se fija una DF única para cualquier lesión.
+4. Registrá sólo las consecuencias de la intervención válida. Si detiene Sangrado ordinario antes de su siguiente resolución, ese Sangrado ya no descuenta Vida en dicho momento. No extiendas ese resultado automáticamente a Sangrado Grave.
+5. Si aún queda una lesión que requiere tratamiento, conservá su estado y las demás consecuencias registradas. Una prueba fallida no se repite sin un cambio significativo de método, recursos, condiciones o riesgo.
+
+Fuera de presión, una intervención rutinaria con tiempo, competencia y equipo adecuados no exige prueba. Una tarea difícil, incierta o con oposición conserva la resolución que corresponda. Disponer de tiempo no convierte en viable un procedimiento que carece de requisitos esenciales.
+
+**Ejemplo.** Un personaje tiene Vida 5/14, Trauma 1, una Herida Grave Activa y Sangrado ordinario. Una aliada emplea su Acción de Primeros Auxilios y, en este caso, logra detener el Sangrado. Conserva Vida 5/14 y Trauma 1; el avance del estado de la lesión depende del efecto que realmente haya conseguido. Si después utiliza válidamente una Poción Restauradora y no tiene Saturación Restaurativa ni un límite de lesión que lo impida, podrá pasar a 9/14 Vida. La poción tampoco repara por sí sola la lesión ni reduce Trauma.
+
+#### Medicina, Restauración y Alquimia
+
+Los efectos restaurativos se resuelven conforme a sus perfiles, no mediante una equivalencia universal entre curación y tratamiento.
+
+| Intervención de referencia | Efecto pertinente |
+|---|---|
+| Poción Restauradora (REF-ALQ-02) | Recupera 4 Vida hasta máximo y límites de lesión; requiere Acción, dosis y aplicación válida. |
+| Cierre Restaurador | Recupera 4 Vida y detiene Sangrado ordinario compatible; no reduce Trauma ni repara automáticamente Herida Grave. |
+| Regeneración | Ritual que puede reparar una Herida Grave orgánica compatible, con sus requisitos de Medicina y Ritualismo. |
+| Restauración Funcional | Suspende una penalización mecánica compatible durante su Sostenimiento; no cura la lesión. |
+| Renovación Integral | Ritual que recupera 10 Vida y repara hasta dos Heridas Graves orgánicas compatibles; no reduce Trauma ni resucita. |
+
+Consultá los capítulos 11, 12 y 16 para requisitos completos, costes, límites y duración de cada efecto. No sustituyas una intervención por otra sólo porque ambas tengan carácter restaurativo.
+
+- Texto incorporado en Descanso y cierre:
+
+#### Elegir el período de recuperación
+
+| Período efectivo | Vida | Maná | Otros efectos |
+|---|---|---|---|
+| Respiro (~10 minutos) | Sin recuperación automática | Sin recuperación automática | Limpia Saturaciones compatibles y habilita efectos que indiquen Respiro. |
+| Descanso (~1 hora) | VIG + 2, una vez | VOL + 1, una vez | Cada componente limitado a una recuperación antes del siguiente Descanso Completo. |
+| Descanso Completo (~8 horas) | Recuperación ordinaria hasta donde permitan las lesiones | Todo hasta el máximo | Fatiga normalmente vuelve a Fresco. |
+
+La recuperación requiere que el período sea efectivo. Permanecer inmóvil durante el tiempo indicado bajo una amenaza continua no garantiza un Descanso válido; considerá las condiciones concretas, especialmente en viaje y campamento (capítulo 6). No borres Heridas Graves, Trauma, venenos o maldiciones por el mero transcurso de esas horas.
+
+#### Ejemplo de recuperación entre expediciones
+
+Una canalizadora con VIG 3, VOL 2, Vida máxima ordinaria 16 y Maná máximo 12 llega a un refugio con Vida 7, Maná 4, Fatiga Exhausta y Saturación Restaurativa. No tiene lesiones ni otros efectos que limiten la recuperación en este ejemplo. Todavía no ha empleado los componentes de recuperación de Descanso desde el último Descanso Completo.
+
+| Momento | Vida | Maná |
+|---|---:|---:|
+| Llegada | 7/16 | 4/12 |
+| Respiro efectivo | 7/16 | 4/12 |
+| Descanso efectivo, con ambos componentes disponibles | 12/16 | 7/12 |
+| Otro Descanso antes de un Descanso Completo | 12/16 | 7/12 |
+| Descanso Completo efectivo | 16/16 | 12/12 |
+
+En el Respiro se limpia la Saturación Restaurativa; no se recupera Vida por ese motivo. En el primer Descanso se aplican VIG + 2 = 5 y VOL + 1 = 3, simultáneamente. Un segundo Descanso no repite esos componentes ya usados. Al completar el Descanso Completo en condiciones normales, la Fatiga vuelve a Fresco y queda disponible la recuperación de Descanso para el siguiente ciclo. Si tuviera lesiones que limitasen Vida, se respetarían esos límites.
+
+#### Fatiga y capacidad de continuar
+
+| Estado | Consecuencia de referencia |
+|---|---|
+| Fresco | Sin penalización propia de Fatiga. |
+| Fatigado | Desventaja en esfuerzo físico prolongado cuando sea relevante. |
+| Exhausto | Conserva esa limitación y reduce Movimiento en 2, mínimo 1. |
+| Colapsado | Impide esfuerzo significativo. |
+
+Las reglas de viaje, Sobrecarga y otras fuentes determinan cuándo cambia Fatiga. No supongas que toda actividad añade un paso ni que una tirada exitosa restaura uno. Tampoco conviertas el estado en un modificador universal a las acciones mentales, sociales o mágicas: aplicá las limitaciones pertinentes y las excepciones expresas. Por ejemplo, Sobrecarga no puede utilizarse estando Colapsado.
+
+Un personaje con Movimiento 6 que pasa a Exhausto tiene Movimiento 4 antes de considerar otros efectos; otro con Movimiento 2 queda en 1 por el mínimo. Un resultado Colapsado no se resuelve simplemente descontando otros dos puntos de Movimiento: impide el esfuerzo significativo.
+
+#### Condiciones y duración: referencia de consulta
+
+| Condición | Aplicación |
+|---|---|
+| Derribado | Levantarse normalmente consume 2 puntos de Movimiento; las demás limitaciones se consultan en el capítulo 7. |
+| Agarrado | Movimiento 0 para alejarse de la Presa; acciones restantes según posibilidad física, capítulo 7. |
+| Desprevenido | Pierde el Bono Defensivo y la defensa de escudo dependiente de orientación frente a la amenaza; conserva AGI y las respuestas válidas según capítulo 8. |
+| Desorientado | Registrá el efecto que lo establece y sus consecuencias concretas; no deduzcas un penalizador numérico universal de la denominación. |
+| Incapacitado | Se aplica a 0 Vida; no permite nuevas Acciones ni Reacciones voluntarias, conforme a B5-I10. |
+| Inconsciente | No equivale necesariamente a Incapacitado por 0 Vida; se aplican las consecuencias pertinentes, incluido el fin de Sostenimientos demandantes. |
+| Estabilizado | Estado positivo resultante de una intervención válida; no implica curación completa ni recuperación automática de Trauma. |
+
+Anotá de cada efecto su origen, momento de aplicación, duración, momento de resolución y condición de finalización. Instantánea resuelve su efecto sin una duración persistente propia; hasta el siguiente turno exige respetar el momento exacto que indique la regla; Escena sigue la escena pertinente; Temporal utiliza el plazo establecido; Sostenida se rige por su procedimiento específico. No conviertas estas denominaciones en duraciones idénticas para todos los efectos ni confundas el fin de un efecto con recuperar sus consecuencias anteriores.
+
+#### Cierre de una escena con personajes heridos
+
+Antes de dar por concluida la recuperación, comprobá Vida y Maná actuales, Trauma, cada Herida Grave y su estado, Sangrado u otros efectos persistentes, Fatiga, condiciones, Saturaciones y componentes de Descanso disponibles. Registrá los cambios ocurridos, no los que se espera que produzca una intervención futura. Esta separación mantiene la continuidad entre combate, atención médica, viaje y descanso.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa de las dos inserciones reproduce íntegramente Maestro anterior. Blob previo ea115dfccdc87a32ac8718f027b1311dee78367d; nuevo 350c93e7d7b95faeefdd02628790bea0f39844e3; commit 621d00823ded59dbe8d04a1d4bc7bb7fc7f8f04e. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-094 cerrada; capítulo I.10 cerrado editorialmente. Próximo bloque RJ-095: I.11 «Magia» e I.12 «Grimorio canónico», hasta antes de I.13 «Técnicas». Balance y maquetación definitiva pendientes.
