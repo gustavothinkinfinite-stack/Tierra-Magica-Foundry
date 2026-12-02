@@ -6443,6 +6443,55 @@ Foundry puede registrar tipos personalizados para una campaña. Esa capacidad es
 
 El **Modo No letal** no es un tipo de daño ni puede poseer una Resistencia propia. Un ataque puede ser, por ejemplo, **Contundente + No letal**. El daño no letal reduce Vida normalmente y puede llevar a 0 Vida e Incapacitado, pero esa caída no aumenta Trauma y ese impacto no activa por sí solo el umbral de Daño Grave, una Herida Grave o Sangrado. Una capacidad puede establecer una excepción expresa.
 
+
+#### Identificar el tipo y el modo antes de resolver el daño
+
+La entrada del arma, hechizo, criatura o peligro indica cómo clasificar su daño. No deduzcas un tipo adicional sólo por el aspecto del efecto: una espada ordinaria no causa Arcano por estar encantada, ni una llama invocada por un sacerdote pasa automáticamente a causar Divino. Consultá el perfil concreto y sus excepciones.
+
+El tipo determina qué mitigaciones especiales corresponden; el modo determina qué consecuencias de lesión se evalúan después de descontar Vida. Que un ataque sea Contundente no implica que sea No letal, y la intención de capturar al adversario no sustituye los requisitos del efecto utilizado.
+
+#### Ejemplos de mitigación
+
+Los valores de la tabla son hipotéticos y representan impactos que ya superaron la Defensa. Se supone que la Protección indicada es aplicable al efecto. Cada fila es una situación independiente.
+
+| Daño bruto | Protección / Penetración | Mitigación por tipo | Daño final |
+|---:|---|---|---:|
+| 8 Cortante | 4 / 1 | Ninguna | 5 |
+| 8 Perforante | 4 / 6 | Resistencia 2 a Perforante | 6 |
+| 8 Fuego | 3 / 1 | Resistencias 2 y 3 a Fuego | 3 |
+| 8 Frío / Hielo | 3 / 1 | Vulnerabilidades 2 y 4 equivalentes a Frío / Hielo | 10 |
+| 8 Eléctrico | 3 / 1 | Resistencia 3 y Vulnerabilidad 2 a Eléctrico | 5 |
+| 8 Tóxico | No aplicable | Inmunidad y Vulnerabilidad 3 a Tóxico | 0 |
+| 4 Contundente | 6 / 0 | Ninguna | 0 |
+| 5 Cortante | 0 / 0 | Resistencia 7 a Cortante | 0 |
+
+En el segundo ejemplo, la Penetración 6 deja la Protección efectiva en 0: los dos puntos de Penetración sobrantes no anulan la Resistencia 2. En el tercero, la Protección efectiva es 2, quedan 6 puntos y sólo se resta la mayor Resistencia (3). En el cuarto se añade únicamente la mayor Vulnerabilidad equivalente (4). La Inmunidad del sexto caso prevalece incluso cuando el objetivo posee una Vulnerabilidad al mismo tipo.
+
+**Ejemplo mágico.** Proyectil Ígneo tiene Daño 6 y Penetración 2; si impacta y encuentra Protección aplicable 3, quedan 5 puntos después de Protección. Contra un objetivo hipotético con Resistencia 2 a Fuego y sin otras mitigaciones aplicables, causa 3 de daño final. No se añade un Atributo por el mero hecho de haberlo utilizado en la tirada de lanzamiento. El capítulo 11 desarrolla la resolución de la magia.
+
+**Protección aplicable.** No toda Protección interviene contra todas las fuentes. Por ejemplo, la armadura ordinaria no mitiga una caída según el capítulo 10. No confundas el número de Protección anotado en la ficha con un permiso universal para restarlo de cualquier pérdida de Vida.
+
+#### Ejemplo de captura y daño no letal
+
+Un guardia orgánico tiene 4 Vida actual, VIG 2 y Trauma 0. Recibe un impacto Contundente con daño final 7. Compará dos situaciones independientes, suponiendo que el efecto utilizado permite el modo indicado:
+
+| Modo del impacto | Vida resultante | Estado y consecuencias |
+|---|---:|---|
+| Letal ordinario | 0 | Incapacitado; primera caída pertinente desde Vida positiva: Trauma 1. El umbral informativo de Daño Grave (7) indica evaluar si la ficción justifica una Herida Grave. |
+| No letal | 0 | Incapacitado; conserva Trauma 0. Este impacto no activa por sí solo Daño Grave, Herida Grave ni Sangrado. |
+
+En ninguno de los dos casos llegar a 0 Vida significa muerte automática. El modo No letal no restaura Trauma previo, no cura una Herida Grave anterior ni detiene un Sangrado existente. Las consecuencias de otros efectos y las excepciones expresas se resuelven por sus propias reglas.
+
+#### Comprobación antes de registrar las consecuencias
+
+1. Confirmá el impacto o la resolución válida del efecto, su tipo y su modo.
+2. Calculá daño bruto y Protección efectiva pertinente, sin volver negativa la Protección ni el daño de esa etapa.
+3. Comprobá Inmunidad; en su ausencia, aplicá la mayor Resistencia y la mayor Vulnerabilidad equivalente pertinentes sin sumar fuentes del mismo grupo.
+4. Registrá el daño final no negativo y descontá Vida.
+5. Evaluá las consecuencias según el modo y los requisitos de cada capacidad. Un impacto que causa 0 daño no satisface por sí solo una condición que exija haber causado daño.
+
+La Defensa determina si un ataque alcanza al objetivo. Las mitigaciones de este apartado determinan qué daño recibe después de un impacto válido.
+
 ### Defensas: qué representan y cuándo se usan
 
 En la mayoría de los ataques el defensor **no hace una tirada defensiva separada**. El atacante tira contra una Defensa estática.
