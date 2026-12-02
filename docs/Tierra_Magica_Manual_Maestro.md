@@ -8734,9 +8734,55 @@ El capítulo de equipo permite elegir herramientas y administrar existencias. No
 
 ## 10. Vida, heridas, Trauma y recuperación
 
-La Vida máxima es 10 + 2xVIG. Llegar a 0 Vida causa **Incapacitado**, no muerte automática. Para un personaje orgánico, la primera caída pertinente desde Vida positiva a 0 mientras tiene Trauma 0 eleva Trauma a 1. Golpear repetidamente a una criatura ya en 0 no incrementa Trauma de manera automática. Una lesión deliberadamente grave, una ejecución o una fuerza devastadora pueden producir consecuencias mayores según la ficción.
+La Vida máxima ordinaria es 10 + 2xVIG, antes de los modificadores expresamente autorizados. Llegar a 0 Vida causa **Incapacitado**, no muerte automática. Para un personaje orgánico, la primera caída pertinente desde Vida positiva a 0 mientras tiene Trauma 0 eleva Trauma a 1. Golpear repetidamente a una criatura ya en 0 no incrementa Trauma de manera automática. Una lesión deliberadamente grave, una ejecución o una fuerza devastadora pueden producir consecuencias mayores según la ficción.
 
 El **umbral de Daño Grave = 5 + VIG**, exactamente la mitad de la Vida máxima ordinaria. Es una señal para evaluar una lesión, no una orden de crearla automáticamente.
+
+#### Vida máxima y Vida actual
+
+Registrá la Vida máxima y la Vida actual por separado. La primera determina la capacidad ordinaria del personaje; la segunda registra cuánto le queda después de sufrir daño o recibir recuperación. Una modificación del máximo no equivale por sí sola a recibir curación.
+
+| VIG | Vida máxima ordinaria | Umbral de Daño Grave |
+|---:|---:|---:|
+| 1 | 12 | 6 |
+| 2 | 14 | 7 |
+| 3 | 16 | 8 |
+| 4 | 18 | 9 |
+
+El umbral se calcula con VIG, no dividiendo nuevamente la Vida máxima modificada. Por ejemplo, un personaje de VIG 2 tiene 14 Vida máxima ordinaria. Con Corpulento alcanza 18 y con Masivo alcanza 22, en alternativas independientes; en ambas conserva el umbral 7. Los dos Rasgos no se acumulan. Consultá sus entradas en el capítulo 5 para sus demás límites.
+
+#### Resolver las consecuencias de un impacto
+
+Considerá por separado la pérdida de Vida, la Incapacitación, la lesión concreta y el Trauma. El procedimiento siguiente resume la aplicación de las reglas de combate y de este capítulo:
+
+1. Identificá el Tipo y Modo de Daño y calculá el daño final aplicable después de las mitigaciones correspondientes.
+2. Descontá ese daño de la Vida actual. Si alcanza 0, aplicá Incapacitado inmediatamente.
+3. Si un personaje orgánico que tenía Trauma 0 pasa de Vida positiva a 0 por una caída pertinente, registra Trauma 1.
+4. Evaluá si corresponde una Herida Grave según el umbral, la naturaleza de la lesión o una regla expresa. Un impacto que alcanza el umbral no impone automáticamente una lesión, y una lesión justificada por una capacidad no depende necesariamente de alcanzarlo.
+5. Registrá los estados y efectos que realmente se hayan producido, sin sumar consecuencias automáticas inexistentes.
+
+El Modo No letal sigue reduciendo Vida y puede causar Incapacitado, pero ese impacto no activa por sí solo el umbral de Daño Grave, Herida Grave, Sangrado ni aumento de Trauma por la caída. No borra lesiones, Sangrado o Trauma anteriores. Las excepciones expresas conservan su efecto.
+
+#### Ejemplo: cuatro resultados distintos
+
+Consideremos cuatro situaciones independientes con un personaje orgánico de VIG 3, Vida máxima ordinaria 16, umbral 8 y Trauma 0 inicial, sin reglas particulares que modifiquen la resolución.
+
+| Vida previa | Daño final y Modo | Vida posterior | Consecuencia |
+|---:|---|---:|---|
+| 16 | 8, letal | 8 | Alcanza el umbral; se evalúa la lesión. No queda Incapacitado por Vida. |
+| 5 | 5, letal | 0 | Incapacitado y Trauma 1 por la caída pertinente, aunque no se alcanza el umbral. |
+| 6 | 9, letal | 0 | Incapacitado, Trauma 1 y evaluación separada de la posible Herida Grave. |
+| 6 | 9, No letal | 0 | Incapacitado; conserva Trauma 0 y este impacto no activa el umbral. |
+
+El daño final del tercer caso es 9 aunque sólo quedasen 6 puntos de Vida; la evaluación de la lesión considera el impacto final, no únicamente los puntos de Vida que faltaban para alcanzar 0.
+
+Si en el segundo caso el personaje recibe otro golpe mientras permanece a 0, no aumenta automáticamente su Trauma. Eso tampoco garantiza que sobreviva a cualquier agresión: se aplican las consecuencias justificadas y las reglas pertinentes.
+
+#### Qué registrar al quedar Incapacitado
+
+La Incapacitación se registra en el momento en que la Vida alcanza 0. Desde ese instante, el personaje no declara nuevas Acciones ni Reacciones voluntarias, aunque aún las tuviera disponibles, y sus Sostenimientos demandantes terminan. Los efectos pasivos o autónomos se rigen por sus condiciones particulares (B5-I10).
+
+No anotes muerte ni Inconsciente como consecuencia universal de llegar a 0 Vida. Revisá el estado efectivo, las lesiones y las reglas particulares de la criatura. El apartado de Trauma desarrolla el deterioro sistémico; el de Medicina, su atención. Recuperar puntos de Vida no implica automáticamente eliminar Trauma ni curar una Herida Grave.
 
 ### Caídas
 
