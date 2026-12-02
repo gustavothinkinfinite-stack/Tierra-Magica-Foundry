@@ -5865,3 +5865,65 @@ Una propuesta no aprobada no se incorpora al catálogo por parecido histórico o
 
 - Verificación: lectura íntegra del Manual por commit coincide exactamente con el texto preparado; sustitución inversa reproduce el Maestro previo. Blob previo 672548346b18735947478d850010f0f3848994b1; nuevo b0b85d0589fc0c75b58fd001a41ffb6aacb6830e; commit 228fce49cd655b8592b3d99933c71d4c0262c48d. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-076 cerrada; I.9 abierto. Próxima unidad RJ-077: «Munición y Recarga», hasta antes de «Armaduras». Balance y maquetación definitiva pendientes.
+
+
+## RJ-077 — Munición y Recarga
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Munición y Recarga» hasta antes de «Armaduras». Texto previo íntegro; 780 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador separa disponibilidad, gasto y preparación; Investigador coteja capítulo 8, perfiles, economía, Recarga Experta y CRAFT-04; Creador incorpora ejemplos de lotes, inventario, penetración y secuencia de turnos; Auditor comprueba consumo en fallos, piso de Protección y límites de Recarga; Estratega mantiene reglas universales sin inventar cargadores ni bonos.
+- Contraargumento: una recuperación fija de proyectiles o cargadores predeterminados simplificaría algunos registros, pero añadiría reglas nuevas con consecuencias de balance y economía; no se incorpora en esta revisión editorial.
+- 11 controles locales conformes: cinco mitades de lote, inventario, gasto total, potencia, cuatro resultados de daño, piso de Protección, secuencia simulada de Recarga, mínimo combinado, reversibilidad, preservación del texto original y ancla. No son pruebas empíricas de balance ni de Foundry.
+- Texto incorporado:
+#### Comprar, transportar y gastar munición
+
+El precio comercial corresponde a un lote físico, no a la posibilidad abstracta de disparar. Para calcular el valor proporcional de una parte del lote, utilizá la moneda y la cantidad indicadas en la tabla de unidades comerciales (10 c = 1 p).
+
+| Munición | Lote completo | Mitad del lote | Valor proporcional de la mitad |
+|---|---|---|---:|
+| Flechas ordinarias | 20 por 2 p | 10 flechas | 1 p |
+| Virotes ordinarios | 20 por 3 p | 10 virotes | 1 p 5 c |
+| Disparos ordinarios de arma de fuego | 12 por 5 p | 6 disparos | 2 p 5 c |
+| Flechas perforantes | 20 por 4 p | 10 flechas | 2 p |
+| Virotes perforantes | 20 por 6 p | 10 virotes | 3 p |
+
+El valor proporcional no garantiza que un vendedor tenga existencias, fraccione un lote o venda a ese precio en cualquier circunstancia. Consultá las reglas de economía del capítulo 19 para resolver la adquisición.
+
+**Ejemplo de inventario.** Una arquera comienza con 20 flechas ordinarias y 20 perforantes. Dispara tres ordinarias y dos perforantes; entre esos cinco disparos hay dos impactos y tres fallos. Termina con 17 ordinarias y 18 perforantes antes de recuperar proyectiles. Si posteriormente encuentra una flecha ordinaria intacta, accesible y que efectivamente había disparado, pasa a tener 18 ordinarias y 18 perforantes. No se recuperan unidades sólo por haber impactado, ni se cambia el tipo de una flecha gastada.
+
+#### Elegir munición perforante
+
+La Penetración de la munición se calcula para el disparo concreto. La unidad perforante debe ser la que efectivamente se utiliza: no basta con llevarla en el inventario. El aumento de +1 por esta vía tiene límite Pen 3 y no altera la precisión ni el Daño bruto.
+
+Consideremos una arquera con FUE 2 que utiliza un Arco largo (Daño base 5, Potencia 3, Pen 1) y otro personaje con Ballesta pesada (Daño base 8, Pen 2, sin añadir FUE al daño por defecto). Ambos realizan impactos válidos en situaciones independientes. Supongamos Protección 3 relevante y ausencia de otras mitigaciones.
+
+| Arma y munición | Daño bruto | Pen | Protección efectiva | Daño tras Protección |
+|---|---:|---:|---:|---:|
+| Arco largo, flecha ordinaria | 7 | 1 | 2 | 5 |
+| Arco largo, flecha perforante | 7 | 2 | 1 | 6 |
+| Ballesta pesada, virote ordinario | 8 | 2 | 1 | 7 |
+| Ballesta pesada, virote perforante | 8 | 3 | 0 | 8 |
+
+Contra Protección 0, ambas versiones de munición causan el mismo daño con su respectiva arma, si las demás condiciones permanecen iguales. No existe Protección negativa ni daño añadido por Penetración sobrante. La munición perforante no contrarresta cobertura, no reduce Resistencia y tampoco garantiza que la tirada alcance la Defensa. No se extiende esta opción a armas de fuego por analogía: los lotes especiales de esta sección corresponden a flechas y virotes.
+
+#### Registrar Recarga entre turnos
+
+La Recarga y la munición son requisitos distintos. Disparar consume la unidad correspondiente; la Recarga determina cuándo vuelve a estar preparada el arma. Tener virotes de sobra no completa las Acciones necesarias; haber recargado tampoco concede munición inexistente.
+
+Una Ballesta pesada empieza preparada, con munición suficiente y en condiciones de disparar. Después del disparo, tiene Recarga 2 pendiente. Su usuario ordinario puede actuar del siguiente modo:
+
+| Turno propio | Acción | Recarga pendiente al terminar |
+|---|---|---:|
+| 1 | Disparo | 2 |
+| 2 | Primera Acción de Recarga | 1 |
+| 3 | Guardia, sin deshacer el proceso | 1 |
+| 4 | Segunda Acción de Recarga | 0 |
+| 5 | Nuevo disparo válido | 2 |
+
+El Movimiento disponible del turno se rige por sus propias reglas: no paga Acciones de Recarga. Si una circunstancia deshace físicamente el proceso, se comprueba qué avance sigue siendo válido, en lugar de conservarlo o borrarlo automáticamente por el mero paso de una ronda.
+
+Con Recarga Experta y sus requisitos satisfechos, esa misma arma exige una Acción de Recarga en vez de dos. Si además dispone de un Mecanismo de recarga refinado compatible según CRAFT-04, el mínimo aplicable mediante ambas reducciones sigue siendo una Acción. No se transforma en un arma capaz de disparar otra vez sin recargar por aplicar esas dos fuentes.
+
+Los perfiles con Repetición siguen sus condiciones y munición física; esa propiedad no autoriza inferir un tamaño de cargador, una ráfaga o varios ataques dentro de la misma Acción. Cualquier capacidad adicional debe proceder de una regla expresa.
+
+- Verificación: lectura íntegra por commit coincide exactamente con el texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo b0b85d0589fc0c75b58fd001a41ffb6aacb6830e; nuevo a3865615748cfc983ea5937ac82359cc6665f4eb; commit 4811dffffe9b08de261ac98c808c815c17c402ab. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-077 cerrada; I.9 abierto. Próxima unidad RJ-078: «Armaduras», hasta antes de «Catálogo ampliado aprobado de armaduras». Balance y maquetación definitiva pendientes.
