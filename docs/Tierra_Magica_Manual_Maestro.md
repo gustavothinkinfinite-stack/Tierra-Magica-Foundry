@@ -8834,6 +8834,56 @@ Después de aplicar el daño:
 - una lesión compatible puede producir una Herida Grave;
 - llegar a 0 Vida causa Incapacitado y aplica Trauma según las reglas ordinarias.
 
+#### Resolver una caída, paso a paso
+
+1. Determiná la altura real recorrida hasta la superficie de impacto, expresada en espacios de juego. No confundas el desplazamiento horizontal de una maniobra con esa altura.
+2. Si la criatura puede realizar una Caída controlada, calculá la DF a partir de la altura de la caída y resolvé 2d10 + AGI + Acrobacia. Aplicá la reducción correspondiente al margen obtenido. Un fallo no reduce la altura por este medio.
+3. Considerá si la superficie ofrece una amortiguación real y aplicá su reducción cuando corresponda. No presupongas amortiguación por el mero nombre de un terreno.
+4. Calculá el daño con los espacios efectivos resultantes: una caída ordinaria de 1 espacio efectivo o menos no causa daño de caída. Por encima de ese límite se utiliza la fórmula establecida.
+5. Aplicá las mitigaciones específicamente compatibles. La Protección de una armadura ordinaria queda excluida. Resolvé por separado cualquier consecuencia adicional que justifique la superficie peligrosa.
+6. Descontá el daño final de la Vida y comprobá Incapacitado, Trauma y la posible Herida Grave según las reglas de este capítulo.
+
+#### Dificultad y altura
+
+| Altura de caída | DF de Caída controlada | Daño ordinario sin reducción |
+|---:|---:|---:|
+| 2 espacios | 10 | 2 |
+| 3 espacios | 12 | 4 |
+| 4 espacios | 14 | 6 |
+| 6 espacios | 18 | 10 |
+| 8 espacios | 22 | 14 |
+| 9 espacios | 24 | 16 |
+| 12 espacios | 24 | 22 |
+
+El límite de 24 se aplica a la DF, no al daño de caída ni a la altura. Una caída de 12 espacios conserva sus consecuencias aunque tenga la misma DF que una de 9.
+
+#### Ejemplo de Caída controlada
+
+Una aventurera con AGI 3 y Acrobacia Entrenada (+2) cae 4 espacios sobre una superficie ordinaria. Puede intentar amortiguar el impacto; la DF es 14 y su bono a la prueba es +5. Cada fila representa una alternativa independiente.
+
+| Suma de 2d10 | Total | Margen | Resultado | Espacios efectivos | Daño |
+|---:|---:|---:|---|---:|---:|
+| 8 | 13 | — | Fallo | 4 | 6 |
+| 9 | 14 | 0 | Ajustado | 3 | 4 |
+| 14 | 19 | 5 | Claro | 2 | 2 |
+| 19 | 24 | 10 | Dominante | 1 | 0 |
+
+La reducción afecta la altura efectiva para calcular daño, no transporta a la aventurera de vuelta al punto desde el que cayó. Si no hubiese podido realizar la prueba, no se aplicaría ninguna reducción por Acrobacia.
+
+#### Amortiguación y consecuencias
+
+En otra situación, un personaje orgánico con VIG 2, Vida actual 8, Trauma 0 y armadura de Protección 2 cae 6 espacios. No posee otra mitigación, y el umbral de Daño Grave es 7.
+
+| Circunstancias independientes | Altura efectiva | Daño de caída final | Vida restante |
+|---|---:|---:|---:|
+| Superficie ordinaria; no puede amortiguar | 6 | 10 | 0 |
+| Superficie ordinaria; éxito Claro | 4 | 6 | 2 |
+| Superficie con amortiguación justificada de 1 espacio; éxito Claro | 3 | 4 | 4 |
+
+La armadura ordinaria no reduce ninguno de estos daños. En el primer caso queda Incapacitado, sufre Trauma 1 por la caída pertinente y corresponde evaluar una Herida Grave, sin adjudicarla automáticamente. En los otros conserva Vida positiva y esos daños no alcanzan el umbral. Las consecuencias adicionales de una superficie particularmente peligrosa, si existieran, se analizarían según la situación concreta.
+
+Una red, un borde de piedra, el agua o un suelo con obstáculos no son intercambiables. El DJ establece las condiciones físicas antes de resolver el impacto; no se asigna una reducción fija universal a cada material. Si una capacidad especial evita la caída o modifica su resolución, se aplica su descripción. No confundas impedir el impacto con reducir el daño una vez que se produce.
+
 ### Trauma
 
 Trauma 0: Sin Trauma. Trauma 1: Grave. Trauma 2: Crítico. Trauma 3: Terminal. Trauma no impone una espiral universal de penalizadores ni tiradas de muerte. Trauma 3 representa peligro inmediato que exige intervención, no muerte instantánea.
