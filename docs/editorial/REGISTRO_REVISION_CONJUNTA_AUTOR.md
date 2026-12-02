@@ -4967,3 +4967,62 @@ Guardia puede reducir la probabilidad de recibir un impacto, pero no garantiza e
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo 3eb66528ea6940ac4acc88cae3879e7e0ae1c9cb; nuevo a6d55e48ed32f04680660de042c6534a78148846; commit d99d380fc3f216c960e836216b0d2bdba044b3d3. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-058 cerrada; I.8 abierto. Próxima unidad RJ-059: «Preparar», hasta antes de «Retrasar». Balance y maquetación definitiva pendientes.
+
+
+## RJ-059 — Preparar
+
+- Fecha: 2026-12-01. Alcance exclusivo: «Preparar» hasta antes de «Retrasar». Texto previo íntegro; añadidas aproximadamente 727 unidades por espacios incluyendo Markdown.
+- Consejo: Interrogador distingue respuesta, disparador, requisitos y duración; Investigador coteja capítulos 6, 8, 9, 13 y B5-I10; Creador desarrolla Tirador Preparado y seis escenarios de vigencia/imposibilidad; Auditor comprueba disparadores observables, munición, alcance, incapacidad, caducidad y recursos; Estratega conserva la economía original. Contraargumento: declarar cualquier amenaza o intención podría interpretarse como una interrupción universal o reservar Acciones indefinidamente; se explicita que requiere disparador observable, capacidad aplicable y Reacción disponible, y que no se acumula.
+- Nueve comprobaciones aritméticas/relacionales seleccionadas: bono +4, flechas 10→9, total 14 e impacto en igualdad, Protección efectiva 2, daño 6, total 13 y fallo, Reacción 1→0. Sin pruebas empíricas de balance.
+- Texto incorporado:
+
+#### Declarar una preparación útil
+
+Preparar permite esperar un acontecimiento concreto en lugar de realizar inmediatamente la intervención durante el turno. Para que todos conozcan qué se está esperando, anotá:
+
+- **Respuesta:** qué intervención pretende realizar el personaje y qué capacidad la habilita si es necesaria.
+- **Disparador:** un acontecimiento concreto que el personaje pueda observar y reconocer.
+- **Condiciones:** los requisitos que deberá cumplir al resolverla, como posición, alcance, acceso al objetivo, equipo y recursos.
+- **Duración:** hasta el inicio del siguiente turno propio, sin guardar la preparación para rondas posteriores.
+
+«Disparo al primer enemigo visible que atraviese la entrada y quede en alcance válido de mi arco» constituye una declaración concreta para quien posee Tirador Preparado. «Ataco cuando más me convenga» no identifica un disparador observable. Tampoco lo identifica «cuando el enemigo tenga intención de traicionarnos» si esa intención no se manifiesta de un modo que el personaje pueda reconocer.
+
+Preparar no concede información que el personaje desconoce ni altera el orden de iniciativa. El disparador no otorga una interrupción universal de otras actividades: la respuesta se resuelve en el momento que sus reglas permiten.
+
+#### Ejemplo de Tirador Preparado
+
+Una arquera hipotética posee Tirador Preparado (Técnica Básica, 2 PD), PER 2, FUE 3 y Armas a Distancia Entrenada (+2). Tiene un arco largo listo y 10 flechas. Su ataque ordinario es 2d10 + 4; el arco tiene Daño base 5, Potencia 3 y Penetración 1.
+
+En su turno utiliza la Acción para preparar un disparo contra el primer enemigo visible que salga por una entrada y quede al alcance válido. Todavía dispone de su Reacción. Antes de su siguiente turno, un enemigo satisface el disparador; cuenta con línea válida y todos los demás requisitos.
+
+1. Gasta la Reacción para realizar el disparo preparado.
+2. Consume una flecha: conserva 9.
+3. Tira el ataque. Con dados que sumen 10 obtiene 14.
+4. Contra Defensa 14 hipotética, impacta. Contra Protección aplicable 3, la Penetración 1 deja Protección efectiva 2; el daño tras Protección es 5 + 3 - 2 = 6, sin otras mitigaciones.
+5. La preparación ya fue utilizada: no autoriza otro disparo por la entrada de un segundo enemigo.
+
+Si los dados sumaran 9, el total 13 fallaría contra Defensa 14, pero tanto la Reacción como la flecha utilizadas en el disparo seguirían gastadas. La Técnica modifica cuándo se realiza el disparo, no concede éxito automático ni daño adicional.
+
+#### Cuando la preparación no puede resolverse
+
+Cada fila describe una alternativa independiente a ese ejemplo, partiendo de la misma preparación y 10 flechas.
+
+| Situación antes del siguiente turno propio | Resultado |
+|---|---|
+| El enemigo no cruza la entrada. | Si no aparece el disparador, la preparación expira. No se dispara ni se consume flecha. |
+| El objetivo aparece, pero estaba fuera del alcance válido o no existe línea de ataque. | No se cumple la declaración completa o no se puede realizar un disparo válido. |
+| La arquera usa antes su Reacción para otra respuesta legítima. | No puede gastar de nuevo esa Reacción al aparecer el objetivo. |
+| Queda Incapacitada antes de responder. | No puede utilizar una nueva Reacción voluntaria para disparar. |
+| Es la siguiente ronda, pero todavía no comenzó su turno. | Si se conservan la preparación, los requisitos y la Reacción, aún puede responder al disparador válido. |
+| Comienza su siguiente turno sin efectuar el disparo. | Termina la preparación. Obtiene sus recursos normales del nuevo turno, sin acumular la Acción anterior. |
+
+No se consume munición por una preparación que no llegó a convertirse en disparo. Sin embargo, la Acción ya empleada para Preparar no se reembolsa. Si la respuesta requiere otros costes o condiciones, se aplican según la propia regla.
+
+#### Qué no permite Preparar
+
+No equivale a cargar gratuitamente una ballesta que todavía necesita Acciones de Recarga, transformar un Ritual en una respuesta instantánea, encadenar ataques sin pagar sus recursos o utilizar una capacidad reactiva sin su disparador. Tirador Preparado habilita un disparo; no es una autorización general para preparar cualquier ataque o hechizo.
+
+Preparar resulta útil cuando esperar un acontecimiento ofrece una ventaja táctica real. Su coste es renunciar a la intervención inmediata y comprometer la posibilidad de usar después la Reacción. Si el acontecimiento no sucede o deja de ser viable responder, esa oportunidad puede perderse.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo a6d55e48ed32f04680660de042c6534a78148846; nuevo 82f45f1009d3b578ee447b959c18ab301b7942c0; commit 2c9f9e94551a38d053ec41fcf4660fa87904fb58. Sin modificaciones de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-059 cerrada; I.8 abierto. Próxima unidad RJ-060: «Retrasar», hasta antes de «Maniobras: Derribar, Empujar, Agarrar y Desarmar». Balance y maquetación definitiva pendientes.
