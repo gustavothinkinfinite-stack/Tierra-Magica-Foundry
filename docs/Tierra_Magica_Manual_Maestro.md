@@ -6576,6 +6576,46 @@ Una Reacción se gasta sólo cuando existe un disparador válido. Las respuestas
 
 Una misma Reacción no se utiliza dos veces sobre el mismo disparador salvo regla expresa.
 
+
+#### Cuándo se puede reaccionar
+
+Una Reacción no equivale a un turno breve ni permite escoger libremente una Acción fuera del turno. Es una respuesta habilitada por una regla y vinculada a un acontecimiento específico.
+
+Antes de utilizarla, comprobá cuatro elementos:
+
+1. **Capacidad:** el personaje posee la Técnica, hechizo, equipo o facultad que autoriza la respuesta.
+2. **Disparador:** ocurrió el acontecimiento indicado y se cumplen sus requisitos, incluida la percepción cuando corresponda.
+3. **Recursos:** quedan Reacción y los costes adicionales exigidos; el arma, dispositivo, criatura o medio utilizado están disponibles y operativos.
+4. **Ventana de resolución:** declarala en el momento indicado por la regla, no después de conocer un resultado que ya debía haberse resuelto.
+
+Normalmente la criatura puede gastar una Reacción entre el inicio de su turno y el inicio del siguiente turno propio. No se recupera cuando empieza una nueva ronda, ni se acumula si no se utilizó. Una capacidad que conceda excepciones establece sus propios límites. La Acción y el Movimiento conservan sus reglas separadas.
+
+#### Ejemplos de reacciones marciales
+
+| Situación | Resolución |
+|---|---|
+| Un adversario declara un ataque cuerpo a cuerpo parable. | Un personaje con Parada, arma apropiada y Habilidad marcial Entrenada puede gastar su Reacción para añadir +2 Defensa contra ese ataque. El beneficio no protege contra los siguientes. |
+| Un escudo estándar cubre un ataque frontal. | Su +1 pasivo se aplica sin gastar Reacción. Si el portador puede usar Bloqueo, añade el +2 de esa Reacción cuando corresponda. Con Defensa 14 antes del escudo, la Defensa es 15 pasivamente y 17 con ese Bloqueo válido. |
+| Un aliado cercano es atacado de forma perceptible. | Un personaje con Intercepción puede interponerse por una trayectoria válida utilizando el desplazamiento mínimo que permita su Movimiento disponible. Pasa a ser el objetivo, sin +2 Defensa automático. No intercepta un área ni atraviesa obstáculos por el mero hecho de poseer la Técnica. |
+| Un rival entra voluntariamente en el alcance de una lanza preparada mediante un desplazamiento directo hacia su usuario. | Si éste posee Recibir Carga y conserva su Reacción, resuelve un ataque válido con la lanza antes de concluir la aproximación. Usa daño normal: impactar no detiene automáticamente al rival. Una retirada o un desplazamiento impuesto no satisfacen por sí solos ese disparador. |
+| Una arquera con Tirador Preparado identifica el disparador que declaró al Preparar un disparo. | Si ya empleó la Acción para prepararlo y conserva la Reacción, puede disparar con ella, comprobando línea, alcance, munición y requisitos. Si gastó la Reacción antes, no puede aprovechar la preparación con un recurso inexistente. |
+
+#### Respuestas mágicas, tecnológicas y vinculadas
+
+**Barrera Cinética.** Una lanzadora con Defensa 15, 9 Maná y la Reacción disponible puede emplear este hechizo conocido y válido contra un ataque declarado: consume su Reacción y 3 Maná, queda con 6 Maná y obtiene Defensa 17 exclusivamente contra ese ataque. Una tirada de ataque total 16 falla contra esa Defensa; una de 17 impacta. El +2 no se guarda para el siguiente ataque.
+
+**Escudo de campo.** Un usuario con el dispositivo operativo, conectado a un Acumulador estándar con 8 E y Caudal suficiente, puede gastar su Reacción y 2 E ante un ataque perceptible. Le quedan 6 E y obtiene +2 Defensa contra ese ataque. No puede pagar Maná en lugar de Energía ni combinar ese bono con Barrera Cinética equivalente. Consultá CRAFT-09 para los requisitos energéticos y tecnológicos.
+
+**Contramagia.** Si un hechicero posee la Técnica y existe compatibilidad mágica con un lanzamiento válido ya comprometido, puede emplear su Reacción antes de la resolución del efecto. El Director adjudica la interferencia según las reglas y la situación. No se presume una cancelación garantizada, una fórmula universal de tirada ni una devolución del Maná que gastó el lanzador.
+
+**Acción Vinculada.** El propietario de un Familiar puede consumir normalmente su propia Reacción para una intervención táctica significativa coordinada, dentro de los límites del vínculo. Coordinación Reactiva requiere Vínculo III y la Técnica adquirida; permite establecer un disparador simple y observable para una respuesta válida. No añade otra Reacción ni convierte una orden persistente en ataques gratuitos.
+
+#### Elegir entre varias respuestas
+
+Una exploradora con una sola Reacción disponible percibe un ataque cuerpo a cuerpo que satisface los requisitos de Parada y Barrera Cinética. Puede elegir una de las respuestas habilitadas; no utilizar las dos con esa misma Reacción. Si decide emplearla, pierde la posibilidad de utilizarla después para una Acción Vinculada u otro disparador antes del inicio de su siguiente turno propio.
+
+Las decisiones deben registrarse cuando se resuelven. Una respuesta reactiva no abre por sí sola otra respuesta ofensiva reactiva salvo regla expresa. Contraataque es una secuencia particular dentro de la misma Reacción de Parada, no una Reacción adicional: el apartado siguiente desarrolla su condición exacta.
+
 ### Parada y Contraataque
 
 Parada y Contraataque forman una secuencia concreta:
