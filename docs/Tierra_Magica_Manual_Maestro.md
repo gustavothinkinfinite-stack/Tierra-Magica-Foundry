@@ -10076,6 +10076,35 @@ El mismo motor se utiliza, cuando corresponda, para fabricar, montar, modificar 
 
 Una Habilidad no sustituye materiales, herramientas, instalaciones, tiempo, planos o competencias auxiliares que sean realmente necesarios. Una tirada alta tampoco vuelve posible un diseño físicamente, técnica o mágicamente imposible.
 
+### Mapa de consulta: del proyecto a la receta
+
+Este capítulo está pensado para consultarlo por problema, no para aplicar doce procedimientos a cada objeto. La receta concreta fija el resultado; el motor general resuelve sus etapas y las reglas específicas sólo intervienen cuando el proyecto necesita esa capa.
+
+| Si querés... | Consultá | Dato que debés obtener |
+|---|---|---|
+| Comenzar, organizar o acelerar un trabajo | CRAFT-01 | Requisitos, tiempo efectivo y resolución de incertidumbre. |
+| Cotizar, comprar materiales, reparar o vender | CRAFT-02 | Costes, Valor de Insumo y estado; mercado en el capítulo 19. |
+| Fabricar arma, armadura, munición ordinaria o Kit | CRAFT-03 | Receta, competencia, instalación y tiempo. |
+| Mejorar Calidad o añadir una Modificación | CRAFT-04 | Calidad objetivo, CapM, compatibilidad y coste. |
+| Usar material especial o recursos de criaturas | CRAFT-05 | Propiedad, cobertura material, VI y suplemento aplicables. |
+| Construir una trampa o una obra | CRAFT-06 | Armazón, disparador, efecto, construcción y rearme. |
+| Preparar una Matriz, Runa o Piedra de Impronta | CRAFT-07 | CRu, Patrón, coste y activación. |
+| Crear un objeto encantado | CRAFT-08 | Patrón, soporte, Sintonización y Reserva Encantada cuando correspondan. |
+| Construir un dispositivo arcano-industrial | CRAFT-09 | Fuente, Energía, Caudal, Estabilidad, Consumo y módulos. |
+| Obtener un diseño todavía no estabilizado | CRAFT-10 | Viabilidad, investigación, Prototipo, validaciones y réplica. |
+| Usar directamente una receta compuesta | CRAFT-11 | Ficha de referencia REF, materiales, tiempo y resultado. |
+| Comprobar límites entre varios subsistemas | CRAFT-12 | Correcciones vigentes y salvaguardas de integración. |
+
+Antes de resolver un proyecto compuesto, leé las correcciones pertinentes de CRAFT-12. Las referencias de CRAFT-11 aplican los subsistemas anteriores; no constituyen una autorización para sumar beneficios equivalentes ni pagar dos veces el mismo componente.
+
+#### Tres rutas de trabajo
+
+- **Receta estable:** conocés el procedimiento y reunís los requisitos esenciales. Seguís CRAFT-01 y la receta; sólo tirás si aparece una incertidumbre real.
+- **Adaptación viable:** el cambio permanece dentro de un diseño conocido. Identificá si basta el procedimiento de adaptación aplicable o si existe una incógnita que exige CRAFT-10; no uses una prueba genérica de artesanía para crear un Perfil nuevo.
+- **Investigación:** todavía no conocés de manera reproducible el procedimiento. Las preguntas, validación y réplica de estabilización de CRAFT-10 son parte del proyecto, no resultados gratuitos de una tirada de fabricación.
+
+Para un presupuesto, distinguí el dinero líquido del VI compatible, el coste de materiales del valor comercial, y el tiempo de trabajo del calendario. No confundas poseer un Plano con poseer la competencia profesional necesaria.
+
 ### Fabricar un objeto: paso a paso
 
 Si es la primera vez que utilizas el sistema de fabricación, no necesitas memorizar todo el capítulo antes de empezar. Para fabricar un objeto, sigue este orden.
@@ -15759,6 +15788,33 @@ CRAFT-12 queda como auditoría de regresión: cualquier regla futura que afecte 
 El siguiente bloque es **CRAFT-13 — Implementación Foundry VTT del sistema de fabricación**.
 
 
+### Aplicación integrada y registro final del proyecto
+
+Los ejemplos siguientes son ayudas de consulta de las reglas anteriores, no recetas nuevas.
+
+**Control del tiempo.** Supongamos una etapa ficticia cuya receta base requiere 8 h y cuyos aumentos obligatorios por la versión elegida llevan el TBA a 16 h. El piso de las reducciones porcentuales es 4 h (25% de 16 h), aunque el personaje tenga varias ayudas compatibles. Si una Aceleración válida fracasa, el retrabajo lleva el total a 20 h (125% del TBA), salvo consecuencia física específica; no se calcula sobre las 8 h de la versión anterior. Una instalación incapaz de efectuar el proceso no se salva con ese cálculo ni con Ventaja.
+
+**Control de capas.** REF-EQ-02 ya especifica la Espada Rúnica de Guardia de Kharum como proyecto compuesto. Primero se completa el soporte de REF-EQ-01 (2 o de materiales, 3 Jornadas), después la Matriz CRu 1 (5 p, 4 h) y por último Filo Arcano I (1 o, 4 h). El total es 3 o 5 p y 4 Jornadas conforme a la ficha, con VR final de 7 o. La Matriz no aparece por tener Calidad Superior; se prepara. El efecto de Filo Arcano I consume 2 Maná por activación Vinculada, no concede un ataque adicional y no se suma a otro aumento de Daño equivalente.
+
+**Control de investigación.** Un personaje que pretende integrar dos subsistemas conocidos sin receta conjunta no tiene todavía una ruta rutinaria de producción: CRAFT-10 exige como mínimo tratarlo como Combinación, si es viable. Un Prototipo funcional puede ser Operativo y Experimental a la vez. Sólo después de completar las validaciones y superar la réplica de estabilización se obtiene el procedimiento estable; un fallo de réplica no destruye por sí mismo el Prototipo original. Si no se dispone de Perfil que autorice una interacción híbrida, no se resuelve pagando ambas reservas e improvisando el resultado.
+
+#### Datos a conservar al terminar
+
+| Registro | Contenido cuando corresponda |
+|---|---|
+| Resultado del Proyecto | Receta o código REF; Perfil, Calidad y material. |
+| Economía | CM, componentes adquiridos por separado, VI utilizado, trabajo e infraestructura realmente pagados. |
+| Trabajo | TBA, tiempo efectivo invertido, etapas concluidas y pendientes. |
+| Capacidad estructural | CapM y CRu anotadas por separado; no se ganan ranuras mediante una tirada. |
+| Propiedades activas | Improntas, Encantamientos, módulos y sus recursos, requisitos y ventanas. |
+| Estado | Operativo, Dañado u otro estado válido; Experimental si corresponde, por separado. |
+| Investigación | Conocimiento inicial, preguntas resueltas, Prototipo, validaciones y estado del Plano/Patrón. |
+| Destino comercial | Uso propio, venta de objeto terminado o Encargo acordado; disponibilidad real y comprador cuando proceda. |
+
+Las 41 fichas REF del catálogo CRAFT-11 constituyen procedimientos de referencia: 8 EQ, 8 ALQ, 2 RUN, 3 MAG, 4 TRP, 2 CON, 7 ING, 5 SRV y 2 INV. Registrá el código exacto cuando exista en vez de reconstruir su presupuesto con porcentajes genéricos.
+
+El bloque CRAFT-13 anunciado en el cierre de CRAFT-12 corresponde a la implementación digital, no a una condición para utilizar las reglas de mesa del capítulo 18. La lectura del libro continúa con el capítulo 19. El cierre editorial no certifica una implementación de Foundry ni el balance de nuevos Perfiles.
+
 ## 19. Economía, disponibilidad y equipo
 
 Las reglas de **uso práctico** de armas, armaduras, escudos, munición, Kits, raciones, consumibles y dispositivos están en el capítulo **9. Armas, armaduras, equipo y suministros**. Este capítulo define principalmente precio, Disponibilidad, mercado y adquisición.
@@ -15874,6 +15930,36 @@ CRAFT-03 aclara que fabricar desde cero para un usuario conocido incluye el ajus
 **crowns** es una denominación obsoleta, no una cuarta moneda canónica. No tiene equivalencia automática. Si un registro antiguo contiene crowns, debe conservarse su valor original hasta que se establezca explícitamente cuántos cobres vale 1 crown o se decida archivarlo sin convertirlo. Nunca se suma crowns silenciosamente a un saldo canónico existente.
 
 > **Nota técnica para Foundry:** el sistema preserva el valor original del campo legado crowns y marca el Actor como pendiente hasta que una persona confirme la conversión o el archivo sin conversión.
+
+### Consultas de mercado y ejemplos de transacción
+
+Antes de gastar dinero, distinguí **precio**, **cantidad**, **disponibilidad** y **acceso**. Una tienda puede tener un valor de referencia para un producto que no tiene en existencia. Una entrada sin precio establecido requiere una valoración explícita antes de una transacción; una entrada de precio 0 c, en cambio, es gratuita cuando se cumplen sus requisitos de obtención.
+
+| Operación | Comprobación decisiva |
+|---|---|
+| Compra de equipo | Precio aplicable por Unidad Comercial, existencias y acceso. |
+| Venta rápida | VA por estado y capas aplicables × 25%, redondeado hacia abajo al cobre. |
+| Venta directa | Oferta acordada con comprador; 50% del VA es una referencia, no garantía. |
+| Encargo previo | Cotización por materiales pendientes, trabajo e infraestructura además de otros gastos reales. |
+| Fabricación propia | CM y requisitos de la receta, no el precio de venta como ingreso. |
+| Desmantelamiento | VI recuperado según CRAFT-02/05; no se abona como dinero. |
+| Adaptación | Recargo correspondiente y mínimo de 10 c, si realmente modifica equipo terminado o exige cambio fuera del patrón ordinario. |
+
+**Compra y Unidad Comercial.** Dos lotes de flechas ordinarias son 40 flechas por 4 p (40 c), mientras que dos lotes de flechas perforantes son 40 por 8 p (80 c). El precio es por lote de 20, no por flecha. La segunda compra no habilita una receta de fabricación perforante a partir de CRAFT-03. Verificá que ambos lotes estén disponibles antes de descontar el saldo.
+
+**PEI frente a dinero líquido.** En una creación estándar, suponiendo equipo compatible y permitido, una espada larga (2 o), malla (10 o), escudo estándar (1 o 5 p) y siete raciones (2 p) suman 13 o 7 p = 1.370 c de PEI. Quedan 630 c del presupuesto material, que se pierden si el personaje cierra la preparación sin adquirir más equipo. La Reserva líquida posterior es 200 c, otorgada una única vez. El personaje no comienza con 830 c por sumar el sobrante de PEI ni transforma los 630 c en materias primas.
+
+**Venta y reparación.** Una daga Común de VR 6 p (60 c), Dañada, tiene VA 36 c. Su venta rápida paga 9 c; la referencia de venta directa ronda 18 c si existe comprador. En una reparación ordinaria que sólo afecta ese objeto, el CM es 6 c, además del tiempo y acceso al oficio. Recuperada su condición Operativa, la venta rápida paga 15 c: descontando únicamente esos materiales se obtienen 9 c netos, igual que venderla Dañada, sin contar el trabajo. El ejemplo no incorpora capas especiales ni un Encargo y no garantiza un comprador directo.
+
+**Adaptación menor o mayor.** Si un equipo terminado de precio 3 p (30 c) necesita una adaptación menor, el 25% produce 7,5 c y se aplica el mínimo de 10 c. Si requiere adaptación mayor, el 50% asciende a 15 c. El precio de compra con adaptación sería respectivamente 40 c o 45 c, suponiendo que el servicio está disponible y se contrata en esas condiciones. Fabricar para una talla ordinaria conocida no genera ese recargo por defecto.
+
+#### Disponibilidad en la mesa
+
+Registrá por separado la categoría canónica cuando exista, las condiciones de acceso y la existencia concreta en el lugar. Si el catálogo no fija categoría, conservá esa ausencia: el Director puede resolver la disponibilidad circunstancial en su mercado sin atribuir nueva rareza universal al objeto. La moneda regional se valora sólo conforme a un cambio o trato establecido.
+
+La nota técnica de Foundry describe una implementación pendiente de conciliación. No se utiliza como tabla de equivalencias canónicas, no autoriza automáticamente compras Restringidas y no cambia ninguna clasificación del catálogo. La adquisición narrativa y la automatización digital se distinguen hasta que exista una resolución explícita de esas correspondencias.
+
+El precio, el acceso y la fabricación constituyen un sistema conectado, pero no intercambiable: el capítulo 9 fija el uso del equipo, el 18 su producción y reparación, y el 19 su circulación comercial. Consultá los tres únicamente cuando la operación lo requiera.
 
 ## 20. Pueblos jugables, herencias, culturas y orígenes
 
