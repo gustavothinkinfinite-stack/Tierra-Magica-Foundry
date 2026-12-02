@@ -6707,3 +6707,65 @@ No anotes muerte ni Inconsciente como consecuencia universal de llegar a 0 Vida.
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; fuera del alcance se conserva íntegramente el Maestro anterior. Blob previo 0229fd5dd94a19d87765f920a1a6b0c6182e8324; nuevo b4af62de930f254e11d0155d4431d85b751dbe3c; commit d90fee59e105e0dd04e0d79876504e4fdf5942f2. Sin modificación mecánica, de perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-091 cerrada; I.10 abierto. Próxima unidad RJ-092: «Caídas», hasta antes de «Trauma». Balance y maquetación definitiva pendientes.
+
+
+## RJ-092 — Caídas
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.10, desde «Caídas» hasta antes de «Trauma». Texto previo íntegro; 665 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador, distinguir altura real, efectiva, DF y daño; Investigador, contrastar fórmulas, grados de resultado y desplazamiento; Creador, desarrollar procedimiento, tablas y casos; Auditor, comprobar el límite de DF, reducción por amortiguación, exclusión de armadura ordinaria y consecuencias de 0 Vida; Estratega, conservar una regla única de caídas con referencias a las consecuencias generales.
+- Contraargumento: una tabla universal de superficies o una conversión física detallada podría aumentar precisión aparente pero introducir excepciones y mecánicas no aprobadas. Se mantienen los espacios de juego y la evaluación contextual de la superficie.
+- 13 controles locales conformes: tablas de altura/DF/daño, caída controlada, amortiguación y Vida, umbral, fórmulas DF y daño, márgenes, superficie, armadura, desplazamiento horizontal, integridad del texto anterior, inversión y alcance. No constituyen prueba empírica de balance ni ejecución Foundry.
+- Texto incorporado:
+
+#### Resolver una caída, paso a paso
+
+1. Determiná la altura real recorrida hasta la superficie de impacto, expresada en espacios de juego. No confundas el desplazamiento horizontal de una maniobra con esa altura.
+2. Si la criatura puede realizar una Caída controlada, calculá la DF a partir de la altura de la caída y resolvé 2d10 + AGI + Acrobacia. Aplicá la reducción correspondiente al margen obtenido. Un fallo no reduce la altura por este medio.
+3. Considerá si la superficie ofrece una amortiguación real y aplicá su reducción cuando corresponda. No presupongas amortiguación por el mero nombre de un terreno.
+4. Calculá el daño con los espacios efectivos resultantes: una caída ordinaria de 1 espacio efectivo o menos no causa daño de caída. Por encima de ese límite se utiliza la fórmula establecida.
+5. Aplicá las mitigaciones específicamente compatibles. La Protección de una armadura ordinaria queda excluida. Resolvé por separado cualquier consecuencia adicional que justifique la superficie peligrosa.
+6. Descontá el daño final de la Vida y comprobá Incapacitado, Trauma y la posible Herida Grave según las reglas de este capítulo.
+
+#### Dificultad y altura
+
+| Altura de caída | DF de Caída controlada | Daño ordinario sin reducción |
+|---:|---:|---:|
+| 2 espacios | 10 | 2 |
+| 3 espacios | 12 | 4 |
+| 4 espacios | 14 | 6 |
+| 6 espacios | 18 | 10 |
+| 8 espacios | 22 | 14 |
+| 9 espacios | 24 | 16 |
+| 12 espacios | 24 | 22 |
+
+El límite de 24 se aplica a la DF, no al daño de caída ni a la altura. Una caída de 12 espacios conserva sus consecuencias aunque tenga la misma DF que una de 9.
+
+#### Ejemplo de Caída controlada
+
+Una aventurera con AGI 3 y Acrobacia Entrenada (+2) cae 4 espacios sobre una superficie ordinaria. Puede intentar amortiguar el impacto; la DF es 14 y su bono a la prueba es +5. Cada fila representa una alternativa independiente.
+
+| Suma de 2d10 | Total | Margen | Resultado | Espacios efectivos | Daño |
+|---:|---:|---:|---|---:|---:|
+| 8 | 13 | — | Fallo | 4 | 6 |
+| 9 | 14 | 0 | Ajustado | 3 | 4 |
+| 14 | 19 | 5 | Claro | 2 | 2 |
+| 19 | 24 | 10 | Dominante | 1 | 0 |
+
+La reducción afecta la altura efectiva para calcular daño, no transporta a la aventurera de vuelta al punto desde el que cayó. Si no hubiese podido realizar la prueba, no se aplicaría ninguna reducción por Acrobacia.
+
+#### Amortiguación y consecuencias
+
+En otra situación, un personaje orgánico con VIG 2, Vida actual 8, Trauma 0 y armadura de Protección 2 cae 6 espacios. No posee otra mitigación, y el umbral de Daño Grave es 7.
+
+| Circunstancias independientes | Altura efectiva | Daño de caída final | Vida restante |
+|---|---:|---:|---:|
+| Superficie ordinaria; no puede amortiguar | 6 | 10 | 0 |
+| Superficie ordinaria; éxito Claro | 4 | 6 | 2 |
+| Superficie con amortiguación justificada de 1 espacio; éxito Claro | 3 | 4 | 4 |
+
+La armadura ordinaria no reduce ninguno de estos daños. En el primer caso queda Incapacitado, sufre Trauma 1 por la caída pertinente y corresponde evaluar una Herida Grave, sin adjudicarla automáticamente. En los otros conserva Vida positiva y esos daños no alcanzan el umbral. Las consecuencias adicionales de una superficie particularmente peligrosa, si existieran, se analizarían según la situación concreta.
+
+Una red, un borde de piedra, el agua o un suelo con obstáculos no son intercambiables. El DJ establece las condiciones físicas antes de resolver el impacto; no se asigna una reducción fija universal a cada material. Si una capacidad especial evita la caída o modifica su resolución, se aplica su descripción. No confundas impedir el impacto con reducir el daño una vez que se produce.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo b4af62de930f254e11d0155d4431d85b751dbe3c; nuevo 9d6ac25e00cebc230013dd7ce784e5079d7693ce; commit 5036e3319c620824370092c472c07674e0d7ed60. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-092 cerrada; I.10 abierto. Próxima unidad RJ-093: «Trauma», hasta antes de «Medicina». Balance y maquetación definitiva pendientes.
