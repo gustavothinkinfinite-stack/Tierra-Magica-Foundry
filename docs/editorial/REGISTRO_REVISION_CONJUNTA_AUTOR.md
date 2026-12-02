@@ -5673,3 +5673,57 @@ Si un equipo combina varias propiedades, se comprueba cada una según sus condic
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo 01972398d58747aaeb629c084442775a6b645ef5; nuevo ba6374ada152775a341d99d887335879b9fb2f94; commit bcb901e15570b992b967780172a070bd5cb76472. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-072 cerrada; I.9 abierto. Próxima unidad RJ-073: «Armas canónicas», hasta antes de «Proyectiles convencionales». Balance y maquetación definitiva pendientes.
+
+
+## RJ-073 — Armas canónicas
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Armas canónicas» hasta antes de «Proyectiles convencionales». Texto previo íntegro; 809 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo: Interrogador identifica las variables de selección; Investigador coteja los 29 perfiles de la tabla y sus reglas; Creador incorpora guía de consulta por grupos y comparaciones; Auditor distingue contribución de Daño base de daño final, Potencia, Recarga, requisitos y Disponibilidad; Estratega evita convertir la guía en una clasificación de superioridad de armas.
+- Contraargumento: una tabla de daño base aislada puede inducir a ignorar precisión, atributos, requisitos, alcance y economía. Se identifica expresamente como comparación parcial y no como simulación de daño final ni ranking. Los 11 grupos son sólo orientativos, no nuevas categorías de Habilidad.
+- 45 comprobaciones superadas: 32 estructurales de cobertura y recuento de los 29 perfiles, y 13 aritméticas/relacionales de Protección, Potencia y secuencia ordinaria de Recarga. No constituyen pruebas empíricas de balance.
+- Texto incorporado:
+#### Elegir un perfil de arma según la situación
+
+Los 29 perfiles de la tabla anterior constituyen las referencias mecánicas del catálogo. Para facilitar su consulta, se agrupan aquí por su uso habitual. Estas agrupaciones son orientativas: no reemplazan la Habilidad ni las propiedades de cada entrada, ni crean categorías mecánicas adicionales.
+
+| Grupo de consulta | Perfiles | Aspecto que conviene comprobar |
+|---|---|---|
+| Armas compactas y manejables | Daga, Espada corta, Sable | FUE mínima, Habilidad aplicable y propiedades expresas. La Daga es Ocultable; el Sable no recibe un bono automático por Ágil. |
+| Armas flexibles | Cadena corta de combate, Látigo, Látigo reforzado | Método de uso y maniobras compatibles; Flexible no equivale a Alcance. |
+| Armamento marcial de impacto directo | Espada larga, Hacha, Maza, Martillo de guerra | Daño base, Penetración y FUE mínima. Impactante no añade daño automáticamente. |
+| Armas de asta | Lanza, Alabarda | Alcance y dos manos; la Alabarda es además Pesada. Se comprueba la Habilidad de cada perfil. |
+| Armas pesadas restantes | Mandoble, Gran hacha, Gran martillo | FUE mínima, dos manos y Penetración; no se manejan como Armas Marciales sólo por combatir cuerpo a cuerpo. |
+| Proyectiles convencionales | Honda, Honda de guerra, Fustíbalo | Munición física, AGI para atacar y alcance óptimo según el perfil. |
+| Armas de lanzamiento | Azagaya, Jabalina, Jabalina pesada | Alcance, AGI para atacar y disponibilidad del objeto tras arrojarlo. |
+| Arcos | Arco corto, Arco largo | Potencia, FUE incorporada al daño, flechas y manos necesarias. |
+| Ballestas | Ballesta, Ballesta pesada | Daño base sin añadir FUE por defecto, virotes y Recarga. |
+| Armas de fuego tempranas | Pistola temprana, Rifle temprano | Penetración, munición y Recarga 2; el Rifle requiere dos manos. |
+| Armas de fuego repetidoras | Pistola repetidora, Rifle repetidor | Repetición y munición disponible; no implica ráfagas, cargador infinito ni ataques extra. |
+
+#### Comparar daño base y Penetración
+
+El Daño base más alto no garantiza la mayor pérdida de Vida. Consideremos cuatro perfiles contra dos Protecciones hipotéticas. En esta comparación se muestra únicamente la contribución del Daño base tabulado después de Protección, sin incorporar Atributos de daño, Técnicas ni mitigaciones por tipo. No es el daño final completo de la ficha de un personaje.
+
+| Arma | Daño base | Pen | FUE mín. | Base tras Prot 0 | Base tras Prot 4 |
+|---|---:|---:|---:|---:|---:|
+| Hacha | 6 | 0 | 2 | 6 | 2 |
+| Martillo de guerra | 6 | 2 | 2 | 6 | 4 |
+| Gran hacha | 8 | 0 | 3 | 8 | 4 |
+| Gran martillo | 7 | 2 | 3 | 7 | 5 |
+
+Por ejemplo, el Gran martillo reduce Protección 4 a 2, de modo que su contribución base es 7 - 2 = 5. El Gran hacha aporta 8 - 4 = 4. Frente a Protección 0, en cambio, no se obtiene daño adicional por tener Penetración. La comparación real exige comprobar además precisión, Atributos, requisitos y demás efectos aplicables.
+
+#### Comparar Potencia y economía de ataque
+
+Una arquera con FUE 2 obtiene Daño bruto 6 con Arco corto (4 + min(2, 2)) y 7 con Arco largo (5 + min(2, 3)), sin otros modificadores. Con FUE 4 obtendría 6 y 8 respectivamente: cada arco conserva su propio límite de Potencia. Ambos consumen una flecha al disparar, pero el Arco largo exige dos manos y tiene Penetración 1.
+
+Una Ballesta pesada tiene Daño base 8 y Penetración 2 sin añadir FUE por defecto. Si comienza preparada y cargada, un usuario ordinario puede disparar en su primer turno, dedicar las Acciones de los dos turnos siguientes a Recarga y disparar nuevamente en el cuarto turno propio, si las condiciones siguen siendo válidas. No se compara ese Daño de un solo disparo con el número de ataques que puede realizar otra arma como si tuvieran idéntica economía. Las Técnicas que modifican Recarga siguen sus propias condiciones.
+
+#### Antes de adquirir un arma
+
+No elijas únicamente por Daño, precio o nombre. Verificá si tu personaje puede utilizarla, llevarla y acceder a ella, si satisface los requisitos de las Técnicas que posee y si podrá reponer su munición cuando corresponda. Por ejemplo, la Lanza cuesta 5 p, tiene FUE mínima 1, Daño base 5 y Penetración 0; la Alabarda cuesta 3 o, exige FUE mínima 2 y posee Daño base 7 y Penetración 1. Las dos requieren ambas manos y poseen Alcance, pero no son intercambiables por precio, Habilidad ni requisitos.
+
+Los precios publicados son referencias del catálogo y no garantizan Disponibilidad ni acceso. Para armas regionales o de nombre diferente, consultá su perfil de referencia en el catálogo ampliado; no asignes nuevos valores por su descripción.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo ba6374ada152775a341d99d887335879b9fb2f94; nuevo c4bf63be9727ba92dee52869b547e4c83bc8bf49; commit 601dfb25b4a30530c55bdd631520b52b35376d99. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-073 cerrada; I.9 abierto. Próxima unidad RJ-074: «Proyectiles convencionales», hasta antes de «Armas flexibles ligeras». Balance y maquetación definitiva pendientes.
