@@ -5481,3 +5481,57 @@ El combate termina durante la tercera ronda, antes de un nuevo turno del Bandido
 
 - Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo 9da520bfe3db4296b0bba03e167ef34252320ebd; nuevo ff738b92371dea40589dd52528636c833f84f5a6; commit 930924f4addba4cd5e3935f299eb1104bf937b03. Sin modificación de reglas, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-068 cerrada; I.8 abierto. Próxima unidad RJ-069: «Ejemplo breve: ataque a distancia, cobertura y Penetración», hasta antes de «Resumen rápido del flujo». Balance y maquetación definitiva pendientes.
+
+
+## RJ-069 — Ejemplo breve: ataque a distancia, cobertura y Penetración
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.8, desde «Ejemplo breve: ataque a distancia, cobertura y Penetración» hasta antes de «Resumen rápido del flujo». Texto previo íntegro; 727 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo: Interrogador delimita el caso como encuentro independiente, equipamiento y alcance válido; Investigador coteja Potencia, munición, cobertura, Penetración y mitigaciones; Creador desarrolla dos tablas de comparación; Auditor comprueba el límite de FUE, la imposibilidad de Protección negativa, la Resistencia separada y la evaluación de Daño Grave; Estratega distingue la conclusión del disparo del cierre del combate.
+- Contraargumento: ampliar un ejemplo breve aumenta la extensión; se justifica porque compara variables distintas manteniendo iguales los demás supuestos. No se establece un alcance numérico no publicado ni se modifica el perfil de referencia.
+- 20 comprobaciones aritméticas y relacionales superadas; no constituyen pruebas empíricas de balance.
+- Texto incorporado:
+#### Seguir el disparo desde la declaración hasta el daño
+
+Este es un encuentro independiente del ejemplo de tres rondas: se utiliza otro Bandido con el mismo perfil de referencia y Vida inicial 12, no se devuelve a 12 Vida al que acababa de quedar Incapacitado. La tiradora tiene el arco largo preparado, ambas manos disponibles, flechas ordinarias y una posición desde la que el blanco se encuentra a alcance válido, sin penalizaciones adicionales de distancia. No hay Reacciones que modifiquen la resolución ni otras fuentes de mitigación en el caso principal.
+
+Antes de tirar se comprueban la posición, la línea válida, el alcance y el equipo. El disparo ordinario consume la Acción y, al realizarse, una flecha. La cobertura parcial permite atacar, pero modifica la Defensa aplicable; no proporciona una segunda reserva de Protección.
+
+En este ejemplo la tirada suma PER 3 y Armas a Distancia Entrenada (+2). La FUE 2 interviene en el daño del arco, no en el ataque. Potencia 3 limita cuánto de esa FUE se puede sumar: **Daño bruto = 5 + min(2, 3) = 7**. Si la misma tiradora tuviera hipotéticamente FUE 4, con el resto de valores intactos, el daño bruto sería 8 (5 + 3), no 9 ni 12. Potencia no se añade como bono independiente.
+
+#### Comparar la cobertura con los mismos dados
+
+Cada fila representa una situación independiente frente a Defensa ordinaria 13 y Protección 1, manteniendo el arco y el bono +5 del ejemplo. Todos los disparos que efectivamente se realizan consumen una flecha, aunque fallen.
+
+| Situación | Suma de dados | Total de ataque | Defensa aplicable | Daño final |
+|---|---:|---:|---:|---:|
+| Sin cobertura | 9 | 14 | 13 | 7 |
+| Cobertura parcial | 9 | 14 | 15 | 0: fallo |
+| Cobertura parcial | 10 | 15 | 15 | 7 |
+| Cobertura total sin línea válida | — | — | — | No hay disparo directo válido |
+
+En la última fila no se tira contra una Defensa numéricamente más alta: el problema es la imposibilidad de seleccionar al Bandido como objetivo directo desde esa posición. Si la tiradora puede desplazarse a una posición válida antes de atacar, se vuelve a comprobar la geometría desde allí y sólo entonces se resuelve el disparo. No se inventa una segunda Acción por efectuar ese desplazamiento ni se descuenta una flecha por un disparo no realizado.
+
+#### Comparar Protección, Penetración y Resistencia
+
+Las siguientes variantes suponen que el ataque ya impactó, que el daño bruto sigue siendo 7 y que se usa una flecha ordinaria de tipo Perforante. Los valores distintos del caso principal son hipotéticos, no una modificación del perfil del Bandido.
+
+| Protección | Penetración | Protección efectiva | Daño final sin otras mitigaciones |
+|---:|---:|---:|---:|
+| 0 | 1 | 0 | 7 |
+| 1 | 0 | 1 | 6 |
+| 1 | 1 | 0 | 7 |
+| 3 | 1 | 2 | 5 |
+| 3 | 2 | 1 | 6 |
+
+Penetración 1 contra Protección 0 no produce Protección negativa ni añade un punto de daño. Del mismo modo, una mejora hipotética de Penetración no incrementa el ataque ni elimina el bono de Defensa por cobertura.
+
+Si el blanco del caso principal tuviera además Resistencia 2 al daño Perforante, los 7 puntos tras Protección pasarían a 5 de daño final. Con Inmunidad a ese tipo, serían 0. La Penetración no reduce esa Resistencia ni sustituye la comprobación de Inmunidad. Si hubiera Vulnerabilidad aplicable, se resolvería según el orden de mitigación previsto en este capítulo.
+
+#### Consecuencias del impacto
+
+En el caso principal, el Bandido conserva 5 Vida (12 - 7). Si se mantienen los supuestos del encuentro anterior —personaje orgánico, VIG 1 y Trauma 0 inicialmente—, el impacto de 7 alcanza el umbral informativo de Daño Grave 6 y corresponde evaluar si la ficción justifica una Herida Grave. La pérdida de Vida no genera por sí sola Incapacitado ni el aumento de Trauma asociado a la caída a 0 Vida.
+
+El ejemplo termina después de resolver ese disparo; no implica que finalice el combate. La tiradora ha gastado su Acción y una flecha, pero conserva su Reacción si estaba disponible y no la utilizó. Los turnos restantes y las consecuencias establecidas continúan según la situación.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegramente el Maestro previo. Blob previo ff738b92371dea40589dd52528636c833f84f5a6; nuevo 2508efb5660c53a008d2c8becf743d44c62dba6a; commit 0fd9df053ebc872b98622b5912594ec3b00cff2e. Sin modificación de reglas, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-069 cerrada; I.8 abierto. Próxima unidad RJ-070: «Resumen rápido del flujo», hasta antes de «9. Armas, armaduras, equipo y suministros». Balance y maquetación definitiva pendientes.
