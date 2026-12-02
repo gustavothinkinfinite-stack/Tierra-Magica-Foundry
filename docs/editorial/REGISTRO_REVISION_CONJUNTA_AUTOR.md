@@ -7471,3 +7471,121 @@ El Director puede consultar los capítulos anteriores para compatibilidad de acc
 
 
 - Estado: RJ-100 cerrada editorialmente. Próximo bloque acelerado propuesto RJ-101: I.25 «Cosmología: los Principios Primordiales» e I.26–I.32, los siete Primordiales; hasta antes de I.33. Sin modificación de canon, perfiles, reglas, precios, Foundry, anexos ni maquetación. Balance empírico y maquetación pendientes.
+
+
+## RJ-101 — Cosmología y los siete Primordiales; cierre de I.25 a I.32
+
+- Fecha: 2026-12-02 (Argentina). Modo acelerado. Alcance exclusivo I.25–I.32 hasta antes de I.33 «Aurea, la Llama». Ocho inserciones, 1744 unidades separadas por espacios incluidos marcadores Markdown. Se conserva íntegro el texto anterior.
+- Consejo (cinco perspectivas internas): Interrogador, separar hecho cosmológico, tradición e interpretación; Investigador, contrastar las siete deidades, cinco Luminarias y relatos de cada acontecimiento; Creador, añadir siete situaciones ilustrativas de campaña y guía de lectura; Auditor, impedir nuevas doctrinas universales, reglas, parentescos y resolución de incógnitas; Estratega, cerrar la unidad de Primordiales antes de las Luminarias.
+- Contraargumento: cerrar afirmativamente el más allá, la Necromancia, las compatibilidades biológicas o las organizaciones religiosas donde el canon conserva incertidumbres introduciría modificaciones no ratificadas. Los ejemplos son ilustrativos, no hechos ni capacidades nuevos. El cierre es editorial.
+- Ocho comprobaciones conformes: reversión íntegra de las inserciones; unicidad; ocho capítulos; alcance exclusivo; siete filas de Primordiales; cinco filas de Luminarias; preservación íntegra de cada capítulo; ocho inserciones. El conector de actualización de archivo devolvió dos errores internos y no modificó main; se resolvió mediante creación de blob/árbol/commit y avance fast-forward con comprobación de cabeza esperada. Se verificó que el commit sólo modifica el Manual Maestro y que la lectura íntegra de main coincide exactamente. Blob 36df5f4196e6c4d12fe7fb44d0e54964be7034fb → 1f738ddcd14b8843e7f32108fd6003196b43ecef; commit 786c67d691357329e28e57190faeab00e4cef481.
+- Texto incorporado:
+
+#### I.25
+
+### Leer la cosmología en Tierra Mágica
+
+La existencia de los siete Primordiales y la función cosmológica de cada acontecimiento pertenecen al canon. Las imágenes, máximas y relatos que explican un acontecimiento pueden ser literales para una tradición y simbólicos para otra. Esa diversidad de interpretaciones no autoriza a sustituir el acontecimiento por otro ni a convertir toda creencia en hecho demostrado.
+
+| Plano de lectura | Cómo utilizarlo |
+|---|---|
+| Principio primordial | Identifica la función cosmológica de la deidad. |
+| Acontecimiento | Sitúa su aparición o expresión fundamental en la historia primordial. |
+| Tradición religiosa | Aporta símbolos, relatos, doctrinas y debates; no garantiza una organización universal. |
+| Pueblos y criaturas | Establece sus relaciones de origen cuando están ratificadas, no su moral ni su profesión. |
+| Capacidad mecánica | Se consulta en la Ascendencia, Fuente, Vínculo, hechizo, Ritual o Perfil correspondiente. |
+
+Para una aventura, el Director puede confrontar interpretaciones, intereses e instituciones sin resolver todas las incógnitas de la metafísica. Que una deidad sea real no significa que sus fieles conozcan siempre su voluntad, que sus autoridades sean infalibles ni que cualquier rito produzca un milagro.
+
+Los recuadros de aplicación narrativa que siguen son situaciones ilustrativas, no acontecimientos históricos nuevos ni dogmas adicionales. Los límites y cuestiones expresamente abiertos en cada capítulo se conservan.
+
+
+#### I.26
+
+### Eïra en una historia de campaña
+
+La relación con Eïra se expresa tanto en entornos naturales como en sociedades urbanas. Los Custodios de la Hoja, Guardianes de la Savia y Hermanos de la Sangre representan tradiciones distintas de relación con la vida; un personaje puede compartir determinadas enseñanzas sin pertenecer a una institución sacerdotal.
+
+**Situación ilustrativa — un territorio alterado.** Una comunidad quiere ampliar una instalación arcano-industrial junto a un humedal. Una tradición eïrana puede defender la necesidad de comprobar si el ecosistema conserva su capacidad de regeneración. Otros habitantes pueden valorar el trabajo y los recursos que proporciona la obra. Las decisiones sobre mitigación, adaptación, conservación o rechazo ofrecen un conflicto concreto sin convertir la tecnología en una profanación por su mera existencia.
+
+La Primera Semilla no convierte a todos sus pueblos en seguidores de un mismo culto. La Hoja, la Savia y la Sangre son las tres expresiones primeras, mientras que Verdantes, Micelios y Coralios se sitúan entre familias de vida consciente posteriores vinculadas a ese acontecimiento, conforme a sus historias. Su fisiología y capacidades se consultan en creación de personaje. Un ciclo natural de muerte y renovación tampoco equivale a la No Muerte profanatoria: su tratamiento corresponde a los capítulos 31 y 32.
+
+
+#### I.27
+
+### Khorun en una historia de campaña
+
+La Primera Forja relaciona la materia consciente con el trabajo y la posibilidad de transformar el mundo. La Piedra, la Montaña y la Chispa ofrecen tres expresiones de ese origen, sin imponer a sus descendientes una profesión ni una interpretación religiosa común.
+
+**Situación ilustrativa — la obra que debe perdurar.** Tras el deterioro de un puente, quienes dependen de él pueden debatir si conviene reparar su estructura, sustituirla o abandonar ese paso. Un personaje inspirado por Khorun puede interesarse por la integridad material de la obra y por la responsabilidad de quienes la construyen. Resolver el problema requiere estudiar la estructura, conseguir materiales y aplicar las competencias de Proyectos, no deducir un poder sobrenatural de su devoción.
+
+Que una entidad se componga de piedra, cristal o fuego no identifica automáticamente su origen. Un Elemental verdadero pertenece a los linajes de la Chispa; una manifestación elemental creada mediante magia no adquiere esa condición por analogía. Los Cristálidos son pueblos posteriores vinculados a la Primera Forja; el origen preciso de las Gárgolas sigue discutido, y no debe resolverse por una comparación de sus cuerpos. El Silfo feérico pertenece a otra tradición de origen.
+
+Estas distinciones permiten diseñar misterios técnicos y religiosos sin fijar todavía capacidades elementales, nuevas ascendencias, festividades o estructuras sacerdotales universales.
+
+
+#### I.28
+
+### Varkor en una historia de campaña
+
+Las Cuatro Virtudes describen respuestas al conflicto, no cuatro grados de poder ni virtudes morales obligatorias. Colmillo, Garra, Puño y Ojo pueden inspirar formas distintas de afrontar una oposición sin reducir todos los conflictos a una batalla.
+
+**Situación ilustrativa — recuperar un paso.** Varias poblaciones dependen de una ruta amenazada. Los personajes pueden defender un paso, resistir los efectos de la crisis, retirar un obstáculo o descubrir una vía alternativa. Las tradiciones de Varkor ofrecen imágenes para interpretar esas respuestas; no conceden Técnicas ni modificadores gratuitos.
+
+En particular, las Tres Miradas del Ojo —Brecha, Conjunto e Instante— son las manifestaciones primordiales de las que proceden Goblins, Hobgoblins y Bugbears. La Travesía de los Siete Pasos y el Pacto de las Tres Miradas ilustran una cooperación histórica entre determinadas comunidades, sin crear una nación o autoridad universal goblinoide. Consultá la Historia de Tierra Mágica y las respectivas Ascendencias para profundizar en esos hechos.
+
+La fuerza puede servir tanto a la protección como al sometimiento. Varkor representa el conflicto y no decide por sí solo cuál de sus fines es justo. Para los dilemas morales se distinguen los principios de Ilyr y Nereth; las estadísticas de Orcos, Trolls, Ogros o Goblinoides proceden exclusivamente de sus fichas y Perfiles vigentes.
+
+
+#### I.29
+
+### Aster en una historia de campaña
+
+Las Cinco Sendas ofrecen modelos narrativos de exploración, creación, sociedad, conocimiento y legado. Una persona puede recorrer más de una, cuestionar las enseñanzas que recibió o elegir una vida que no responda a las expectativas de una comunidad. No son clases, especializaciones ni etapas de progresión.
+
+**Situación ilustrativa — una decisión colectiva.** Tras descubrir una ruta comercial, sus habitantes discuten quién podrá utilizarla y bajo qué acuerdos. Algunos desean mantenerla accesible; otros temen que una apertura sin límites entregue el control a una potencia externa. La Elección permite reconocer alternativas, pero no decide automáticamente cuál de ellas es justa. Los personajes pueden examinar consecuencias, negociar, defender su propuesta o buscar otro camino.
+
+Los Humanos vinculan su origen a la Primera Elección y el Don sin Forma. Eso no significa que los demás pueblos carezcan de voluntad, innovación o libertad. La civilización arcano-industrial es resultado de aportes de numerosos pueblos. La compatibilidad biológica o mágica entre Humanidad y otras ascendencias sigue abierta donde el canon no la ha definido; las decisiones personales tampoco crean automáticamente una herencia mixta.
+
+
+#### I.30
+
+### Ilyr en una historia de campaña
+
+Las Seis Alas ofrecen principios para reflexionar sobre decisiones morales, no una tabla de respuestas obligatorias. Protección, Misericordia, Justicia, Verdad, Sacrificio y Esperanza pueden orientar a una persona hacia objetivos distintos ante el mismo problema.
+
+**Situación ilustrativa — un adversario rendido.** Los personajes reciben la custodia de alguien que causó daño y ya no supone una amenaza inmediata. Proteger a las víctimas, evitar un sufrimiento innecesario, preservar el testimonio y exigir responsabilidad pueden requerir medidas diferentes. Un devoto de Ilyr puede reconocer esa tensión sin recibir una orden sobrenatural automática ni considerar toda decisión de una autoridad religiosa como justa.
+
+Los Celestiales fueron creados por Ilyr y conservan voluntad propia. Un Ángel Caído tiene origen celestial, aunque haya quebrantado su juramento o se haya apartado de su creador. No se transforma automáticamente en Demonio, término que identifica una familia distinta vinculada a Nereth. La redención abre una posibilidad narrativa de cambio y responsabilidad; no borra daños previos ni concede curación, absolución o capacidades mecánicas por defecto.
+
+El capítulo no ratifica una iglesia ilyrana universal, un código mecánico de alineamiento ni un procedimiento de caída o redención. Las reglas de Vínculo Divino se aplican cuando exista una capacidad expresamente definida.
+
+
+#### I.31
+
+### Nereth en una historia de campaña
+
+La oposición de Nereth a la integridad y voluntad ajenas permite construir conflictos donde exista algo más que un monstruo que derrotar. La corrupción puede aparecer en decisiones de dominación, apropiación y explotación deliberadas; no toda muerte, estudio de cadáveres o enfrentamiento violento constituye una práctica profanatoria.
+
+**Situación ilustrativa — la promesa que oculta un precio.** Una entidad ofrece a alguien una ventaja que desea obtener. El conflicto surge al comprender qué condiciones exige, quién sufrirá sus consecuencias y si es posible negarse a cumplir el acuerdo. Si se trata de un Pacto real, su arquitectura es la de Fuente Externa: Don, Condición, Precio y Consecuencia. No se concede un poder válido sin definirlo conforme al procedimiento vigente, y no se identifica un Pacto con un Demonio automáticamente con un Vínculo Divino con Nereth.
+
+Los cinco estados de No Muerte —Cascarones, Atados, Espectrales, Hambrientos y Soberanos de la Muerte— ayudan a describir fenómenos distintos. No son etapas de una progresión y no fijan estadísticas. Si aparece una presencia relacionada con una muerte, primero hay que distinguir si se trata de alma, espíritu, eco u otra entidad (capítulo 32). El origen de la No Muerte y de los Demonios tampoco autoriza a equiparar todo Ángel Caído con un Demonio.
+
+El conocimiento de una práctica prohibida puede servir para reconocerla e impedirla. La legalidad de una práctica y su naturaleza profanatoria no son idénticas. Los procedimientos específicos de Necromancia, Corrupción, posesión y planos demoníacos siguen abiertos; no se inventan rituales ni consecuencias universales para resolver ese vacío.
+
+
+#### I.32
+
+### Vaelun en una historia de campaña
+
+Recordar, Custodiar y Dejar Partir forman las Tres Obligaciones de muchas tradiciones Ankar. Permiten desarrollar escenas de memoria, pérdida y protección espiritual sin definir de antemano un destino universal para las almas.
+
+**Situación ilustrativa — una voz en una cámara funeraria.** Los personajes escuchan una voz vinculada al recuerdo de alguien fallecido. Antes de decidir cómo actuar, pueden investigar qué permanece, por qué aparece y si existe una voluntad atrapada. Podría tratarse de un eco, un espíritu, una interferencia del tránsito u otro fenómeno compatible con el Perfil de la escena. La mera presencia no demuestra que exista un alma esclavizada ni que deba destruirse a un No Muerto.
+
+Si una práctica pretende retener a una persona más allá de la muerte, el consentimiento puede resolver algunas cuestiones de coerción, pero no convierte automáticamente el procedimiento en inocuo. Recordar a alguien, proteger sus restos o estudiar un fenómeno espiritual tampoco equivale necesariamente a retener su alma.
+
+La muerte natural pertenece también al ciclo de Eïra; la apropiación profanatoria se vincula a Nereth, y Vaelun custodia el tránsito. El canon confirma el paso y mantiene abierto su destino último. No se deducen de los relatos funerarios un tribunal universal, una resurrección ordinaria ni capacidades gratuitas de los Ankar. La siguiente sección introduce a las Cinco Luminarias como deidades reales distintas de los siete Primordiales.
+
+
+
+- Estado: RJ-101 cerrada editorialmente. Próximo bloque acelerado propuesto RJ-102: I.33 a I.38, las Cinco Luminarias y las relaciones del Panteón y límites de canon. Sin cambios de mecánicas, canon, perfiles, Foundry, anexos ni maquetación.
