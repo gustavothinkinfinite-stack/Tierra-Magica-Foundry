@@ -7632,6 +7632,49 @@ Si un equipo combina varias propiedades, se comprueba cada una según sus condic
 
 Los arcos con **Potencia N** añaden FUE al daño hasta un máximo de N puntos de FUE. Por ejemplo, un arco largo Potencia 3 utilizado por un personaje con FUE 2 añade +2 al daño; con FUE 4 añade como máximo +3. Potencia N no es un bono adicional separado. Ballestas y armas de fuego no añaden FUE al daño salvo regla expresa.
 
+#### Elegir un perfil de arma según la situación
+
+Los 29 perfiles de la tabla anterior constituyen las referencias mecánicas del catálogo. Para facilitar su consulta, se agrupan aquí por su uso habitual. Estas agrupaciones son orientativas: no reemplazan la Habilidad ni las propiedades de cada entrada, ni crean categorías mecánicas adicionales.
+
+| Grupo de consulta | Perfiles | Aspecto que conviene comprobar |
+|---|---|---|
+| Armas compactas y manejables | Daga, Espada corta, Sable | FUE mínima, Habilidad aplicable y propiedades expresas. La Daga es Ocultable; el Sable no recibe un bono automático por Ágil. |
+| Armas flexibles | Cadena corta de combate, Látigo, Látigo reforzado | Método de uso y maniobras compatibles; Flexible no equivale a Alcance. |
+| Armamento marcial de impacto directo | Espada larga, Hacha, Maza, Martillo de guerra | Daño base, Penetración y FUE mínima. Impactante no añade daño automáticamente. |
+| Armas de asta | Lanza, Alabarda | Alcance y dos manos; la Alabarda es además Pesada. Se comprueba la Habilidad de cada perfil. |
+| Armas pesadas restantes | Mandoble, Gran hacha, Gran martillo | FUE mínima, dos manos y Penetración; no se manejan como Armas Marciales sólo por combatir cuerpo a cuerpo. |
+| Proyectiles convencionales | Honda, Honda de guerra, Fustíbalo | Munición física, AGI para atacar y alcance óptimo según el perfil. |
+| Armas de lanzamiento | Azagaya, Jabalina, Jabalina pesada | Alcance, AGI para atacar y disponibilidad del objeto tras arrojarlo. |
+| Arcos | Arco corto, Arco largo | Potencia, FUE incorporada al daño, flechas y manos necesarias. |
+| Ballestas | Ballesta, Ballesta pesada | Daño base sin añadir FUE por defecto, virotes y Recarga. |
+| Armas de fuego tempranas | Pistola temprana, Rifle temprano | Penetración, munición y Recarga 2; el Rifle requiere dos manos. |
+| Armas de fuego repetidoras | Pistola repetidora, Rifle repetidor | Repetición y munición disponible; no implica ráfagas, cargador infinito ni ataques extra. |
+
+#### Comparar daño base y Penetración
+
+El Daño base más alto no garantiza la mayor pérdida de Vida. Consideremos cuatro perfiles contra dos Protecciones hipotéticas. En esta comparación se muestra únicamente la contribución del Daño base tabulado después de Protección, sin incorporar Atributos de daño, Técnicas ni mitigaciones por tipo. No es el daño final completo de la ficha de un personaje.
+
+| Arma | Daño base | Pen | FUE mín. | Base tras Prot 0 | Base tras Prot 4 |
+|---|---:|---:|---:|---:|---:|
+| Hacha | 6 | 0 | 2 | 6 | 2 |
+| Martillo de guerra | 6 | 2 | 2 | 6 | 4 |
+| Gran hacha | 8 | 0 | 3 | 8 | 4 |
+| Gran martillo | 7 | 2 | 3 | 7 | 5 |
+
+Por ejemplo, el Gran martillo reduce Protección 4 a 2, de modo que su contribución base es 7 - 2 = 5. El Gran hacha aporta 8 - 4 = 4. Frente a Protección 0, en cambio, no se obtiene daño adicional por tener Penetración. La comparación real exige comprobar además precisión, Atributos, requisitos y demás efectos aplicables.
+
+#### Comparar Potencia y economía de ataque
+
+Una arquera con FUE 2 obtiene Daño bruto 6 con Arco corto (4 + min(2, 2)) y 7 con Arco largo (5 + min(2, 3)), sin otros modificadores. Con FUE 4 obtendría 6 y 8 respectivamente: cada arco conserva su propio límite de Potencia. Ambos consumen una flecha al disparar, pero el Arco largo exige dos manos y tiene Penetración 1.
+
+Una Ballesta pesada tiene Daño base 8 y Penetración 2 sin añadir FUE por defecto. Si comienza preparada y cargada, un usuario ordinario puede disparar en su primer turno, dedicar las Acciones de los dos turnos siguientes a Recarga y disparar nuevamente en el cuarto turno propio, si las condiciones siguen siendo válidas. No se compara ese Daño de un solo disparo con el número de ataques que puede realizar otra arma como si tuvieran idéntica economía. Las Técnicas que modifican Recarga siguen sus propias condiciones.
+
+#### Antes de adquirir un arma
+
+No elijas únicamente por Daño, precio o nombre. Verificá si tu personaje puede utilizarla, llevarla y acceder a ella, si satisface los requisitos de las Técnicas que posee y si podrá reponer su munición cuando corresponda. Por ejemplo, la Lanza cuesta 5 p, tiene FUE mínima 1, Daño base 5 y Penetración 0; la Alabarda cuesta 3 o, exige FUE mínima 2 y posee Daño base 7 y Penetración 1. Las dos requieren ambas manos y poseen Alcance, pero no son intercambiables por precio, Habilidad ni requisitos.
+
+Los precios publicados son referencias del catálogo y no garantizan Disponibilidad ni acceso. Para armas regionales o de nombre diferente, consultá su perfil de referencia en el catálogo ampliado; no asignes nuevos valores por su descripción.
+
 ### Proyectiles convencionales
 
 Los siguientes perfiles utilizan **Armas a Distancia** y **AGI** para la tirada de ataque. En los seis casos se añade **FUE al daño** porque el perfil ya lo establece; esto no crea un bono adicional separado.
