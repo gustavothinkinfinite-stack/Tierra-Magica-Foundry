@@ -8620,6 +8620,56 @@ La **venta rápida** utiliza 25% del Valor Aplicable definido por CRAFT-02. La v
 
 Durante creación, PEI es presupuesto y **no dinero**. Después de comenzar el juego, el equipo se compra con moneda, fabricación, recompensa u otra fuente física válida.
 
+#### Calcular una compra
+
+Convertí los importes a cobres para calcular el total y después expresá el resultado en oro, plata y cobre. Las tres denominaciones representan un único saldo, no fondos independientes. Las divisas regionales o registros antiguos que no tengan equivalencia ratificada se gestionan según el capítulo 19; no se convierten por analogía.
+
+Un viajero dispone de 3 o 4 p 5 c (345 c). En una localidad donde existe acceso válido al equipo, compra un Sable y las siguientes cantidades de suministros a precio canónico:
+
+| Equipo | Cantidad comercial | Coste |
+|---|---|---:|
+| Sable | 1 unidad | 1 o 5 p |
+| Flechas ordinarias | 2 lotes de 20 | 4 p |
+| Kit Campaña | 1 unidad | 1 o |
+| Provisiones personales | 2 lotes de 7 raciones | 4 p |
+| **Total** | — | **3 o 3 p** |
+
+El total es 330 c. Después de la compra válida queda un saldo de 15 c, que puede expresarse como 1 p 5 c. El inventario registra 40 flechas y 14 raciones, no dos flechas y dos raciones. Las unidades comerciales definen qué cantidad física cubre cada precio.
+
+El precio de catálogo no garantiza existencias ni autorización. Antes de adquirir, comprobá si el bien está disponible, si existe un vendedor o una fuente legítima y si el personaje cumple los requisitos de acceso. Por ejemplo, disponer de 45 o no garantiza comprar un Rifle repetidor, cuya disponibilidad está catalogada como Rara. Los detalles de mercado y acceso se resuelven con las reglas del capítulo 19.
+
+#### Precio conocido, variable o pendiente
+
+Un precio Exacto permite consultar el importe publicado por unidad comercial. Un precio Variable depende de la valoración u oferta aplicable. Sin precio establecido significa que todavía falta esa valoración: no representa un precio de cero. Una entrega gratuita explícita es distinta de una ficha que carece de precio oficial.
+
+Tampoco deduzcas el precio de una variante todavía no aprobada a partir de la semejanza de su nombre con otro objeto. En los catálogos ampliados ya ratificados, en cambio, las variantes conservan el precio de su perfil de referencia salvo modificación expresa del ejemplar.
+
+#### Estimar el valor de reventa
+
+Para vender un objeto, identificá su Valor de Referencia y las capas de valor aplicables según CRAFT-02 y las reglas de Calidad, Materiales y componentes integrados. Después calculá el Valor Aplicable (VA) por su estado. La venta rápida es el 25% del VA redondeado hacia abajo al cobre; la venta directa requiere un comprador y su importe concreto puede diferir de la referencia del 50%.
+
+Consideremos cinco estados independientes de un Sable ordinario de VR 1 o 5 p (150 c), sin capas de valor especiales.
+
+| Estado | VA (c) | Venta rápida (c) | Venta directa de referencia (c) |
+|---|---:|---:|---:|
+| Operativo / intacto | 150 | 37 | 75 |
+| Dañado | 90 | 22 | 45 |
+| Deshabilitado, reparable | 60 | 15 | 30 |
+| Arruinado, recuperable | 30 | 7 | 15 |
+| Destruido sin recuperación significativa | 0 | 0 | 0 |
+
+El VA se redondea hacia abajo antes de aplicar la venta rápida. Por ejemplo, para el Sable dañado VA = 150 × 60% = 90 c, y la venta rápida es el entero inferior de 90 × 25%: 22 c. La venta directa de referencia no supone una oferta ni garantiza que exista comprador.
+
+Si se pretende reparar ese Sable dañado antes de venderlo, la referencia ordinaria de materiales de reparación es 10% del VR, es decir 15 c, cuando no existe una receta o excepción específica. Una venta rápida posterior del objeto restaurado produciría 37 c si es viable: descontar esos 15 c deja 22 c antes de valorar el trabajo y demás costes. En este ejemplo, reparar únicamente para una venta rápida no incrementa el efectivo neto frente a venderlo dañado. El capítulo 18 determina la competencia, herramientas, instalación y tiempo de reparación.
+
+Un objeto fabricado para un Encargo preacordado se remunera por las reglas del Encargo. Desmantelar genera materiales recuperables, no un ingreso automático de moneda. Las capas especiales de valor y componentes separables deben tratarse conforme a sus reglas para no contabilizarlos dos veces.
+
+#### Presupuesto inicial y moneda durante la campaña
+
+En la creación estándar, una persona jugadora utiliza 20 o (2.000 c) de PEI como presupuesto de equipo. Si gasta 12 o durante esa preparación, los 8 o restantes del PEI no se convierten en moneda. Al cerrar el proceso recibe una sola vez la Reserva líquida inicial de 2 o conforme a CREA-14. Su saldo inicial de campaña es esa Reserva, no 10 o obtenidos al sumar un remanente de PEI.
+
+Fuera de la creación, una compra se paga con moneda disponible o se adquiere equipo mediante fabricación, intercambio, recompensa u otra fuente válida. Los PD y PR no son dinero. Registrá por separado el saldo, los objetos realmente adquiridos, su estado y las unidades físicas restantes.
+
 ### Ejemplo de preparación para una expedición
 
 Una exploradora compra:
