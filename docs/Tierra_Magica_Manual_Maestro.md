@@ -16318,7 +16318,7 @@ El cuerpo abrió los ojos sin haber regresado verdaderamente a la Vida. Había n
 
 Ese acontecimiento es conocido como la **Primera Profanación**.
 
-La muerte natural no es malvada. La No Muerte constituye una alteración del proceso que debería seguir a la muerte. La naturaleza exacta de aquello que Nereth retuvo, el procedimiento empleado y la forma concreta del Primer No Muerto permanecen abiertos.
+La muerte natural no es malvada. La No Muerte altera el proceso que debería seguir a la muerte. La naturaleza exacta de aquello que Nereth retuvo, el procedimiento empleado y la forma del Primer No Muerto no están determinados.
 
 ### La No Muerte
 
@@ -16337,8 +16337,8 @@ Las tradiciones y estudios necrológicos reconocen cinco grandes estados narrati
 - **Cascarones:** cadáveres que continúan actuando sin conservar de forma completa a la persona original. Esqueletos y Zombis son ejemplos frecuentes.
 - **Atados:** existencias en las que parte significativa de identidad, memoria, alma o voluntad permanece anclada. Revenants, Tumularios y determinados Caballeros Muertos pueden pertenecer a esta categoría.
 - **Espectrales:** consciencias o identidades cuya relación con un cuerpo estable ha desaparecido casi por completo pero que permanecen retenidas cuando su tránsito debería haber continuado. **No todo fantasma es un No Muerto.**
-- **Hambrientos:** No Muertos cuya continuidad exige consumir algún recurso procedente de otros seres: sangre, energía vital, Maná, emociones, memoria, tiempo vital u otros elementos según la familia concreta. Los **Vampiros** constituyen uno de los ejemplos más conocidos; sus linajes, necesidades y sociedades permanecen abiertos.
-- **Soberanos de la Muerte:** individuos que buscan deliberadamente preservar partes fundamentales de su identidad más allá de la muerte mediante procedimientos avanzados de No Muerte. El **Liche** constituye el paradigma tradicional. Sus métodos concretos permanecen fuera del canon hasta desarrollar la Necromancia correspondiente.
+- **Hambrientos:** No Muertos cuya continuidad exige consumir algún recurso procedente de otros seres: sangre, energía vital, Maná, emociones, memoria, tiempo vital u otros elementos según la familia concreta. Los **Vampiros** constituyen uno de los ejemplos más conocidos.
+- **Soberanos de la Muerte:** individuos que buscan deliberadamente preservar partes fundamentales de su identidad más allá de la muerte mediante procedimientos avanzados de No Muerte. El **Liche** constituye el paradigma tradicional.
 
 ### Necromancia y Artes Prohibidas
 
@@ -16364,7 +16364,7 @@ No utilizó para ello cadáveres ni Ángeles Caídos.
 
 Las tradiciones arcanas y religiosas describen a los Demonios como entidades organizadas alrededor de principios de corrupción, parasitismo, apropiación y dominación. La composición metafísica exacta de sus cuerpos y la existencia de una posible sustancia denominada *Esencia Corrupta* permanecen sin resolver.
 
-Muchos Demonios requieren condiciones particulares para manifestarse plenamente en Tierra Mágica, como portales, recipientes, pactos, invocaciones, anclajes o grandes concentraciones de energía. Ninguno de esos métodos constituye una regla universal hasta desarrollar las mecánicas correspondientes.
+Muchos Demonios requieren condiciones particulares para manifestarse plenamente en Tierra Mágica, como portales, recipientes, pactos, invocaciones, anclajes o grandes concentraciones de energía. Ninguno de estos métodos constituye una regla universal de manifestación.
 
 Las siguientes denominaciones describen grandes tendencias o funciones demoníacas y no necesariamente especies biológicas ni niveles jerárquicos rígidos:
 
@@ -16375,7 +16375,7 @@ Las siguientes denominaciones describen grandes tendencias o funciones demoníac
 - **Profanadores:** se especializan en corromper cadáveres, almas, lugares, identidades, sellos y estructuras espirituales.
 - **Archidemonios:** Demonios excepcionalmente antiguos y poderosos que han acumulado conocimiento, seguidores o dominio durante eras. No son dioses por definición, aunque algunos puedan ser objeto de culto.
 
-Los Archidemonios concretos, sus dominios, jerarquías y planos permanecen abiertos.
+
 
 ### Pactos y relaciones
 
@@ -16391,17 +16391,17 @@ La Primera Profanación demuestra que la muerte no garantiza por sí sola que aq
 
 Nereth puede actuar como **Fuente Divina** mediante un Vínculo apropiado y constituye además el origen cosmológico de numerosos Demonios capaces de establecer Pactos como Fuentes Externas.
 
-Estos ámbitos no conceden capacidades mecánicas por sí mismos. La estructura de sus cultos, sus avatares, planos demoníacos, Archidemonios concretos, reglas de posesión, Corrupción, Necromancia, Pactos y destino de las almas permanecen abiertos.
+Estos ámbitos no conceden capacidades mecánicas por sí mismos.
 
 ### Nereth en una historia de campaña
 
 La oposición de Nereth a la integridad y voluntad ajenas permite construir conflictos donde exista algo más que un monstruo que derrotar. La corrupción puede aparecer en decisiones de dominación, apropiación y explotación deliberadas; no toda muerte, estudio de cadáveres o enfrentamiento violento constituye una práctica profanatoria.
 
-**Situación ilustrativa — la promesa que oculta un precio.** Una entidad ofrece a alguien una ventaja que desea obtener. El conflicto surge al comprender qué condiciones exige, quién sufrirá sus consecuencias y si es posible negarse a cumplir el acuerdo. Si se trata de un Pacto real, su arquitectura es la de Fuente Externa: Don, Condición, Precio y Consecuencia. No se concede un poder válido sin definirlo conforme al procedimiento vigente, y no se identifica un Pacto con un Demonio automáticamente con un Vínculo Divino con Nereth.
+**Situación ilustrativa — la promesa que oculta un precio.** Una entidad ofrece a alguien una ventaja que desea obtener. El conflicto surge al comprender qué condiciones exige, quién sufrirá sus consecuencias y si es posible negarse a cumplir el acuerdo. Si se trata de un Pacto real, su arquitectura es la de Fuente Externa: Don, Condición, Precio y Consecuencia. No se concede un poder válido sin definirlo conforme a las reglas de Fuente Externa, y no se identifica un Pacto con un Demonio automáticamente con un Vínculo Divino con Nereth.
 
 Los cinco estados de No Muerte —Cascarones, Atados, Espectrales, Hambrientos y Soberanos de la Muerte— ayudan a describir fenómenos distintos. No son etapas de una progresión y no fijan estadísticas. Si aparece una presencia relacionada con una muerte, primero hay que distinguir si se trata de alma, espíritu, eco u otra entidad (capítulo 32). El origen de la No Muerte y de los Demonios tampoco autoriza a equiparar todo Ángel Caído con un Demonio.
 
-El conocimiento de una práctica prohibida puede servir para reconocerla e impedirla. La legalidad de una práctica y su naturaleza profanatoria no son idénticas. Los procedimientos específicos de Necromancia, Corrupción, posesión y planos demoníacos siguen abiertos; no se inventan rituales ni consecuencias universales para resolver ese vacío.
+El conocimiento de una práctica prohibida puede servir para reconocerla e impedirla. La legalidad de una práctica y su naturaleza profanatoria no son idénticas. No hay un procedimiento universal de Necromancia, Corrupción o posesión que pueda deducirse de estos relatos.
 
 ## 32. Vaelun y el Primer Tránsito
 
@@ -16435,17 +16435,17 @@ Las tradiciones relatan que Vaelun se presentó ante un alma vulnerable y no int
 
 El alma aceptó y cruzó.
 
-Ese acontecimiento es recordado como el Primer Tránsito. Los detalles literales del encuentro pertenecen a la tradición; su significado cosmológico forma parte del canon.
+Ese acontecimiento es recordado como el Primer Tránsito. El diálogo pertenece a la tradición religiosa; el tránsito protegido por Vaelun es un acontecimiento cosmológico.
 
 ### El alma
 
-El canon establece la existencia real de una continuidad espiritual reconocida como **alma** en los pueblos mortales conocidos.
+En los pueblos mortales conocidos existe una continuidad espiritual reconocida como **alma**.
 
 El alma puede conservar aspectos de identidad, voluntad, memoria y continuidad después de la muerte y puede ser vulnerable mientras su tránsito permanece incompleto.
 
 Su composición metafísica exacta permanece abierta. No está establecido si puede dividirse, destruirse definitivamente, transformarse, reencarnar, integrarse en otra realidad o conservar indefinidamente todos los aspectos de la personalidad.
 
-Tampoco está establecido que toda forma posible de consciencia posea necesariamente alma. La condición espiritual de determinados seres, incluidas formas excepcionales de existencia y autómatas avanzados, deberá resolverse específicamente cuando el canon los desarrolle.
+La consciencia no implica necesariamente la existencia de un alma. La condición espiritual de ciertos seres, entre ellos los autómatas avanzados, no está determinada.
 
 ### Alma, espíritu y eco
 
@@ -16459,11 +16459,11 @@ Por ello una aparición, voz, recuerdo o presencia asociada a un muerto no demue
 
 ### El Último Umbral
 
-El canon confirma que existe un **tránsito real** después de la muerte para las almas, pero no determina su destino final.
+Las almas experimentan un **tránsito real** después de la muerte, cuyo destino final no está determinado.
 
-Las religiones pueden enseñar reinos divinos, ciclos espirituales, reencarnación, reunión con ancestros, transformación, disolución u otros destinos. Ninguna interpretación recibe por ahora confirmación cosmológica universal.
+Las religiones pueden enseñar reinos divinos, ciclos espirituales, reencarnación, reunión con ancestros, transformación, disolución u otros destinos. Ninguna interpretación constituye una certeza cosmológica universal.
 
-Vaelun custodia el paso. El canon no establece qué existe definitivamente más allá de él.
+Vaelun custodia el paso; el destino definitivo más allá del Umbral permanece indeterminado.
 
 ### Los Ankar — Guardianes del Umbral
 
@@ -16535,7 +16535,7 @@ Khorun representa Forma y transformación material; Vaelun recuerda que ninguna 
 
 La creación de los Ankar para custodiar almas no determina la profesión de cada individuo. Un Ankar puede ser explorador, comerciante, ingeniero, médico, soldado, historiador, investigador, artista, juez, mago o aventurero.
 
-Su herencia tampoco concede automáticamente Religión, Medicina, Ritualismo, Arcana o magia divina. Sus capacidades raciales vigentes representan una sensibilidad limitada ante determinados fenómenos del Umbral y una resistencia concreta frente a manipulación espiritual; no proporcionan conocimiento automático sobre aquello que detectan.
+Su herencia tampoco concede automáticamente Religión, Medicina, Ritualismo, Arcana o magia divina. Sus capacidades de Ascendencia representan una sensibilidad limitada ante determinados fenómenos del Umbral y una resistencia concreta frente a manipulación espiritual; no proporcionan conocimiento automático sobre aquello que detectan.
 
 Entre sus fórmulas funerarias tradicionales se encuentran **«Tu nombre permanece. Tu camino continúa.»** y **«Cuando llegue el Umbral, que lo cruces por voluntad propia.»**
 
@@ -16561,7 +16561,7 @@ Sus ámbitos pueden inspirar Vínculos relacionados con protección espiritual, 
 
 Estos ámbitos no conceden capacidades mecánicas automáticamente. Los milagros de Vaelun no deben convertir muerte, resurrección o tránsito en recursos triviales ni sustituir las reglas generales de Medicina, Restauración y Trauma.
 
-La apariencia y avatares definitivos de Vaelun, sus cultos, órdenes religiosas, ritos funerarios completos, milagros, Vínculos específicos, estructura del más allá y destino último de las almas permanecen abiertos.
+
 
 ### Vaelun en una historia de campaña
 
@@ -16571,7 +16571,7 @@ Recordar, Custodiar y Dejar Partir forman las Tres Obligaciones de muchas tradic
 
 Si una práctica pretende retener a una persona más allá de la muerte, el consentimiento puede resolver algunas cuestiones de coerción, pero no convierte automáticamente el procedimiento en inocuo. Recordar a alguien, proteger sus restos o estudiar un fenómeno espiritual tampoco equivale necesariamente a retener su alma.
 
-La muerte natural pertenece también al ciclo de Eïra; la apropiación profanatoria se vincula a Nereth, y Vaelun custodia el tránsito. El canon confirma el paso y mantiene abierto su destino último. No se deducen de los relatos funerarios un tribunal universal, una resurrección ordinaria ni capacidades gratuitas de los Ankar. La siguiente sección introduce a las Cinco Luminarias como deidades reales distintas de los siete Primordiales.
+La muerte natural pertenece también al ciclo de Eïra; la apropiación profanatoria se vincula a Nereth, y Vaelun custodia el tránsito. El paso es real, pero su destino último no está determinado. Los relatos funerarios no implican un tribunal universal, una resurrección ordinaria ni capacidades adicionales de los Ankar.
 
 ## 33. Aurea, la Llama
 
@@ -16589,13 +16589,13 @@ Aurea representa aquello que seres conscientes deciden **mantener vivo, protegid
 
 Su fuego no debe confundirse con el principio elemental de Khorun. La Llama de Aurea es principalmente el **fuego sostenido**: hogar, lámpara, brasero, horno, faro, fogón o fuego de campamento cuya continuidad depende de alguien que lo cuide.
 
-> **Símbolo religioso canónico:** **La Llama Custodiada** (`SYM-DIV-AUREA-001`, CANON v1.0). Su geometría, cromática, versión reducida, escalas, área de protección, materiales y reglas de reproducción están fijadas en `docs/visual/SIMBOLOS_CANONICOS.md`. La versión principal se usa desde 32 px; `REDUCED-01` entre 16 y 31 px; por debajo de 16 px no se reproduce el símbolo completo.
+**Símbolo religioso:** la **Llama Custodiada**.
 
 ### El Primer Reencendido
 
 Las tradiciones de Aurea recuerdan un acontecimiento posterior a la era primordial conocido como el **Primer Reencendido**.
 
-Según el relato, una comunidad antigua había sido destruida por una catástrofe cuya naturaleza, época y localización exactas permanecen sin fijar.
+Según el relato, una comunidad antigua había sido destruida por una catástrofe de naturaleza, época y localización indeterminadas.
 
 Entre los supervivientes, una persona conservó una pequeña llama. No podía alimentarla sola.
 
@@ -16605,9 +16605,9 @@ Alrededor de ese fuego reconstruyeron un hogar.
 
 Las distintas tradiciones discrepan sobre lo que ocurrió entonces. Algunas afirman que Aurea nació de aquel acto colectivo. Otras sostienen que ya existía y fue reconocida por primera vez. Otras consideran que aquel acontecimiento permitió que una potencia divina todavía difusa adquiriese identidad.
 
-El canon no decide todavía entre estas explicaciones.
+Ninguna de estas interpretaciones constituye una certeza cosmológica.
 
-Lo canónico es que el **Primer Reencendido** constituye el gran acontecimiento religioso asociado a Aurea y expresa la transición entre supervivencia individual y cuidado consciente de una comunidad compartida.
+El **Primer Reencendido** constituye el gran acontecimiento religioso asociado a Aurea y expresa la transición entre supervivencia individual y cuidado consciente de una comunidad compartida.
 
 A diferencia de los acontecimientos Primordiales, el Primer Reencendido no funda una ley cosmológica universal. Pertenece a una etapa posterior de la historia divina.
 
@@ -16703,7 +16703,7 @@ El **Reencendido** es una celebración presente en numerosas tradiciones aureana
 
 Algunas regiones celebran también una **Noche de las Puertas Abiertas**, durante la cual hogares, templos o instituciones reservan alimento, calor o refugio para viajeros y personas sin protección.
 
-Estas celebraciones no poseen todavía fechas universales. Sus calendarios y formas cambian según región y cultura.
+Estas celebraciones no poseen fechas universales. Sus calendarios y formas cambian según región y cultura.
 
 ### Aurea y los otros principios
 
@@ -16737,7 +16737,7 @@ Estos ámbitos no conceden efectos mecánicos por sí mismos.
 
 Aurea no concede por defecto inmunidad al fuego, curación ilimitada, resurrección, barreras invulnerables ni beneficios automáticos por encontrarse dentro de un hogar.
 
-Los milagros, Vínculos específicos, consecuencias de juramentos y demás efectos sobrenaturales concretos permanecen abiertos hasta su desarrollo mecánico.
+Los juramentos no otorgan por sí solos milagros ni efectos sobrenaturales adicionales.
 
 ### Aurea en una historia de campaña
 
@@ -16745,7 +16745,7 @@ El Primer Reencendido expresa la continuidad de una comunidad que decide sostene
 
 **Situación ilustrativa — un refugio durante una crisis.** Los habitantes de un barrio organizan el alojamiento de personas desplazadas, distribuyen provisiones y protegen a quienes necesitan ayuda. Alguien acepta un compromiso de custodia. El desafío puede consistir en establecer sus límites y mantenerlo ante circunstancias difíciles. El juramento no convierte el refugio en una posesión sobre sus huéspedes ni garantiza recursos ilimitados. Fracasar pese al esfuerzo genuino tampoco equivale a abandonarlo deliberadamente.
 
-El cuidado comunitario de Aurea puede coincidir con la responsabilidad moral de Ilyr y la preservación de los ciclos vivos de Eïra sin que esas deidades sean equivalentes. Ni los juramentos ni los refugios conceden poderes por sí mismos. La naturaleza exacta de la catástrofe del Primer Reencendido permanece abierta.
+El cuidado comunitario de Aurea puede coincidir con la responsabilidad moral de Ilyr y la preservación de los ciclos vivos de Eïra sin que esas deidades sean equivalentes. Ni los juramentos ni los refugios conceden poderes por sí mismos. La naturaleza exacta de la catástrofe del Primer Reencendido no está determinada.
 
 ## 34. Nemor, el Guardián
 
@@ -16767,7 +16767,7 @@ Una máxima ampliamente extendida entre sus cultos sostiene:
 
 Esta enseñanza complementa, sin sustituirla, la máxima Ankar **«Recordar no significa retener.»**
 
-> **Símbolo religioso canónico:** **El Umbral de Piedra** (`SYM-DIV-NEMOR-001`, CANON v1.0). Su geometría, cromática, variante `REDUCED-01`, escalas, área de protección, materiales, perspectiva y reglas de deterioro están fijadas en `docs/visual/SIMBOLOS_CANONICOS.md`. La versión principal se usa desde 32 px; `REDUCED-01` entre 16 y 31 px; por debajo de 16 px no se reproduce el símbolo completo.
+**Símbolo religioso:** el **Umbral de Piedra**.
 
 ### Memoria y muerte
 
@@ -16799,7 +16799,7 @@ Cuando le preguntaron por qué importaba recordar a personas que ya habían part
 
 En ese acontecimiento Nemor apareció, fue reconocido o adquirió una identidad divina definida, según la tradición que narre el relato.
 
-El canon no establece todavía cuál de esas interpretaciones es correcta.
+Ninguna de esas interpretaciones constituye una certeza cosmológica.
 
 La Primera Piedra de Memoria tampoco fue necesariamente la primera tumba ni el primer funeral. Representa la decisión consciente de que la muerte no concede a los vivos derecho a borrar la existencia de quien murió.
 
@@ -16931,7 +16931,7 @@ Si conserva identidad y voluntad, Nemor no obliga a tratarlo como simple cadáve
 
 Sin embargo, una muerte declarada puede haber producido herencias, tumbas, registros y obligaciones que no desaparecen automáticamente si esa persona continúa existiendo de otra manera.
 
-El canon no fija todavía soluciones universales para propiedad, herencia, matrimonio, ciudadanía u otros efectos jurídicos de la No Muerte consciente.
+No existe una solución jurídica universal para propiedad, herencia, matrimonio, ciudadanía u otros efectos de la No Muerte consciente.
 
 Estas cuestiones pueden involucrar simultáneamente a Nemor, Vaelun y Oria.
 
@@ -16953,7 +16953,7 @@ Estos ámbitos no conceden capacidades mecánicas por sí mismos.
 
 Un Vínculo con Nemor no permite automáticamente convocar muertos, conocer toda la historia de un cadáver, acceder a recuerdos completos de una persona, detectar cualquier falsedad histórica ni impedir universalmente la No Muerte.
 
-Los milagros, Vínculos específicos, ritos sobrenaturales y demás efectos mecánicos permanecen abiertos hasta su desarrollo posterior.
+
 
 ### Nemor en una historia de campaña
 
@@ -16961,7 +16961,7 @@ La Primera Piedra de Memoria expresa la conservación de una existencia frente a
 
 **Situación ilustrativa — nombres que faltan en un registro.** Después de un accidente, varias familias intentan identificar a quienes no regresaron. Los personajes pueden contrastar testimonios y listas de pasajeros, custodiar restos cuando existan y preservar el recuerdo de los desaparecidos. Un registro incompleto no demuestra intención de borrar una historia; una inscripción tampoco prueba que alguien haya muerto o que exista un alma retenida.
 
-La investigación documental puede involucrar las tradiciones de Oria; la custodia del tránsito, las de Vaelun; la privacidad de los datos, las de Selene. Preservar un nombre no exige divulgar todos los detalles de su vida ni impedir su tránsito. Si aparece un No Muerto consciente cuya muerte ya fue registrada, las consecuencias sobre herencia, propiedad o ciudadanía se resuelven en su contexto, pues no existe una solución universal ratificada.
+La investigación documental puede involucrar las tradiciones de Oria; la custodia del tránsito, las de Vaelun; la privacidad de los datos, las de Selene. Preservar un nombre no exige divulgar todos los detalles de su vida ni impedir su tránsito. Si aparece un No Muerto consciente cuya muerte ya fue registrada, las consecuencias sobre herencia, propiedad o ciudadanía se resuelven en su contexto, pues no existe una solución universal.
 
 ## 35. Oria, la Balanza
 
