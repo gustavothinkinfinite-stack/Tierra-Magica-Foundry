@@ -4648,3 +4648,42 @@ Antes de gastar, pensá qué experiencia de la aventura querés reflejar: una ru
 - Consejo: separar opciones disponibles, requisitos de activación y presupuesto consumido. Contraargumento: un catálogo ampliado puede interpretarse como permiso para combinar acciones o como duplicación normativa; se mantienen remisiones, condiciones expresas y prohibición de reutilizar recursos gastados.
 - Verificación posterior: lectura íntegra idéntica a versión preparada; sustitución inversa reproduce íntegro Maestro previo. Blob previo e2ab8ef624bd4a3a3743c2508c314a95616108a7; nuevo f7213c37c3c05e5ae63bcb9fc2ed1e2c9819cf3c; commit b260a2caf473a9d9c72c797d9cbb16cff4e83d36. Cero cambios fuera del tramo; sin reglas nuevas, cambios de canon, Foundry, anexo ni PDF/DOCX.
 - Estado: RJ-052 cerrada; I.8 abierto. Próxima unidad RJ-053: «Ataque con arma, paso a paso», resolución y ejemplos de ataque, con tratamiento del daño y las defensas en unidades posteriores. Cierre de balance y maquetación definitiva pendiente.
+
+## RJ-053 — Ataque con arma, paso a paso
+
+- Fecha: 2026-12-01. Límites únicos: «Ataque con arma, paso a paso» hasta antes de «Tipos de daño, resistencias y daño no letal». Se conserva el texto original y se añaden ejemplos y puente a mitigaciones. PDF REV-A012, Pathfinder y documentos individuales del Consejo no consultados; sin páginas inventadas.
+- Consejo: Interrogador distingue intención y legalidad; Investigador coteja fórmula, Parada, Golpe Potente y mitigación con apartados contiguos; Creador aporta escena hipotética; Auditor comprueba igualdad, reacción previa, daño cero y penetración; Estratega mantiene secuencia única. Contraargumento: el ejemplo simplificado podría omitir resistencias; se explicita que se aplican antes de descontar Vida. Sin cambio mecánico ni canon nuevo.
+- Comprobaciones aritméticas: 8/9/12 +5 =13/14/17 contra 14 y 16; 12+3=15; max(0,4−1)=3 y 6−3=3; max(0,4−5)=0. Sin pruebas empíricas.
+- Texto incorporado:
+
+#### Antes de tirar: intención, arma y objetivo
+
+Imaginá que defendés una pasarela mientras tus compañeros evacuan a unos viajeros. Atacar al adversario más cercano no es necesariamente la mejor elección: primero decidí qué querés conseguir y si tu arma permite hacerlo. Un ataque ordinario busca impactar; desplazar, sujetar o desarmar se resuelve mediante las maniobras correspondientes.
+
+Comprobá que el objetivo esté al alcance y exista una línea válida. Revisá también la munición, la recarga y las manos necesarias cuando correspondan. Una Técnica no elimina estos requisitos salvo que su texto lo indique expresamente. Si la acción no es viable, no se convierte en viable por obtener una tirada alta.
+
+#### Ejemplo de resolución de un ataque
+
+Una combatiente hipotética tiene FUE 3 y su Habilidad de arma en Entrenado (+2). Utiliza un arma compatible con ese Atributo y tiene un objetivo válido con Defensa 14. Sin otros modificadores, su bono de ataque es +5.
+
+| Suma de los dos dados | Total de ataque | Defensa | Resultado |
+|---:|---:|---:|---|
+| 8 | 13 | 14 | Fallo |
+| 9 | 14 | 14 | Impacto |
+| 12 | 17 | 14 | Impacto |
+
+Igualar la Defensa basta. Si el defensor declara una Parada válida antes de resolver el ataque, su Defensa pasa a 16 para ese ataque. Con los mismos dados, los totales 13 y 14 fallan y 17 impacta. El total 14 ilustra un impacto que la Parada convierte en fallo; el 13 ya fallaba. Consultá «Parada y Contraataque» para las consecuencias de esa diferencia.
+
+Si la atacante posee Golpe Potente y su arma y situación cumplen los requisitos, puede declararlo antes de tirar: su bono pasa de +5 a +3. Con dados que suman 12 obtiene 15, suficiente contra Defensa 14, pero insuficiente contra Defensa 16. El +2 al daño de esa Técnica sólo se aplica si impacta. No se puede elegir la Técnica después de conocer el resultado.
+
+#### Del impacto a la pérdida de Vida
+
+Impactar no significa necesariamente herir. La Defensa determina si el ataque alcanza al objetivo; la Protección y las demás mitigaciones determinan cuánto daño recibe. Por ejemplo, con daño bruto 6, Protección 4 y Penetración 1, la Protección efectiva es 3 y quedan 3 puntos antes de otras mitigaciones. Si la Penetración fuera 5, la Protección efectiva sería 0, no −1.
+
+La fórmula del paso 8 expresa la reducción por Protección. Antes de descontar Vida, aplicá también las reglas de tipo de daño, Inmunidad, Resistencia y Vulnerabilidad que se desarrollan en el apartado siguiente. Un impacto con daño 0 no concede automáticamente consecuencias que exijan daño; cada efecto conserva sus requisitos expresos.
+
+**Comprobación rápida:** objetivo válido → declaración de opciones → ventana defensiva → Defensa aplicable → tirada → impacto o fallo → mitigación y consecuencias. No vuelvas a tirar ni sumes un segundo Atributo de daño por haber descrito el ataque de otra manera.
+
+
+- Verificación: sustitución inversa reproduce Maestro previo; lectura íntegra del blob nuevo idéntica. Blob previo f7213c37c3c05e5ae63bcb9fc2ed1e2c9819cf3c; nuevo 76f4249d46f4fd620de4309d339a02a4a68622f5; commit dd5a4c776316cc0ee7117d7be08edaecb6c0ad9e. Anexo, Foundry y exportaciones intactos.
+- Estado: RJ-053 cerrada; I.8 abierto. Primera revisión de Ascendencias 12/12, segunda pasada narrativa 12/12, auditoría cerrada según registro anterior. Próxima unidad RJ-054: «Tipos de daño, resistencias y daño no letal» hasta antes de «Defensas: qué representan y cuándo se usan».
