@@ -18525,6 +18525,30 @@ Fecha presente
 El presente canónico es el año 612 de la Concordia (612 C.). La Concordia no marca el origen del mundo:
 fue el tratado que terminó la Guerra de las Coronas Rotas y estableció el calendario diplomático usado
 hoy por las principales potencias.
+
+
+### Los pilares en la mesa de juego
+
+Los siete pilares anteriores deben leerse conjuntamente. Definen qué clase de mundo es Tierra Mágica y ayudan a decidir cómo se presenta una situación sin convertir la ambientación en un conjunto adicional de reglas.
+
+| Pilar | Implicación para el relato y la dirección de juego |
+|---|---|
+| Potencial mágico | La posibilidad de aprender magia no equivale a dominarla. La formación, el acceso y las condiciones de uso explican diferencias entre personas y comunidades. |
+| Convivencia de técnica y magia | Una solución mecánica y una arcana pueden coexistir, colaborar o competir. No se presupone que ambas estén disponibles en cualquier localidad. |
+| Economía y especialización | La existencia de una técnica no garantiza que sea accesible, gratuita o apropiada para cualquier necesidad. Importan los recursos, las personas capacitadas y la infraestructura. |
+| Antigüedad y conocimiento incompleto | Los restos antiguos permiten investigar el pasado, pero su presencia no demuestra por sí sola quién los construyó ni para qué. |
+| Pluralidad cosmológica | La eficacia de un pacto o un rito no prueba todas las afirmaciones de la tradición que lo interpreta. Una creencia puede orientar decisiones sin constituir una certeza universal. |
+| Riesgo persistente | Los avances amplían las posibilidades de acción; no eliminan la vulnerabilidad ni garantizan el éxito de una expedición. |
+| Fronteras y jurisdicciones | Una ruta conocida no implica paso libre. Las obligaciones y permisos dependen del lugar y de los acuerdos aplicables. |
+
+#### Escala y perspectiva
+
+Edria es el continente principal de juego, no la totalidad del mundo. La descripción canónica de sus centros, rutas y potencias no debe extrapolarse automáticamente a cada región ni a los territorios exteriores. La cartografía disponible tampoco equivale a un conocimiento exhaustivo del terreno.
+
+El año **612 C.** es la referencia para la situación contemporánea. Las fechas antiguas se expresan mediante el calendario de la Concordia de forma retrospectiva cuando corresponde. El año 0 C., inicio de las Coronas Rotas, no es la fecha de firma del tratado: esta se sitúa en 12 C. (capítulo II.3).
+
+**Ejemplo de ambientación (ilustrativo, no un acontecimiento canónico):** una comunidad situada junto a una vía comercial necesita reparar una instalación de bombeo. La existencia de ingenieros, acumuladores y transporte ofrece distintas posibilidades, pero la intervención depende de quién conozca el equipo, de los repuestos disponibles y de las condiciones de acceso. Un personaje puede ayudar mediante conocimiento técnico, negociación, transporte o magia apropiada. No se deduce de ello un precio, una licencia universal ni una resolución automática: se aplican las reglas pertinentes de la Parte I y las circunstancias concretas del lugar.
+
 ## 2. Historia de Tierra Mágica
 Antes de la Concordia: las edades antiguas
 Los registros más antiguos hablan de la Edad de los Fundadores, civilizaciones capaces de construir
@@ -18941,6 +18965,41 @@ Los ferrocarriles y dirigibles existentes demostraron aquí su doble naturaleza.
 
 El continente llegó al año 0 C. con una capacidad logística mayor que en cualquier guerra anterior y con instituciones políticas todavía incapaces de controlar sus consecuencias.
 
+
+
+### Cómo leer y utilizar la historia antigua
+
+La historia de Tierra Mágica no es una sucesión de culturas que desaparecen de manera uniforme cada vez que comienza una nueva edad. Las denominaciones de los períodos organizan los testimonios disponibles y sus grandes transformaciones. Las técnicas, memorias, comunidades y formas de vida pueden persistir, cambiar o coexistir en regiones diferentes.
+
+| Período o proceso | Relación histórica que conviene conservar | Límite del conocimiento |
+|---|---|---|
+| Fundadores | Restos de obras y sistemas de medición o canalización anteriores a los estados actuales. | No se establece una única civilización fundadora ni una interpretación definitiva de todas sus estructuras. |
+| Edad de los Pactos | Desarrollo de vínculos religiosos, arcanos y familiares; Cisma de la Savia y Travesía de los Siete Pasos. | No hay fecha exacta para esos episodios ni una secuencia demostrada entre ambos. |
+| Fractura del Cielo (c. -900 C.) | Alteración de territorios, corrientes mágicas y conexiones preexistentes. | Su causa permanece sin determinar. |
+| Recomposición (c. -900 a -700 C.) | Desplazamientos, recuperación de conexiones, disputas por recursos y reconstrucción de relaciones. | Los episodios de un mismo intervalo no deben ordenarse con fechas inventadas. |
+| Recuperación de redes (c. -700 a -320 C.) | Expansión de corredores y de instalaciones especializadas, a partir de los avances descritos. | La recuperación no implica uniformidad territorial ni acceso universal. |
+| Pólvora y metalurgia (c. -320 a -150 C.) | Fomento de la producción de precisión y transformación de la capacidad técnica y militar. | No se deduce que todas las sociedades adoptaran simultáneamente las mismas tecnologías. |
+| Integración mecánica (c. -150 a -40 C.) | Ferrocarriles regionales y dirigibles útiles para la actividad económica; creciente dependencia entre regiones. | No existía todavía una red ferroviaria continental. |
+| Décadas anteriores a la guerra (c. -40 a 0 C.) | Convergencia de rivalidades dinásticas, financieras, mineras y territoriales en el corredor central. | Las identidades de las tres casas y los detalles de la sucesión permanecen abiertos. |
+
+#### Memoria, testimonios y ascendencias
+
+Los acontecimientos vinculados con las ascendencias no describen destinos biológicos ni obligan a sus descendientes a compartir una interpretación. El Cisma de la Savia, las Tres Miradas, las guerras, las migraciones y las tradiciones de reconstrucción son procesos históricos vividos por comunidades y personas concretas.
+
+Para tratar un relato del pasado se distinguen tres planos:
+
+- **Hecho establecido por el canon:** aquello que el Manual Maestro ratifica que sucedió, incluso cuando no toda persona del mundo lo conoce.
+- **Testimonio o tradición interna:** aquello que una comunidad, institución o personaje transmite, recuerda o interpreta. Su existencia puede estar establecida sin que todas sus afirmaciones lo estén.
+- **Cuestión abierta:** aquello que el canon aún no determina. Una hipótesis de campaña puede utilizarse localmente sin resolver por ello el misterio para todo Tierra Mágica.
+
+Las tradiciones de las Mesas de las Raíces Separadas, las Marcas del Camino Cambiante y la Jornada del Eslabón Abierto permiten presentar memoria y continuidad sin asumir que todas las comunidades celebran lo mismo. Las Cartas de Hogar, la Contienda de las Compuertas y el Reencuentro de los Filamentos muestran distintas dimensiones de la recomposición; compartir un período no significa haber ocurrido en el mismo lugar ni obedecer a una única organización.
+
+#### Del vestigio a la aventura
+
+**Ejemplo ilustrativo:** unos viajeros encuentran una estructura antigua junto a un corredor hoy transitable. Un registro de una comunidad señala cambios en el paso; otro testimonio atribuye su deterioro a un episodio distinto. El grupo puede comparar materiales, consultar archivos, buscar conocimientos locales o investigar directamente el lugar. Encontrar un vestigio no autoriza por sí solo a identificar su origen, fecharlo con precisión o confirmar una teoría sobre la Fractura.
+
+La historia ofrece así problemas concretos de investigación, acceso, conservación y memoria. No exige que cada aventura descubra una verdad cosmológica ni que todos los conflictos del presente procedan de un mismo acontecimiento antiguo.
+
 ## 3. La edad moderna y la Concordia
 
 ### La Guerra de las Coronas Rotas — 0 a 11 C.
@@ -19188,6 +19247,40 @@ Los siguientes episodios permiten localizar la historia de los pueblos sin conve
 | Segunda Forja (c. 460 a 612 C.) | Vigilia de las Ramas Marcadas: conflicto y negociación por una obra próxima a una arboleda significativa. | Feéricos |
 
 La cronología esencial precedente recoge el Cisma de la Savia, la Travesía de los Siete Pasos, la Guerra de las Cadenas y la Crisis de Nacre (598 C.), esta última de interés especial para numerosas historias de los Coralios. No se conoce el orden preciso de los episodios que pertenecen a un mismo intervalo. Sus desarrollos completos se encuentran en las secciones de Historia de Tierra Mágica y su contexto narrativo en las entradas de Ascendencias.
+
+
+
+### La Concordia como marco del presente
+
+La edad moderna debe entenderse como una transformación de las relaciones entre las potencias, no como la desaparición de sus diferencias. La Guerra de las Coronas Rotas mostró el costo de movilizar recursos interdependientes; el Tratado de Concordia de Auraval estableció instrumentos de negociación; y la estandarización posterior permitió ampliar las redes sin eliminar las rivalidades.
+
+| Hito | Alcance establecido | Lo que no debe deducirse |
+|---|---|---|
+| Guerra de las Coronas Rotas (0–11 C.) | Conflicto dinástico convertido en guerra de gran escala con sistemas militares y logísticos coordinados. | Identidad de las tres casas, mapas completos de campaña o responsabilidad exclusiva de una potencia actual. |
+| Tratado de Concordia (12 C.) | Reconocimiento de seis potencias mayores, normas mínimas y creación de la Mesa de Concordia. | Un gobierno continental soberano, legislación uniforme o paz permanente. |
+| Primera Concordia (12 a c. 150 C.) | Recuperación y estabilización diplomática; desarrollo de procedimientos comunes. | Reconstrucción simultánea de todos los lugares. |
+| Estandarización (c. 150 a 447 C.) | Mayor compatibilidad técnica, financiera y logística. | Identidad de especificaciones o accesibilidad equivalente en todo el continente. |
+| Línea del Espinazo (447 C.) | Apertura del primer corredor ferroviario transcontinental. | Trazado completo o fronteras precisas no ratificadas. |
+| Segunda Forja (c. 460 a 612 C.) | Expansión de infraestructura y producción arcano-industrial. | Abundancia ilimitada, sustitución total de los oficios o industrialización uniforme. |
+| Crisis de Nacre (598 C.) | Desaparición de tres expediciones y aumento de los costes y exigencias de seguridad. | Identificación de una causa, un culpable o el destino de las expediciones. |
+
+#### Interdependencia en 612 C.
+
+La Mesa de Concordia es un espacio de negociación sin soberanía propia. En una disputa contemporánea deben diferenciarse los intereses de las autoridades, las competencias de las instituciones y las condiciones concretas de los acuerdos. La participación de un gremio o de un observador religioso no le atribuye automáticamente poder estatal.
+
+Una interrupción en una ruta, en una provisión industrial o en el intercambio de conocimiento puede afectar a más de una potencia. Esta relación permite construir consecuencias verosímiles sin declarar una guerra continental ante cualquier incidente. El alcance depende del bien afectado, las alternativas disponibles y las decisiones de los actores implicados.
+
+Las Voces Cautivas, el Jardín de los Cuatro Suelos, los Acuerdos de la Segunda Llave, la Exposición de las Formas Vivas y la Vigilia de las Ramas Marcadas aportan perspectivas históricas complementarias sobre coerción, convivencia, continuidad de servicios, representación personal y relación con el territorio. Sus contextos y límites permanecen en sus respectivos apartados: no constituyen por sí solos prohibiciones, permisos ni normas generales de alcance continental.
+
+#### Del contexto a una campaña contemporánea
+
+Los siguientes casos son situaciones posibles, no sucesos adicionales del canon:
+
+- Una interrupción de suministros obliga a varias partes a negociar una solución provisional. Los personajes pueden investigar el origen de la interrupción o facilitar el acceso a una alternativa.
+- Una expedición relacionada con las ruinas de Nacre intenta obtener apoyo pese al riesgo conocido. La negociación puede girar en torno a responsabilidades, garantías y fiabilidad de testimonios; no presupone una explicación de la desaparición de 598 C.
+- Una intervención sobre infraestructura útil para varias comunidades provoca un desacuerdo entre quienes dependen de ella. El problema puede abordarse mediante investigación técnica, protección de personas y negociación, sin asumir que la Mesa de Concordia sea competente para resolverlo directamente.
+
+La interpretación de estos casos debe respetar las seis potencias y sus dependencias descritas en este capítulo, el mapa maestro ratificado y los límites expresamente abiertos. Las competencias institucionales, las ciudades, las economías y los conflictos concretos se desarrollan en los capítulos siguientes de la Parte II. La resolución de acciones de los personajes corresponde a la Parte I; este marco no introduce tiradas, costes ni reglas adicionales.
 
 ## 4. Las seis potencias de Edria
 Reino de Valdoria
