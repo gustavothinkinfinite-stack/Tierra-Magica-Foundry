@@ -15825,7 +15825,7 @@ La **Primera Forja** es el acontecimiento primordial asociado al despertar de la
 
 Las tradiciones de Khorun relatan que el Primer Forjador descendió hasta las profundidades, encontró el fuego primordial bajo el mundo, construyó un yunque con la primera piedra y realizó el **Primer Golpe**. El sonido habría atravesado la creación: montañas se elevaron, cavernas se abrieron, volcanes comenzaron a respirar y algunas partes de la materia adquirieron conciencia.
 
-El Primer Golpe forma parte del canon cosmológico. Su descripción física exacta pertenece a la tradición religiosa y no obliga a interpretar literalmente todos sus elementos.
+El Primer Golpe ocupa un lugar central en la cosmología, aunque sus imágenes religiosas admiten interpretaciones distintas.
 
 La Primera Forja se expresa mediante tres imágenes: **Piedra, Montaña y Chispa**, tres formas mediante las cuales la materia y las fuerzas del mundo aprendieron a pensar.
 
@@ -15845,9 +15845,9 @@ Las tradiciones distinguen **Enanos de Montaña, Enanos Profundos, Enanos de For
 
 Las tradiciones más antiguas describen a los primeros Gigantes como partes del mundo que despertaron lentamente hasta adquirir voluntad y movimiento. Una formulación tradicional resume este origen: **«Un Gigante no nació sobre la montaña. La montaña decidió caminar.»**
 
-El canon reconoce linajes de **Piedra, Montaña, Fuego, Escarcha, Tormenta y Mar**. Estos nombres describen grandes familias históricas y ambientales y no determinan una cultura o moral única.
+Se reconocen linajes de **Piedra, Montaña, Fuego, Escarcha, Tormenta y Mar**. Estos nombres describen grandes familias históricas y ambientales y no determinan una cultura o moral única.
 
-Los **Titanes** constituyen linajes o individuos extremadamente raros vinculados de manera excepcionalmente próxima a las primeras manifestaciones de la Montaña. No son simplemente Gigantes de mayor tamaño. Su fisiología, longevidad, número actual, culturas y capacidades permanecen abiertos para desarrollo posterior.
+Los **Titanes** constituyen linajes o individuos extremadamente raros vinculados de manera excepcionalmente próxima a las primeras manifestaciones de la Montaña. No son simplemente Gigantes de mayor tamaño. Su fisiología, longevidad, número actual, culturas y capacidades no están determinados.
 
 ### La Chispa — Los Elementales
 
@@ -15873,7 +15873,7 @@ La influencia de la Primera Forja produjo también otras familias conscientes vi
 
 Las **Gárgolas** son seres pétreos capaces de largos periodos de inmovilidad. Sus orígenes permanecen discutidos: algunas tradiciones las consideran descendientes de Elementales que adquirieron cuerpos permanentes y otras sostienen que antiguos pueblos las construyeron antes de que alguna fuerza relacionada con la Primera Forja las despertara.
 
-Los **Cristálidos** son pueblos parcial o completamente cristalinos vinculados a regiones de elevada concentración mineral arcana. Sus cuerpos pueden interactuar naturalmente con ciertas corrientes mágicas, pero esa afinidad no concede automáticamente conocimientos arcanos, Fuente mágica ni capacidad para funcionar como acumuladores. Los Cristálidos de Matriz Mixta constituyen la variante jugable básica actual; otras fisiologías cristalinas permanecen disponibles para desarrollo posterior.
+Los **Cristálidos** son pueblos parcial o completamente cristalinos vinculados a regiones de elevada concentración mineral arcana. Sus cuerpos pueden interactuar naturalmente con ciertas corrientes mágicas, pero esa afinidad no concede automáticamente conocimientos arcanos, Fuente mágica ni capacidad para funcionar como acumuladores. Los Cristálidos de Matriz Mixta constituyen la variante jugable descrita en este manual.
 
 Los **Ígneos** son seres materiales adaptados a temperaturas extraordinarias y poseen cuerpos relativamente estables. No son equivalentes a Elementales de Fuego.
 
@@ -15887,7 +15887,7 @@ Eïra expresa crecimiento, adaptación y ciclos vivos. Khorun expresa estructura
 
 Una antigua enseñanza afirma: **«Eïra preguntó dónde podría crecer la vida. Khorun levantó las montañas, abrió los valles y respondió: Aquí.»**
 
-Las distintas tradiciones pueden interpretar este relato de forma literal, simbólica o filosófica. El canon no establece a Eïra y Khorun como enemigos ni como pareja divina obligatoria.
+Las distintas tradiciones pueden interpretar este relato de forma literal, simbólica o filosófica. Sus principios no implican enemistad ni una unión divina necesaria.
 
 Una formulación tradicional de la Primera Forja dice: **«Primero fue la Piedra. La Piedra sostuvo la Montaña. En la Montaña ardió la Chispa. Y cuando cayó el Primer Golpe, el mundo recordó que tenía forma.»** Su interpretación última permanece abierta.
 
@@ -15895,7 +15895,7 @@ Una formulación tradicional de la Primera Forja dice: **«Primero fue la Piedra
 
 Khorun puede actuar como **Fuente Divina** para personajes que posean un Vínculo apropiado. Sus ámbitos permiten desarrollar Vínculos relacionados con materia, piedra, metal, fuego interior, construcción, resistencia, transformación y fuerzas elementales.
 
-Estos ámbitos no conceden efectos mecánicos por sí mismos. La personalidad divina detallada de Khorun, sus dogmas, iglesias, órdenes sacerdotales, festividades, mandamientos, prohibiciones, manifestaciones, avatares, milagros y Vínculos Divinos específicos permanecen abiertos para desarrollo posterior.
+Estos ámbitos orientan la interpretación del Vínculo, pero no conceden efectos mecánicos por sí mismos.
 
 ### Khorun en una historia de campaña
 
@@ -15905,7 +15905,7 @@ La Primera Forja relaciona la materia consciente con el trabajo y la posibilidad
 
 Que una entidad se componga de piedra, cristal o fuego no identifica automáticamente su origen. Un Elemental verdadero pertenece a los linajes de la Chispa; una manifestación elemental creada mediante magia no adquiere esa condición por analogía. Los Cristálidos son pueblos posteriores vinculados a la Primera Forja; el origen preciso de las Gárgolas sigue discutido, y no debe resolverse por una comparación de sus cuerpos. El Silfo feérico pertenece a otra tradición de origen.
 
-Estas distinciones permiten diseñar misterios técnicos y religiosos sin fijar todavía capacidades elementales, nuevas ascendencias, festividades o estructuras sacerdotales universales.
+Estas distinciones permiten plantear misterios técnicos y religiosos en los que la apariencia de una criatura no basta para explicar su naturaleza.
 
 ## 28. Varkor y la Primera Guerra
 
@@ -15913,7 +15913,7 @@ Estas distinciones permiten diseñar misterios técnicos y religiosos sin fijar 
 
 Su símbolo tradicional es un puño cerrado atravesado por una cicatriz vertical, representado habitualmente en hierro ennegrecido o rojo oscuro.
 
-Una máxima atribuida a numerosas tradiciones varkorianas afirma: **«Nada que no pueda defender su existencia tiene garantizado conservarla.»** La frase posee interpretaciones diferentes y a menudo enfrentadas. Para algunos cultos exige preparación y resistencia; para otros justifica conquista o dominio. El canon no convierte ninguna interpretación religiosa concreta en principio moral universal.
+Una máxima atribuida a numerosas tradiciones varkorianas afirma: **«Nada que no pueda defender su existencia tiene garantizado conservarla.»** La frase posee interpretaciones diferentes y a menudo enfrentadas. Para algunos cultos exige preparación y resistencia; para otros justifica conquista o dominio. Ninguna de esas interpretaciones constituye un principio moral universal.
 
 Varkor no representa el Mal ni la violencia irracional. Su principio es el Conflicto: oposición, competencia, resistencia, desafío y confrontación entre fuerzas o voluntades incompatibles. El conflicto puede expresarse mediante violencia, pero también mediante competencia, estrategia, resistencia política, rivalidad económica, confrontación intelectual o lucha contra un entorno hostil.
 
@@ -15925,7 +15925,7 @@ Esto no sustituye la posterior **Primera Elección** de Aster. Varkor introdujo 
 
 Las tradiciones de Varkor recuerdan un **Primer Desafío**. Según esos relatos, Varkor clavó un arma —o sus propias manos, según la versión— en la tierra y desafió a las criaturas capaces de permanecer frente a él. Aquellas que continuaron resistiendo fueron marcadas con su sangre y de ellas surgieron los primeros pueblos de la Guerra.
 
-El Primer Desafío pertenece al canon tradicional. La forma física exacta del acontecimiento, la naturaleza de la sangre divina y el proceso literal mediante el cual aparecieron esos pueblos no están establecidos como hechos observables.
+El Primer Desafío ocupa un lugar central en la tradición varkoriana. La forma física exacta del acontecimiento, la naturaleza de la sangre divina y el proceso literal mediante el cual aparecieron esos pueblos no están establecidos como hechos observables.
 
 ### Las Cuatro Virtudes de Varkor
 
@@ -15949,13 +15949,13 @@ Sus sociedades pueden adoptar formas extremadamente diferentes, incluidas comuni
 
 Las tradiciones reconocen **Orcos Comunes, Orcos de Sangre, Orcos Grises y Grandes Orcos**, además de otros linajes históricos todavía no completamente clasificados. Los Orcos de Sangre proceden de familias vinculadas al Juramento de la Sangre y a una resonancia hereditaria con el legado de Varkor. Los Grises proceden de poblaciones adaptadas física y culturalmente a ambientes alterados tras la Fractura del Cielo. Las capacidades concretas de los linajes no se deducen de su historia.
 
-Los **Grandes Orcos** incluyen familias de constitución extraordinaria anteriores al Dominio del Yugo y linajes descendientes de individuos transformados por procedimientos arcanos durante aquel régimen. Su Escala y capacidades específicas permanecen sin reglamentar. Véase «La Guerra de las Cadenas» en Historia de Tierra Mágica.
+Los **Grandes Orcos** incluyen familias de constitución extraordinaria anteriores al Dominio del Yugo y linajes descendientes de individuos transformados por procedimientos arcanos durante aquel régimen. Su historia no determina por sí sola su Escala ni sus capacidades de juego. Véase «La Guerra de las Cadenas» en Historia de Tierra Mágica.
 
 ### Los Trolls — Hijos de la Garra
 
 Los Trolls encarnan la resistencia y la negativa a desaparecer.
 
-Muchos linajes troll poseen capacidades regenerativas, pero **la regeneración no funciona de manera idéntica en todos ellos**. Velocidad, límites, costes, vulnerabilidades, recuperación de miembros y demás efectos pertenecen a las reglas específicas de cada criatura o futuro paquete y no deben deducirse únicamente del lore.
+Muchos linajes troll poseen capacidades regenerativas, pero **la regeneración no funciona de manera idéntica en todos ellos**. Velocidad, límites, costes, vulnerabilidades, recuperación de miembros y demás efectos pertenecen a las reglas específicas de cada criatura y no deben deducirse únicamente del lore.
 
 Se reconocen **Trolls de Bosque, Piedra, Pantano, Montaña e Hielo**.
 
@@ -15981,11 +15981,11 @@ Los **Goblins** aparecen históricamente en numerosas sociedades como poblacione
 
 Los **Hobgoblins** están asociados históricamente con tradiciones de organización, administración, logística y coordinación. Esas tradiciones son culturales y no obligan a formar sociedades militares o imperialistas.
 
-Los **Bugbears** son grandes Goblinoides asociados históricamente con aproximación, caza, sigilo y emboscada. Su denominación actual puede ser revisada posteriormente sin alterar su pertenencia a los Hijos del Ojo.
+Los **Bugbears** son grandes Goblinoides asociados históricamente con aproximación, caza, sigilo y emboscada.
 
 Algunas tradiciones goblin valoran soluciones rápidas, modificables e iterativas, mientras determinadas tradiciones artesanales enanas priorizan durabilidad y continuidad generacional. Esta oposición constituye un contraste cultural frecuente, no una propiedad universal de ambos pueblos.
 
-Los **Kobolds** permanecen deliberadamente sin origen cosmológico asignado hasta desarrollar la cosmología dracónica.
+El origen cosmológico de los **Kobolds** no está establecido.
 
 ### Fuerza, conflicto y moralidad
 
@@ -15995,7 +15995,7 @@ Varkor representa Conflicto, no Mal.
 
 Numerosas tradiciones varkorianas sostienen además que fuerza y crueldad no son equivalentes. Según esas escuelas, destruir a quien no puede ofrecer resistencia demuestra poco sobre la capacidad del vencedor; el verdadero desafío aparece frente a aquello capaz de oponerse. Otras interpretaciones de Varkor son considerablemente más agresivas y justifican conquista, dominio o sometimiento mediante la victoria.
 
-Estas diferencias son disputas religiosas y culturales. El canon no establece una doctrina varkoriana universal sobre honor.
+Estas diferencias son disputas religiosas y culturales. No existe una doctrina varkoriana universal sobre el honor.
 
 Para Varkor, fuerza tampoco significa tamaño. Puede expresarse mediante resistencia, voluntad, inteligencia, preparación, cooperación o capacidad de preservar una decisión frente a aquello que intenta quebrarla.
 
@@ -16013,7 +16013,7 @@ Khorun representa estructura, construcción y permanencia; Varkor representa pru
 
 Varkor puede actuar como **Fuente Divina** mediante un Vínculo apropiado. Sus ámbitos pueden dar origen a Vínculos relacionados con resistencia, confrontación, desafío, guerra, voluntad, competencia, fuerza y victoria.
 
-Estos ámbitos no conceden efectos mecánicos por sí mismos. La personalidad divina detallada de Varkor, sus estructuras religiosas, sacerdocios, templos, festividades, mandamientos, prohibiciones formales, avatares, milagros, Vínculos específicos y relación mecánica con la magia de guerra permanecen abiertos.
+Estos ámbitos orientan la interpretación del Vínculo, pero no conceden efectos mecánicos por sí mismos.
 
 ### Varkor en una historia de campaña
 
@@ -16061,7 +16061,7 @@ Aster contestó: **«Ve y descúbrelo.»**
 
 Ese momento es recordado como la **Primera Elección**.
 
-El acontecimiento y su significado cosmológico forman parte del canon. La composición material literal del primer cuerpo humano y los detalles exactos del diálogo pertenecen a las tradiciones religiosas y pueden recibir interpretaciones literales, simbólicas o arcanas.
+La Primera Elección constituye un acontecimiento fundamental de la cosmología. La composición material literal del primer cuerpo humano y los detalles exactos del diálogo pertenecen a las tradiciones religiosas y pueden recibir interpretaciones literales, simbólicas o arcanas.
 
 ### Los Humanos — Hijos del Camino
 
@@ -16079,7 +16079,7 @@ Las tradiciones asterianas denominan **Don sin Forma** a la ausencia de una espe
 
 No significa ausencia de identidad ni superioridad sobre otros pueblos. Tampoco concede por sí mismo fuerza extraordinaria, longevidad, regeneración, sentidos sobrenaturales, conocimiento, magia o resistencia especial.
 
-Expresa una amplitud inicial de posibilidades y está representado mecánicamente por el paquete racial Humano vigente.
+Expresa una amplitud inicial de posibilidades y está representado mecánicamente por el perfil de Ascendencia Humana.
 
 ### Brevedad, urgencia y Legado
 
@@ -16111,9 +16111,9 @@ Los seres capaces de elegir también pueden crear estructuras que limitan las el
 
 Las tradiciones asterianas discrepan sobre cómo resolver esa tensión. Algunas consideran que debe preservarse la máxima libertad posible. Otras sostienen que determinadas restricciones colectivas son necesarias para que muchas personas puedan ejercer una libertad efectiva. Otras interpretaciones han utilizado el principio de abrir caminos para justificar expansión, colonización o conquista.
 
-El canon no establece una respuesta a esa disputa. Sí establece un principio: **elegir no elimina consecuencias**.
+No hay una respuesta universal a esa disputa, pero subsiste un principio: **elegir no elimina consecuencias**.
 
-Aster introduce la Elección, no la moralidad completa. Su principio hace posible una responsabilidad más profunda por los actos conscientes, pero la pregunta de qué debería elegirse pertenece especialmente al desarrollo posterior representado por Ilyr, mientras que Nereth encarnará la elección consciente de corrupción y explotación.
+Aster introduce la Elección, no la moralidad completa. Su principio hace posible una responsabilidad más profunda por los actos conscientes, pero la pregunta de qué debería elegirse pertenece especialmente al principio representado por Ilyr, mientras que Nereth encarnará la elección consciente de corrupción y explotación.
 
 ### Aster y el mundo
 
@@ -16127,11 +16127,11 @@ La civilización arcano-industrial de Tierra Mágica es resultado del conocimien
 
 ### Compatibilidad entre pueblos y magia divina
 
-La compatibilidad reproductiva, biológica o mágica entre Humanos y otros pueblos permanece deliberadamente abierta. La existencia de pueblos humanoides no permite asumir por sí sola la existencia de Semielfos, Semiorcos u otros linajes mixtos.
+La compatibilidad reproductiva, biológica o mágica entre Humanos y otros pueblos no está establecida. La existencia de pueblos humanoides no permite asumir por sí sola la existencia de Semielfos, Semiorcos u otros linajes mixtos.
 
 Aster puede actuar como **Fuente Divina** mediante un Vínculo apropiado. Sus ámbitos pueden inspirar Vínculos relacionados con libertad, viaje, descubrimiento, conocimiento, creación, fundación, cambio o legado.
 
-Estos ámbitos no conceden efectos mecánicos por sí mismos. La apariencia y manifestaciones detalladas de Aster, sus estructuras religiosas, órdenes sacerdotales, templos, festividades, mandamientos, prohibiciones, avatares, milagros y Vínculos específicos permanecen abiertos.
+Estos ámbitos orientan la interpretación del Vínculo, pero no conceden efectos mecánicos por sí mismos.
 
 ### Aster en una historia de campaña
 
@@ -16139,7 +16139,7 @@ Las Cinco Sendas ofrecen modelos narrativos de exploración, creación, sociedad
 
 **Situación ilustrativa — una decisión colectiva.** Tras descubrir una ruta comercial, sus habitantes discuten quién podrá utilizarla y bajo qué acuerdos. Algunos desean mantenerla accesible; otros temen que una apertura sin límites entregue el control a una potencia externa. La Elección permite reconocer alternativas, pero no decide automáticamente cuál de ellas es justa. Los personajes pueden examinar consecuencias, negociar, defender su propuesta o buscar otro camino.
 
-Los Humanos vinculan su origen a la Primera Elección y el Don sin Forma. Eso no significa que los demás pueblos carezcan de voluntad, innovación o libertad. La civilización arcano-industrial es resultado de aportes de numerosos pueblos. La compatibilidad biológica o mágica entre Humanidad y otras ascendencias sigue abierta donde el canon no la ha definido; las decisiones personales tampoco crean automáticamente una herencia mixta.
+Los Humanos vinculan su origen a la Primera Elección y el Don sin Forma. Eso no significa que los demás pueblos carezcan de voluntad, innovación o libertad. La civilización arcano-industrial es resultado de aportes de numerosos pueblos. La compatibilidad biológica o mágica entre Humanidad y otras ascendencias no está establecida; las decisiones personales tampoco crean automáticamente una herencia mixta.
 
 ## 30. Ilyr, la Primera Luz y el Primer Juramento
 
@@ -16175,7 +16175,7 @@ Entonces apareció una luz que no quemaba. Protegía, revelaba y podía sanar.
 
 Ese acontecimiento es recordado como la **Primera Luz**, momento en que la misericordia y la protección del otro adquirieron una expresión primordial consciente.
 
-El acontecimiento y su significado forman parte del canon. Los pueblos implicados, el lugar, la fecha y los detalles literales de la manifestación permanecen abiertos.
+La Primera Luz ocupa un lugar fundamental en la cosmología, aunque se desconocen los pueblos implicados, el lugar, la fecha y los detalles literales de la manifestación.
 
 ### El Primer Juramento y los Celestiales
 
@@ -16214,7 +16214,7 @@ Los **Custodios** están asociados principalmente con Protección. Custodian per
 
 Los **Heraldos** están asociados con Verdad y Esperanza. Actúan como mensajeros, testigos y portadores de comunicaciones o revelaciones. Falsificar deliberadamente un mensaje en nombre de Ilyr puede constituir para ellos una ruptura fundamental de juramento.
 
-Los **Clementes** —denominación que sustituye al antiguo término *Luminares* para evitar confusión con las cinco Luminarias del Panteón Central— están asociados con Misericordia, sanación, alivio y purificación. Sus capacidades no eliminan los límites generales de Medicina, Restauración, Trauma, tiempo, energía y conocimiento.
+Los **Clementes** están asociados con Misericordia, sanación, alivio y purificación. Sus capacidades no eliminan los límites generales de Medicina, Restauración, Trauma, tiempo, energía y conocimiento.
 
 Los **Justicarios** están asociados con Justicia. Intervienen cuando proteger exige detener activamente una amenaza, abuso o transgresión grave. No constituyen agentes automáticos de las leyes de ningún estado mortal y sus tradiciones distinguen justicia de venganza.
 
@@ -16236,7 +16236,7 @@ Un Celestial puede quebrar un juramento, abandonar una Orden, rechazar una misi�
 
 Un **Ángel Caído no es automáticamente un Demonio**. El Caído continúa siendo una entidad de origen celestial. Puede haberse corrompido, haber rechazado a Ilyr, abandonado su juramento, servido a otra potencia o simplemente haberse separado de la función para la que fue creado. Caída tampoco equivale necesariamente a maldad absoluta.
 
-Los Demonios poseen un origen cosmológico independiente asociado a Nereth. Servir a Nereth no transforma automáticamente a un Ángel Caído en Demonio salvo que en el futuro el canon establezca expresamente algún proceso capaz de hacerlo.
+Los Demonios poseen un origen cosmológico independiente asociado a Nereth. Servir a Nereth no transforma automáticamente a un Ángel Caído en Demonio.
 
 Mientras exista capacidad real de elección, las tradiciones de Ilyr mantienen abierta la posibilidad de intentar cambiar. La redención no borra acontecimientos ni equivale a perdón automático. Implica reconocer el daño causado, abandonar la conducta que lo produjo, reparar aquello que todavía pueda repararse y aceptar las consecuencias que correspondan.
 
@@ -16252,11 +16252,11 @@ Aster abrió la posibilidad de reconocer caminos diferentes; Ilyr introdujo la p
 
 ### Religión y magia divina
 
-Ilyr no posee por ahora una iglesia universal canónica. Las instituciones que actúan en su nombre pueden interpretar de manera diferente las Seis Alas y pueden equivocarse, dividirse o corromperse. Protección puede degenerar en control; Justicia, en venganza; Verdad, en dogmatismo; Sacrificio, en glorificación del sufrimiento.
+No se reconoce una iglesia universal de Ilyr. Las instituciones que actúan en su nombre pueden interpretar de manera diferente las Seis Alas y pueden equivocarse, dividirse o corromperse. Protección puede degenerar en control; Justicia, en venganza; Verdad, en dogmatismo; Sacrificio, en glorificación del sufrimiento.
 
 Ilyr puede actuar como **Fuente Divina** mediante un Vínculo apropiado. Sus ámbitos pueden inspirar Vínculos relacionados con protección, misericordia, justicia, verdad, sacrificio, esperanza, sanación y redención.
 
-Estos ámbitos no conceden efectos mecánicos por sí mismos. Los milagros, Vínculos específicos, reglas de caída y redención, estadísticas celestiales y capacidades sobrenaturales concretas permanecen sujetos a desarrollo posterior.
+Estos ámbitos orientan la interpretación del Vínculo, pero no conceden efectos mecánicos por sí mismos.
 
 ### Ilyr en una historia de campaña
 
@@ -16266,7 +16266,7 @@ Las Seis Alas ofrecen principios para reflexionar sobre decisiones morales, no u
 
 Los Celestiales fueron creados por Ilyr y conservan voluntad propia. Un Ángel Caído tiene origen celestial, aunque haya quebrantado su juramento o se haya apartado de su creador. No se transforma automáticamente en Demonio, término que identifica una familia distinta vinculada a Nereth. La redención abre una posibilidad narrativa de cambio y responsabilidad; no borra daños previos ni concede curación, absolución o capacidades mecánicas por defecto.
 
-El capítulo no ratifica una iglesia ilyrana universal, un código mecánico de alineamiento ni un procedimiento de caída o redención. Las reglas de Vínculo Divino se aplican cuando exista una capacidad expresamente definida.
+Las Seis Alas no constituyen un código mecánico de alineamiento. La caída y la redención son posibilidades narrativas; las reglas de Vínculo Divino se aplican cuando exista una capacidad expresamente definida.
 
 ## 31. Nereth y la Primera Profanación
 
