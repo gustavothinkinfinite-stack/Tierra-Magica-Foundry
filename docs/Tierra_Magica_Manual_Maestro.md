@@ -6270,6 +6270,25 @@ El Movimiento puede gastarse en varios tramos. Reglas frecuentes:
 
 Moverse fuera del alcance de un enemigo **no provoca un Ataque de Oportunidad universal**. Una reacción ofensiva sólo existe si una Técnica, capacidad, preparación o regla concreta la habilita.
 
+#### Elegir un trayecto durante el turno
+
+Antes de mover, comprobá el Movimiento efectivo del personaje, la posición inicial, las condiciones activas y qué recorrido resulta físicamente viable. El capítulo 6 desarrolla los presupuestos compartidos, la retirada y las restricciones de terreno; esta sección los aplica al combate.
+
+| Situación ilustrativa | Presupuesto y resultado |
+|---|---|
+| Movimiento 6, recorrer 2 espacios ordinarios y otros 2 difíciles | Gasta 2 + 4 = 6; no queda Movimiento ordinario. |
+| Movimiento 6, levantarse de Derribado y avanzar 3 espacios ordinarios | Gasta 2 + 3 = 5; conserva 1. |
+| Movimiento 6, recoger un objeto accesible (2 puntos) y avanzar 2 espacios ordinarios | Gasta 4; conserva 2. |
+| Movimiento base 6, Exhausto, sin otros efectos | Movimiento efectivo 4; recorrer un espacio difícil y dos ordinarios consume 2 + 2 = 4. |
+
+Estos ejemplos no consumen por sí solos la Acción del personaje, siempre que la actividad sea la indicada y no requiera una intervención distinta. Recoger un objeto que otra criatura controla, por ejemplo, no se resuelve automáticamente con el coste ordinario de recogerlo del suelo.
+
+**Ejemplo de elección táctica.** Un personaje de Movimiento 6 necesita abandonar una posición amenazada. Si se retira voluntariamente desde alcance cuerpo a cuerpo de un enemigo activo, el presupuesto de retirada es 3 puntos. Puede emplearlos para alejarse por terreno ordinario y conservar su Acción si no la gastó. Si elige Correr después de esa retirada y el trayecto es viable, puede recorrer 6 espacios adicionales por terreno ordinario, para un total de 9, pero consume su Acción. No puede decidir atacar después utilizando esa misma Acción. No aparece un ataque de oportunidad universal por abandonar el alcance.
+
+Una criatura Agarrada no puede usar su Movimiento ordinario para alejarse de la Presa mientras ésta siga válida; para liberarse debe resolver la Acción de escape u otra causa de terminación prevista. Una criatura Derribada paga sus propios costes y no puede Correr mientras permanece Derribada. No se suman presupuestos completos de medios distintos: se usa la fracción de Movimiento efectivo de cada medio según B5-I01. Si una Reacción válida interrumpe un trayecto, no se reembolsan los puntos ya consumidos.
+
+**Posición y alcance.** Moverse para obtener una línea válida, evitar cobertura o alcanzar a un aliado es útil aunque no genere un bono numérico. La posición conseguida debe ser legal y queda registrada antes de declarar la actividad que dependa de ella. Si el personaje no puede llegar con los recursos disponibles, puede elegir otra Acción que realmente sea posible en su posición actual.
+
 ### Qué puedes hacer con tu Acción
 
 La Acción representa la intervención principal del turno. Las opciones más frecuentes son:
@@ -6295,6 +6314,44 @@ La Acción representa la intervención principal del turno. Las opciones más fr
 Un ritual no se convierte en una Acción de combate sólo porque utilice magia. Los rituales conservan su Tiempo propio.
 
 Esta tabla cubre las opciones universales y los usos de subsistemas que aparecen con frecuencia en combate. Una Técnica, hechizo, Rasgo, dispositivo, montura, Familiar o criatura puede añadir una Acción específica; cuando ocurra, su propia entrada indica activación, coste, objetivo y límites. Esa capacidad especial no crea otras Acciones no escritas.
+
+#### Comprobar la actividad antes de elegirla
+
+No todas las actividades tienen los mismos requisitos. Una Acción universal puede intentarse sin comprar una Técnica, pero debe ser físicamente viable; una capacidad adquirida sólo puede utilizarse si se cumplen sus condiciones. Consultá la entrada concreta para determinar su alcance, equipo, competencia, coste y forma de resolución.
+
+| Objetivo del personaje | Ejemplos de requisitos que debe comprobar |
+|---|---|
+| Atacar o controlar la posición del rival | Arma compatible si corresponde, alcance, método, Escala, objetivo válido y defensa adecuada. |
+| Protegerse o responder después | Guardia no requiere Técnica; Preparar necesita disparador observable y una capacidad habilitante si se trata de un ataque. |
+| Resolver una necesidad urgente | Acceso al paciente, objeto o dispositivo; herramientas, dosis, recursos y competencia pertinentes. |
+| Emplear magia | Hechizo adquirido, Fuente válida, competencia operativa, Maná, Método y activación. |
+| Coordinar una criatura vinculada | Vínculo, modo de control, capacidad y recursos del personaje que la intervención exige. |
+
+Una intervención que requiere Acción no se convierte en Movimiento porque el personaje la describa mientras avanza. Una actividad que la regla autoriza mediante Reacción no consume automáticamente la Acción: debe aparecer su disparador y cumplirse sus requisitos.
+
+#### Ejemplos de decisiones en un turno
+
+**Atacar o utilizar una maniobra.** Un personaje llega a alcance válido de un rival y tiene su Acción disponible. Puede atacarlo con su arma o intentar Empujar para apartarlo de un paso. Si elige la maniobra, gasta la Acción, usa la combinación correspondiente contra Defensa de Maniobra y aplica el desplazamiento que indique su resultado; no añade gratuitamente el daño del arma. Atacar a continuación exigiría otra autorización expresa. Consultá el capítulo 7 para la resolución de maniobras.
+
+**Recargar o cambiar de actividad.** Una Ballesta pesada tiene Recarga 2. Si acaba de dispararse, necesita dos Acciones de Recarga antes del siguiente disparo. Un usuario ordinario puede dedicar su Acción del siguiente turno a una de esas Acciones; le resta otra. Si dedica la Acción de un turno posterior a Guardia o Correr, no cuenta también como una Acción de Recarga. Con Recarga Experta, cuando cumple sus condiciones y respeta los límites físicos, reduce el coste en una Acción. La munición, las manos y el estado del arma se comprueban aparte.
+
+**Magia Directa.** Iria conoce Proyectil Ígneo, de grado Básico, y tiene Canalización Entrenada. Si dispone de una Fuente y un objetivo válidos, cumple los demás requisitos y comienza con 12 Maná, puede gastar su Acción y 3 Maná para lanzarlo: queda con 9 Maná antes de resolver el resultado. No recibe otro ataque de arma gratuito por tener una espada preparada. Si conserva su Reacción, dispone de ella para una respuesta válida; Barrera Cinética tiene su propio disparador y coste de 3 Maná. No se usa como una segunda Acción ni se omite el coste del hechizo.
+
+**Ayudar a un herido o actuar contra un rival.** Darek, con Medicina Entrenada y Kit Médico, necesita prestar Primeros Auxilios bajo presión a un compañero con Sangrado ordinario. Debe acceder a él y gastar su Acción, cumpliendo las condiciones de Medicina. Puede detener ese Sangrado según la resolución pertinente; no restaura automáticamente Vida ni reduce Trauma. En otra alternativa, si dispone de una dosis utilizable de Poción Restauradora y la aplica legalmente, consume su Acción y la dosis, recuperando hasta 4 Vida dentro del máximo y límites de lesión. Por ejemplo, Vida 12/14 pasa a 14/14 si no hay otra limitación. No se presume que un consumo sustituya la otra intervención ni que ambas sean gratuitas.
+
+**Coordinar un Familiar.** Cambiar una orden táctica compleja consume normalmente la Acción del personaje. Una intervención táctica significativa coordinada puede usar Acción Vinculada, que normalmente consume su Reacción. Si la intervención requiere Sentidos Compartidos, debe poseer esa Técnica y cumplir Vínculo II y los demás requisitos; percibir mediante los sentidos reales del Familiar consume la Acción prevista. No hay un segundo turno gratuito por poseer el Rasgo Familiar Mágico.
+
+**Intimidar.** Un personaje que formula una amenaza creíble y perceptible puede emplear su Acción y, ante resistencia, probar normalmente PRE + Intimidación contra Defensa Mental. El éxito tiene el alcance concreto indicado más adelante en este capítulo: Desventaja en la próxima prueba hostil dirigida directamente contra quien intimidó dentro de su duración. No elimina automáticamente la Acción del rival ni obliga a rendirse.
+
+#### Comprobación de una elección
+
+1. Identificá qué quiere conseguir el personaje y si puede hacerlo desde su posición.
+2. Consultá el coste de la actividad: Movimiento, Acción, Reacción u otro Tiempo específico.
+3. Verificá recursos disponibles, requisitos, coste adicional y objetivo.
+4. Resolvé la actividad conforme a su entrada; registrá lo gastado y sus efectos.
+5. No utilices nuevamente un recurso gastado sin una capacidad que lo autorice. Una Técnica puede modificar una actividad o permitir varias intervenciones dentro de ella sólo según su texto.
+
+Estas opciones se complementan: el Movimiento cambia la posición y la Acción determina la intervención principal. Los apartados siguientes explican cómo resolver el ataque, el daño y las respuestas defensivas.
 
 ### Ataque con arma, paso a paso
 
