@@ -9820,6 +9820,24 @@ Las Técnicas representan entrenamiento, maniobras o capacidades aprendidas. Sus
 
 **Intercepción** está ratificada como Técnica Básica de 2 PD con la resolución indicada en el catálogo anterior.
 
+#### Uso de Técnicas en partida
+
+Una Técnica conocida se consulta antes de resolver la Acción o Reacción a la que afecta. Comprobá el requisito del equipo, la competencia, el objetivo válido y la ventana de activación. Después aplicá exactamente el efecto del perfil. Aprenderla con PD no significa que se pueda activar sin sus requisitos.
+
+| Situación | Aplicación del catálogo |
+|---|---|
+| Ataque compatible con Golpe Potente | Aplica -2 a ese ataque y +2 al daño correspondiente si impacta. |
+| Ataque compatible con Estocada Perforante | Aplica -1 al ataque, -1 al daño y Pen +2; la Penetración no es daño adicional. |
+| Combate Dual con dos armas válidas | Resuelve dos ataques a -2 usando una Acción. Un modificador de ataque completo sólo se aplica a uno. |
+| Barrido con dos objetivos válidos | Una tirada a -2, comparada con cada Defensa; el daño se resuelve por separado. |
+| Contramagia | Comprueba compatibilidad y oportunidad: no cancela automáticamente cualquier efecto mágico. |
+
+**Parada y Contraataque.** Un defensor con Defensa 14, arma apropiada y Parada disponible recibe un ataque con total 15. Declara su Reacción y obtiene Defensa 16 contra ese ataque: el impacto se convierte en fallo. Si conoce Contraataque y cumple sus requisitos, puede efectuar el ataque inmediato en esa misma Reacción. Con total de ataque inicial 17, Parada no habría convertido el impacto en fallo y no habilitaría Contraataque. El ejemplo supone que no hay otros modificadores.
+
+**Intercepción frente a Recibir Carga.** Intercepción protege a un aliado pasando a ser el blanco de un ataque perceptible mediante desplazamiento válido; no intercepta áreas. Recibir Carga responde a una aproximación enemiga voluntaria y directa hacia quien porta el arma de Alcance: su ataque no detiene automáticamente el movimiento. No intercambies disparadores ni obtengas dos Reacciones por conocer ambas Técnicas.
+
+Las Técnicas vinculadas a un Familiar se desarrollan en el capítulo 14; las restricciones de Doble Sostenimiento y Contramagia se leen junto con Magia (capítulo 11).
+
 ## 14. Familiares, vínculos e invocaciones
 
 **Familiar Mágico** es un Rasgo de Vínculo de 3 PR. El Familiar es una criatura independiente vinculada al personaje, no una extensión perfecta del jugador ni un segundo personaje completo gratuito. Tiene personalidad, deseos, conocimiento, criterio y una naturaleza propia. El vínculo no implica obediencia absoluta.
@@ -9893,6 +9911,25 @@ A 0 Vida el Familiar queda Incapacitado o gravemente herido según su naturaleza
 
 Las criaturas invocadas usan los mismos tres modos conceptuales: Autónoma, Vinculada o Reactiva. Invocar, contener y controlar son funciones distintas. Una invocación Vinculada no concede un segundo turno completo: cambiar una orden táctica compleja consume la Acción del invocador y una orden persistente sólo continúa gratis mientras sea simple y no constituya una intervención táctica significativa repetida. Varias invocaciones demandantes quedan sujetas a los límites de Sostenimiento aplicables.
 
+#### El vínculo en la mesa
+
+Al crear el personaje registrá Familiar Mágico, perfil inicial, naturaleza, grado de Vínculo y capacidades adquiridas. Describí por separado lo que la criatura puede percibir o hacer por su cuerpo y lo que el personaje puede coordinar gracias al Vínculo. Los perfiles de Vínculo I del Paso 5 son el punto de partida numérico; no se reconstruyen a partir de los nombres de los grados.
+
+| Intención del personaje | Resolución |
+|---|---|
+| Que el Familiar siga al grupo o vigile una entrada | Orden simple persistente, sujeta a lo que pueda hacer y a su criterio. |
+| Coordinar una maniobra táctica significativa | Acción Vinculada que consume la Reacción del personaje. |
+| Cambiar una orden táctica compleja | Consume la Acción del personaje. |
+| Responder a una señal observable previamente definida | Coordinación Reactiva si está adquirida y se cumplen sus condiciones; sin Reacción adicional. |
+| Percibir a través del Familiar | Sentidos Compartidos y una Acción; sólo los sentidos reales de la criatura. |
+| Lanzar desde la posición del Familiar | Origen Remoto, si el Familiar está operativo, vinculado y el hechizo y objetivo resultan válidos. |
+
+**Exploración.** Un Explorador alado puede observar un patio desde una ventana abierta, pero la información que comunica depende de sus sentidos, comprensión y alcance del Vínculo. Llamarlo no lo hace aparecer junto al personaje. Con Sentidos Compartidos, el personaje puede observar temporalmente lo que la criatura efectivamente ve; no obtiene visión a través de muros ni un segundo foco perfecto. Si el Familiar queda Incapacitado, no sirve como Origen Remoto.
+
+**Coordinación en combate.** Un personaje que ya consumió su Reacción mediante una Acción Vinculada no puede reutilizarla para Parada o Contramagia. Una orden de vigilancia previa no se transforma en una serie de ataques coordinados gratuitos. La autonomía de una criatura sigue dependiendo de su naturaleza y de la situación; no equivale a una segunda ficha controlable a voluntad.
+
+**Familiar frente a invocación.** Encontrar una entidad mediante Cristales de Resonancia no es crearla ni adquirirla como equipo. Del mismo modo, manifestar una criatura por Conjuración no garantiza control ni crea un Vínculo Familiar. Si una invocación exige Sostenimiento demandante, registra ese espacio en el invocador y aplica las reglas del capítulo 11. Los límites de control no se sustituyen por una tirada de invocación exitosa.
+
 ## 15. Ritualismo
 
 Ritualismo es una Habilidad independiente de Canalización. Un ritual usa **2d10 + Atributo apropiado + Ritualismo** cuando necesita una prueba. Cada ritual define Complejidad, DF, Tiempo, Participantes, Componentes, Fuente, Alcance, Efecto y consecuencias de fallo.
@@ -9910,6 +9947,25 @@ Los componentes habilitan el procedimiento; no son bonos numéricos arbitrarios.
 | Portal Estable | Maestro | 21 | 8 h | 8 Maná | hasta 4, máx. 2 Maná c/u; Caudal 3 | Conexión temporal entre dos Anclas compatibles. |
 
 La investigación ritual puede descubrir procedimientos nuevos, pero una tirada no vuelve viable algo que el mundo establece como imposible. No existe Resurrección estándar ni una regla universal de sacrificio convertido en Maná.
+
+#### Preparación y desarrollo de un ritual
+
+Consultá el perfil del ritual antes de comenzar. Identificá al Director, la competencia y Fuente pertinentes, el Tiempo, la ubicación y los participantes útiles. Comprobá los componentes exigidos y, si corresponde, Anclas e infraestructura compatible. Una vez satisfechos los requisitos, resolvé la prueba principal cuando exista incertidumbre y aplicá el efecto o las consecuencias de fallo definidos.
+
+| Componente del procedimiento | Qué debe quedar resuelto |
+|---|---|
+| Director | Responsable de la prueba y del Maná mínimo propio. |
+| Asistentes | Participantes útiles dentro del límite; aportes sólo cuando el ritual los admite. |
+| Componentes | Material, Foco, Catalizador o Ancla según el perfil; sin bono improvisado. |
+| Tiempo | Intervalo definido por el ritual, no una Acción instantánea. |
+| Infraestructura | Fuente y Caudal compatibles cuando estén exigidos. |
+| Resultado | Efecto, alcance y límites del ritual; consecuencias previstas por el perfil. |
+
+**Círculo de Protección.** Con Atributo apropiado 3 y Ritualismo Experto (+4), un Director que tira 8 en 2d10 obtiene 15 y alcanza DF 15. Debe cumplir los 30 minutos, aportar sus 3 Maná y satisfacer los demás requisitos. Hasta dos asistentes pueden aportar como máximo 1 Maná cada uno cuando proceda; no rebajan el mínimo personal del Director ni añaden automáticamente +1 a la tirada. La barrera afecta la categoría sobrenatural definida, no a todas las amenazas.
+
+**Portal Estable.** Una preparación de ocho horas exige Anclas compatibles, Director con 8 Maná, DF 21 y Caudal 3. Una fuente de Caudal 2 no cumple ese requisito por el mero hecho de almacenar mucha Energía. Hasta cuatro asistentes pueden aportar como máximo 2 Maná cada uno según el ritual; reunir más colaboradores no produce aportes ilimitados ni convierte el procedimiento en un lanzamiento de combate.
+
+Consultar Ritualismo para los hechizos de Método Ritual (capítulos 11 y 12). Un efecto de localización aproximada, un Portal o una protección ritual no se amplían más allá de su perfil mediante un resultado elevado. Cuando se diseñe un procedimiento nuevo, corresponde investigación del capítulo 18 (CRAFT-10).
 
 ## 16. Alquimia
 
@@ -9950,6 +10006,25 @@ Los explosivos usan una prueba de colocación cuando existe incertidumbre, norma
 
 **CRAFT-11 — Catálogo de proyectos y recetas de referencia** fija precio, CM, tiempo, competencia y activación completa de estas ocho Fórmulas.
 
+#### Preparación, dosificación y uso
+
+Separá conocer una Fórmula, preparar una dosis y aplicarla. El coste en PD adquiere conocimiento; el coste de materiales y el Tiempo permiten preparar el consumible; la Activación y Vía determinan su uso. CRAFT-11 contiene las ocho fichas de referencia: consultalas para sus requisitos de elaboración, duración y preservación.
+
+| Situación en partida | Resolución |
+|---|---|
+| Fórmula conocida, condiciones adecuadas y requisitos completos | Preparación rutinaria sin tirada. |
+| Preparación improvisada o bajo presión | Resolver la incertidumbre según el procedimiento aplicable; no ignorar requisitos esenciales. |
+| Aplicación de un Bálsamo Restaurador | Vía tópica y 1 minuto, según REF-ALQ-01. No equivale a una Acción instantánea de combate. |
+| Poción Restauradora | Vía oral y Acción, según REF-ALQ-02. |
+| Varias dosis de la misma fórmula en una única exposición | Una aplicación, salvo perfil expreso de dosificación. |
+| Combinación inédita de Fórmulas | Consultar compatibilidad; si no existe, investigar mediante CRAFT-10. |
+
+**Saturación y recuperación.** Un personaje tiene 6 Vida de un máximo de 12, sin restricciones por lesión, y consume una Poción Restauradora válida. Recupera 4 Vida y queda en 10; registra Saturación Restaurativa. Aplicar luego Bálsamo Restaurador no concede otra recuperación beneficiosa de esa familia antes de un Respiro efectivo. Después del Respiro se elimina la Saturación compatible, pero no se recupera Vida sólo por respirar. Una Poción de Recuperación Arcana pertenece a otra familia y recupera hasta 3 Maná, sin eliminar Fatiga ni Sobrecarga.
+
+**Neutralizante Común.** Su preparación debe ser compatible con la familia de toxina. Otorga una nueva resistencia con Ventaja según REF-ALQ-06, no una inmunidad ni una curación universal. Tras beneficiarse de una dosis, la Saturación Antitóxica impide obtener otra resistencia por una aplicación de esa familia hasta un Respiro efectivo.
+
+Al registrar consumibles conservá la cantidad de dosis preparadas, sus condiciones de preservación y las Saturaciones del personaje; los precios, costes de materiales, requisitos y tiempos se leen en CRAFT-11. El efecto ficticio de una Fórmula no permite deducir una receta de química real.
+
 ## 17. Ingeniería arcano-industrial
 
 Las máquinas no usan Maná personal por defecto. Un acumulador se define por **Energía**, **Caudal** máximo por activación y **Estabilidad**. Un dispositivo define su **Consumo**. Para activarlo debe cumplirse Consumo <= Energía disponible y Consumo <= Caudal; la activación reduce Energía, no Maná.
@@ -9967,6 +10042,25 @@ Sólo una construcción compatible puede intentarla. Se realiza **INT + Ingenier
 Dispositivos de referencia incluyen lámparas arcanas, herramientas motorizadas, visor espectral, estabilizador de tiro, cámara de penetración (Consumo/Caudal 2, Pen +2 cuando corresponda), propulsor de impacto (Consumo 2, +2 daño o empuje 1 según diseño), prótesis motorizadas, escudo de campo (Caudal 2, Consumo 2, Reacción +2 Defensa sin acumular con Barrera Cinética equivalente), arnés de carga y autómatas auxiliares. Un autómata auxiliar no concede automáticamente una Acción extra al usuario.
 
 Ingeniería diseña, construye y repara mecanismos; Arcana comprende fenómenos mágicos; Canalización dirige activamente magia personal cuando corresponda. Una Habilidad no reemplaza universalmente a las otras.
+
+#### Energía, activaciones y fallos
+
+Registrá por separado el dispositivo, su fuente activa, Energía actual/máxima, Caudal, Estabilidad y estado. La posibilidad de activar un mecanismo depende tanto de su capacidad de entregar Energía en esa activación como de su reserva restante. Consultá las fichas de CRAFT-09 (capítulo 18) para su compatibilidad, Activación, Consumo y condiciones.
+
+| Fuente disponible | Consumo de la activación | Resultado ordinario |
+|---|---:|---|
+| Celda menor con 4 E y C2 | 2 E | Válida si los demás requisitos se cumplen; queda 2 E. |
+| Celda menor con 1 E y C2 | 2 E | No alcanza la Energía. |
+| Acumulador estándar con 8 E y C3 | 4 E | Caudal insuficiente por 1; sólo podría considerarse Sobrecarga Controlada si el dispositivo es compatible y Operativo. |
+| Acumulador estándar con 8 E y C3 | 5 E | No basta el Caudal, ni siquiera con el +1 de Sobrecarga Controlada. |
+
+Una activación ordinaria válida compromete su Energía aunque falle una prueba posterior. Una declaración que no puede activarse por falta de requisitos se detiene antes del gasto. Para Sobrecarga Controlada se consulta su procedimiento particular: sólo se permite sobre una construcción compatible y Operativa, con Energía suficiente y déficit exacto de 1 Caudal. Con éxito ejecuta el efecto y deja el dispositivo Dañado; con fallo no se activa y queda Deshabilitado. No repitas el procedimiento en estado Dañado ni suprimas la avería mediante protecciones equivalentes sin autorización expresa.
+
+**Recarga y fuentes múltiples.** Una estación con Caudal de Carga 4 intenta llenar un acumulador estándar vacío: su Estabilidad 2 permite recibir como máximo 2 E por intervalo de 10 minutos. Con fuente suficiente, recupera las 8 E en cuatro intervalos. Conectar dos fuentes al mismo acumulador no duplica su Estabilidad. Un Banco simple suma la reserva de las dos fuentes compatibles pero utiliza el mayor Caudal individual; el Acoplador tiene sus límites y sobrecoste propios, sin encadenamiento.
+
+**Uso combinado.** Un rifle temprano con Pen 3, Cámara de penetración y Acumulador estándar lleno puede gastar 2 E antes del disparo para alcanzar Pen 5 conforme al perfil. Quedan 6 E aunque falle el ataque. No añade automáticamente Pen de otro efecto equivalente; las activaciones compatibles de Runas utilizan su propio Maná y los Encantamientos su propia Reserva Encantada. Ninguna de estas reservas sustituye a otra por defecto.
+
+Una prótesis, arnés o herramienta motorizada sólo aporta la función definida; un Autómata auxiliar es equipo, no otro Actor combatiente. Para una máquina inédita, módulos adicionales o automatización con capacidades nuevas corresponde un Perfil específico o CRAFT-10. Las averías y reparaciones se registran siguiendo CRAFT-02 y CRAFT-09.
 
 ## 18. Proyectos, fabricación e investigación
 
