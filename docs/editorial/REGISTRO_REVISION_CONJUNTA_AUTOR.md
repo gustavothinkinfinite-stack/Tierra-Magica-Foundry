@@ -6416,3 +6416,65 @@ Fabricar una Poción Restauradora por la receta REF-ALQ-02, en cambio, exige CM 
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo d664f34625359f1e67d87dc3782ff562eb2dc966; nuevo 690a06350f7ea8739e58ccedc92aa07ba1937d16; commit 199a9cc9befaeb5cb65a39e28dcbb8ea386338db. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-086 cerrada; I.9 abierto. Próxima unidad RJ-087: «Dispositivos arcano-industriales», hasta antes de «Llevar, guardar y acceder al equipo». Balance y maquetación definitiva pendientes.
+
+
+## RJ-087 — Dispositivos arcano-industriales
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Dispositivos arcano-industriales» hasta antes de «Llevar, guardar y acceder al equipo». Texto previo íntegro; 892 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador distingue Energía, Caudal, Estabilidad y acción; Investigador coteja capítulo 17 y CRAFT-09, los tres acumuladores y diez perfiles; Creador incorpora tablas, activación, módulo y recarga; Auditor previene energía gratuita, acumulación, activación inválida y equiparación de Dañado con Deshabilitado; Estratega conserva perfiles y remite a las reglas específicas.
+- Contraargumento: utilizar Maná personal o sumar automáticamente fuentes simplificaría la logística, pero eliminaría límites de ingeniería y cambiaría el equilibrio. Mantener arquitectura energética; no ratifica cuestiones pendientes de Acoplador ni incorpora propuestas especiales EQP-01.
+- 13 controles locales conformes: tres acumuladores, diez perfiles, gasto, Caudal, reserva, Pen, límite de recarga, tarifa, estado, gasto válido e inválido, conservación de texto y reversibilidad. Son controles documentales y aritméticos, no prueba de balance ni runtime Foundry.
+- Texto incorporado:
+#### Identificar la fuente y el efecto
+
+La Energía disponible indica cuántas unidades conserva la fuente. El Caudal efectivo determina cuánta puede entregar en una activación; la Estabilidad regula la recepción segura durante una recarga, no el Consumo ordinario. Consultá CRAFT-09 para distinguir las tres magnitudes.
+
+| Acumulador de referencia | Energía máxima | Caudal | Estabilidad |
+|---|---:|---:|---:|
+| Celda menor | 4 | 2 | 1 |
+| Acumulador estándar | 8 | 3 | 2 |
+| Núcleo pesado | 16 | 5 | 4 |
+
+La Energía actual puede ser inferior a la máxima. Comprar un acumulador no garantiza que esté cargado: su valoración ordinaria corresponde al hardware vacío. Por defecto, un dispositivo portátil se alimenta de un acumulador activo compatible; no suma automáticamente la Energía o el Caudal de otros que el personaje transporta.
+
+Antes de activar un dispositivo, identificá su efecto, fuente, Activación, Consumo, Caudal exigido, duración, estado y requisitos. Un estado que permite funcionar no es necesariamente Operativo: CRAFT-09 admite el funcionamiento ordinario de un dispositivo Dañado cuando su perfil lo permite, pero impide Sobrecarga Controlada o Carga forzada. Un dispositivo Deshabilitado no se activa hasta su reparación cuando corresponda.
+
+#### Ejemplo de gasto de Energía
+
+Supongamos un Escudo de campo compatible con una Celda menor cargada a 4 E (C2), ambos Operativos. El escudo requiere una Reacción válida ante un ataque perceptible y tiene Consumo 2. Las activaciones siguientes ocurren en oportunidades distintas y el portador dispone de su Reacción antes de cada una.
+
+| Situación | Energía previa | Resolución | Energía restante |
+|---|---:|---|---:|
+| Primera activación válida | 4 | Consumo 2; +2 Defensa contra ese ataque | 2 |
+| Segunda activación válida | 2 | Consumo 2; +2 Defensa contra otro ataque | 0 |
+| Intento ordinario posterior | 0 | No hay Energía suficiente: no se activa | 0 |
+
+En las dos primeras situaciones, incluso si el atacante impacta o falla, la activación válida ya comprometió la Energía. El dispositivo no devuelve el gasto porque la modificación no cambie el resultado. Si al declarar la intervención no hay Reacción, Energía, Caudal o estado válido, se detiene antes del gasto. El Escudo de campo no suma su +2 con una defensa mágica o energética equivalente, conforme al perfil.
+
+Como contraste, un dispositivo hipotético compatible que requiera Consumo 3 no puede activarse ordinariamente desde una Celda menor C2 aunque esté cargada con 4 E. Un Acumulador estándar con Caudal 3 pero sólo 1 E disponible tampoco puede alimentar ese mismo Consumo. Un exceso de Caudal no compensa una reserva insuficiente. Las excepciones como Sobrecarga Controlada tienen requisitos y consecuencias propias; no se aplican automáticamente al fallar una comprobación.
+
+#### Elegir el dispositivo según la tarea
+
+| Perfil de referencia CRAFT-09 | Consumo / Caudal | Aplicación y límite |
+|---|---|---|
+| Lámpara arcana | 1/1 | Acción, luz personal durante una Escena; no detecta magia ni invisibilidad. |
+| Herramienta motorizada | 1/1 por hora o fracción de trabajo efectivo | Operación registrada; reducción del 25% del tiempo base pertinente, con pisos de fabricación. |
+| Visor espectral | 1/1 | Acción, Escena; Ventaja en examen energético compatible, no visión a través de paredes. |
+| Estabilizador de tiro | 1/1 | Vinculada; +1 al ataque cuando se cumplen sus condiciones de Movimiento. |
+| Cámara de penetración | 2/2 | Vinculada a disparo compatible; Pen +2, máximo Pen 5 mediante esta fuente. |
+| Propulsor de impacto | 2/2 | Vinculada; diseño Impacto o Impulso elegido en fabricación, no intercambiable gratuitamente. |
+| Escudo de campo | 2/2 | Reacción válida; +2 Defensa contra ese ataque. |
+| Arnés de carga | 1/1 | Acción, Escena; Escala efectiva de carga, no de combate. |
+| Prótesis motorizada | 1/1 por Escena de uso exigente | Función mecánica ordinaria para la que fue diseñada; no añade miembros ni ataques. |
+| Autómata auxiliar | 1/1 por hora o fracción de trabajo profesional efectivo | Ayuda profesional compatible con su función; no tiene turno propio ni ataca. |
+
+Las funciones anteriores pertenecen a los perfiles de referencia completos de CRAFT-09. No ratifican por semejanza las propuestas especiales pendientes de EQP-01 ni crean un objeto adicional con idéntico nombre y precio.
+
+#### Módulos y recarga
+
+Un Módulo técnico necesita un Host compatible y alimentación válida. Por ejemplo, una Cámara de penetración correctamente instalada en un Rifle temprano de Pen 3 puede elevarla a 5 para un disparo válido, comprometiendo 2 E antes de tirar y respetando sus límites de apilamiento. El disparo sigue necesitando una Acción y munición. Un efecto equivalente no se suma por defecto; el módulo no se aplica automáticamente a un hechizo vinculado emitido desde el mismo Host.
+
+Para recuperar Energía hace falta una fuente de carga compatible. Un Acumulador estándar con 7 E de 8, Estabilidad 2 y conectado a una estación capaz de entregar 4 E por intervalo de diez minutos sólo admite 1 E adicional: el espacio libre limita la transferencia. En el servicio comercial estable de referencia, esa recarga de 1 E cuesta 1 c si existe acceso válido. Una estación no crea Energía, ni una poción de recuperación de Maná recarga un acumulador. El Caudal de carga de una fuente se distribuye entre sus receptores; no se duplica al añadir una conexión.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo 690a06350f7ea8739e58ccedc92aa07ba1937d16; nuevo dd231ad165cf165a52687dd77044160ee065d50e; commit 0d52c6c9a7abf11d5c4f312ba87c4f15f51d8618. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-087 cerrada; I.9 abierto. Próxima unidad RJ-088: «Llevar, guardar y acceder al equipo», hasta antes de «Comprar y vender equipo». Balance y maquetación definitiva pendientes.
