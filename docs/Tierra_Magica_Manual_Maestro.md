@@ -18788,6 +18788,31 @@ Las tradiciones posteriores recuerdan estos acontecimientos como el Reencuentro 
 
 No se establece una única red ancestral, conciencia colectiva, fecha exacta, asentamiento o soberanía. La reconstrucción histórica de caminos y redes no implica que el Enlace racial permita transmitir recuerdos, extender indefinidamente su alcance o funcionar sin contacto directo y consentimiento. Las redes de comunicación compleja siguen requiriendo infraestructura especializada.
 
+
+### La Vigilia de las Aguas Turbias y los Cuadernos de Dos Orillas
+
+Durante la reconstrucción posterior a la Fractura del Cielo, en una región litoral cuya ubicación exacta permanece desconocida, la alteración de las corrientes comprometió el sustento de varios asentamientos coralinos. El episodio, conocido como la Vigilia de las Aguas Turbias, no fue una guerra ni una migración de todos los Coralios. Fue una crisis local que obligó a negociar el futuro de hogares construidos en torno a arrecifes vivos.
+
+Las familias que defendían la restauración de los canales necesitaban trabajadores, materiales y tiempo. Quienes proponían el traslado debían encontrar refugios donde las personas desplazadas pudieran satisfacer sus necesidades. Los habitantes de superficie que ofrecieron ayuda también afrontaron escasez. La reconstrucción dio lugar a compromisos entre comunidades de distintas ascendencias, sin que todas las partes coincidieran en cómo repartir sus costes.
+
+Los puestos de observación y las expediciones de abastecimiento permitieron recuperar información sobre los canales. Algunos hogares volvieron a establecerse cerca del arrecife; otros permanecieron en tierra. La memoria de la Vigilia conserva ambas decisiones, sin presentar el retorno como una obligación moral ni el traslado como una renuncia a la identidad coralina.
+
+De esta experiencia surgieron los Cuadernos de Dos Orillas, registros conservados en lugares de partida y llegada. Su valor no residía en que ambos coincidieran siempre, sino en que permitían contrastar testimonios cuando un viaje, una entrega o un compromiso quedaban sin confirmar.
+
+#### Una herencia disputada
+
+En generaciones posteriores, algunas familias conservaron sus cuadernos como patrimonio privado; otras los confiaron a asociaciones portuarias. La posibilidad de copiar documentos durante la era arcano-industrial abrió nuevos conflictos: un registro de acogida podía utilizarse para reclamar una deuda antigua, mientras que la publicación de una ruta podía exponer un refugio a visitantes indeseados.
+
+Entre los descendientes de los participantes se recuerda una controversia conocida como **la disputa de las hojas enfrentadas**. Dos registros de un mismo traslado atribuían la custodia de unas provisiones a personas distintas. Las familias afectadas conservaron las versiones incompatibles en vez de destruir una de ellas. El desenlace no se conserva de forma concluyente. Algunas tradiciones presentan la disputa como ejemplo de prudencia documental; otras la recuerdan como una advertencia contra la autoridad excesiva de los archivos.
+
+En 612 C., un cuaderno puede ser una fuente de investigación, una prueba discutida o una memoria familiar. No es un título de propiedad universal ni acredita por sí solo el cumplimiento de un acuerdo. Su consulta depende de sus custodios y de las circunstancias de la historia.
+
+#### La Vigilia en una campaña
+
+Una familia solicita recuperar un cuaderno extraviado antes de que se venda a un comerciante de rutas. Un segundo registro, conservado por otra comunidad, contradice la versión familiar. Los personajes pueden negociar el acceso, investigar la procedencia de las copias y decidir cómo comunicar sus hallazgos. La solución no exige descubrir la causa de la Fractura ni establecer una relación con la Crisis de Nacre de 598 C., cuyo misterio permanece abierto.
+
+Véase también la entrada de Coralios en Ascendencias. Estas tradiciones no conceden capacidades, contactos ni beneficios mecánicos por nacimiento.
+
 ### Las Cartas de Hogar
 
 Durante la recomposición posterior a la Fractura del Cielo, aproximadamente entre -900 y -700 C., poblaciones desplazadas de distintas ascendencias intentaron reconstruir vínculos familiares, medios de vida y relaciones de acogida. En algunas comunidades con presencia humana, la pérdida de registros y el desplazamiento de habitantes plantearon un problema: ¿cómo reconocer compromisos hacia personas cuya localidad de procedencia ya no existía o no podía alcanzarse?
@@ -19232,6 +19257,7 @@ Los siguientes episodios permiten localizar la historia de los pueblos sin conve
 | Recomposición posterior a la Fractura (c. -900 a -700 C.) | Cartas de Hogar: procedencia, acogida y reconstrucción de vínculos. | Humanos |
 | Recomposición posterior a la Fractura (c. -900 a -700 C.) | Contienda de las Compuertas: conflictos locales por obras hidráulicas en el Territorio Oriental. | Terios |
 | Recomposición posterior a la Fractura (c. -900 a -700 C.) | Reencuentro de los Filamentos: separación y reencuentro de comunidades independientes de sus redes. | Micelios |
+| Recomposición posterior a la Fractura (fecha imprecisa) | Vigilia de las Aguas Turbias y Cuadernos de Dos Orillas: reconstrucción litoral y conservación de testimonios de viaje. | Coralios |
 | Después de la Apertura de los Pasos (fecha imprecisa) | Jornada del Eslabón Abierto: conmemoraciones de la resistencia y sus consecuencias. | Orcos |
 | Últimos años de la Guerra de las Coronas Rotas y primeros tiempos de la Concordia | Expediente de las Voces Cautivas: investigación de la retención espiritual y sus testimonios. | Ankar |
 | Primera Concordia (12 a c. 150 C.) | Jardín de los Cuatro Suelos: espacios adaptados para convivencia entre necesidades distintas. | Verdantes |
@@ -20669,6 +20695,9 @@ Las comunidades submarinas pueden integrar construcciones con arrecifes vivos. S
 **Ejemplo cultural local:** los *Consejos de Marea* reúnen a residentes para negociar acceso al agua y seguridad de muelles. Las *Casas de Crecimiento* conservan técnicas de mantenimiento de estructuras vivas; las *Ligaduras de Sal* coordinan intercambios entre superficie y mar; los *Archivistas del Fondo* recopilan testimonios de viajes y naufragios. Ninguna institución es universal, está fijada como nación en el mapa ni concede Habilidades, recursos o autoridad por nacimiento.
 
 ##### Memoria del mar, incertidumbre del futuro
+
+La **Vigilia de las Aguas Turbias**, posterior a la Fractura del Cielo, recuerda la reconstrucción de hogares coralinos afectados por cambios de corrientes. Algunas familias regresaron a sus arrecifes y otras permanecieron en la costa. De esa experiencia nacieron los **Cuadernos de Dos Orillas**, registros de partida y llegada que permiten contrastar testimonios sin garantizar su exactitud. Véase el episodio en Historia de Tierra Mágica.
+
 Nacariel, Cobravia y Puerto Umbral son lugares donde pueden encontrarse viajeros y trabajadores Coralios, sin que sus habitantes formen un único Estado. El **Mar de Nacre** conserva ruinas y peligros ligados a corrientes arcanas. Durante la **Crisis de Nacre de 598 C.** desaparecieron tres expediciones: nadie ha establecido definitivamente su destino. Un personaje puede investigar ese misterio, pero su ascendencia no le proporciona la respuesta.
 
 Algunos Coralios veneran a **Eïra**, asociada a la vida y sus cambios. Otros honran a Vael en travesías, a Oria en acuerdos o a otras divinidades; también existen personas sin culto. La devoción no concede por sí sola Vínculo Divino, hechizos ni ventajas raciales.
