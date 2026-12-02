@@ -6376,6 +6376,34 @@ El procedimiento es:
 
 La Penetración nunca vuelve negativa la Protección. Si la Protección efectiva reduce el daño a 0, el impacto causa 0 daño salvo regla expresa.
 
+#### Antes de tirar: intención, arma y objetivo
+
+Imaginá que defendés una pasarela mientras tus compañeros evacuan a unos viajeros. Atacar al adversario más cercano no es necesariamente la mejor elección: primero decidí qué querés conseguir y si tu arma permite hacerlo. Un ataque ordinario busca impactar; desplazar, sujetar o desarmar se resuelve mediante las maniobras correspondientes.
+
+Comprobá que el objetivo esté al alcance y exista una línea válida. Revisá también la munición, la recarga y las manos necesarias cuando correspondan. Una Técnica no elimina estos requisitos salvo que su texto lo indique expresamente. Si la acción no es viable, no se convierte en viable por obtener una tirada alta.
+
+#### Ejemplo de resolución de un ataque
+
+Una combatiente hipotética tiene FUE 3 y su Habilidad de arma en Entrenado (+2). Utiliza un arma compatible con ese Atributo y tiene un objetivo válido con Defensa 14. Sin otros modificadores, su bono de ataque es +5.
+
+| Suma de los dos dados | Total de ataque | Defensa | Resultado |
+|---:|---:|---:|---|
+| 8 | 13 | 14 | Fallo |
+| 9 | 14 | 14 | Impacto |
+| 12 | 17 | 14 | Impacto |
+
+Igualar la Defensa basta. Si el defensor declara una Parada válida antes de resolver el ataque, su Defensa pasa a 16 para ese ataque. Con los mismos dados, los totales 13 y 14 fallan y 17 impacta. El total 14 ilustra un impacto que la Parada convierte en fallo; el 13 ya fallaba. Consultá «Parada y Contraataque» para las consecuencias de esa diferencia.
+
+Si la atacante posee Golpe Potente y su arma y situación cumplen los requisitos, puede declararlo antes de tirar: su bono pasa de +5 a +3. Con dados que suman 12 obtiene 15, suficiente contra Defensa 14, pero insuficiente contra Defensa 16. El +2 al daño de esa Técnica sólo se aplica si impacta. No se puede elegir la Técnica después de conocer el resultado.
+
+#### Del impacto a la pérdida de Vida
+
+Impactar no significa necesariamente herir. La Defensa determina si el ataque alcanza al objetivo; la Protección y las demás mitigaciones determinan cuánto daño recibe. Por ejemplo, con daño bruto 6, Protección 4 y Penetración 1, la Protección efectiva es 3 y quedan 3 puntos antes de otras mitigaciones. Si la Penetración fuera 5, la Protección efectiva sería 0, no −1.
+
+La fórmula del paso 8 expresa la reducción por Protección. Antes de descontar Vida, aplicá también las reglas de tipo de daño, Inmunidad, Resistencia y Vulnerabilidad que se desarrollan en el apartado siguiente. Un impacto con daño 0 no concede automáticamente consecuencias que exijan daño; cada efecto conserva sus requisitos expresos.
+
+**Comprobación rápida:** objetivo válido → declaración de opciones → ventana defensiva → Defensa aplicable → tirada → impacto o fallo → mitigación y consecuencias. No vuelvas a tirar ni sumes un segundo Atributo de daño por haber descrito el ataque de otra manera.
+
 ### Tipos de daño, resistencias y daño no letal
 
 Todo efecto que cause daño posee un **Tipo de Daño** y un **Modo de Daño**. El tipo describe qué clase de agresión recibe el objetivo; el modo determina si esa pérdida de Vida puede producir las consecuencias ordinarias de una lesión letal.
