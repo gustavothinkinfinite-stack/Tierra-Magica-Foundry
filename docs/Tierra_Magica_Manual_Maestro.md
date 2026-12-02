@@ -6979,6 +6979,44 @@ Las Técnicas no conceden economía adicional salvo que lo indiquen.
 | **Recarga Experta** | Reduce la Recarga en 1 Acción respetando los mínimos físicos. |
 | **Contramagia** | Reacción que interfiere un lanzamiento compatible antes de resolverlo. |
 
+
+#### Elegir una Técnica y comprobar sus requisitos
+
+La tabla anterior resume el uso durante el combate; el capítulo 13 contiene el catálogo de Técnicas, sus grados, costes en PD y requisitos. Tener una Habilidad de armas no equivale a poseer todas las Técnicas asociadas. Antes de declarar una Técnica, verificá que esté adquirida, que el arma y el método sean compatibles y que tengas los recursos necesarios.
+
+| Tipo de intervención | Ejemplos | Qué modifica |
+|---|---|---|
+| Modificar un ataque | Golpe Potente, Estocada Perforante | Valores del ataque concreto y sus consecuencias si impacta. |
+| Resolver varias intervenciones autorizadas en una Acción | Combate Dual, Barrido | Número de ataques o de objetivos según la Técnica, sin crear Acciones adicionales. |
+| Responder a un disparador | Parada, Contraataque, Intercepción, Recibir Carga, Contramagia | La respuesta concreta y su economía de Reacción. |
+| Cambiar momento o coste | Tirador Preparado, Recarga Experta | Cuándo se realiza el disparo o cuántas Acciones requiere la Recarga. |
+
+#### Golpe Potente y Estocada Perforante
+
+Un combatiente hipotético con FUE 2, Armas Marciales Entrenada (+2) y espada larga tiene bono de ataque +4, daño bruto 7 (base 5 + FUE 2) y Penetración 0. Supongamos que el arma, el método, la posición y las Técnicas adquiridas permiten las alternativas siguientes, y que el rival tiene Defensa 14 y Protección 4 aplicable, sin otras mitigaciones.
+
+| Alternativa independiente, declarada antes de tirar | Total con dados que suman 12 | Daño bruto / Penetración | Daño tras Protección |
+|---|---:|---|---:|
+| Ataque ordinario | 16 | 7 / 0 | 3 |
+| Golpe Potente | 14 | 9 / 0 | 5 |
+| Estocada Perforante | 15 | 6 / 2 | 4 |
+
+En los tres casos se alcanza la Defensa. Si los dados sumaran 11, los totales serían 15, 13 y 14 respectivamente: Golpe Potente fallaría y no causaría su daño adicional. Estocada Perforante mejora la Penetración, no reduce Resistencia al tipo de daño. Estas alternativas muestran decisiones diferentes, no una autorización para acumular modificaciones sin comprobar la compatibilidad expresa.
+
+#### Combate Dual y Barrido
+
+**Combate Dual.** Una combatiente posee la Técnica, dos espadas cortas compatibles y ambas manos disponibles. Con AGI 3, FUE 2 y Armas Ligeras Entrenada (+2), su bono ordinario de ataque es +5 y el daño bruto de cada espada es 6 (4 + 2). La Técnica utiliza una Acción y resuelve dos ataques separados con -2 a cada uno, dejando bono +3. Contra un rival hipotético de Defensa 14 y Protección 1, los dados del primer ataque suman 10 y los del segundo 11: los totales son 13 y 14. El primero falla y el segundo causa 5 de daño tras Protección, sin otras mitigaciones. Un modificador de ataque completo, cuando sea compatible con Combate Dual, se aplica sólo a uno de los ataques; no se duplica automáticamente en ambos.
+
+**Barrido.** El combatiente de espada larga del ejemplo anterior posee Barrido y tiene dos objetivos adyacentes válidos para su arma. Su bono ordinario +4 pasa a +2. Con dados que sumen 13 obtiene un único total 15, que se compara por separado con Defensa 14 del primer objetivo y Defensa 15 del segundo. Ambos impactos se resuelven individualmente: con Protección 1 y 3, respectivamente, reciben 6 y 4 de daño tras Protección si no existen otras mitigaciones. Con dados que sumaran 12 obtendría 14: alcanzaría al primero, no al segundo. Barrido no es un ataque de área universal, no selecciona objetivos adicionales por proximidad y no suma el daño de ambos sobre una sola criatura.
+
+#### Economía de recursos y respuestas
+
+Recarga Experta reduce el coste en una Acción: una Ballesta pesada con Recarga 2 pasa a requerir una Acción de Recarga. CRAFT-04 permite además Mecanismo de recarga refinado en armas compatibles con Recarga 2+, pero la combinación de estas fuentes conserva el mínimo de una Acción de Recarga. No permite disparar y recargar gratuitamente ni ignora munición, manos o estado del arma.
+
+Para las Técnicas reactivas, consultá las reglas de Reacciones de combate de este capítulo. Contraataque forma parte de la misma Reacción de Parada exitosa; Recibir Carga exige su propio disparador y arma de Alcance; Intercepción exige trayectoria posible y no interviene contra áreas; Contramagia exige compatibilidad sin garantizar cancelación. Tirador Preparado requiere además la Acción previa de Preparar.
+
+Antes de cerrar la resolución, anotá qué Técnica se empleó, qué recursos consumió, qué ataques u objetivos fueron afectados y qué consecuencias se aplicaron. Comprar una Técnica o llevar equipo compatible no concede por sí solo economía adicional.
+
 ### Magia durante el combate
 
 El procedimiento completo está en el capítulo **11. Magia**. En combate se conserva esta secuencia:
