@@ -6189,3 +6189,60 @@ La fabricación de herramientas sigue CRAFT-03, incluyendo sus requisitos de ofi
 
 - Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo 0fd876e0248583865ace8e2ed6846ed5d92cb2e2; nuevo 55580dede87d097e97bd35f8706f68acfb5cc0c1; commit f652be2dff8f692183ae4c9b7684de7648f256fe. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-082 cerrada; I.9 abierto. Próxima unidad RJ-083: «Kits profesionales», hasta antes de «Raciones, provisiones y combustible». Balance y maquetación definitiva pendientes.
+
+
+## RJ-083 — Kits profesionales
+
+- Fecha: 2026-12-01. Alcance exclusivo: I.9, desde «Kits profesionales» hasta antes de «Raciones, provisiones y combustible». Texto previo íntegro; 913 unidades añadidas por separación de espacios, incluidos marcadores Markdown.
+- Consejo (cinco perspectivas): Interrogador separa instrumental, competencia, instalación y consumo; Investigador coteja los 15 precios y recetas de CRAFT-03 y la propiedad Preparada para campo; Creador incorpora 15 usos y ejemplos de medicina, presupuesto y fabricación; Auditor impide inferir Habilidades, instalaciones, consumibles infinitos o mejoras; Estratega conserva métodos por operación y referencias.
+- Contraargumento: fijar un inventario idéntico o un bono universal para cada Kit simplificaría algunos usos, pero restringiría métodos válidos y modificaría el balance; se conservan condiciones concretas y recetas.
+- 13 controles locales conformes: cantidad, unicidad, 15 ejemplos, precios, 15 recetas, receta cartográfica, repuesto, presupuesto, saldo, regla de reutilización, Preparada para campo, conservación de texto y reversibilidad. No constituyen prueba empírica de balance ni ejecución Foundry.
+- Texto incorporado:
+#### Elegir el Kit adecuado a la tarea
+
+Cada Kit reúne instrumental ordinario reutilizable para un tipo de trabajo. Los ejemplos siguientes orientan su uso, sin imponer un inventario universal de piezas, conceder rangos de Habilidad ni sustituir los requisitos concretos de un proyecto.
+
+| Kit | Ejemplo de aplicación | Qué no reemplaza |
+|---|---|---|
+| Artesano | Ajustar, fabricar o reparar una pieza de un oficio pertinente. | Especialización, materiales e instalación exigidos. |
+| Ingeniería de campo | Examinar un mecanismo y realizar una intervención de campo viable. | Diseño, competencia, componentes o instalación requeridos. |
+| Minería | Realizar trabajos de extracción y exploración de terreno apto. | Acceso al yacimiento, seguridad, medios y tiempo de extracción. |
+| Médico | Diagnosticar y tratar una lesión cuando tenga el instrumental apropiado. | Medicina, consumibles, requisitos y tiempo del tratamiento. |
+| Alquimia de campo | Preparar una Fórmula compatible con las condiciones de trabajo. | Alquimia, Fórmula, reactivos y entorno requeridos. |
+| Infiltración | Intervenir una cerradura o mecanismo mediante un método físicamente válido. | Latrocinio, acceso y resolución de la seguridad concreta. |
+| Cartográfico | Medir, registrar referencias y elaborar un mapa de terreno observado. | Información fiable, exploración, materiales de escritura y competencia pertinente. |
+| Navegación | Obtener referencias para determinar una ruta con instrumental compatible. | Pilotaje u otra competencia requerida, información y vehículo cuando proceda. |
+| Campaña | Organizar tareas ordinarias de un campamento. | Provisiones, agua, combustible y refugio adecuado. |
+| Escalada | Preparar una ascensión viable con el instrumental apropiado. | Atletismo, anclajes válidos y restantes requisitos físicos. |
+| Escribanía | Registrar, copiar o presentar un documento accesible. | Materiales consumibles, alfabetización pertinente y autenticidad. |
+| Mercantil | Organizar registros y examinar datos de una operación comercial. | Disponibilidad, acceso, capital o competencia en la negociación. |
+| Académico | Ordenar fuentes y examinar materiales de estudio accesibles. | Investigación, información ausente y competencias del tema. |
+| Instrumental Arcano de campo | Examinar fenómenos o elementos arcanos con instrumental ordinario pertinente. | Arcana, Método mágico, Hechizos, Maná o instalaciones exigidas. |
+| Mantenimiento de armas de fuego | Inspeccionar y mantener un arma compatible con el método de trabajo. | Materiales, competencia, reparación exigida y munición física. |
+
+No todas las situaciones de una misma profesión exigen el mismo Kit. Por ejemplo, una tarea intelectual que no necesita instrumental no se vuelve imposible por no llevar un Kit Académico. En cambio, cuando la regla de una operación exige explícitamente un Kit completo, una sola herramienta no lo sustituye por analogía.
+
+#### Competencias, instalaciones y métodos alternativos
+
+Un personaje que posee un Kit de Ingeniería de campo no adquiere por ello Ingeniería Aprendiz ni obtiene acceso a cualquier proyecto. Primero identifica el trabajo, comprueba la competencia y las herramientas exigidas, su instalación y materiales; después resuelve la intervención según CRAFT-01 y la receta aplicable, cuando corresponda.
+
+Un Kit de Alquimia de campo no equivale automáticamente a un laboratorio de grado Adecuada. Si la Fórmula requiere una instalación concreta, debe existir o ser aplicable una excepción expresa. Por ejemplo, la propiedad de fabricación Preparada para campo de CRAFT-04 sólo opera sobre la operación registrada y dentro de sus límites. Un Kit ordinario no posee esa propiedad gratuitamente.
+
+En una tarea viable sin el Kit completo, el Director puede admitir una herramienta alternativa conforme a la regla específica y a las condiciones reales. No se impone una penalización fija universal por omitir un Kit, ni se permite el trabajo imposible por aumentar la DF.
+
+#### Equipamiento reutilizable y consumibles
+
+Un sanador adquiere un Kit Médico por 2 o y un repuesto médico de cinco usos por 5 p. El Kit es el instrumental reutilizable; el repuesto es un recurso consumible separado. Supongamos que realiza dos intervenciones cuya regla exige y consume un uso cada una. Después dispone de tres usos de repuesto y conserva su Kit, salvo un efecto que lo deteriore o haga perder.
+
+El éxito o fallo de una intervención no determina por sí solo la recuperación de consumibles: aplicá el gasto definido por la regla de esa intervención. El repuesto no recupera Vida ni detiene Sangrado por sí mismo, y poseerlo no permite tratar a un paciente sin las condiciones exigidas por Medicina.
+
+Como ejemplo independiente de presupuesto, un grupo adquiere Kit Médico (2 o), Kit Campaña (1 o), repuesto médico de cinco usos (5 p) y materiales de escritura (2 p). El conjunto cuesta 3 o 7 p, equivalentes a 370 c. Con 4 o disponibles y acceso válido a todos los artículos, conserva 3 p. No quedan incluidos automáticamente otros suministros, instrumental extraordinario ni competencias.
+
+#### Comprar o fabricar un Kit
+
+CRAFT-03 contiene una receta de referencia para cada uno de los quince Kits. Sus competencias principales y auxiliares regulan la fabricación, no conceden automáticamente competencia a quien vaya a utilizar el resultado. Por ejemplo, la receta del Kit Cartográfico requiere Artesanía Entrenada con especialización de Carpintería o Vidrio y cristal, y Supervivencia o Investigación Aprendiz como auxiliar esencial, instalación Adecuada y una Jornada. Esos requisitos pertenecen al Proyecto de fabricación: el uso posterior se rige por la tarea concreta.
+
+Una pieza fabricada de acuerdo con la receta ordinaria habilita los mismos métodos que la adquirida comercialmente. El Kit no incorpora de manera gratuita piezas extraordinarias que requieran su propio proyecto, ni adquiere propiedades especiales por haber sido fabricado por un personaje jugador.
+
+- Verificación: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegramente Maestro anterior. Blob previo 55580dede87d097e97bd35f8706f68acfb5cc0c1; nuevo 490a92a7800d2837ee90f79d89610bac1272e744; commit f4347f93d37568d91fa8d5322ddd2a6d59a27bc3. Sin modificación de reglas, perfiles, precios, canon, balance, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-083 cerrada; I.9 abierto. Próxima unidad RJ-084: «Raciones, provisiones y combustible», hasta antes de «Estado del catálogo EQP-01». Balance y maquetación definitiva pendientes.
