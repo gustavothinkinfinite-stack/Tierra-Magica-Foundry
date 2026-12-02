@@ -8894,6 +8894,64 @@ Estados de una Herida Grave: **Activa -> Controlada -> Tratada -> Recuperada**. 
 
 Sangrado ordinario causa 1 Vida al final del turno. Sangrado Grave 2 sólo aparece cuando una regla o lesión lo establece. Si varias fuentes se solapan, normalmente se aplica la más fuerte y no se suman indefinidamente.
 
+#### Interpretar el grado de Trauma
+
+| Grado | Denominación | Interpretación |
+|---:|---|---|
+| 0 | Sin Trauma | No presenta deterioro sistémico registrado por Trauma; puede haber perdido Vida o tener una lesión concreta. |
+| 1 | Grave | Presenta deterioro sistémico. La primera caída pertinente a 0 Vida de un personaje orgánico con Trauma 0 establece este grado. |
+| 2 | Crítico | El deterioro sistémico es crítico; exige considerar la situación y la intervención apropiada. |
+| 3 | Terminal | Existe peligro inmediato que exige intervención; no equivale a muerte instantánea. |
+
+Los grados describen el deterioro del organismo, no una cantidad de Heridas Graves ni una reserva adicional de Vida. No deduzcas de ellos un modificador universal de tirada, una pérdida fija de Vida por turno o una tirada de muerte. Registra los cambios superiores de Trauma cuando estén justificados por las reglas y circunstancias pertinentes, no mediante una progresión automática por impactos repetidos. Las reglas particulares de una criatura pueden modificar este procedimiento.
+
+#### Registrar una Herida Grave
+
+Cuando se justifique una Herida Grave, identificá la lesión concreta, su localización cuando resulte relevante, el Tipo de Daño que la originó y las consecuencias que realmente correspondan. No conviertas automáticamente cada punto de daño en una lesión distinta.
+
+Estos ejemplos ilustran interpretaciones posibles de lesiones, no una tabla de efectos garantizados:
+
+| Tipo de Daño | Posible lesión compatible |
+|---|---|
+| Cortante | Lesión profunda producida por un filo. |
+| Perforante | Lesión penetrante causada por una punta o proyectil. |
+| Contundente | Fractura o traumatismo localizado. |
+| Fuego | Quemadura grave. |
+| Frío / Hielo | Lesión grave por exposición al frío. |
+
+Un impacto que alcance el umbral de Daño Grave puede no provocar una lesión de esa magnitud si la ficción no la justifica. A la inversa, una capacidad expresa, una Hazaña apropiada con daño significativo o una lesión severa evidente pueden justificarla sin depender exclusivamente del umbral. Respeta siempre las excepciones del Modo No letal. Normalmente, aunque un mismo impacto satisfaga varios criterios, se registra como máximo una Herida Grave.
+
+#### Estados de la lesión
+
+| Estado | Qué representa |
+|---|---|
+| Activa | La lesión existe y todavía no ha sido controlada. |
+| Controlada | La situación inmediata de la lesión se ha contenido mediante una intervención válida, pero la lesión persiste. |
+| Tratada | Ha recibido el tratamiento apropiado; no necesariamente ha completado la recuperación. |
+| Recuperada | La recuperación de la lesión ha concluido conforme al procedimiento y las condiciones aplicables. |
+
+Estas denominaciones permiten distinguir los resultados de la atención. No conceden por sí mismas recuperación de Vida, reducciones de Trauma, duraciones fijas ni penalizadores universales. Detener Sangrado, estabilizar al paciente, tratar una lesión y completar su recuperación no son resultados equivalentes. Consultá Medicina y las reglas específicas de Restauración cuando corresponda.
+
+#### Sangrado y su momento de resolución
+
+Supongamos que un personaje empieza con 5 Vida y no recibe otros daños, curación ni intervención durante dos turnos propios consecutivos.
+
+| Sangrado activo | Vida inicial | Fin del primer turno propio | Fin del segundo turno propio |
+|---|---:|---:|---:|
+| Ordinario (1) | 5 | 4 | 3 |
+| Grave (2), establecido expresamente | 5 | 3 | 1 |
+| Ordinario y Grave solapados, sin excepción | 5 | 3 | 1 |
+
+El último caso aplica la intensidad mayor, no 3 de daño por turno. No se pierde Vida automáticamente al comienzo de cada ronda por estos efectos si su regla indica fin del turno propio. Si el Sangrado reduce a 0 Vida a un personaje orgánico con Trauma 0 en circunstancias pertinentes, aplicá Incapacitado y Trauma según las reglas generales. Cesar la oposición o recuperar Vida no detiene por sí solo un Sangrado que continúa activo.
+
+#### Ejemplo de registro independiente
+
+Una exploradora orgánica con VIG 2 (Vida máxima ordinaria 14 y umbral 7) recibe un impacto letal de 8 de daño final cuando tenía 14 Vida y Trauma 0. Queda con 6 Vida. Supongamos que el golpe justifica una Herida Grave Activa y Sangrado ordinario. Conserva Trauma 0 si no existe otra consecuencia que justifique aumentarlo.
+
+Al finalizar su turno, el Sangrado reduce su Vida a 5. Un aliado logra detener ese Sangrado mediante una intervención válida; la exploradora sigue con 5 Vida, y la lesión y su Trauma se registran por separado conforme al resultado efectivo de la intervención. Si posteriormente un Cierre Restaurador válido le permite recuperar los 4 puntos de Vida completos, pasa a 9 Vida, siempre que los límites de la lesión lo permitan. El hechizo no repara automáticamente la Herida Grave ni reduce Trauma.
+
+El registro debe permitir saber qué queda por resolver: Vida actual, grado de Trauma, cada lesión y su estado, Sangrado activo y efectos particulares. No elimines toda esa información por el mero hecho de que el personaje vuelva a tener Vida suficiente para actuar.
+
 ### Medicina
 
 Primeros Auxilios bajo presión requiere una Acción. Puede detener Sangrado ordinario, estabilizar y preparar una lesión para tratamiento, pero no restaura automáticamente Vida, Trauma ni fracturas. Fuera de presión, con competencia, tiempo y equipo adecuados, las tareas médicas rutinarias no requieren tirada.
