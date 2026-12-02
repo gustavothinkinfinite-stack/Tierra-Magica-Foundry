@@ -50,37 +50,30 @@ Este Manual distingue tres clases de contenido:
 
 - **Parte I:** reglas y procedimientos vigentes para jugar.
 - **Parte II:** Canon del Mundo v1.2 integrado íntegramente como referencia narrativa.
-- **Parte III:** archivo narrativo recuperado del manual largo v0.2; preserva detalle todavía no ratificado o pendiente de edición.
-- **Estado de consolidación:** indica qué está cerrado, qué requiere edición y qué material del archivo recuperado debe decidirse antes de la edición impresa.
+- **Anexo histórico externo:** el antiguo archivo narrativo de la Parte III fue retirado del circuito activo y se conserva en el repositorio únicamente para trazabilidad.
+- **Anexo de doce Ascendencias:** antecedente editorial conservado, subordinado a I.3 y B5; no se publica como duplicación de las fichas vigentes.
+- **Referencia rápida, glosario e índice temático:** ayudas de consulta derivadas del contenido vigente.
+- **Estado de consolidación y notas técnicas:** documentación interna de producción, no parte del cuerpo de lectura.
 
 ---
 
-## Estructura objetivo del libro
+## Estructura del libro y numeración de consulta
 
-1. Qué es Tierra Mágica y principios de diseño
-2. Regla fundamental y resolución
-3. Creación de personaje paso a paso
-4. Desarrollo, niveles, Atributos, Habilidades y Especializaciones
-5. Rasgos y PR
-6. Turno, acciones y movimiento
-7. Escala, maniobras y estados
-8. Combate, armas, armaduras y escudos
-9. Vida, heridas, Trauma y recuperación
-10. Magia: Fuentes, Disciplinas, Maná, Sobrecarga y Sostenimiento
-11. Grimorio estable
-12. Técnicas
-13. Familiares, vínculos e invocaciones
-14. Ritualismo
-15. Alquimia
-16. Ingeniería arcano-industrial
-17. Proyectos, fabricación e investigación
-18. Equipo, economía y disponibilidad
-19. Pueblos jugables, herencias, culturas y orígenes
-20. Vehículos, monturas y autómatas
-21. PNJ, criaturas y dirección de juego
-22. Mundo, historia, geografía, instituciones y conflictos
-23. Mitología, Panteón Central y religiones
-24. Referencia rápida, glosario e índices
+La edición de lectura conserva la numeración de los 52 capítulos principales que ya están organizados en este Manual. Las referencias de capítulo sin prefijo en la Parte I apuntan a esa misma parte; para los temas del mundo se usa el prefijo II.
+
+| Bloque | Capítulos |
+|---|---|
+| Fundamentos y creación | I.1–I.5 |
+| Movimiento, maniobras, combate, equipo y recuperación | I.6–I.10 |
+| Magia, Grimorio, Técnicas, Familiares y Ritualismo | I.11–I.15 |
+| Alquimia, ingeniería, proyectos y economía | I.16–I.19 |
+| Pueblos, identidad, vehículos, PNJ y dirección de juego | I.20–I.24 |
+| Cosmología, Primordiales y Luminarias | I.25–I.38 |
+| Mundo, historia, sociedades y vida material | II.1–II.9 |
+| Conflictos, exploración, ley, vida cotidiana y continuidad del canon | II.10–II.14 |
+| Consulta | Hoja rápida, índice B5, glosario e índice temático |
+
+El número definitivo de página pertenece a la edición maquetada y no se anticipa en esta fuente.
 
 # PARTE I — REGLAS VIGENTES Y GUÍA DE JUEGO
 
@@ -19297,7 +19290,7 @@ conserva sus leyes y envía delegados a un Directorio común responsable de adua
 comercial, defensa naval y grandes obras. Las familias mercantes compiten con sindicatos de oficio,
 cooperativas de taller y casas bancarias.
 La Liga fabrica armas de fuego, calderas, locomotoras y componentes de autómata. Su riqueza depende
-de importaciones de alimento, carbón y cristal. Es la región donde más claramente se ve la vida arcano￾industrial: chimeneas, grúas, tranvías de cable, fábricas, puertos y laboratorios conviven con templos
+de importaciones de alimento, carbón y cristal. Es la región donde más claramente se ve la vida arcano-industrial: chimeneas, grúas, tranvías de cable, fábricas, puertos y laboratorios conviven con templos
 medievales y barrios amurallados.
 Principado de Lysendra
 **Ubicación geográfica ratificada (2026-10-09):** el Principado de Lysendra se sitúa en la **vertiente oriental del Espinazo del Mundo**, **al sudoeste de Erelia y al noroeste de Solenar**. Esta relación espacial es canon vinculante. Permanecen abiertos el perímetro político detallado, las coordenadas, el trazado de sus ríos y el origen, la forma, las cotas y las dimensiones del lago profundo de Lys. Los modelos lacustres de las Etapas 7–10 son propuestas técnicas, no datos canónicos.
@@ -20066,12 +20059,12 @@ Fin del Canon del Mundo v1.2
 ## Núcleo vigente ya consolidado
 
 - Motor 2d10, Dificultades, Ventaja/Desventaja, Hazañas/Pifias y grados de resultado.
-- Creación sobre 25 PD + 3 PR + PEI 20 o + Reserva líquida 2 o, ahora documentada paso a paso.
+- Creación con seis aumentos iniciales de Atributo + 25 PD + 3 PR + PEI 20 o + Reserva líquida 2 o; presupuestos diferenciados.
 - Siete Atributos, 26 Habilidades, Especializaciones, progresión y costes.
 - Economía de Acción, Movimiento y Reacción.
 - Combate, Escala, maniobras, armas, armaduras, escudos y técnicas ratificadas.
 - Vida, Trauma, Heridas Graves, Fatiga y descansos.
-- Magia, Maná, Sostenimiento, Sobrecarga y catálogo estable de 18 hechizos.
+- Magia, Maná, Sostenimiento, Sobrecarga y catálogo canónico de 60 hechizos (I.12: seis Disciplinas).
 - Alquimia, Ingeniería arcano-industrial, dispositivos, Ritualismo y proyectos.
 - Familiares: vínculo, economía de control, desarrollo y canon narrativo v1.2.
 - Regla 1.0 de pueblos/orígenes sin paquetes mecánicos gratuitos.
@@ -20079,6 +20072,8 @@ Fin del Canon del Mundo v1.2
 - Panteón Central: siete Primordiales + cinco Luminarias.
 
 ## Trabajo editorial pendiente antes de imprenta
+
+**Actualización RJ-106 (02-12-2026):** concluida la pasada editorial de los 38 capítulos de la Parte I y los 14 de la Parte II. Esto no implica cierre mecánico empírico ni edición final para imprenta. La siguiente edición de lectura se deriva del Maestro actualizado; se incluye el cuerpo principal y las ayudas de consulta, se excluyen el registro interno y las duplicaciones de las dobles páginas históricas. Los pendientes de diseño que no puedan resolverse a partir de reglas ratificadas se conservan explícitos; no deben desaparecer mediante ajustes de maquetación. La producción posterior debe reconstruir la paginación, validar las tablas, revisar las imágenes y generar PDF/DOCX.
 
 El Archivo Narrativo Recuperado ya no forma parte del circuito editorial activo. El trabajo nuevo se realiza directamente en este Manual y cualquier recuperación histórica debe ser explícita.
 
@@ -20711,14 +20706,14 @@ Este apéndice es una **herramienta de consulta** derivada de las reglas de este
 | Ventaja / Desventaja | Tirar **3d10** y conservar los **dos mayores / dos menores**. Una Ventaja y una Desventaja se cancelan; no apilar el mismo signo. |
 | Hazaña / Pifia | **10+10 / 1+1** naturales en los dados **conservados**, sin invertir por sí solas el éxito o fallo. |
 | Margen | Ajustado **0–4**; Claro **5–9**; Dominante **10+**. Sólo calcular si una regla lo usa. |
-| Crear personaje | Elegir **una Ascendencia, un Origen y un Trasfondo**; distribuir los aumentos iniciales conforme §3; gastar **25 PD**, **3 PR** y el **PEI** según sus propias reglas. |
+| Crear personaje | Elegir **una Ascendencia, un Origen y un Trasfondo**; siete Atributos en 1, seis aumentos (máximo ordinario inicial 3); **25 PD**, **3 PR**, **PEI 20 o** y, al finalizar, **Reserva líquida 2 o**, según §3. |
 | Combate | Determinar posiciones/percepción; **Iniciativa = 2d10 + PER + modificadores**; cada turno: normalmente **Movimiento, 1 Acción y 1 Reacción** bajo los disparadores y estados pertinentes. |
 | Movimiento multimodal | Sumar `coste del medio / MOV efectivo del medio`; total **≤ 1**. En Retirada **≤ 1/2** y restricciones del medio. No duplicar reservas. |
 | Defensa por Escala / Derribar | **+1 circunstancial** a Defensa de Maniobra **sólo** cuando una facultad expresa eleva Escala efectiva al **resistir Derribar**; no extender a Empujar ni a otras Defensas. |
 | Magia | **Maná máximo = 6 + 3×VOL**; Fuente, Disciplina, Habilidad y Método deben ser compatibles. Declarar y pagar según el flujo universal. |
 | Vida | **Vida máxima = 10 + 2×VIG**; llegar a **0 Vida** aplica Incapacitado y Trauma pertinente, sin muerte automática. |
 | Caídas | Caída ordinaria: 1 espacio o menos normalmente **0**; desde 2 espacios, **2×(espacios efectivos−1)** antes de mitigaciones especiales. |
-| Recuperación | **Respiro ~10 min** no recupera Vida/Maná automáticamente; **Descanso ~1 h** recupera VIG+2 Vida y VOL+1 Maná según límite; **Descanso Completo ~8 h** recupera Maná y Fatiga según reglas y lesiones. |
+| Recuperación | **Respiro ~10 min** no recupera Vida/Maná automáticamente; **Descanso ~1 h** recupera VIG+2 Vida y VOL+1 Maná (cada componente una vez antes del siguiente Descanso Completo); **Descanso Completo ~8 h**: recuperación ordinaria de Vida según lesiones, Maná al máximo y Fatiga normalmente Fresco. |
 | Equipo | **10 c = 1 p; 10 p = 1 o**. Precio, Disponibilidad y permiso de acceso son cosas distintas; PEI no es moneda. |
 
 ## Índice de aclaraciones normativas B5
@@ -20753,12 +20748,14 @@ La numeración de página y los hipervínculos de PDF se incorporarán únicamen
 | **Ascendencia** | Elección de pueblo jugable durante la creación; cuando una ascendencia ofrece variantes, se selecciona un único paquete de esa ascendencia, sin acumular variantes. | §3, Ascendencias jugables |
 | **Atributo** | Valor intrínseco usado con una Habilidad en las pruebas; su mejora sigue las reglas de creación y progresión. | §3–4 |
 | **Ayuda** | Aporte pertinente de otro personaje que normalmente concede Ventaja cuando realmente puede colaborar. | §2 |
-| **Caudal** | Límite de suministro o transferencia de Energía según dispositivo e interfaz; no es fuente de energía gratuita. | Ingeniería |
+| **Capacidad** | Energía máxima que puede almacenar un acumulador; distinta de la velocidad de entrega y la Estabilidad. | I.17–I.18 |
+| **Caudal** | Límite de suministro o transferencia de Energía según dispositivo e interfaz; no es fuente de energía gratuita. | I.17–I.18 |
 | **Carga** | Condición física del equipo transportado, evaluada por Escala/FUE y restricciones expresas, sin peso universal inventado. | §6, §9 |
 | **Conductor Vivo** | Facultad Cristálida voluntaria que requiere una interfaz de proyecto compatible y recursos reales. | §3, B5-I08 |
 | **Derribar** | Maniobra cuya oposición utiliza Defensa de Maniobra; el +1 de B5-I02 sólo se aplica a defensa racial por Escala efectiva expresa. | §7, B5-I02 |
 | **Desventaja** | Se tiran 3d10 y se conservan los dos más bajos; no se apila consigo misma y cancela una Ventaja. | §2 |
 | **DF** | Dificultad: total que debe alcanzarse o superarse para que una prueba tenga éxito. | §2 |
+| **Disponibilidad** | Categoría de acceso comercial, distinta del precio, existencias concretas y permisos. Si no está fijada, no se infiere una categoría universal. | I.9, I.19 |
 | **Disciplina** | Conjunto de Hechizos; las seis del sistema son Evocación, Alteración, Restauración, Percepción, Influencia y Conjuración. | §11 |
 | **Empujar** | Maniobra de desplazamiento físico cuya distancia depende de la diferencia de Escala; no recibe automáticamente el +1 defensivo de Derribar. | §7 |
 | **Enlace Micelial** | Mensajes simples entre Micelios voluntarios en contacto con la misma red viva continua, dentro de 12 espacios y con Acción de conexión. | §3, B5-I04 |
@@ -20766,10 +20763,12 @@ La numeración de página y los hipervínculos de PDF se incorporarán únicamen
 | **Escala** | Categoría del tamaño del personaje o criatura; no equivale a su cantidad de Vida ni a todos los parámetros de ataque. | §7 |
 | **Escala efectiva** | Categoría utilizada sólo en la interacción especificada por la facultad, sin modificar Escala real ni otros beneficios por inferencia. | §3, §7 |
 | **Especialización** | Desarrollo especializado de una Habilidad, comprado con PD cuando sus requisitos se cumplen. | §4 |
+| **Estabilidad** | Parámetro de funcionamiento seguro de sistemas arcanos; no equivale a Capacidad ni Caudal. | I.17–I.18 |
 | **Faceta** | Familiaridad contextual del Origen o Trasfondo, sin otorgar por sí sola rango de Habilidad. | §3 |
 | **Familiar** | Criatura individual con Vínculo, perfil y economía de acciones propios; no aporta turnos ni recursos ilimitados al dueño. | §3, §14 |
 | **Fatiga** | Estado de cansancio gestionado por condiciones, exposición y descansos; la fisiología racial no elimina sus reglas generales. | §10 |
 | **Fuente** | Origen operativo de la magia: Alma, Divina, Ambiental o Externa; no concede hechizos por sí sola. | §11 |
+| **Grimorio canónico** | Catálogo de 60 hechizos distribuidos en seis Disciplinas; los nombres históricos no crean entradas gratuitas. | I.12 |
 | **Habilidad** | Competencia con rangos y costes acumulados de PD; hay 26 Habilidades en el núcleo. | §3–4 |
 | **Hazaña** | Resultado de 10 y 10 naturales en los dos dados conservados; no convierte automáticamente un fallo en éxito. | §2 |
 | **Herida Grave** | Lesión concreta diferenciada de Trauma; puede requerir control, tratamiento y recuperación. | §10 |
@@ -20787,10 +20786,10 @@ La numeración de página y los hipervínculos de PDF se incorporarán únicamen
 | **Protección** | Mitigación de daño de una fuente apropiada; armadura y Protección Natural no se suman por defecto. | §8–10 |
 | **Prueba** | Resolución con 2d10 + Atributo + Habilidad + modificadores contra DF, cuando existe incertidumbre real. | §2 |
 | **Reacción** | Respuesta a un disparador válido, normalmente una entre inicios de turnos propios. | §8 |
-| **Reserva** | Cantidad de un recurso disponible; su existencia y gasto no se infieren de la Ascendencia. | Magia, Ingeniería |
+| **Reserva** | Cantidad de un recurso disponible; su existencia y gasto no se infieren de la Ascendencia. | I.11, I.17–I.18 |
 | **Respiro** | Pausa breve de aproximadamente diez minutos; no recupera Vida ni Maná automáticamente. | §10 |
 | **Retirada** | Movimiento con límite propio; para varios medios se aplica como máximo media reserva fraccional total. | §6, B5-I01 |
-| **Ritualismo** | Habilidad usada por el Método Ritual; no es intercambiable automáticamente con Canalización. | §11 |
+| **Ritualismo** | Habilidad usada por el Método Ritual; no es intercambiable automáticamente con Canalización. | I.11, I.15 |
 | **Ronda** | Secuencia completa de turnos según Iniciativa. | §8 |
 | **Sangrado** | Estado que causa pérdida de Vida al final del turno según severidad; normalmente no se acumulan fuentes idénticas. | §10 |
 | **Sostenimiento** | Condición de mantenimiento de un efecto mágico con coste y término según su propia ficha/regla. | §11 |
@@ -20800,6 +20799,7 @@ La numeración de página y los hipervínculos de PDF se incorporarán únicamen
 | **Turno** | Momento de actuación de una criatura dentro de una ronda, con Movimiento, Acción y Reacción sujetos a estados. | §8 |
 | **Ventaja** | Se tiran 3d10 y se conservan los dos más altos; no se apila consigo misma y cancela Desventaja. | §2 |
 | **Vida** | Recurso de integridad cuya máxima ordinaria es 10 + 2×VIG; llegar a 0 aplica Incapacitado. | §10 |
+| **Vínculo Familiar** | Relación duradera entre personas y Familiares individuales; sus capacidades y costes se consultan en las reglas específicas. | I.14, II.13 |
 
 ## Índice temático para navegación editorial
 
@@ -20808,9 +20808,15 @@ La numeración de página y los hipervínculos de PDF se incorporarán únicamen
 - **Movimiento y maniobras**: posición, Retirada, Escala efectiva, Derribar, Empujar, Agarrar y Desarmar — **capítulos 6–7 y B5**.
 - **Combate**: Iniciativa, Acción, Movimiento, Reacción, Defensa, Protección, Penetración y estados — **capítulo 8**.
 - **Equipo y supervivencia**: armas, armaduras, suministros, dinero, Fatiga, Vida, Trauma, Descanso y Medicina — **capítulos 9–10**.
-- **Magia**: Maná, Fuentes, Disciplinas, Canalización, Ritualismo, Método Directo/Ritual, Sostenimiento y Grimorio — **capítulos de magia y hechizos**.
-- **Fabricación e ingeniería**: proyectos, lotes de materiales, energía, Caudal, dispositivos, alquimia, permisos y equipo — **capítulos de fabricación/comercio**.
-- **Mundo y religión**: Edria, historia, atlas, Panteón Central, Primordiales y Luminarias — **apartados de ambientación y cosmología**.
-- **Doce familias de Ascendencias**: lore, culturas, opciones de creación y paquetes mecánicos en **capítulo 3, Ascendencias jugables**; normativa transversal **B5**; acontecimientos y cronología complementaria en **Historia de Tierra Mágica**.
+- **Magia y Grimorio**: Maná, Fuentes, Disciplinas, Canalización, Método Directo/Ritual, Sostenimiento y 60 hechizos — **I.11–I.12, I.15**.
+- **Técnicas y Familiares**: capacidades, Vínculos, invocaciones, perfiles y control — **I.13–I.14**.
+- **Fabricación e ingeniería**: Alquimia, proyectos, materiales, energía, Caudal, dispositivos, precios y acceso — **I.16–I.19**.
+- **Doce familias de Ascendencias**: lore, opciones de creación y paquetes mecánicos — **I.3, I.20–I.21, B5**; acontecimientos y cronología complementaria — **II.2–II.3**.
+- **Vehículos y PNJ**: monturas, autómatas, criaturas, amenazas y dirección de juego — **I.22–I.24**.
+- **Cosmología y religión**: Panteón Central, Primordiales y Luminarias — **I.25–I.38, II.7**.
+- **Mundo e historia**: pilares, cronología, Concordia, potencias y ciudades — **II.1–II.5**.
+- **Sociedades y vida material**: instituciones, tecnología, culturas y pertenencia — **II.6–II.9**.
+- **Conflictos, exploración y vida cotidiana**: amenazas contemporáneas, fronteras, ley y convivencia — **II.10–II.13**.
+- **Continuidad del canon**: hechos establecidos, misterios abiertos y ampliación de campañas — **II.14**.
 
 **Criterio de imprenta:** este índice es **temático y estable por capítulo**. El índice de **números de página** se genera sólo a partir del PDF maquetado definitivo para evitar referencias incorrectas.

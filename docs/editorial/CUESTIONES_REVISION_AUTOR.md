@@ -11,7 +11,7 @@ Fuente: Maestro blob 00f6bf608dbb45ff3a6d5a27347eab9b19d6fd4f; ESTADO_CIERRE_LIB
 | C07 | Energía total de Acoplador | 7891–7908,8055–8072,8397–8415 | Aclaración derivada: consumo 3 con C3 requiere 4 E; revisar redacción |
 | C08 | Hazaña/Pifia en investigación | 132–136,8691,8754,8865 | Vinculada C01; no presumir excepción |
 | C09 | Componentes de REF-ALQ-02/04/05/06/07 | 4567–4569,9356–9424 | Ratificar categorías si se requiere detalle |
-| X01 | Registro interno dice 18; catálogo vigente 60 | 4323,13426 | Corrección documental pendiente en Maestro; proyección ya excluye registro interno |
+| X01 | Registro interno decía 18; catálogo vigente 60 | 4323,13426 (localización histórica) | **RESUELTA RJ-106 (02-12-2026):** corregido en Maestro; comprobadas seis tablas con 10+10+9+11+10+10 entradas. No cambia el catálogo. |
 | M01 | Visión Remota: alcance/duración/información | 4389 | Especificación pendiente; no inventar |
 | M02 | Tiempo particular de cuatro rituales | 4364,4369,4423,4425 | Regeneración, Renovación Integral, Llamada Mayor, Gran Traslación; verificar regla global antes de ratificar |
 | M03 | Reconstrucción: Medicina sin rango mínimo | 4367,4434 | Mantener campo abierto deliberado |

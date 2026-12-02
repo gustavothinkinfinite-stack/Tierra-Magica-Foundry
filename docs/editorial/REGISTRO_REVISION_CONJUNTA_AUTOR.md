@@ -1,7 +1,7 @@
 # Registro de revisión conjunta del autor — Tierra Mágica
 
 Fecha de apertura: 2026-11-30.
-Estado: abierto; ninguna unidad de revisión sustantiva iniciada ni aprobada en este registro.
+Estado inicial al abrir el registro (30-11-2026): ninguna unidad de revisión sustantiva iniciada ni aprobada. Para el estado vigente, consultar las últimas entradas.
 
 ## Autoridad y fuentes
 - Fuente normativa única: `docs/Tierra_Magica_Manual_Maestro.md`, rama main, blob verificado en apertura: `00f6bf608dbb45ff3a6d5a27347eab9b19d6fd4f`.
@@ -8143,3 +8143,13 @@ La Parte I describe cómo se crean y desarrollan los personajes, cómo actúan y
 Ambas partes se complementan. El detalle de una región o de una tradición no constituye por sí solo una regla adicional, y el resultado de una acción en una campaña no reescribe automáticamente la historia compartida de Edria. Este marco permite comenzar una historia sin esperar a que todas las incógnitas del mundo estén resueltas.
 
 - Estado: cierre editorial de II.9–II.14 y de la pasada completa de la Parte II (14/14), además de la Parte I ya revisada (38/38). No equivale a validación de balance ni a libro maquetado. Próximo bloque propuesto RJ-106: consolidación de los elementos finales de la edición de lectura (anexo de ascendencias sin duplicar fichas principales, referencia rápida, glosario, índice y estado de consolidación), resolviendo discrepancias documentales verificables antes de regenerar el entregable de lectura.
+
+
+## RJ-106 — Consolidación y proyección de lectura (2026-12-02)
+
+- Se cierra la consolidación documental de los 52 capítulos revisados, sin modificar reglas ni canon. Se aplican 17 sustituciones de alcance editorial verificadas por inversión exacta: estructura vigente 38+14, retiro histórico de Parte III, actualización de estado, corrección X01 (18 → 60 hechizos), presupuesto de creación, recuperación, glosario, referencias y un carácter U+FFFE sustituido por guion. El texto del anexo de doce Ascendencias queda íntegramente idéntico.
+- Se resolvió X01 en el archivo de cuestiones; los restantes hallazgos no se declaran resueltos sin evidencia específica.
+- Se generó un Markdown de lectura derivado y un generador reproducible con anclajes únicos y controles de cobertura. Se mantiene I.3/B5, el cuerpo Parte I-II y la consulta final. El registro de trabajo y las dobles páginas históricas no se reproducen; se separan notas de implementación, conservando límites comerciales y de perfiles.
+- Control ejecutado: 38+14 capítulos ordenados, seis tablas del Grimorio con 10+10+9+11+10+10 entradas, 12 claves B5, cero caracteres U+0000/U+FFFE/U+FFFD y cero menciones Foundry en proyección. Función de generación aplicada al Maestro completo; sintaxis del CLI comprobada con Node. No es verificación del layout, del equilibrio empírico ni de ejecución Foundry. El CLI completo queda pendiente de reconstrucción local en la próxima fase.
+- Maestro previo: `3bc7d706c0f65411ee1aec447edd6d89412dfdf8`; Maestro actualizado: `1a30794b82433dc29e5439ce782df89ce5264399`; proyección: `e07810972525c2ba024a64198a3db94a80a7d5da`; generador: `dd0f131890c07883b7396e11b548d1bb4cb9c1f3`; cuestiones: `d61fbf04cd044ec9e293efa3cc89bb020a17cfc1`. Verificación remota prevista tras publicar ambos archivos y los derivados en un commit conjunto.
+- Próximo bloque RJ-107: reconstrucción efectiva de la edición de lectura DOCX/PDF a partir de esta proyección, recuperación de diseño y arte aprobados de REV-A013, paginación, tablas e índice; no volver a ampliar indiscriminadamente los capítulos ni presentar la lectura como imprenta.
