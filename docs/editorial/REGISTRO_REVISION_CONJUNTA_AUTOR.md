@@ -4806,3 +4806,53 @@ La Defensa base no se gasta cuando falla un atacante y no requiere reservar la A
 
 - Verificación posterior: lectura íntegra por commit coincide exactamente con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo 8dd96c6f9e77c109d1f6f7d762db077637f6cfa5; nuevo 033302b287737e673459b84d3c1c9ac99aa157d2; commit a96acbf9f5378924334c222f67a94d4f21433a85. Sin cambios de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
 - Estado: RJ-055 cerrada; I.8 abierto. Próxima unidad RJ-056: «Reacciones de combate», hasta antes de «Parada y Contraataque». Balance y maquetación definitiva pendientes.
+
+
+## RJ-056 — Reacciones de combate
+
+- Fecha: 2026-12-01. Alcance exclusivo: «Reacciones de combate» hasta antes de «Parada y Contraataque». Texto previo íntegro; añadidas aproximadamente 801 unidades por espacios incluyendo Markdown.
+- Consejo: Interrogador delimita capacidad, disparador, recursos y ventana; Investigador coteja capítulos 6, 8, 9, 11, 12, 13, 14 y CRAFT-09; Creador aporta ejemplos marciales, mágicos, tecnológicos y vinculados; Auditor comprueba no acumulación, no cadenas, requisitos de percepción, disparo preparado, límites de Intercepción y Recibir Carga; Estratega conserva las reglas originales y remisiones. Contraargumento: un listado de reacciones podría convertirse en un menú de opciones universales u otorgar recursos duplicados; se exige autorización específica y disponibilidad, diferenciando cada coste.
+- Ocho comprobaciones aritméticas/relacionales seleccionadas: escudo 14+1=15/+2=17; Barrera 9−3=6 Maná y 15+2=17 Defensa; 16 falla, 17 impacta; Escudo de campo 8−2=6 E; una Reacción gastada deja cero en el caso ordinario. Sin prueba empírica de balance ni nueva fórmula de Contramagia.
+- Texto incorporado:
+
+#### Cuándo se puede reaccionar
+
+Una Reacción no equivale a un turno breve ni permite escoger libremente una Acción fuera del turno. Es una respuesta habilitada por una regla y vinculada a un acontecimiento específico.
+
+Antes de utilizarla, comprobá cuatro elementos:
+
+1. **Capacidad:** el personaje posee la Técnica, hechizo, equipo o facultad que autoriza la respuesta.
+2. **Disparador:** ocurrió el acontecimiento indicado y se cumplen sus requisitos, incluida la percepción cuando corresponda.
+3. **Recursos:** quedan Reacción y los costes adicionales exigidos; el arma, dispositivo, criatura o medio utilizado están disponibles y operativos.
+4. **Ventana de resolución:** declarala en el momento indicado por la regla, no después de conocer un resultado que ya debía haberse resuelto.
+
+Normalmente la criatura puede gastar una Reacción entre el inicio de su turno y el inicio del siguiente turno propio. No se recupera cuando empieza una nueva ronda, ni se acumula si no se utilizó. Una capacidad que conceda excepciones establece sus propios límites. La Acción y el Movimiento conservan sus reglas separadas.
+
+#### Ejemplos de reacciones marciales
+
+| Situación | Resolución |
+|---|---|
+| Un adversario declara un ataque cuerpo a cuerpo parable. | Un personaje con Parada, arma apropiada y Habilidad marcial Entrenada puede gastar su Reacción para añadir +2 Defensa contra ese ataque. El beneficio no protege contra los siguientes. |
+| Un escudo estándar cubre un ataque frontal. | Su +1 pasivo se aplica sin gastar Reacción. Si el portador puede usar Bloqueo, añade el +2 de esa Reacción cuando corresponda. Con Defensa 14 antes del escudo, la Defensa es 15 pasivamente y 17 con ese Bloqueo válido. |
+| Un aliado cercano es atacado de forma perceptible. | Un personaje con Intercepción puede interponerse por una trayectoria válida utilizando el desplazamiento mínimo que permita su Movimiento disponible. Pasa a ser el objetivo, sin +2 Defensa automático. No intercepta un área ni atraviesa obstáculos por el mero hecho de poseer la Técnica. |
+| Un rival entra voluntariamente en el alcance de una lanza preparada mediante un desplazamiento directo hacia su usuario. | Si éste posee Recibir Carga y conserva su Reacción, resuelve un ataque válido con la lanza antes de concluir la aproximación. Usa daño normal: impactar no detiene automáticamente al rival. Una retirada o un desplazamiento impuesto no satisfacen por sí solos ese disparador. |
+| Una arquera con Tirador Preparado identifica el disparador que declaró al Preparar un disparo. | Si ya empleó la Acción para prepararlo y conserva la Reacción, puede disparar con ella, comprobando línea, alcance, munición y requisitos. Si gastó la Reacción antes, no puede aprovechar la preparación con un recurso inexistente. |
+
+#### Respuestas mágicas, tecnológicas y vinculadas
+
+**Barrera Cinética.** Una lanzadora con Defensa 15, 9 Maná y la Reacción disponible puede emplear este hechizo conocido y válido contra un ataque declarado: consume su Reacción y 3 Maná, queda con 6 Maná y obtiene Defensa 17 exclusivamente contra ese ataque. Una tirada de ataque total 16 falla contra esa Defensa; una de 17 impacta. El +2 no se guarda para el siguiente ataque.
+
+**Escudo de campo.** Un usuario con el dispositivo operativo, conectado a un Acumulador estándar con 8 E y Caudal suficiente, puede gastar su Reacción y 2 E ante un ataque perceptible. Le quedan 6 E y obtiene +2 Defensa contra ese ataque. No puede pagar Maná en lugar de Energía ni combinar ese bono con Barrera Cinética equivalente. Consultá CRAFT-09 para los requisitos energéticos y tecnológicos.
+
+**Contramagia.** Si un hechicero posee la Técnica y existe compatibilidad mágica con un lanzamiento válido ya comprometido, puede emplear su Reacción antes de la resolución del efecto. El Director adjudica la interferencia según las reglas y la situación. No se presume una cancelación garantizada, una fórmula universal de tirada ni una devolución del Maná que gastó el lanzador.
+
+**Acción Vinculada.** El propietario de un Familiar puede consumir normalmente su propia Reacción para una intervención táctica significativa coordinada, dentro de los límites del vínculo. Coordinación Reactiva requiere Vínculo III y la Técnica adquirida; permite establecer un disparador simple y observable para una respuesta válida. No añade otra Reacción ni convierte una orden persistente en ataques gratuitos.
+
+#### Elegir entre varias respuestas
+
+Una exploradora con una sola Reacción disponible percibe un ataque cuerpo a cuerpo que satisface los requisitos de Parada y Barrera Cinética. Puede elegir una de las respuestas habilitadas; no utilizar las dos con esa misma Reacción. Si decide emplearla, pierde la posibilidad de utilizarla después para una Acción Vinculada u otro disparador antes del inicio de su siguiente turno propio.
+
+Las decisiones deben registrarse cuando se resuelven. Una respuesta reactiva no abre por sí sola otra respuesta ofensiva reactiva salvo regla expresa. Contraataque es una secuencia particular dentro de la misma Reacción de Parada, no una Reacción adicional: el apartado siguiente desarrolla su condición exacta.
+
+- Verificación: lectura íntegra por commit coincide con texto preparado; sustitución inversa reproduce íntegro Maestro previo. Blob previo 033302b287737e673459b84d3c1c9ac99aa157d2; nuevo 27bee5fb093f051660248bff1ce59ed6ec8bbc6e; commit 314cbf033c65d6c4d39cc25ec8b8e06775047b6f. Sin cambios de canon, equilibrio, Foundry, anexos ni PDF/DOCX.
+- Estado: RJ-056 cerrada; I.8 abierto. Próxima unidad RJ-057: «Parada y Contraataque», hasta antes de «Guardia». Balance y maquetación definitiva pendientes.
