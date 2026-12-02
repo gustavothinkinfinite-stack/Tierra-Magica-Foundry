@@ -15965,7 +15965,7 @@ El precio, el acceso y la fabricación constituyen un sistema conectado, pero no
 
 ### Regla mecánica vigente
 
-Los **12 paquetes raciales jugables v0.3** están definidos de forma completa en **3. Creación de personaje > Paso 1 — Concepto, Ascendencia, Origen y Trasfondo**. Esa es la sección operativa para crear un PJ y contiene, para cada pueblo, un resumen de trasfondo seguido de sus reglas.
+Las **12 familias de ascendencias jugables v0.3**, con **17 opciones de Ascendencia registrables** según las variantes mecánicas de cada familia, están definidas de forma completa en **3. Creación de personaje > Paso 1 — Concepto, Ascendencia, Origen y Trasfondo**. Esa es la sección operativa para crear un PJ y contiene, para cada pueblo, un resumen de trasfondo seguido de sus reglas.
 
 Los paquetes raciales se equilibran aparte de los **25 PD** y los **3 PR generales**. Representan anatomía, fisiología, sentidos, movimiento, adaptaciones y relaciones sobrenaturales innatas. No conceden rangos gratuitos de Habilidad ni aumentos generales de Atributo salvo que una regla futura lo diga expresamente.
 
@@ -15979,7 +15979,7 @@ La cultura explica educación, costumbres, instituciones, idioma, valores, tradi
 
 ### Diversidad interna
 
-Ninguno de los doce pueblos jugables constituye una cultura única. Las grandes ciudades de Tierra Mágica son diversas, las fronteras cambiaron muchas veces y familias enteras han migrado siguiendo guerras, rutas, minas, oportunidades, persecuciones o alianzas.
+Ninguna de las doce familias de ascendencias jugables constituye una cultura única. Las grandes ciudades de Tierra Mágica son diversas, las fronteras cambiaron muchas veces y familias enteras han migrado siguiendo guerras, rutas, minas, oportunidades, persecuciones o alianzas.
 
 Las variantes internas —como Altos Elfos, Silvanos y Oscuros; Enanos de Montaña, Profundos, de Forja y Errantes; Goblins, Hobgoblins y Bugbears; linajes Terios; o las distintas ramas Feéricas— describen historias, anatomías o culturas concretas. Sólo modifican reglas cuando el paquete racial lo indica expresamente.
 
