@@ -6630,6 +6630,51 @@ Parada y Contraataque forman una secuencia concreta:
 
 Si el ataque enemigo ya fallaba contra la Defensa original, Parada puede haberse gastado, pero no habilita Contraataque por haber “convertido” el resultado.
 
+
+#### Diferenciar una Parada utilizada de una Parada exitosa
+
+Parada es una Técnica Básica de 2 PD que requiere un arma apropiada, una Habilidad marcial Entrenada y una Reacción disponible ante un ataque cuerpo a cuerpo parable. Contraataque es una Técnica Avanzada de 3 PD que exige poseer Parada. Consultá el capítulo 13 para sus requisitos de adquisición.
+
+Antes de resolver la tirada enemiga, registrá la Defensa aplicable sin Parada y el valor con Parada. La primera incluye los demás modificadores válidos para ese ataque, no necesariamente la Defensa ordinaria que figura en la ficha. No se realiza una tirada adicional de Parada: se modifica la Defensa contra el ataque declarado.
+
+| Total del ataque enemigo | ¿Alcanzaba Defensa 14 sin Parada? | ¿Alcanza Defensa 16 con Parada ordinaria? | ¿Habilita Contraataque si se posee? |
+|---:|---|---|---|
+| 13 | No | No | No; ya fallaba. |
+| 14 | Sí | No | Sí. |
+| 15 | Sí | No | Sí. |
+| 16 | Sí | Sí | No; impacta. |
+| 17 | Sí | Sí | No; impacta. |
+
+El atacante impacta cuando iguala o supera la Defensa. El caso que habilita Contraataque es exactamente aquel en que el total alcanza la Defensa sin Parada pero queda por debajo de la Defensa con Parada. El +2 de la Técnica ordinaria sólo afecta esa resolución.
+
+**Excepción de equipo.** CRAFT-04 define Equilibrada para Parada, una modificación para armas válidas que sustituye el bono de +2 por +3 cuando se usa Parada con esa arma. Con Defensa original 14, la Defensa modificada es 17: los totales 14, 15 y 16 pueden convertirse en fallos por esa Parada; 17 impacta. No se suma +2 y +3, ni se obtiene Parada o Contraataque automáticamente al comprar el arma. Se aplica el mismo criterio de conversión con el bono realmente autorizado.
+
+#### Resolver el Contraataque
+
+Imaginá una combatiente con Defensa 14, FUE 2, Armas Marciales Entrenada (+2), espada larga preparada y ambas Técnicas. Un ataque cuerpo a cuerpo válido alcanza un total de 15. Ella había declarado Parada antes de resolverlo, elevando su Defensa a 16. El ataque falla gracias a Parada y se habilita su Contraataque inmediato.
+
+Supongamos que el atacante está al alcance de la espada, tiene Defensa 13 y Protección 1, sin otras modificaciones ni mitigaciones aplicables. La combatiente puede contraatacar dentro de la misma Reacción:
+
+| Suma de los dados del Contraataque | Total con FUE 2 y Habilidad +2 | Resultado |
+|---:|---:|---|
+| 8 | 12 | Fallo. |
+| 9 | 13 | Impacto. |
+| 11 | 15 | Impacto. |
+
+En las alternativas de impacto, si utiliza el perfil ordinario de espada larga con Daño base 5, FUE 2 y Penetración 0, el daño tras Protección es 5 + 2 - 1 = 6. No se utiliza el total del ataque enemigo como tirada del Contraataque ni se obtiene daño automático por haber logrado Parada.
+
+Si no dispone de un ataque válido por alcance, posición, arma u otra restricción, la Parada exitosa no le otorga un desplazamiento ni elimina esos requisitos. Si decide no contraatacar o su Contraataque falla, la Reacción sigue gastada. No puede guardar ese Contraataque para otro momento.
+
+#### Evitar errores durante la partida
+
+- Si el ataque habría fallado igualmente, no hay Contraataque aunque se haya gastado Parada; no se devuelve la Reacción.
+- Si el ataque impacta pese a Parada pero la Protección reduce su daño a 0, no se considera convertido en fallo.
+- Hazañas y Pifias se interpretan conforme al capítulo 2 sin invertir por sí solas el éxito o fallo. No sustituyen el requisito de conversión.
+- Un ataque reactivo no inicia otra respuesta ofensiva reactiva salvo regla expresa. Contraataque tampoco concede una Acción o Reacción nueva.
+- Una vez resuelta la secuencia, la Defensa frente a otros ataques vuelve a utilizar sus modificadores aplicables, sin conservar el bono de Parada. La Reacción ordinaria se recupera al inicio del siguiente turno propio.
+
+Esta distinción permite decidir si conviene reservar la Reacción para una amenaza posterior, utilizar Parada como protección o aprovechar una oportunidad de Contraataque cuando realmente se presenta.
+
 ### Guardia
 
 Guardia es una opción universal y no requiere Técnica.
