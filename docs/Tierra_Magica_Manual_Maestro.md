@@ -9915,25 +9915,25 @@ Registrá las dosis disponibles, sus condiciones de preservación y las Saturaci
 
 ## 17. Ingeniería arcano-industrial
 
-Las máquinas no usan Maná personal por defecto. Un acumulador se define por **Energía**, **Caudal** máximo por activación y **Estabilidad**. Un dispositivo define su **Consumo**. Para activarlo debe cumplirse Consumo <= Energía disponible y Consumo <= Caudal; la activación reduce Energía, no Maná.
+La ingeniería arcano-industrial permite utilizar máquinas alimentadas por acumuladores sin recurrir, por defecto, al Maná personal. Cada acumulador se define por su **Energía**, el **Caudal** máximo por activación y su **Estabilidad**. Cada dispositivo indica su **Consumo**. Para activarlo, el Consumo no debe superar ni la Energía disponible ni el Caudal. La activación consume Energía, no Maná.
 
-**CRAFT-09 — Ingeniería y dispositivos** define Estabilidad como la Energía máxima que un acumulador puede recibir de forma segura por intervalo de carga de 10 minutos y completa las recetas, costes, recarga y módulos.
+La Estabilidad es la Energía máxima que un acumulador puede recibir de forma segura durante un intervalo de carga de 10 minutos. Las recetas, costes, mecanismos de recarga y módulos se desarrollan en «Ingeniería y dispositivos» (capítulo 18).
 
-Acumuladores portátiles de referencia: celda menor **4 E / C2 / Est1**; acumulador estándar **8/3/2**; núcleo pesado **16/5/4**. Transferir Energía nunca crea Energía y conectar acumuladores no suma automáticamente Caudal sin infraestructura diseñada para ello.
+Los acumuladores portátiles de referencia son la Celda menor (**4 E / Caudal 2 / Estabilidad 1**), el Acumulador estándar (**8 E / Caudal 3 / Estabilidad 2**) y el Núcleo pesado (**16 E / Caudal 5 / Estabilidad 4**). Transferir Energía nunca crea Energía y conectar acumuladores no suma automáticamente Caudal sin infraestructura diseñada para ello.
 
-Estados de avería: **Operativo -> Dañado -> Deshabilitado**.
+Estados de avería: **Operativo → Dañado → Deshabilitado**.
 
 ### Sobrecarga Controlada
 
-Sólo una construcción compatible puede intentarla. Se realiza **INT + Ingeniería contra DF 16**. Deben existir Energía suficiente y una activación válida. Con éxito, esa activación dispone de Caudal efectivo +1, ejecuta su efecto, consume la Energía correspondiente y el dispositivo queda Dañado. Con fallo no se activa y queda Deshabilitado. Una Pifia puede añadir una consecuencia energética contextual. La Sobrecarga nunca crea Energía.
+Sólo una construcción compatible y Operativa puede intentar una Sobrecarga Controlada. La activación debe ser válida salvo por un déficit de exactamente 1 de Caudal, y debe haber Energía suficiente. Resolvé una prueba de **2d10 + INT + Ingeniería contra DF 16**. Con éxito, esa activación dispone de Caudal efectivo +1, ejecuta su efecto, consume la Energía correspondiente y el dispositivo queda Dañado. Con fallo no se activa y queda Deshabilitado. Una Pifia puede añadir una consecuencia energética contextual. La Sobrecarga nunca crea Energía.
 
 Dispositivos de referencia incluyen lámparas arcanas, herramientas motorizadas, visor espectral, estabilizador de tiro, cámara de penetración (Consumo/Caudal 2, Pen +2 cuando corresponda), propulsor de impacto (Consumo 2, +2 daño o empuje 1 según diseño), prótesis motorizadas, escudo de campo (Caudal 2, Consumo 2, Reacción +2 Defensa sin acumular con Barrera Cinética equivalente), arnés de carga y autómatas auxiliares. Un autómata auxiliar no concede automáticamente una Acción extra al usuario.
 
 Ingeniería diseña, construye y repara mecanismos; Arcana comprende fenómenos mágicos; Canalización dirige activamente magia personal cuando corresponda. Una Habilidad no reemplaza universalmente a las otras.
 
-#### Energía, activaciones y fallos
+### Energía, activaciones y fallos
 
-Registrá por separado el dispositivo, su fuente activa, Energía actual/máxima, Caudal, Estabilidad y estado. La posibilidad de activar un mecanismo depende tanto de su capacidad de entregar Energía en esa activación como de su reserva restante. Consultá las fichas de CRAFT-09 (capítulo 18) para su compatibilidad, Activación, Consumo y condiciones.
+Registrá por separado el dispositivo, su fuente activa, Energía actual/máxima, Caudal, Estabilidad y estado. La posibilidad de activar un mecanismo depende tanto de su capacidad de entregar Energía en esa activación como de su reserva restante. Consultá las fichas de «Ingeniería y dispositivos» (capítulo 18) para su compatibilidad, Activación, Consumo y condiciones.
 
 | Fuente disponible | Consumo de la activación | Resultado ordinario |
 |---|---:|---|
@@ -9948,13 +9948,13 @@ Una activación ordinaria válida compromete su Energía aunque falle una prueba
 
 **Uso combinado.** Un rifle temprano con Pen 3, Cámara de penetración y Acumulador estándar lleno puede gastar 2 E antes del disparo para alcanzar Pen 5 conforme al perfil. Quedan 6 E aunque falle el ataque. No añade automáticamente Pen de otro efecto equivalente; las activaciones compatibles de Runas utilizan su propio Maná y los Encantamientos su propia Reserva Encantada. Ninguna de estas reservas sustituye a otra por defecto.
 
-Una prótesis, arnés o herramienta motorizada sólo aporta la función definida; un Autómata auxiliar es equipo, no otro Actor combatiente. Para una máquina inédita, módulos adicionales o automatización con capacidades nuevas corresponde un Perfil específico o CRAFT-10. Las averías y reparaciones se registran siguiendo CRAFT-02 y CRAFT-09.
+Una prótesis, arnés o herramienta motorizada sólo aporta la función definida; un Autómata auxiliar es equipo, no otro Actor combatiente. Una máquina inédita, un módulo adicional o una automatización con capacidades nuevas requieren un Perfil específico o investigación, según las reglas del capítulo 18. Las averías y reparaciones se registran siguiendo «Economía de fabricación» y «Ingeniería y dispositivos».
 
 ## 18. Proyectos, fabricación e investigación
 
-> **CRAFT-01 — VIGENTE · CERRADO.** Este capítulo contiene el motor universal de proyectos y fabricación. Las ampliaciones CRAFT-02 y posteriores cuantifican economía, recetas, calidad, materiales especiales, trampas, runas, objetos mágicos, ingeniería avanzada e investigación sin reemplazar este motor salvo revisión explícita del canon.
+Desde la forja de una espada hasta la integración de maquinaria arcano-industrial, todo proyecto exige un diseño viable, medios de trabajo y competencia. Este capítulo presenta el procedimiento común y las reglas específicas para cada familia de fabricación.
 
-### Principio general
+### Reglas generales de proyectos
 
 Los proyectos siguen el ciclo **Diseño -> Requisitos -> Trabajo -> Complicaciones -> Resultado**.
 
@@ -9966,52 +9966,52 @@ Una Habilidad no sustituye materiales, herramientas, instalaciones, tiempo, plan
 
 ### Mapa de consulta: del proyecto a la receta
 
-Este capítulo está pensado para consultarlo por problema, no para aplicar doce procedimientos a cada objeto. La receta concreta fija el resultado; el motor general resuelve sus etapas y las reglas específicas sólo intervienen cuando el proyecto necesita esa capa.
+Consultá las reglas según lo que quieras construir. La receta concreta fija el resultado; el procedimiento general resuelve sus etapas y las reglas específicas sólo intervienen cuando el proyecto necesita esa clase de trabajo.
 
 | Si querés... | Consultá | Dato que debés obtener |
 |---|---|---|
-| Comenzar, organizar o acelerar un trabajo | CRAFT-01 | Requisitos, tiempo efectivo y resolución de incertidumbre. |
-| Cotizar, comprar materiales, reparar o vender | CRAFT-02 | Costes, Valor de Insumo y estado; mercado en el capítulo 19. |
-| Fabricar arma, armadura, munición ordinaria o Kit | CRAFT-03 | Receta, competencia, instalación y tiempo. |
-| Mejorar Calidad o añadir una Modificación | CRAFT-04 | Calidad objetivo, CapM, compatibilidad y coste. |
-| Usar material especial o recursos de criaturas | CRAFT-05 | Propiedad, cobertura material, VI y suplemento aplicables. |
-| Construir una trampa o una obra | CRAFT-06 | Armazón, disparador, efecto, construcción y rearme. |
-| Preparar una Matriz, Runa o Piedra de Impronta | CRAFT-07 | CRu, Patrón, coste y activación. |
-| Crear un objeto encantado | CRAFT-08 | Patrón, soporte, Sintonización y Reserva Encantada cuando correspondan. |
-| Construir un dispositivo arcano-industrial | CRAFT-09 | Fuente, Energía, Caudal, Estabilidad, Consumo y módulos. |
-| Obtener un diseño todavía no estabilizado | CRAFT-10 | Viabilidad, investigación, Prototipo, validaciones y réplica. |
-| Usar directamente una receta compuesta | CRAFT-11 | Ficha de referencia REF, materiales, tiempo y resultado. |
-| Comprobar límites entre varios subsistemas | CRAFT-12 | Correcciones vigentes y salvaguardas de integración. |
+| Comenzar, organizar o acelerar un trabajo | «Reglas generales de proyectos» | Requisitos, tiempo efectivo y resolución de incertidumbre. |
+| Cotizar, comprar materiales, reparar o vender | «Economía de fabricación» | Costes, Valor de Insumo y estado; mercado en el capítulo 19. |
+| Fabricar arma, armadura, munición ordinaria o Kit | «Armas, armaduras y herramientas» | Receta, competencia, instalación y tiempo. |
+| Mejorar Calidad o añadir una Modificación | «Calidad y modificaciones» | Calidad objetivo, CapM, compatibilidad y coste. |
+| Usar material especial o recursos de criaturas | «Materiales especiales» | Propiedad, cobertura material, VI y suplemento aplicables. |
+| Construir una trampa o una obra | «Trampas y construcciones» | Armazón, disparador, efecto, construcción y rearme. |
+| Preparar una Matriz, Runa o Piedra de Impronta | «Runas, piedras y engarces» | CRu, Patrón, coste y activación. |
+| Crear un objeto encantado | «Objetos mágicos, encantamientos y sintonización» | Patrón, soporte, Sintonización y Reserva Encantada cuando correspondan. |
+| Construir un dispositivo arcano-industrial | «Ingeniería y dispositivos» | Fuente, Energía, Caudal, Estabilidad, Consumo y módulos. |
+| Obtener un diseño todavía no estabilizado | «Investigación, prototipos y estabilización de diseños» | Viabilidad, investigación, Prototipo, validaciones y réplica. |
+| Usar directamente una receta compuesta | Catálogo de proyectos y recetas de referencia | Ficha, materiales, tiempo y resultado. |
+| Comprobar límites entre varios subsistemas | Interacciones y límites de los proyectos | Condiciones para combinar procedimientos y efectos. |
 
-Antes de resolver un proyecto compuesto, leé las correcciones pertinentes de CRAFT-12. Las referencias de CRAFT-11 aplican los subsistemas anteriores; no constituyen una autorización para sumar beneficios equivalentes ni pagar dos veces el mismo componente.
+Antes de realizar un proyecto compuesto, consultá las interacciones pertinentes al final del capítulo. Las recetas aplican las reglas de sus componentes; no permiten sumar beneficios equivalentes ni pagar dos veces el mismo componente.
 
 #### Tres rutas de trabajo
 
-- **Receta estable:** conocés el procedimiento y reunís los requisitos esenciales. Seguís CRAFT-01 y la receta; sólo tirás si aparece una incertidumbre real.
-- **Adaptación viable:** el cambio permanece dentro de un diseño conocido. Identificá si basta el procedimiento de adaptación aplicable o si existe una incógnita que exige CRAFT-10; no uses una prueba genérica de artesanía para crear un Perfil nuevo.
-- **Investigación:** todavía no conocés de manera reproducible el procedimiento. Las preguntas, validación y réplica de estabilización de CRAFT-10 son parte del proyecto, no resultados gratuitos de una tirada de fabricación.
+- **Receta estable:** conocés el procedimiento y reunís los requisitos esenciales. Seguís «Reglas generales de proyectos» y la receta; sólo tirás si aparece una incertidumbre real.
+- **Adaptación viable:** el cambio permanece dentro de un diseño conocido. Identificá si basta el procedimiento de adaptación aplicable o si existe una incógnita que exige «Investigación, prototipos y estabilización de diseños»; no uses una prueba genérica de artesanía para crear un Perfil nuevo.
+- **Investigación:** todavía no conocés de manera reproducible el procedimiento. Las preguntas, validación y réplica de estabilización de «Investigación, prototipos y estabilización de diseños» son parte del proyecto, no resultados gratuitos de una tirada de fabricación.
 
 Para un presupuesto, distinguí el dinero líquido del VI compatible, el coste de materiales del valor comercial, y el tiempo de trabajo del calendario. No confundas poseer un Plano con poseer la competencia profesional necesaria.
 
 ### Fabricar un objeto: paso a paso
 
-Si es la primera vez que utilizas el sistema de fabricación, no necesitas memorizar todo el capítulo antes de empezar. Para fabricar un objeto, sigue este orden.
+Si es tu primer Proyecto de fabricación, utilizá el procedimiento siguiente para reunir los requisitos, resolver la elaboración y registrar el objeto obtenido.
 
-> **La idea más importante:** si conoces cómo se fabrica el objeto, tienes la competencia necesaria, los materiales, las herramientas, la instalación y el tiempo, **normalmente no haces ninguna tirada**. Fabricar bien algo que sabes fabricar es una tarea rutinaria.
+> **Fabricación rutinaria:** si conocés el procedimiento y disponés de la competencia, los materiales, las herramientas, la instalación y el tiempo necesarios, **normalmente no hacés ninguna tirada**.
 
-#### Paso 1 — Decide qué quieres fabricar
+#### Paso 1 — Decidí qué querés fabricar
 
-Elige el objeto exacto que quieres obtener.
+Elegí el objeto exacto que querés obtener.
 
 Puede ser un arma, una armadura, una herramienta, una fórmula alquímica, un dispositivo, una modificación u otro Proyecto permitido.
 
-Después busca su **receta**. La receta te dice qué necesitas y cuánto tiempo lleva. Las recetas ordinarias de armas, armaduras, escudos, munición, herramientas y Kits están en **CRAFT-03**; otros proyectos preparados para usar aparecen en **CRAFT-11** y en los CRAFT correspondientes.
+Buscá su **receta**, que indica los requisitos y la duración. Las recetas ordinarias de armas, armaduras, escudos, munición, herramientas y Kits están en «Armas, armaduras y herramientas»; las recetas compuestas y los servicios se reúnen en el «Catálogo de proyectos y recetas de referencia».
 
-No empieces calculando tiradas. Empieza por la receta.
+No calcules tiradas todavía. Empezá por la receta.
 
-#### Paso 2 — Elige la versión que quieres fabricar
+#### Paso 2 — Elegí la versión que querés fabricar
 
-Antes de reunir materiales, define qué versión del objeto quieres obtener.
+Antes de reunir materiales, definí qué versión del objeto querés obtener.
 
 Por ejemplo:
 
@@ -10022,34 +10022,34 @@ Por ejemplo:
 
 La versión elegida puede cambiar el coste, el tiempo, la competencia o la instalación necesaria.
 
-Si sólo quieres el objeto normal del catálogo, utiliza su versión **Común**.
+Si sólo querés el objeto normal del catálogo, utilizá su versión **Común**.
 
-#### Paso 3 — Comprueba si sabes hacerlo
+#### Paso 3 — Comprobá si sabés hacerlo
 
-Mira la **Disciplina Principal** de la receta y comprueba:
+Mirá la **Disciplina Principal** de la receta y comprobá:
 
 - la Habilidad necesaria;
 - el rango mínimo;
 - la Especialización requerida, si existe;
 - cualquier Disciplina Auxiliar indispensable.
 
-Si cumples esos requisitos, puedes seguir.
+Si cumplís esos requisitos, podés seguir.
 
-Si no los cumples, una tirada alta no compensa la falta de formación. Necesitas aprender, conseguir ayuda competente o utilizar otro procedimiento permitido.
+Si no los cumplís, una tirada alta no compensa la falta de formación. Necesitás aprender, conseguir ayuda competente o utilizar otro procedimiento permitido.
 
-#### Paso 4 — Comprueba si necesitas Plano, Fórmula o Diseño
+#### Paso 4 — Comprobá si necesitás Plano, Fórmula o Diseño
 
 Muchas cosas ordinarias forman parte del conocimiento normal de un oficio.
 
-Otras recetas indican que necesitas un **Plano**, **Fórmula**, **Patrón** o procedimiento estable.
+Otras recetas indican que necesitás un **Plano**, **Fórmula**, **Patrón** o procedimiento estable.
 
-Si la receta lo exige, debes poseerlo o conocer de forma estable ese diseño. Tener el Plano no reemplaza la Habilidad necesaria: te enseña qué construir, pero todavía debes saber construirlo.
+Si la receta lo exige, debés poseerlo o conocer de forma estable ese diseño. Tener el Plano no reemplaza la Habilidad necesaria: te enseña qué construir, pero todavía debés saber construirlo.
 
-#### Paso 5 — Reúne los materiales
+#### Paso 5 — Reuní los materiales
 
-Calcula el **Coste de Materiales (CM)** de la receta y reúne los materiales o componentes necesarios.
+Calculá el **Coste de Materiales (CM)** de la receta y reuní los materiales o componentes necesarios.
 
-Cuando una receta no tenga un coste propio, la regla general de CRAFT-02 utiliza normalmente:
+Cuando una receta no tenga un coste propio, se aplica la regla general de «Economía de fabricación»:
 
 **CM = 50% del Valor de Referencia (VR), redondeado hacia arriba al cobre.**
 
@@ -10057,43 +10057,43 @@ El CM representa los materiales ordinarios consumidos durante la fabricación. C
 
 Pagar el CM no hace aparecer materiales de la nada: debe existir acceso real a ellos.
 
-#### Paso 6 — Consigue herramientas e instalación
+#### Paso 6 — Conseguí herramientas e instalación
 
-Comprueba qué **herramientas** y qué **instalación mínima** exige la receta.
+Comprobá qué **herramientas** y qué **instalación mínima** exige la receta.
 
-Puedes utilizar recursos propios, prestados o alquilados.
+Podés utilizar recursos propios, prestados o alquilados.
 
-Una forja, laboratorio, taller o instalación necesaria no se reemplaza automáticamente con una tirada. Si falta algo esencial, primero debes conseguirlo.
+Una forja, laboratorio, taller o instalación necesaria no se reemplaza automáticamente con una tirada. Si falta algo esencial, primero debés conseguirlo.
 
-#### Paso 7 — Calcula cuánto tiempo necesitas
+#### Paso 7 — Calculá cuánto tiempo necesitás
 
 La receta indica el **tiempo base de trabajo efectivo**.
 
 Una **Jornada de Trabajo** equivale aproximadamente a 8 horas de trabajo productivo.
 
-Aplica después cualquier cambio obligatorio por Calidad, material especial, escala u otra regla de la receta.
+Aplicá después cualquier cambio obligatorio por Calidad, material especial, escala u otra regla de la receta.
 
-No necesitas realizar una tirada por cada hora o por cada jornada. El tiempo simplemente se invierte en hacer el trabajo.
+No necesitás realizar una tirada por cada hora o por cada jornada. El tiempo se invierte en el trabajo.
 
-#### Paso 8 — Decide si hace falta tirar
+#### Paso 8 — Decidí si hace falta tirar
 
-Hazte una sola pregunta:
+Hacete una sola pregunta:
 
 **¿Estoy fabricando normalmente, con todo lo necesario y sin una complicación especial?**
 
-Si la respuesta es **sí**, no tiras. Inviertes los materiales y el tiempo y completas el objeto.
+Si la respuesta es **sí**, no tirás. Invertís los materiales y el tiempo y completás el objeto.
 
 Sólo aparece una prueba cuando existe una incertidumbre real, por ejemplo:
 
 - estás acelerando el trabajo;
-- trabajas bajo presión o peligro;
-- improvisas;
-- utilizas medios peores de los requeridos pero todavía viables;
-- adaptas un diseño;
-- trabajas con un material inestable;
-- reparas un daño extraño;
-- construyes un prototipo;
-- realizas una etapa experimental.
+- trabajás bajo presión o peligro;
+- improvisás;
+- utilizás medios peores de los requeridos pero todavía viables;
+- adaptás un diseño;
+- trabajás con un material inestable;
+- reparás un daño extraño;
+- construís un prototipo;
+- realizás una etapa experimental.
 
 Cuando exista una prueba, se resuelve con el motor normal:
 
@@ -10101,11 +10101,11 @@ Cuando exista una prueba, se resuelve con el motor normal:
 
 No se repite la misma tirada una y otra vez hasta obtener un buen resultado.
 
-#### Paso 9 — Termina y registra el objeto
+#### Paso 9 — Terminá y registrá el objeto
 
-Cuando completas el tiempo requerido y resuelves cualquier incertidumbre pendiente, obtienes exactamente el objeto definido por la receta y por las opciones que pagaste.
+Cuando completás el tiempo requerido y resolvés cualquier incertidumbre pendiente, obtenés exactamente el objeto definido por la receta y por las opciones que pagaste.
 
-Anota sus datos importantes:
+Anotá sus datos importantes:
 
 - objeto;
 - Calidad;
@@ -10135,9 +10135,7 @@ No hay peligro, improvisación, aceleración ni otra incertidumbre.
 
 **Resultado:** no realiza ninguna tirada. Consume los materiales, trabaja durante 2 Jornadas y obtiene una **Espada larga Común**.
 
-Eso es el funcionamiento normal del sistema de fabricación.
-
-> **Resumen rápido:** elige la receta → comprueba competencia y diseño → reúne materiales → consigue herramientas e instalación → invierte el tiempo → tira sólo si existe una complicación real → registra el objeto terminado.
+> **Resumen rápido:** elegí la receta → comprobá competencia y diseño → reuní materiales → conseguí herramientas e instalación → invertí el tiempo → tirá sólo si existe una complicación real → registrá el objeto terminado.
 
 ### Registro mínimo de un Proyecto
 
@@ -10157,7 +10155,7 @@ Cuando un trabajo necesita seguimiento mecánico, su entrada debe indicar como m
 - **Riesgo y DF**, únicamente si alguna fase contiene incertidumbre significativa.
 - **Resultado mecánico exacto** del objeto o modificación.
 
-Los catálogos posteriores pueden añadir campos, pero no omitir silenciosamente un requisito que sea esencial.
+Una receta específica puede requerir campos adicionales, pero siempre deben registrarse los requisitos esenciales.
 
 ### Complejidad y competencia
 
@@ -10254,7 +10252,7 @@ Cuando una entrada indique **Plano requerido**, debe cumplirse una de estas cond
 - conoce de forma estable ese diseño por aprendizaje previo expresamente reconocido;
 - documenta mediante una fase válida de Diseño un procedimiento que **ya conoce de forma estable** y que sólo necesitaba formalizar.
 
-Una fase genérica de Diseño **no descubre tecnología desconocida, no reconstruye un objeto ajeno y no estabiliza una innovación**. Si el procedimiento no es ya conocimiento estable del personaje —por ser nuevo, incompleto, protegido, experimental o derivado de ingeniería inversa— debe utilizar **CRAFT-10** hasta producir el Plano/Fórmula/Patrón estable correspondiente.
+Una fase genérica de Diseño **no descubre tecnología desconocida, no reconstruye un objeto ajeno y no estabiliza una innovación**. Si el procedimiento no es ya conocimiento estable del personaje —por ser nuevo, incompleto, protegido, experimental o derivado de ingeniería inversa— debe utilizar **«Investigación, prototipos y estabilización de diseños»** hasta producir el Plano/Fórmula/Patrón estable correspondiente.
 
 Poseer un Plano no concede el rango de Habilidad, Especialización, materiales, herramientas ni instalaciones exigidos.
 
@@ -10328,7 +10326,7 @@ Cuando una improvisación o adaptación tenga incertidumbre:
 - se realiza una única prueba para esa incertidumbre o una etapa separada si tiene consecuencias propias;
 - el éxito produce exactamente el resultado declarado, no mejoras no solicitadas.
 
-Si la adaptación pretende **crear una propiedad mecánica que no existe ya en un Perfil/receta estable compatible**, deja de ser una adaptación rutinaria y entra en **CRAFT-10** como Combinación, Innovación o Frontera según corresponda.
+Si la adaptación pretende **crear una propiedad mecánica que no existe ya en un Perfil/receta estable compatible**, deja de ser una adaptación rutinaria y entra en **«Investigación, prototipos y estabilización de diseños»** como Combinación, Innovación o Frontera según corresponda.
 
 Una tirada alta no permite añadir una segunda propiedad, aumentar daño, Protección, Caudal, capacidad rúnica u otro parámetro que el proyecto no haya pagado o habilitado por sus reglas específicas.
 
@@ -10367,9 +10365,9 @@ Las etapas válidamente completadas se conservan. Un fallo posterior sólo las i
 
 ### Calidad y propiedades
 
-La Calidad vigente continúa siendo **Defectuosa / Común / Superior / Excepcional**.
+La escala de Calidad es **Defectuosa / Común / Superior / Excepcional**.
 
-CRAFT-01 establece estas salvaguardas:
+La Calidad y las propiedades se rigen por estas reglas:
 
 - la Calidad objetivo debe declararse y cumplir los requisitos que defina su subsistema;
 - un margen alto o una Hazaña no elevan gratuitamente la Calidad;
@@ -10377,7 +10375,7 @@ CRAFT-01 establece estas salvaguardas:
 - una propiedad especial debe proceder de diseño, material, modificación, runa, encantamiento, dispositivo u otra fuente mecánica identificable;
 - reparar un objeto restaura lo que ya posee; no añade una mejora gratuita.
 
-La cuantificación completa de Calidad y modificaciones está definida en **CRAFT-04 — Calidad y modificaciones**, dentro de este capítulo.
+La cuantificación completa de Calidad y modificaciones está definida en «Calidad y modificaciones», dentro de este capítulo.
 
 ### Proyectos dentro de combate
 
@@ -10401,28 +10399,11 @@ La Viabilidad puede ser:
 
 Una tirada alta no atraviesa una imposibilidad establecida.
 
-Un prototipo no se convierte automáticamente en Plano estable por funcionar una vez. **CRAFT-10 — Investigación, prototipos y estabilización de diseños** define las Preguntas, Prototipo, Validación, Réplica y estabilización.
+Un prototipo no se convierte automáticamente en Plano estable por funcionar una vez. «Investigación, prototipos y estabilización de diseños» define las Preguntas, Prototipo, Validación, Réplica y estabilización.
 
-### Límites de CRAFT-01
+### Economía de fabricación
 
-CRAFT-01 fija el motor de resolución, pero deliberadamente **no fija todavía**:
-
-- porcentajes monetarios y cantidades de materiales;
-- recuperación y reciclaje;
-- beneficios de venta o producción comercial;
-- recetas concretas de armas, armaduras y herramientas;
-- propiedades de Calidad;
-- catálogo de materiales especiales;
-- construcción detallada de trampas (definida posteriormente en CRAFT-06);
-- runas y Piedras de Impronta (definidas en CRAFT-07) y encantamientos (reservados a CRAFT-08);
-- límites de sintonización;
-- investigación avanzada (definida posteriormente en CRAFT-10).
-
-Esos elementos deben utilizar este motor y se cierran en CRAFT-02 y posteriores.
-
-### CRAFT-02 — Economía de fabricación
-
-> **VIGENTE · CERRADO.** CRAFT-02 fija la economía universal de fabricación ordinaria: valor de referencia, coste material, valor de insumos, trabajo profesional, acceso a instalaciones, reparación, desmantelamiento, recuperación, lotes, venta y encargos. Las recetas concretas y las ampliaciones de Calidad, materiales especiales, runas, objetos mágicos e ingeniería pueden reemplazar un valor universal sólo cuando lo indiquen expresamente.
+El coste de un Proyecto comprende los materiales, el trabajo y los medios necesarios para obtener un resultado. Estas reglas establecen el valor de referencia, el coste material, el valor de insumos, los servicios profesionales, las instalaciones y la economía de reparación, desmantelamiento, venta y encargos. Una receta específica puede reemplazar un valor general sólo cuando lo indique expresamente.
 
 #### Valor de Referencia y Coste de Materiales
 
@@ -10461,13 +10442,13 @@ Los materiales obtenidos como botín, extracción, recompensa, compra o recupera
 
 Un Lote compatible reduce el CM pendiente **uno por uno según su VI**. El VI representa cuánto coste de materiales puede sustituir en un proyecto compatible; no es dinero y no puede gastarse en otra cosa.
 
-Un material incompatible no se convierte en compatible por poseer suficiente valor monetario. **CRAFT-05** define materiales especiales, afinidades y propiedades sin cambiar esta regla económica.
+Un material incompatible no se convierte en compatible por poseer suficiente valor monetario. **«Materiales especiales»** define materiales especiales, afinidades y propiedades sin cambiar esta regla económica.
 
 Si un Lote de Materiales se vende como mercancía, se trata como un bien físico y utiliza las reglas normales de venta sobre su propio valor comercial. Su VI no se convierte automáticamente en efectivo.
 
 #### Trabajo profesional
 
-CRAFT-02 usa una tabla de **tarifa de proyecto** para valorar trabajo contratado o remuneración por un encargo. No representa un salario universal para toda Edria ni fija niveles de vida; es una referencia mecánica para servicios de fabricación.
+«Economía de fabricación» usa una tabla de **tarifa de proyecto** para valorar trabajo contratado o remuneración por un encargo. No representa un salario universal para toda Edria ni fija niveles de vida; es una referencia mecánica para servicios de fabricación.
 
 | Nivel de servicio | Tarifa por Jornada de Trabajo de 8 h |
 |---|---:|
@@ -10484,7 +10465,7 @@ La tarifa se prorratea por el tiempo de trabajo efectivo y se redondea una sola 
 
 Un mismo período de trabajo no se cobra dos veces porque una persona cubra dos Habilidades. Cuando el proyecto exige especialistas distintos trabajando horas diferentes, se contabilizan sus horas reales por separado.
 
-La Ayuda de trabajo de CRAFT-01 puede reducir duración, pero un colaborador contratado debe ser pagado por sus horas efectivas. La Ayuda técnica no convierte a un ayudante en trabajo gratuito.
+La Ayuda de trabajo de «Reglas generales de proyectos» puede reducir duración, pero un colaborador contratado debe ser pagado por sus horas efectivas. La Ayuda técnica no convierte a un ayudante en trabajo gratuito.
 
 #### Acceso a instalaciones
 
@@ -10543,7 +10524,7 @@ Cuando un objeto ordinario terminado ya está disponible en mercado y una cotiza
 
 #### Venta de objetos y estado
 
-El **Valor Aplicable (VA)** para vender un objeto parte de su VR y de su estado físico. Para objetos Superior/Excepcional, CRAFT-04 reemplaza esta base por el **VRQ** correspondiente.
+El **Valor Aplicable (VA)** para vender un objeto parte de su VR y de su estado físico. Para objetos Superior/Excepcional, «Calidad y modificaciones» reemplaza esta base por el **VRQ** correspondiente.
 
 | Estado | VA respecto del VR |
 |---|---:|
@@ -10555,7 +10536,7 @@ El **Valor Aplicable (VA)** para vender un objeto parte de su VR y de su estado 
 
 El VA se redondea hacia abajo al cobre.
 
-Una pieza sin un estado mecánico de daño se considera Operativa mientras ninguna consecuencia establezca lo contrario. CRAFT-02 **no introduce puntos de durabilidad ni desgaste periódico universal**.
+Una pieza sin un estado mecánico de daño se considera Operativa mientras ninguna consecuencia establezca lo contrario. «Economía de fabricación» **no introduce puntos de durabilidad ni desgaste periódico universal**.
 
 Sobre el VA:
 
@@ -10613,13 +10594,13 @@ La recuperación genérica máxima es:
 | Arruinado recuperable | 5% |
 | Destruido | 0% salvo componentes identificables supervivientes |
 
-El VI recuperado se redondea hacia abajo al cobre. El tiempo ordinario de desmantelamiento es **25% del tiempo base de fabricación**, con un mínimo de 10 minutos, salvo receta específica. La Calidad no multiplica esta recuperación genérica: CRAFT-04 mantiene como base el VR Común.
+El VI recuperado se redondea hacia abajo al cobre. El tiempo ordinario de desmantelamiento es **25% del tiempo base de fabricación**, con un mínimo de 10 minutos, salvo receta específica. La Calidad no multiplica esta recuperación genérica: «Calidad y modificaciones» mantiene como base el VR Común.
 
 La recuperación produce **materiales**, no monedas. Desmantelar un objeto intacto y vender después los materiales no debe ser una forma mejor de obtener efectivo que vender el objeto intacto.
 
 Un componente especial explícitamente desmontable e intacto puede recuperarse como componente. En ese caso su valor se excluye de la base utilizada para calcular recuperación genérica, evitando recuperarlo dos veces.
 
-Si se intenta desmantelar bajo presión, sin herramienta adecuada o tratando de preservar un componente especialmente delicado, se aplica CRAFT-01 y sólo se tira cuando existe incertidumbre significativa.
+Si se intenta desmantelar bajo presión, sin herramienta adecuada o tratando de preservar un componente especialmente delicado, se aplica «Reglas generales de proyectos» y sólo se tira cuando existe incertidumbre significativa.
 
 #### Materiales perdidos por complicaciones
 
@@ -10650,7 +10631,7 @@ La producción industrial puede mejorar productividad, pero debe hacerlo mediant
 
 #### Salvaguardas económicas
 
-CRAFT-02 establece las siguientes restricciones universales:
+«Economía de fabricación» establece las siguientes restricciones universales:
 
 - PD y PR nunca se convierten directamente en materiales, moneda o valor de reventa.
 - Un Plano no crea materiales ni mercado.
@@ -10663,7 +10644,7 @@ CRAFT-02 establece las siguientes restricciones universales:
 - No se puede dividir artificialmente un proyecto, lote, material o Encargo para beneficiarse repetidamente de redondeos o tarifas mínimas.
 - Precio, Disponibilidad y acceso legal/social siguen siendo controles separados.
 
-#### Ejemplos económicos de control
+#### Ejemplos de economía
 
 **Espada larga ordinaria.** VR 2 o = 200 c. CM 1 o = 100 c. Una venta rápida intacta produce 50 c; una venta directa ordinaria ronda 100 c. Fabricarla sin Encargo no produce margen automático. Si el artesano la quiere para sí mismo y posee medios de trabajo, ahorra aproximadamente 1 o a cambio de competencia y tiempo.
 
@@ -10675,30 +10656,15 @@ CRAFT-02 establece las siguientes restricciones universales:
 
 **Botín dañado.** Un objeto Dañado puede venderse rápido por 25% de su VA o desmontarse para obtener hasta 15% del VR como VI. Repararlo antes de venderlo puede ser rentable si existen materiales, tiempo y comprador; esa diferencia remunera una actividad real de restauración y no es un bucle sin coste.
 
-#### Límites de CRAFT-02
+### Armas, armaduras y herramientas
 
-CRAFT-02 no fija todavía:
-
-- la Complejidad y tiempo exactos de cada arma, armadura y herramienta;
-- recetas individuales;
-- propiedades y costes de Calidad;
-- materiales especiales concretos;
-- trampas;
-- runas y Piedras de Impronta (definidas en CRAFT-07), encantamientos y sintonización;
-- dispositivos específicos adicionales;
-- investigación e invención.
-
-Esos elementos comienzan en **CRAFT-03 — Armas, armaduras y herramientas** y deben respetar este marco económico.
-
-### CRAFT-03 — Armas, armaduras y herramientas
-
-> **VIGENTE · CERRADO.** CRAFT-03 convierte el catálogo material ordinario vigente en recetas fabricables mediante CRAFT-01 y CRAFT-02. Salvo indicación expresa, todas las recetas producen una pieza **Común**, con materiales ordinarios y exactamente las estadísticas ya definidas en el capítulo 9; fabricar no altera Daño, Penetración, Protección, Defensa, Recarga ni propiedades.
+Estas recetas permiten fabricar el equipo ordinario del capítulo 9 mediante las reglas generales de proyectos y de economía. Salvo indicación expresa, cada receta produce una pieza Común, con materiales ordinarios y las estadísticas de su perfil: fabricarla no modifica Daño, Penetración, Protección, Defensa, Recarga ni propiedades.
 
 #### Convenciones de receta
 
-Las tablas de CRAFT-03 usan estas abreviaturas:
+Las tablas de «Armas, armaduras y herramientas» usan estas abreviaturas:
 
-- **Comp.**: Complejidad de CRAFT-01.
+- **Comp.**: Complejidad de «Reglas generales de proyectos».
 - **Principal**: Habilidad y Especialización que gobiernan la fabricación.
 - **Aux.**: competencia auxiliar mínima cuando sea esencial.
 - **Inst.**: instalación mínima.
@@ -10706,11 +10672,11 @@ Las tablas de CRAFT-03 usan estas abreviaturas:
   - **Oficio**: diseño profesional ordinario; quien cumple la competencia puede conocerlo como parte del oficio y no necesita portar un plano físico;
   - **Estable**: requiere Plano estable, aprendizaje equivalente registrado o una fase previa de Diseño válida.
 - **Tiempo**: trabajo efectivo de una unidad o Unidad Comercial.
-- **CM**: se obtiene por CRAFT-02, normalmente 50% del VR.
+- **CM**: se obtiene por «Economía de fabricación», normalmente 50% del VR.
 
 Una receta asume materiales preparados para trabajar —madera estacionada, metal utilizable, cuero curtido, vidrio adecuado, etc.—. Obtener, refinar o estabilizar la materia prima puede constituir otro Proyecto y no está incluido en el tiempo de ensamblado.
 
-La fabricación ordinaria de estas recetas es rutinaria y **no requiere tirada** si se cumplen todos los requisitos. Calidad Superior/Excepcional, materiales especiales, modificaciones, runas o encantamientos se resuelven en sus propios CRAFT posteriores.
+La fabricación ordinaria de estas recetas es rutinaria y **no requiere tirada** si se cumplen todos los requisitos. La Calidad Superior o Excepcional, los materiales especiales, las Modificaciones, las Runas y los Encantamientos se rigen por sus respectivos apartados.
 
 #### Ajuste y talla
 
@@ -10720,9 +10686,9 @@ La regla de **Adaptación menor +25% / Adaptación mayor +50%** sigue aplicándo
 
 - se modifica un objeto ya terminado para otro usuario;
 - la anatomía, Escala o estructura exige cambios no incluidos en el patrón ordinario;
-- se transforma significativamente la configuración física sin crear todavía una modificación de rendimiento de CRAFT-04.
+- se transforma significativamente la configuración física sin crear todavía una modificación de rendimiento de «Calidad y modificaciones».
 
-Para una Adaptación realizada como Proyecto, el recargo canónico se trata como **VR del servicio**; CRAFT-02 determina sus materiales y trabajo. Como referencia, una Adaptación menor consume 25% del tiempo base de fabricación y una mayor 50%, con mínimo de 1 hora. Si la adaptación exige rediseño estructural puede elevar la Complejidad conforme a CRAFT-01.
+Para una Adaptación realizada como Proyecto, el recargo establecido se trata como **VR del servicio**; «Economía de fabricación» determina sus materiales y trabajo. Como referencia, una Adaptación menor consume 25% del tiempo base de fabricación y una mayor 50%, con mínimo de 1 hora. Si la adaptación exige rediseño estructural puede elevar la Complejidad conforme a «Reglas generales de proyectos».
 
 #### Armas cuerpo a cuerpo
 
@@ -10745,7 +10711,7 @@ Todas las armas metálicas requieren acceso a un **Kit de Artesano** apropiado o
 
 La exigencia de Plano estable en Alabarda y Mandoble refleja geometría, balance y unión de componentes; no las convierte en objetos mágicos ni Raros.
 
-El **Cuchillo** del catálogo económico puede fabricarse como herramienta utilitaria Estándar con Artesanía Entrenada · Forja y metal, instalación Adecuada y 3 h de trabajo. CRAFT-03 no le inventa un perfil de combate distinto: si se utiliza como arma, debe existir una entrada mecánica que lo autorice.
+El **Cuchillo** del catálogo económico puede fabricarse como herramienta utilitaria Estándar con Artesanía Entrenada · Forja y metal, instalación Adecuada y 3 h de trabajo. «Armas, armaduras y herramientas» no le inventa un perfil de combate distinto: si se utiliza como arma, debe existir una entrada mecánica que lo autorice.
 
 #### Armas de proyectil y fuego
 
@@ -10764,11 +10730,11 @@ En una Ballesta, “componentes compatibles de la otra fase” significa que el 
 
 Las armas de fuego tempranas son fabricables por un especialista Experto. Las repetidoras permanecen Raras y exigen Ingeniería Maestra, instalación Especializada y Plano estable; su disponibilidad comercial y legal continúa siendo independiente del mero conocimiento técnico.
 
-CRAFT-03 no concede ataques adicionales, cargadores implícitos ni propiedades nuevas a **Repetición**.
+«Armas, armaduras y herramientas» no concede ataques adicionales, cargadores implícitos ni propiedades nuevas a **Repetición**.
 
 #### Munición
 
-La receta cubre exactamente la Unidad Comercial vigente.
+La receta cubre exactamente la Unidad Comercial indicada.
 
 | Munición | Unidad | Comp. | Principal | Inst. | Tiempo | Notas |
 |---|---:|---|---|---|---:|---|
@@ -10778,7 +10744,7 @@ La receta cubre exactamente la Unidad Comercial vigente.
 
 Fabricar el **propelente** o una carga alquímica especial no forma parte de esta receta y puede requerir Alquimia. La receta de munición sólo ensambla componentes seguros y conocidos.
 
-No existe descuento material universal por fabricar varias Unidades Comerciales; una prensa, molde o línea de producción futura puede definirlo expresamente.
+No existe descuento material universal por fabricar varias Unidades Comerciales; una prensa, molde o línea de producción con Perfil específico puede definirlo expresamente.
 
 #### Armaduras
 
@@ -10819,9 +10785,9 @@ Fabricar un escudo no modifica sus reglas de frente, Defensa pasiva o Bloqueo.
 
 Una Caja pequeña asegurada puede utilizar un cierre comercial compatible dentro del CM; en ese caso no exige Latrocinio. Fabricar el mecanismo de cierre desde cero sí requiere la competencia auxiliar indicada.
 
-Los **Materiales de escritura** son un consumible comercial, no una herramienta reutilizable única. Pueden producirse mediante recetas de oficio locales, pero CRAFT-03 no fija una única técnica universal para tinta, papel, pergamino, carbón y soportes equivalentes.
+Los **Materiales de escritura** son un consumible comercial, no una herramienta reutilizable única. Pueden producirse mediante recetas de oficio locales, pero «Armas, armaduras y herramientas» no fija una única técnica universal para tinta, papel, pergamino, carbón y soportes equivalentes.
 
-Los **Repuestos médicos, provisiones y combustible** son consumibles y no pertenecen a las recetas de herramienta reutilizable de CRAFT-03.
+Los **Repuestos médicos, provisiones y combustible** son consumibles y no pertenecen a las recetas de herramienta reutilizable de «Armas, armaduras y herramientas».
 
 #### Kits profesionales
 
@@ -10851,7 +10817,7 @@ Un Kit fabricado mediante estas reglas habilita exactamente los mismos métodos 
 
 #### Componentes comerciales y colaboración
 
-CRAFT-03 permite comprar un componente ordinario compatible dentro del CM cuando la receta lo indica. Esto representa una cadena de producción real: un armero puede comprar una culata, una hebilla o un cierre sin dominar necesariamente cada oficio del mundo.
+«Armas, armaduras y herramientas» permite comprar un componente ordinario compatible dentro del CM cuando la receta lo indica. Esto representa una cadena de producción real: un armero puede comprar una culata, una hebilla o un cierre sin dominar necesariamente cada oficio del mundo.
 
 Cuando el personaje decide fabricar él mismo un componente que normalmente podría comprar:
 
@@ -10864,7 +10830,7 @@ Un componente **especial, Raro o Excepcional** nunca queda incluido silenciosame
 
 #### Reparación por familia
 
-CRAFT-02 fija porcentajes universales. CRAFT-03 identifica quién puede ejecutarlos normalmente:
+«Economía de fabricación» fija porcentajes universales. «Armas, armaduras y herramientas» identifica quién puede ejecutarlos normalmente:
 
 - armas cuerpo a cuerpo, armaduras, escudos y herramientas ordinarias: **Artesanía** con la Especialización coherente;
 - arcos y astas: **Artesanía · Carpintería**;
@@ -10874,24 +10840,24 @@ CRAFT-02 fija porcentajes universales. CRAFT-03 identifica quién puede ejecutar
 - óptica: **Artesanía · Vidrio y cristal**, con Ingeniería si falla el mecanismo;
 - Kits: la competencia necesaria para reparar la pieza realmente dañada.
 
-Una reparación rutinaria conocida no exige tirada. Diagnósticos inciertos, piezas improvisadas o daño atípico utilizan CRAFT-01.
+Una reparación rutinaria conocida no exige tirada. Diagnósticos inciertos, piezas improvisadas o daño atípico utilizan «Reglas generales de proyectos».
 
-#### Salvaguardas de CRAFT-03
+#### Reglas de aplicación
 
 - Fabricar una entrada existente produce **esa entrada**, no una versión mejor.
 - Conocer una receta no concede competencia para usar el objeto en combate.
 - Una Habilidad de combate no sustituye Artesanía o Ingeniería para fabricarlo.
-- Un arma fabricada por un Maestro no obtiene daño, Penetración o Defensa extra sin CRAFT-04.
+- Un arma fabricada por un Maestro no obtiene daño, Penetración o Defensa extra sin «Calidad y modificaciones».
 - Hacer una armadura a medida no reduce FUE mínima ni Movimiento por sí solo.
 - Un Plano de repetidora no convierte su Disponibilidad Rara en Común.
 - Comprar componentes ordinarios no permite incluir materiales especiales no pagados.
 - Los Kits fabricados no contienen consumibles infinitos.
 - Fabricar munición no crea propelente alquímico.
-- CRAFT-03 no crea puntos de durabilidad, desgaste diario ni tiradas de mantenimiento.
+- «Armas, armaduras y herramientas» no crea puntos de durabilidad, desgaste diario ni tiradas de mantenimiento.
 
 #### Ejemplos completos
 
-**Espada larga Común.** VR 2 o; CM 1 o. Complejo; Artesanía Experta · Forja y metal; instalación Profesional; 2 Jornadas. Con todos los requisitos se fabrica sin tirada. Si el personaje alquila la instalación durante ambas jornadas, CRAFT-02 añade 4 p de alquiler. No adquiere ningún +1 por ser artesanal.
+**Espada larga Común.** VR 2 o; CM 1 o. Complejo; Artesanía Experta · Forja y metal; instalación Profesional; 2 Jornadas. Con todos los requisitos se fabrica sin tirada. Si el personaje alquila la instalación durante ambas jornadas, «Economía de fabricación» añade 4 p de alquiler. No adquiere ningún +1 por ser artesanal.
 
 **Malla Común.** VR 10 o; CM 5 o. Estándar; Artesanía Entrenada · Forja y metal; instalación Adecuada; 5 Jornadas. Su largo tiempo procede del volumen de trabajo, no de una exigencia de rango Experto.
 
@@ -10901,24 +10867,9 @@ Una reparación rutinaria conocida no exige tirada. Diagnósticos inciertos, pie
 
 **Pistola repetidora Común.** VR 35 o; CM 17 o 5 p. Magistral; Ingeniería Maestra · Armamento + Artesanía Entrenada · Forja y metal; instalación Especializada; Plano estable; 8 Jornadas. Sigue siendo Rara aunque el personaje conozca el Plano.
 
-#### Límites de CRAFT-03
+### Calidad y modificaciones
 
-CRAFT-03 no define todavía:
-
-- Calidad Superior y Excepcional;
-- propiedades de manufactura;
-- materiales especiales;
-- modificaciones de rendimiento;
-- trampas;
-- runas y Piedras de Impronta (definidas en CRAFT-07), encantamientos o sintonización;
-- nuevos dispositivos arcano-industriales;
-- investigación de diseños nuevos.
-
-CRAFT-04 se desarrolla a continuación.
-
-### CRAFT-04 — Calidad y modificaciones
-
-> **VIGENTE · CERRADO.** CRAFT-04 define la Calidad de manufactura, su coste, requisitos y valor; establece la Capacidad de Modificación de los objetos persistentes; y proporciona un catálogo inicial de modificaciones mundanas. No sustituye CRAFT-05 para materiales especiales ni CRAFT-07/08 para runas, piedras y objetos mágicos.
+Un objeto bien hecho puede admitir modificaciones que aprovechen su precisión y sus tolerancias. Estas reglas establecen la Calidad, sus requisitos, valor y Capacidad de Modificación; los materiales especiales y las capacidades mágicas se rigen por sus propios apartados.
 
 #### Qué representa la Calidad
 
@@ -10932,7 +10883,7 @@ La **Calidad** describe la precisión, tolerancias, selección de componentes, a
 
 Un objeto Superior puede estar Dañado y continuar siendo Superior. Reparar su estado no cambia automáticamente su Calidad. Del mismo modo, un objeto Común perfectamente conservado no se vuelve Superior por mantenimiento.
 
-CRAFT-04 se aplica por defecto a **equipo persistente**: armas, armaduras, escudos, herramientas, Kits y otros objetos reutilizables compatibles. Munición, fórmulas alquímicas, cargas, consumibles y objetos de un solo uso no adquieren Calidad Superior/Excepcional mediante esta regla salvo que su receta lo autorice expresamente.
+«Calidad y modificaciones» se aplica por defecto a **equipo persistente**: armas, armaduras, escudos, herramientas, Kits y otros objetos reutilizables compatibles. Munición, fórmulas alquímicas, cargas, consumibles y objetos de un solo uso no adquieren Calidad Superior/Excepcional mediante esta regla salvo que su receta lo autorice expresamente.
 
 #### Escala de Calidad
 
@@ -10945,7 +10896,7 @@ CRAFT-04 se aplica por defecto a **equipo persistente**: armas, armaduras, escud
 
 La **Capacidad de Modificación (CapM)** es un límite estructural del objeto, no una moneda del personaje. No se compra con PD, PR ni dinero por separado, no se transfiere entre objetos y no se recupera como recurso. Una modificación ocupa 1 o 2 puntos de la CapM mientras forme parte del objeto.
 
-Un objeto no puede superar Calidad Excepcional mediante manufactura mundana ordinaria. Artefactos, materiales sobrenaturales o reliquias pueden romper este límite sólo mediante reglas expresas posteriores.
+Un objeto no puede superar Calidad Excepcional mediante manufactura mundana ordinaria. Artefactos, materiales sobrenaturales o reliquias pueden romper este límite sólo mediante un Perfil o regla expresa.
 
 #### Valor de Referencia de Calidad
 
@@ -10956,7 +10907,7 @@ El **Valor de Referencia de Calidad (VRQ)** se calcula sobre el VR Común:
 - Superior: **VRQ = 150% VR**;
 - Excepcional: **VRQ = 250% VR**.
 
-Para precios y costes se trabaja en cobres. Los costes se redondean hacia arriba; ventas y recuperaciones, hacia abajo conforme a CRAFT-02.
+Para precios y costes se trabaja en cobres. Los costes se redondean hacia arriba; ventas y recuperaciones, hacia abajo conforme a «Economía de fabricación».
 
 Para fabricar desde cero una pieza de Calidad Superior o Excepcional, el Coste de Materiales sigue siendo 50% de su VRQ:
 
@@ -10966,7 +10917,7 @@ Para fabricar desde cero una pieza de Calidad Superior o Excepcional, el Coste d
 | Superior | 75% |
 | Excepcional | 125% |
 
-El incremento representa selección de materia prima ordinaria de mejor consistencia, descartes, tolerancias, piezas de ajuste y trabajo de preparación. No introduce por sí mismo un material especial de CRAFT-05.
+El incremento representa selección de materia prima ordinaria de mejor consistencia, descartes, tolerancias, piezas de ajuste y trabajo de preparación. No introduce por sí mismo un material especial de «Materiales especiales».
 
 #### Requisitos para Calidad Superior y Excepcional
 
@@ -10984,7 +10935,7 @@ La instalación también aumenta:
 - **Excepcional:** dos grados por encima;
 - nunca se exige más de instalación **Excepcional**.
 
-El tiempo de fabricación aumenta sobre el tiempo base de CRAFT-03 o la receta correspondiente:
+El tiempo de fabricación aumenta sobre el tiempo base de «Armas, armaduras y herramientas» o la receta correspondiente:
 
 - **Superior:** ×1,5;
 - **Excepcional:** ×2.
@@ -11007,11 +10958,11 @@ Un objeto Defectuoso:
 
 - conserva su perfil base salvo lo que cambie su Defecto;
 - posee **CapM 0**;
-- no puede sostener modificaciones positivas de CRAFT-04;
+- no puede sostener modificaciones positivas de «Calidad y modificaciones»;
 - usa 50% del VR Común como VRQ para mercado y estado;
 - requiere corregir su Defecto antes de poder elevarse a Superior o Excepcional.
 
-Un proyecto puede autorizar expresamente producción deliberadamente Defectuosa —por ejemplo equipo de emergencia—, pero debe definir su coste y consecuencia. CRAFT-04 no concede un descuento universal por elegirla.
+Un proyecto puede autorizar expresamente producción deliberadamente Defectuosa —por ejemplo equipo de emergencia—, pero debe definir su coste y consecuencia. «Calidad y modificaciones» no concede un descuento universal por elegirla.
 
 #### Defectos de manufactura
 
@@ -11065,12 +11016,12 @@ Reglas universales:
 - una Modificación sólo afecta el objeto que la posee;
 - si dos propiedades de equipo producen el mismo beneficio mecánico, se utiliza el mayor salvo que una regla diga expresamente que se acumulan;
 - reducciones de FUE mínima procedentes de manufactura no se acumulan entre sí;
-- CRAFT-04 no puede elevar por sí solo Penetración por encima de **3**;
-- CRAFT-04 no puede reducir una Recarga existente por debajo de **1 Acción**;
+- «Calidad y modificaciones» no puede elevar por sí solo Penetración por encima de **3**;
+- «Calidad y modificaciones» no puede reducir una Recarga existente por debajo de **1 Acción**;
 - ninguna combinación de Modificaciones concede Acciones, Reacciones o ataques adicionales;
 - una Modificación no crea Energía, Maná, ranuras rúnicas, encantamientos ni propiedades de material especial.
 
-La CapM de CRAFT-04 es independiente de cualquier capacidad rúnica, energética o de engarce que definan CRAFT posteriores.
+La CapM es independiente de la capacidad rúnica, energética o de engarce del objeto.
 
 #### Instalar o sustituir una Modificación después de fabricar
 
@@ -11090,11 +11041,11 @@ Sustituir una Modificación existente utiliza el mismo coste y tiempo que instal
 
 Quitar una modificación sin reemplazarla libera su CapM cuando sea físicamente posible; requiere como referencia 10% del tiempo base, mínimo 30 minutos, y no produce VI automático.
 
-#### Catálogo inicial — Modificaciones de 1 punto
+#### Catálogo — Modificaciones de 1 punto
 
 | Modificación | Objetos compatibles | Efecto |
 |---|---|---|
-| **Mantenible** | equipo persistente reparable | el tiempo de reparación de CRAFT-02 se reduce a la mitad; materiales sin cambio; mínimo 10 minutos |
+| **Mantenible** | equipo persistente reparable | el tiempo de reparación se reduce a la mitad; materiales sin cambio; mínimo 10 minutos |
 | **Modular** | armas, herramientas, Kits y equipo con componentes separables | se declara una familia de módulo ordinario; con herramientas apropiadas puede intercambiarse en 10 minutos sin Proyecto de Adaptación; el módulo debe existir y no altera estadísticas salvo regla propia |
 | **Compacta** | arma o herramienta de una mano que no sea Pesada, de Alcance ni de 2 manos | puede ocultarse donde su versión ordinaria sería evidente; un arma obtiene la propiedad **Ocultable** |
 | **Retención segura** | arma o herramienta sostenida | +1 Defensa de Maniobra contra Desarmar mientras ese objeto sea el que se intenta arrebatar |
@@ -11110,13 +11061,13 @@ Los modificadores numéricos de esta tabla pertenecen a la fuente **manufactura 
 
 **Herramienta especializada y Kits.** Si una operación exige expresamente un Kit profesional —Médico, Alquimia, Ingeniería u otro— una herramienta individual con Herramienta especializada no reemplaza el conjunto. Un Kit Superior sí puede registrar Herramienta especializada para una operación estrecha dentro de su propia familia.
 
-#### Catálogo inicial — Modificaciones de 2 puntos
+#### Catálogo — Modificaciones de 2 puntos
 
 | Modificación | Objetos compatibles | Efecto |
 |---|---|---|
 | **Aligerada** | arma, armadura o escudo con FUE mínima 1+ | reduce FUE mínima en 1, mínimo 0; no cambia Daño, Protección ni propiedades; no se acumula con otra reducción de FUE mínima |
-| **Golpe optimizado** | arma con perfil de daño propio | Daño +1; es el máximo aumento de Daño que CRAFT-04 puede aportar a ese arma |
-| **Perfil penetrante** | arma con Pen 0–2 | Pen +1, máximo Pen 3 mediante CRAFT-04 |
+| **Golpe optimizado** | arma con perfil de daño propio | Daño +1; es el máximo aumento de Daño que «Calidad y modificaciones» puede aportar a ese arma |
+| **Perfil penetrante** | arma con Pen 0–2 | Pen +1, máximo Pen 3 mediante «Calidad y modificaciones» |
 | **Mecanismo de recarga refinado** | arma con Recarga 2+ | Recarga -1; después de todas las reducciones de manufactura y Técnicas, una arma que requiere Recarga no baja de 1 Acción salvo regla expresa posterior |
 | **Bastidor móvil** | Escudo pesado | elimina el Movimiento -1 intrínseco del Escudo pesado mientras el usuario cumpla su FUE mínima; no reduce esa FUE mínima |
 
@@ -11139,28 +11090,28 @@ Una pieza Excepcional puede utilizar dos Modificaciones de 1 punto o una de 2 pu
 Para un objeto Superior o Excepcional:
 
 - el **VRQ**, no el VR Común, se utiliza para calcular Valor Aplicable y venta;
-- los porcentajes de **materiales de reparación** usan la **BRA de CRAFT-02**: preservar la Calidad incorpora VRQ y las capas posteriores sólo entran cuando la consecuencia afecta realmente esa parte;
+- los porcentajes de **materiales de reparación** usan la **BRA de «Economía de fabricación»**: preservar la Calidad incorpora VRQ y las capas posteriores sólo entran cuando la consecuencia afecta realmente esa parte;
 - el tiempo de reparación se calcula sobre el **tiempo de fabricación de esa Calidad**;
 - preservar la Calidad y sus Modificaciones exige cumplir los requisitos profesionales de esa Calidad.
 
 Un artesano que sólo cumple los requisitos de la receta Común puede estabilizar, desmontar o realizar tareas simples cuando la ficción lo permita, pero no completa una reparación que certifique nuevamente una pieza Superior/Excepcional sin cumplir sus requisitos.
 
-**Recuperación por desmantelamiento:** la recuperación genérica de CRAFT-02 se calcula sobre el **VR Común**, no sobre VRQ. El valor añadido por precisión y mano de obra de Calidad no se transforma en más metal, cuero o madera al desmontar la pieza. CRAFT-05 añade, cuando corresponda, recuperación separada del Suplemento Material; componentes especiales recuperables siguen tratándose por separado.
+**Recuperación por desmantelamiento:** la recuperación genérica de «Economía de fabricación» se calcula sobre el **VR Común**, no sobre VRQ. El valor añadido por precisión y mano de obra de Calidad no se transforma en más metal, cuero o madera al desmontar la pieza. «Materiales especiales» añade, cuando corresponda, recuperación separada del Suplemento Material; componentes especiales recuperables siguen tratándose por separado.
 
 La Modificación Mantenible reduce el tiempo, no la competencia ni el coste material de reparar.
 
 #### Interacción con materiales, runas y magia
 
-CRAFT-04 reserva explícitamente espacios de diseño para sistemas posteriores:
+La Calidad, los materiales y las capacidades mágicas se aplican por separado:
 
-- CRAFT-05 otorga propiedades por **material**, separadas de CapM;
-- CRAFT-07 define engarces, Piedras de Impronta y Capacidad Rúnica;
-- CRAFT-08 define Encantamientos autónomos y Sintonización;
+- «Materiales especiales» otorga propiedades por **material**, separadas de CapM;
+- «Runas, piedras y engarces» define engarces, Piedras de Impronta y Capacidad Rúnica;
+- «Objetos mágicos, encantamientos y sintonización» define Encantamientos autónomos y Sintonización;
 - Ingeniería puede añadir componentes con Energía/Caudal/Consumo.
 
 Esas fuentes no obtienen CapM gratis ni consumen CapM salvo que su propia regla lo indique.
 
-Si una propiedad posterior reproduce exactamente un beneficio de CRAFT-04 —por ejemplo reducir FUE mínima, aumentar Daño o aumentar Pen— **no se acumula por defecto**. Se utiliza el mejor efecto salvo autorización explícita.
+Si una propiedad posterior reproduce exactamente un beneficio de «Calidad y modificaciones» —por ejemplo reducir FUE mínima, aumentar Daño o aumentar Pen— **no se acumula por defecto**. Se utiliza el mejor efecto salvo autorización explícita.
 
 #### Ejemplos
 
@@ -11172,11 +11123,11 @@ Si una propiedad posterior reproduce exactamente un beneficio de CRAFT-04 —por
 
 **Placas Excepcionales.** VR Común 40 o; VRQ 100 o; CM 50 o. Requieren Artesanía Gran Maestra · Forja y metal, instalación Excepcional y 20 Jornadas. CapM 2. Pueden ser Aligeradas, reduciendo FUE mínima 3 -> 2, o combinar dos propiedades de 1 punto como Silenciosa + Mantenible.
 
-**Rifle temprano Excepcional.** VR Común 18 o; VRQ 45 o; CM 22 o 5 p. Requiere el rango de Calidad correspondiente, instalación Excepcional y 12 Jornadas. Puede usar Golpe optimizado para Daño 8, pero Perfil penetrante no puede aumentar su Pen 3 mediante CRAFT-04.
+**Rifle temprano Excepcional.** VR Común 18 o; VRQ 45 o; CM 22 o 5 p. Requiere el rango de Calidad correspondiente, instalación Excepcional y 12 Jornadas. Puede usar Golpe optimizado para Daño 8, pero Perfil penetrante no puede aumentar su Pen 3 mediante «Calidad y modificaciones».
 
 **Escudo estándar Superior.** VR Común 1 o 5 p; VRQ 2 o 2 p 5 c; CapM 1. Bloqueo afinado eleva Bloqueo +2 -> +3 sin alterar su Defensa pasiva frontal.
 
-#### Salvaguardas de CRAFT-04
+#### Reglas de aplicación
 
 - Calidad no es estado ni rareza.
 - Superior/Excepcional no entregan un +1/+2 universal.
@@ -11184,8 +11135,8 @@ Si una propiedad posterior reproduce exactamente un beneficio de CRAFT-04 —por
 - No se compra CapM adicional con oro.
 - Un Maestro no obtiene Calidad Superior gratis por superar una prueba.
 - Un objeto Común no recibe una Modificación positiva sólo por personalización narrativa.
-- Daño sólo puede aumentar +1 por CRAFT-04.
-- Pen sólo puede aumentar +1 y nunca superar 3 por CRAFT-04.
+- Daño sólo puede aumentar +1 por «Calidad y modificaciones».
+- Pen sólo puede aumentar +1 y nunca superar 3 por «Calidad y modificaciones».
 - Recarga no baja de 1 Acción por manufactura/Técnica ordinaria.
 - FUE mínima sólo puede reducirse 1 por manufactura.
 - Ninguna Modificación añade acciones, ataques, Reacciones, Maná o Energía.
@@ -11194,26 +11145,13 @@ Si una propiedad posterior reproduce exactamente un beneficio de CRAFT-04 —por
 - Reparar un objeto de Calidad no permite mantener esa Calidad con competencia insuficiente.
 - Una propiedad material, rúnica o mágica equivalente no se acumula por defecto.
 
-#### Límites de CRAFT-04
+### Materiales especiales
 
-CRAFT-04 no define todavía:
+Los materiales de Edria poseen propiedades que los artesanos pueden aprovechar mediante procedimientos específicos. Las siguientes reglas distinguen esas propiedades de la Calidad y las Modificaciones, y establecen cómo incorporar materiales Especializados, Raros y Excepcionales, calcular su coste y recuperarlos.
 
-- materiales especiales concretos y sus propiedades;
-- extracción/refinado de dichos materiales;
-- trampas;
-- runas, Piedras de Impronta y engarces (definidos en CRAFT-07), encantamientos y sintonización;
-- dispositivos arcano-industriales nuevos;
-- investigación de propiedades no catalogadas.
+#### Materiales y regiones de Edria
 
-CRAFT-05 se desarrolla a continuación.
-
-### CRAFT-05 — Materiales especiales
-
-> **VIGENTE · CERRADO.** CRAFT-05 define cómo los materiales Especializados, Raros y Excepcionales entran en un Proyecto; separa sus propiedades de Calidad y Modificaciones; fija coste, dificultad de trabajo, recuperación y compatibilidad; y ratifica un primer catálogo material basado en recursos y regiones que ya existen en el canon.
-
-#### Relación con el canon del mundo
-
-El canon previo ya establece, entre otros elementos, que:
+Entre los recursos de Edria se encuentran:
 
 - Kharum produce acero, aleaciones y piezas de precisión de alta calidad;
 - Erelia comercializa madera tratada, plantas raras y recursos ambientales;
@@ -11223,11 +11161,11 @@ El canon previo ya establece, entre otros elementos, que:
 - existen ruinas y maquinaria de los Fundadores;
 - los Cristales de Resonancia son formaciones excepcionalmente raras vinculadas a los Familiares.
 
-CRAFT-05 **añade ahora canon mecánico** sobre esa base. Los nombres normalizados y propiedades de material de las tablas siguientes no implican que toda materia procedente de una región posea esas propiedades. «Acero de Kharum», por ejemplo, designa aquí una calidad material especial certificada o equivalente, no cualquier pieza de acero producida dentro de Kharum.
+La procedencia geográfica de un material no garantiza por sí sola sus propiedades especiales. «Acero de Kharum», por ejemplo, designa aquí un acero especial certificado o equivalente, no cualquier pieza producida dentro de Kharum.
 
 #### Material ordinario y material especial
 
-Una receta de CRAFT-03 presupone materiales ordinarios adecuados y ya preparados.
+Una receta de «Armas, armaduras y herramientas» presupone materiales ordinarios adecuados y ya preparados.
 
 Un **Material Especial** posee:
 
@@ -11242,7 +11180,7 @@ Un **Material Especial** posee:
 La propiedad material es una fuente mecánica distinta de:
 
 - Calidad;
-- Modificaciones de CRAFT-04;
+- Modificaciones de «Calidad y modificaciones»;
 - runas o piedras;
 - encantamientos;
 - dispositivos;
@@ -11268,7 +11206,7 @@ Varios materiales pueden coexistir si ocupan funciones diferentes, pero dos prop
 
 #### Suplemento Material
 
-CRAFT-02 ya cubre el material ordinario de una receta. Sustituir una parte por material especial añade un **Suplemento Material (SM)**.
+«Economía de fabricación» ya cubre el material ordinario de una receta. Sustituir una parte por material especial añade un **Suplemento Material (SM)**.
 
 Para una sustitución Dominante:
 
@@ -11296,7 +11234,7 @@ El valor añadido por material especial se calcula sin crear arbitraje:
 
 **Valor de Referencia Total (VRT) = VRQ + suma de Valores Materiales Añadidos.**
 
-VRQ procede de CRAFT-04; en un objeto Común, VRQ = VR Común.
+VRQ procede de «Calidad y modificaciones»; en un objeto Común, VRQ = VR Común.
 
 El estado físico, venta rápida y venta directa se calculan sobre VRT.
 
@@ -11341,7 +11279,7 @@ Puede ser un Proyecto multidisciplinario.
 
 #### Extracción y rendimiento
 
-CRAFT-05 no genera una cantidad universal de material por tirada.
+«Materiales especiales» no genera una cantidad universal de material por tirada.
 
 La escena, yacimiento, criatura, ruina o recompensa determina cuánto material físicamente existe y cuál es su **VI máximo recuperable**.
 
@@ -11363,9 +11301,9 @@ Un material conocido puede identificarse sin tirada por un personaje competente 
 
 Un material desconocido, adulterado o anómalo puede exigir Investigación, Artesanía, Ingeniería, Arcana, Naturaleza o Alquimia según el problema.
 
-Identificar un material no revela automáticamente una propiedad que todavía no exista como canon. Un material de criatura o Fundador sin perfil estable requiere investigación antes de obtener beneficios mecánicos.
+Identificar un material no revela automáticamente propiedades que aún se desconocen. Un material de criatura o Fundador sin perfil estable requiere investigación antes de obtener beneficios mecánicos.
 
-#### Catálogo inicial de Materiales Especiales
+#### Catálogo de Materiales Especiales
 
 ##### Acero de Kharum
 
@@ -11389,7 +11327,7 @@ Esta entrada representa acero producido con estándares y tratamiento capaces de
 - **Propiedad — Estabilidad ambiental:** humedad ordinaria, lluvia, hongos comunes, secado y cambios normales de temperatura no causan por sí solos Desventaja por deformación del objeto ni deterioro de estado. No protege de fuego, congelación extrema, sustancias corrosivas, zonas mágicas hostiles o abandono prolongado.
 - **Apilamiento:** una propiedad mágica o material equivalente no añade una segunda inmunidad.
 
-La frase «madera tratada» ya existe en el comercio de Erelia; CRAFT-05 fija ahora esta variante mecánica especial.
+Esta variante especial de la madera tratada de Erelia posee las propiedades descritas; no toda madera comercializada con ese nombre las reúne.
 
 ##### Cristal arcano refinado
 
@@ -11397,7 +11335,7 @@ La frase «madera tratada» ya existe en el comercio de Erelia; CRAFT-05 fija ah
 - **Grado:** Especializado.
 - **Cobertura mínima:** Componente.
 - **Disponibilidad:** Profesional; puede ser Restringida según jurisdicción y uso.
-- **Compatibilidad habitual:** acumuladores, instrumentos arcanos, laboratorios, dispositivos y futuros soportes rúnicos compatibles.
+- **Compatibilidad habitual:** acumuladores, instrumentos arcanos, laboratorios, dispositivos y soportes rúnicos compatibles.
 - **Propiedad — Conductor arcano:** cuenta como conductor/foco material compatible cuando una receta de dispositivo, instrumento o subsistema arcano exija cristal conductor. No produce Energía, Caudal, Estabilidad, Maná, hechizos, CapM ni ranuras por sí mismo.
 - **Integración:** cuando se adquiere ya refinado como Componente, no aumenta por sí solo la Complejidad total; la receta del dispositivo define la fase de integración.
 - **Exclusión:** no es un Cristal de Resonancia.
@@ -11409,10 +11347,10 @@ La frase «madera tratada» ya existe en el comercio de Erelia; CRAFT-05 fija ah
 - **Cobertura mínima:** Mayor.
 - **Disponibilidad:** Rara.
 - **Compatibilidad habitual:** armas de fuego, ballestas complejas, mecanismos, herramientas de precisión, dispositivos.
-- **Propiedad — Mecanizado fino:** no aumenta CapM, pero facilita modificaciones posteriores compatibles con sus piezas metálicas. Instalar o sustituir Modificaciones de CRAFT-04 en la parte fabricada con esta aleación cuesta **5% del VR Común en materiales por punto de CapM** en lugar de 10%, y **15% del tiempo base por punto** en lugar de 25%, con los mismos mínimos y requisitos profesionales.
+- **Propiedad — Mecanizado fino:** no aumenta CapM, pero facilita modificaciones posteriores compatibles con sus piezas metálicas. Instalar o sustituir Modificaciones de «Calidad y modificaciones» en la parte fabricada con esta aleación cuesta **5% del VR Común en materiales por punto de CapM** en lugar de 10%, y **15% del tiempo base por punto** en lugar de 25%, con los mismos mínimos y requisitos profesionales.
 - **Límite:** no reduce coste/tiempo de una modificación que dependa principalmente de otra parte del objeto ni permite instalar una Modificación incompatible.
 
-Esta aleación es una extensión mecánica de la tradición canónica de acero, aleaciones y piezas de precisión de Kharum.
+Las piezas de precisión de Kharum se benefician del mecanizado fino sólo cuando se elaboran con esta aleación.
 
 ##### Vidrio del Desierto
 
@@ -11425,7 +11363,7 @@ Esta aleación es una extensión mecánica de la tradición canónica de acero, 
 - **Límites:** no detecta magia invisible, no identifica automáticamente un hechizo, no ve a través de obstáculos y no anula por sí sola una ilusión.
 - **Preparación:** tallar y estabilizar una pieza funcional utiliza las reglas de material Raro y Artesanía · Vidrio y cristal.
 
-El Desierto de Vidrio y sus anomalías visuales son canónicos; la persistencia útil de esta propiedad en piezas seleccionadas queda ratificada por CRAFT-05.
+La propiedad descrita corresponde a piezas seleccionadas y preparadas de Vidrio del Desierto.
 
 ##### Madera de las Mil Voces
 
@@ -11434,10 +11372,10 @@ El Desierto de Vidrio y sus anomalías visuales son canónicos; la persistencia 
 - **Cobertura mínima:** Mayor.
 - **Disponibilidad:** Rara y potencialmente regulada por comunidades de Erelia.
 - **Compatibilidad habitual:** arcos, astas, instrumentos, herramientas, componentes corporales o estructuras ligeras.
-- **Propiedad — Amortiguación acústica:** el objeto no produce por sí mismo el crujido, resonancia o ruido incidental ordinario que normalmente delataría su manipulación. Cuando se aplica a equipo corporal compatible, cuenta como un efecto equivalente a **Silenciosa** de CRAFT-04 y no se acumula con ella.
+- **Propiedad — Amortiguación acústica:** el objeto no produce por sí mismo el crujido, resonancia o ruido incidental ordinario que normalmente delataría su manipulación. Cuando se aplica a equipo corporal compatible, cuenta como un efecto equivalente a **Silenciosa** de «Calidad y modificaciones» y no se acumula con ella.
 - **Límites:** no silencia impactos, pasos, voz, disparos, mecanismos explosivos ni ruido producido por otra fuente.
 
-El Bosque de las Mil Voces es canónico; que determinadas piezas tratadas conserven esta propiedad es una ratificación mecánica nueva de CRAFT-05.
+Determinadas piezas tratadas de madera del Bosque de las Mil Voces conservan esta propiedad.
 
 ##### Material de los Fundadores recuperado
 
@@ -11446,11 +11384,11 @@ El Bosque de las Mil Voces es canónico; que determinadas piezas tratadas conser
 - **Cobertura:** depende del Lote.
 - **Disponibilidad:** Excepcional; normalmente procede de ruinas, maquinaria o expediciones.
 - **Propiedad universal:** **ninguna**.
-- **Regla:** cada Lote debe identificarse y, si se pretende explotar una propiedad no conocida, pasar por Investigación/Prototipo conforme a CRAFT-10. No existe una «aleación Fundadora +X» genérica.
+- **Regla:** cada Lote debe identificarse y, si se pretende explotar una propiedad no conocida, pasar por Investigación/Prototipo conforme a «Investigación, prototipos y estabilización de diseños». No existe una «aleación Fundadora +X» genérica.
 - **Uso:** un Plano estable concreto puede autorizarlo como material Excepcional y definir entonces su propiedad, cobertura y compatibilidad.
 - **Salvaguarda:** la procedencia Fundadora no permite copiar automáticamente tecnología ni superar Caudal, Energía, Protección, daño o límites mágicos.
 
-El canon establece maquinaria y complejos de los Fundadores, pero no una composición material universal; CRAFT-05 preserva deliberadamente esa incertidumbre.
+La composición de los materiales de los Fundadores varía y no existe un perfil universal para sus restos.
 
 #### Materiales de criaturas
 
@@ -11467,36 +11405,36 @@ Ejemplos de inferencias prohibidas sin perfil expreso:
 - escama de criatura resistente al fuego no concede automáticamente inmunidad al fuego;
 - tejido mágico no concede Maná.
 
-Una criatura o Proyecto futuro puede definir un **Perfil de Material** con Grado, Familia, Cobertura, SM y propiedad. Hasta entonces el Lote sólo puede aportar VI como material físicamente compatible y no posee un beneficio extraordinario.
+El Perfil de una criatura o un Proyecto de investigación puede definir un **Perfil de Material** con Grado, Familia, Cobertura, SM y propiedad. Hasta entonces el Lote sólo puede aportar VI como material físicamente compatible y no posee un beneficio extraordinario.
 
-#### Cristales de Resonancia: exclusión expresa
+#### Cristales de Resonancia
 
-Los **Cristales de Resonancia** no forman parte del catálogo de materiales de equipo de CRAFT-05.
+Los **Cristales de Resonancia** no forman parte del catálogo de materiales de equipo de «Materiales especiales».
 
 - no se usan como gema de arma o armadura por defecto;
 - no conceden ranuras;
 - no añaden Maná;
 - no actúan como batería;
 - no tienen un VI universal para fabricación;
-- no pueden triturarse o subdividirse para obtener beneficios de crafting sin una regla futura expresa.
+- no pueden triturarse o subdividirse para obtener beneficios de fabricación sin una regla expresa.
 
-Su función canónica continúa vinculada a la resonancia individual y a los Familiares.
+Su función está vinculada a la resonancia individual y a los Familiares.
 
-CRAFT-07 utiliza **Piedras de Impronta**, fabricadas a partir de matrices arcanas procesadas, y no reutiliza los Cristales de Resonancia.
+«Runas, piedras y engarces» utiliza **Piedras de Impronta**, fabricadas a partir de matrices arcanas procesadas, y no reutiliza los Cristales de Resonancia.
 
 #### Reactivos alquímicos
 
-Los reactivos raros exportados por Erelia y archipiélagos existen en el canon, pero **no son automáticamente materiales persistentes de CRAFT-05**.
+Los reactivos raros que exportan Erelia y los archipiélagos no son automáticamente materiales persistentes de equipo.
 
-Cuando un reactivo se consume en una Fórmula, pertenece a Alquimia y a la receta de esa Fórmula. Sólo entra en CRAFT-05 si una entrada concreta establece que permanece como componente físico del objeto terminado.
+Cuando un reactivo se consume en una Fórmula, pertenece a Alquimia y a la receta de esa Fórmula. Sólo entra en «Materiales especiales» si una entrada concreta establece que permanece como componente físico del objeto terminado.
 
 #### Calidad + Material + Modificación
 
 Las tres fuentes se resuelven en este orden:
 
-1. **Receta base** de CRAFT-03.
-2. **Calidad** de CRAFT-04.
-3. **Material Especial** de CRAFT-05.
+1. **Receta base** de «Armas, armaduras y herramientas».
+2. **Calidad** de «Calidad y modificaciones».
+3. **Material Especial** de «Materiales especiales».
 4. **Modificaciones** que ocupe la CapM disponible.
 
 Los requisitos profesionales e instalación se acumulan según sus reglas; los techos permanecen Gran Maestro e instalación Excepcional.
@@ -11524,15 +11462,15 @@ Esto impide convertir una espada de hierro en «espada de material legendario» 
 
 #### Reparación de materiales especiales
 
-El VRT reemplaza a VRQ como base de Valor Aplicable. Para reparación, se incorpora el valor del Material Especial a la **BRA de CRAFT-02 sólo cuando la consecuencia afecta la parte que sostiene esa propiedad**.
+El VRT reemplaza a VRQ como base de Valor Aplicable. Para reparación, se incorpora el valor del Material Especial a la **BRA de «Economía de fabricación» sólo cuando la consecuencia afecta la parte que sostiene esa propiedad**.
 
 Si la parte dañada que sostiene la propiedad material debe ser reemplazada, la reparación requiere material especial compatible. Sustituirla por material ordinario puede restaurar el estado Operativo, pero elimina la propiedad material correspondiente y obliga a recalcular VRT.
 
-Un componente especial con precio/adquisición separado sigue la regla de CRAFT-02: si se sustituye explícitamente, no se cobra una segunda vez dentro del porcentaje genérico.
+Un componente especial con precio/adquisición separado sigue la regla de «Economía de fabricación»: si se sustituye explícitamente, no se cobra una segunda vez dentro del porcentaje genérico.
 
 #### Desmantelamiento y recuperación material
 
-La recuperación ordinaria de CRAFT-02 sigue calculándose sobre VR Común. La Calidad no crea materia adicional.
+La recuperación ordinaria de «Economía de fabricación» sigue calculándose sobre VR Común. La Calidad no crea materia adicional.
 
 Además puede recuperarse parte del SM como **VI del Material Especial compatible**:
 
@@ -11560,7 +11498,7 @@ En un objeto intacto, la suma de recuperación ordinaria + especial no supera po
 
 **Placas Excepcionales de Acero de Kharum.** VR Común 40 o. VRQ Excepcional 100 o. CM de Calidad 50 o. SM Dominante Especializado = 10 o. CM total = 60 o. VRT = 120 o. Conservan Protección 5: el material añade Tenacidad, no Protección.
 
-#### Salvaguardas de CRAFT-05
+#### Reglas de aplicación
 
 - un material especial no consume ni concede CapM;
 - no toda materia de Kharum, Erelia, el Desierto o el Bosque posee automáticamente la entrada especial;
@@ -11570,29 +11508,18 @@ En un objeto intacto, la suma de recuperación ordinaria + especial no supera po
 - preparar un Lote no aumenta automáticamente su VI;
 - un material de criatura no hereda poderes sin Perfil de Material;
 - material Fundador no concede tecnología gratuita;
-- Cristales de Resonancia no son gemas de crafting;
+- Cristales de Resonancia no son gemas de fabricación;
 - cristal arcano refinado no genera Energía ni Maná;
 - sustituir el Material Dominante requiere reconstrucción o receta expresa;
-- el VRT preserva la economía anti-arbitraje de CRAFT-02;
+- el VRT se utiliza según las reglas de economía para calcular venta y recuperación;
 - la recuperación especial nunca duplica un componente recuperado por separado.
 
-#### Límites de CRAFT-05
+#### Materiales sin perfil conocido
 
-CRAFT-05 no define todavía:
+Las partes de criaturas y los materiales de los Fundadores sin propiedades conocidas requieren un Perfil específico para obtener beneficios extraordinarios. Su estudio se rige por las reglas de investigación de este capítulo.
+### Trampas y construcciones
 
-- trampas completas (definidas posteriormente en CRAFT-06);
-- catálogo de componentes obtenidos de criaturas concretas;
-- propiedades específicas de materiales Fundadores todavía desconocidos;
-- runas y Piedras de Impronta (definidas en CRAFT-07) o sintonización;
-- encantamientos;
-- nuevos dispositivos arcano-industriales;
-- investigación para crear materiales inéditos.
-
-CRAFT-06 se desarrolla a continuación.
-
-### CRAFT-06 — Trampas y construcciones
-
-> **VIGENTE · CERRADO.** CRAFT-06 define trampas físicas, disparadores, mecanismos, cargas, ocultación, detección, desactivación, rearme y construcciones de campaña. Reutiliza efectos ya cuantificados del sistema en vez de crear una economía paralela de daño. Las runas, encantamientos y dispositivos avanzados permanecen para CRAFT posteriores.
+Una trampa reúne un armazón, un disparador y una carga capaces de producir un efecto concreto. Estas reglas describen su fabricación, ocultación, detección, desactivación, rearme y las obras de campaña. El efecto se resuelve mediante las reglas de juego correspondientes, sin añadir una tabla paralela de daño.
 
 #### Principio de una trampa
 
@@ -11637,7 +11564,7 @@ El **Armazón** incluye disparador, fijaciones, transmisiones, resortes, cables,
 | **Magistral** | Magistral | Latrocinio Maestro · Trampas y seguridad física | Especializada | 12 o | 3 Jornadas | +8 | 16 |
 | **Extraordinario** | Extraordinario | Latrocinio Gran Maestro · Trampas y seguridad física | Excepcional | Variable, normalmente 30 o+ | por etapas | +10 | 18 |
 
-El CM del armazón usa CRAFT-02, normalmente 50% de su VR.
+El CM del armazón usa «Economía de fabricación», normalmente 50% de su VR.
 
 **Precisión** sólo se usa cuando el mecanismo debe realizar una tirada de ataque o maniobra. No se suma a una carga que ya posea su propia resolución.
 
@@ -11655,7 +11582,7 @@ Puede requerirse además:
 - **Ingeniería** para mecanismos complejos, temporizadores, transmisión, presión o integración técnica;
 - **Alquimia** para preparar una carga alquímica;
 - **Armas** sólo cuando una acción posterior de una persona, y no el mecanismo, utiliza realmente esa arma;
-- **Arcana/Ritualismo** únicamente si un subsistema mágico futuro habilita una carga compatible.
+- **Arcana/Ritualismo** únicamente cuando exista un Perfil de carga mágica compatible.
 
 Como referencia:
 
@@ -11664,7 +11591,7 @@ Como referencia:
 - Magistral exige normalmente **Ingeniería Experta** o Artesanía Experta apropiada como Auxiliar.
 - Extraordinario define sus Auxiliares por etapas.
 
-Un personaje puede fabricar por separado los componentes con CRAFT-03. No paga dos veces el mismo componente.
+Un personaje puede fabricar por separado los componentes con «Armas, armaduras y herramientas». No paga dos veces el mismo componente.
 
 #### Excepción: trampa de supervivencia
 
@@ -11695,7 +11622,7 @@ Un disparador automático ya preparado no consume la Acción o Reacción del con
 
 #### Cargas y efectos
 
-CRAFT-06 clasifica cargas por cómo obtienen su efecto.
+«Trampas y construcciones» clasifica cargas por cómo obtienen su efecto.
 
 ##### Alarma
 
@@ -11765,13 +11692,13 @@ Una trampa puede retirar soporte, abrir un hueco, soltar un contrapeso o exponer
 - una criatura que ya detectó el peligro puede evitar el espacio o resolver la maniobra apropiada si todavía existe incertidumbre;
 - agua, fuego, presión, derrumbe u otro entorno utiliza sus reglas reales o un perfil previamente definido.
 
-CRAFT-06 no inventa una tabla genérica de «daño de roca», «daño de tronco» o «daño ambiental» para superar los límites existentes.
+Los daños de roca, tronco u otros elementos del entorno se resuelven con los perfiles y reglas aplicables, no mediante una tabla genérica adicional.
 
 ##### Dispositivo o efecto externo
 
 Una trampa puede accionar un dispositivo existente **sólo si ese dispositivo admite físicamente activación externa o el diseño correspondiente la añade mediante su propio subsistema**.
 
-CRAFT-06 no concede Energía, Caudal, Maná, hechizos, sensores mágicos ni activación remota sobrenatural.
+«Trampas y construcciones» no concede Energía, Caudal, Maná, hechizos, sensores mágicos ni activación remota sobrenatural.
 
 #### Un disparador, una liberación principal
 
@@ -11787,7 +11714,7 @@ Un sistema enlazado puede ser Complejo o superior, pero:
 - múltiples trampas físicamente independientes pueden encadenarse sólo si existen **disparadores distintos que se producen secuencialmente**; se resuelve cada activación y sus consecuencias antes de continuar el movimiento o evento siguiente;
 - subdividir narrativamente un único mecanismo no crea múltiples ataques.
 
-Un diseño que pretenda varios impactos separados sobre el mismo objetivo es un perfil específico y debe auditar su economía de acciones y daño.
+Un diseño que pretenda varios impactos separados sobre el mismo objetivo requiere un Perfil específico que defina sus Acciones y Daño.
 
 #### Ocultación
 
@@ -11901,25 +11828,25 @@ Si el Armazón quedó Operativo, rearmarlo requiere normalmente **25% del tiempo
 
 Una trampa mecánica no se rearma automáticamente durante combate.
 
-El **rearme automático** no forma parte de CRAFT-06 ordinario. Requiere un dispositivo, infraestructura o perfil posterior que proporcione energía, almacenamiento, alimentación y control reales.
+Una trampa ordinaria no dispone de **rearme automático**. Para ello requiere un dispositivo, infraestructura o Perfil específico que proporcione energía, almacenamiento, alimentación y control reales.
 
 Esto impide que una trampa preparada sea una fuente infinita de ataques gratuitos.
 
 #### Recuperación
 
-Una trampa no activada puede desmontarse conforme a CRAFT-02.
+Una trampa no activada puede desmontarse conforme a «Economía de fabricación».
 
 - el Armazón se trata como objeto físico según su estado;
 - una carga intacta y separable puede recuperarse como su propio objeto;
 - una carga consumida no se recupera;
 - partes del entorno usadas como camuflaje no se convierten automáticamente en VI portátil;
-- componentes especiales siguen las reglas de CRAFT-05.
+- componentes especiales siguen las reglas de «Materiales especiales».
 
 No se contabiliza dos veces el mismo componente dentro del valor del armazón y como objeto separado.
 
 #### Construcciones de campaña
 
-CRAFT-06 también cubre obras temporales o semipermanentes cuya utilidad proviene de la geometría y materiales reales, no de otorgar estadísticas abstractas.
+«Trampas y construcciones» también cubre obras temporales o semipermanentes cuya utilidad proviene de la geometría y materiales reales, no de otorgar estadísticas abstractas.
 
 No introduce Vida/HP universal para paredes, puertas, puentes o barricadas. Si una estructura es atacada, su material, grosor, herramientas del atacante y la ficción determinan si hace falta un Proyecto, una prueba o una regla específica.
 
@@ -11976,7 +11903,7 @@ Referencia en suelo excavable con herramientas:
 
 El pozo abierto es un peligro Visible. **Ocultarlo como trampa de colapso exige al menos un Armazón Estándar**, además del tiempo de excavación, y un soporte que pueda sostener tránsito normal hasta activarse. La DF, tiempo y materiales adicionales de Ocultación se calculan sobre ese Armazón.
 
-Al caer se usa la profundidad real y las reglas de Caída. CRAFT-06 no añade daño por «ser una trampa».
+Al caer se utiliza la profundidad real y las reglas de Caída; el hecho de tratarse de una trampa no añade daño.
 
 ##### Alarma de perímetro
 
@@ -12032,13 +11959,13 @@ Un lazo que eleve, arrastre o suspenda a una criatura necesita un sistema de fue
 - la Bomba se consume;
 - el Armazón no amplía área, Daño o Pen.
 
-CRAFT-11 fija la Bomba Incendiaria en **3 o** por unidad, con CM **1 o 5 p** y 1 Jornada de preparación estable.
+«Catálogo de proyectos y recetas de referencia» fija la Bomba Incendiaria en **3 o** por unidad, con CM **1 o 5 p** y 1 Jornada de preparación estable.
 
 #### Construcciones mayores
 
-Puentes largos, edificios, torres, fortificaciones, túneles, presas, vías, talleres permanentes y obras equivalentes usan CRAFT-01 como **Proyectos por etapas**.
+Puentes largos, edificios, torres, fortificaciones, túneles, presas, vías, talleres permanentes y obras equivalentes usan «Reglas generales de proyectos» como **Proyectos por etapas**.
 
-CRAFT-06 no intenta reducir arquitectura e ingeniería civil a una única tabla de coste por espacio.
+Las obras de arquitectura e ingeniería civil se presupuestan según sus etapas y requisitos, no mediante un coste único por espacio.
 
 Una obra mayor debe definir:
 
@@ -12062,14 +11989,14 @@ Un Armazón portátil o reutilizable puede tener Calidad y Material Especial cua
 Sin embargo:
 
 - Calidad no aumenta automáticamente Precisión o DF de Mecanismo;
-- las Modificaciones de CRAFT-04 sólo aplican si son compatibles con el objeto real;
+- las Modificaciones de «Calidad y modificaciones» sólo aplican si son compatibles con el objeto real;
 - un material especial no aumenta daño de la carga salvo que su perfil lo indique;
 - Ocultación no consume CapM;
 - una trampa instalada en el terreno no gana valor de Calidad por usar tierra, ramas o piedras locales.
 
-Un perfil futuro puede definir una modificación específica de trampa; no se extrapolan las de armas/herramientas sin compatibilidad.
+Un Perfil específico puede definir una Modificación de trampa; no se extrapolan las de armas/herramientas sin compatibilidad.
 
-#### Salvaguardas de CRAFT-06
+#### Reglas de aplicación
 
 - detección, desactivación y potencia son valores separados;
 - una trampa oculta no impacta automáticamente;
@@ -12087,23 +12014,12 @@ Un perfil futuro puede definir una modificación específica de trampa; no se ex
 - no existe HP universal de estructuras;
 - construir cobertura sólo concede la cobertura que la geometría real justifique.
 
-#### Límites de CRAFT-06
+#### Obras y mecanismos especiales
 
-CRAFT-06 no define todavía:
+Las trampas mágicas, los sensores, las torretas automáticas y la alimentación mecánica continua requieren perfiles compatibles de Encantamiento o Ingeniería. Las construcciones mayores se resuelven como Proyectos por etapas; no existe una reserva universal de Vida estructural. Los mecanismos inéditos deben investigarse según las reglas de este capítulo.
+### Runas, piedras y engarces
 
-- runas, Piedras de Impronta y engarces (definidos en CRAFT-07);
-- encantamientos persistentes (definidos posteriormente en CRAFT-08);
-- sensores o disparadores mágicos (limitados posteriormente por CRAFT-08/09);
-- torretas automáticas, alimentación mecánica continua o dispositivos avanzados (requieren Perfil específico conforme a CRAFT-09/10);
-- precios alquímicos (ratificados posteriormente en CRAFT-11);
-- ingeniería civil completa con HP estructural universal;
-- investigación de nuevos mecanismos fuera del catálogo (definida posteriormente en CRAFT-10).
-
-CRAFT-07 se desarrolla a continuación.
-
-### CRAFT-07 — Runas, piedras y engarces
-
-> **VIGENTE · CERRADO.** CRAFT-07 define Capacidad Rúnica, matrices, inscripciones permanentes, Piedras de Impronta intercambiables, activación mediante Maná personal, costes, compatibilidades, extracción, sustitución y un catálogo inicial de Improntas. No define todavía encantamientos autónomos, sintonización mayor ni objetos mágicos completos: esos elementos pertenecen a CRAFT-08.
+Una Impronta puede inscribirse directamente en una matriz o alojarse en una Piedra de Impronta intercambiable. En ambos casos requiere Capacidad Rúnica, un patrón y Maná personal para activarse. Los Encantamientos autónomos y la Sintonización se rigen por las reglas de objetos mágicos.
 
 #### Principio: Impronta, no dos sistemas de poder
 
@@ -12132,7 +12048,7 @@ La **Capacidad Rúnica (CRu)** es la cantidad estructural de Impronta que un obj
 | Superior | 1 |
 | Excepcional | 2 |
 
-CRu es independiente de la **CapM** de CRAFT-04.
+CRu es independiente de la **CapM** de «Calidad y modificaciones».
 
 - CRu no consume CapM.
 - CapM no aumenta CRu.
@@ -12140,9 +12056,9 @@ CRu es independiente de la **CapM** de CRAFT-04.
 - un material especial no concede CRu salvo regla expresa;
 - una runa o piedra no concede una nueva ranura por existir.
 
-CRAFT-07 aplica a equipo persistente con una función real: armas, armaduras, escudos, herramientas, Kits, instrumental y otros objetos con receta equivalente.
+«Runas, piedras y engarces» aplica a equipo persistente con una función real: armas, armaduras, escudos, herramientas, Kits, instrumental y otros objetos con receta equivalente.
 
-No se autoriza utilizar anillos, cuentas, dijes, botones, piedras sueltas u otros objetos triviales como «granjas de ranuras». Los accesorios mágicos dedicados se diseñan como objetos mágicos en CRAFT-08.
+No se autoriza utilizar anillos, cuentas, dijes, botones, piedras sueltas u otros objetos triviales como «granjas de ranuras». Los accesorios mágicos dedicados se diseñan como objetos mágicos en «Objetos mágicos, encantamientos y sintonización».
 
 #### Preparar una Matriz Rúnica
 
@@ -12190,7 +12106,7 @@ No recupera materiales de la configuración anterior.
 
 #### Grados de Impronta
 
-CRAFT-07 usa sólo dos grados:
+«Runas, piedras y engarces» usa sólo dos grados:
 
 | Grado | CRu ocupada | Función |
 |---|---:|---|
@@ -12206,7 +12122,7 @@ Un objeto Excepcional puede alojar:
 - dos Improntas I; o
 - una Impronta II.
 
-No puede albergar una Impronta II y otra I simultáneamente mediante CRAFT-07.
+No puede albergar una Impronta II y otra I simultáneamente mediante «Runas, piedras y engarces».
 
 #### Patrón Rúnico estable
 
@@ -12225,7 +12141,7 @@ Los Patrones de Grado I son normalmente **Profesionales o Restringidos** según 
 
 Los Patrones de Grado II son normalmente **Raros**.
 
-Una Impronta desconocida, una variación nueva o una propiedad fuera del catálogo entra en CRAFT-10.
+Una Impronta desconocida, una variación nueva o una propiedad fuera del catálogo entra en «Investigación, prototipos y estabilización de diseños».
 
 #### Inscribir una Runa
 
@@ -12313,7 +12229,7 @@ Portarla en un bolsillo no concede el efecto.
 
 El CM ya incluye la cantidad ordinaria necesaria de cristal arcano refinado. Un Lote compatible puede reducir ese CM mediante VI; no se cobra además un SM por el mismo cristal ya contabilizado.
 
-Una Piedra no utiliza la escala Defectuosa/Común/Superior/Excepcional de CRAFT-04. Su Grado de Impronta define su estructura.
+Una Piedra no utiliza la escala Defectuosa/Común/Superior/Excepcional de «Calidad y modificaciones». Su Grado de Impronta define su estructura.
 
 #### Insertar y extraer una Piedra
 
@@ -12325,7 +12241,7 @@ Con herramientas apropiadas y sin presión:
 
 No es una Acción de combate.
 
-Forzar la extracción bajo peligro, con Engarce deformado o sin herramientas apropiadas puede requerir CRAFT-01 y poner la Piedra en riesgo.
+Forzar la extracción bajo peligro, con Engarce deformado o sin herramientas apropiadas puede requerir «Reglas generales de proyectos» y poner la Piedra en riesgo.
 
 Retirar una Piedra termina inmediatamente cualquier efecto suyo que dependa de permanecer instalada.
 
@@ -12333,7 +12249,7 @@ El Engarce queda en el objeto y puede recibir otra Piedra compatible.
 
 #### Activación rúnica
 
-Las Improntas de CRAFT-07 utilizan **Maná personal del usuario**.
+Las Improntas de «Runas, piedras y engarces» utilizan **Maná personal del usuario**.
 
 La Matriz proporciona la forma mágica estable; el personaje aporta la energía.
 
@@ -12376,7 +12292,7 @@ A efectos de Improntas **Vinculadas a un ataque con arma**, «ataque realizado c
 
 Una Impronta no concede beneficios desde una mochila, almacén o colección de objetos no utilizados.
 
-CRAFT-07 no incorpora activación automática, reconocimiento de aliados, sensores mágicos ni disparadores remotos.
+«Runas, piedras y engarces» no incorpora activación automática, reconocimiento de aliados, sensores mágicos ni disparadores remotos.
 
 Una trampa no puede gastar Maná del constructor a distancia para activar una Runa. Eso requiere un subsistema posterior de dispositivo/encantamiento.
 
@@ -12390,10 +12306,10 @@ Reglas universales:
 - varias Ventajas no se acumulan;
 - una Reacción sólo permite una respuesta que consuma esa Reacción;
 - sólo una Impronta Vinculada puede aplicarse a la misma resolución;
-- CRAFT-07 no aumenta Pen por encima de **3**;
-- CRAFT-07 no concede por sí solo Protección permanente;
-- CRAFT-07 no reduce Recarga;
-- CRAFT-07 no aumenta CapM, CRu, Energía, Caudal ni Maná máximo.
+- «Runas, piedras y engarces» no aumenta Pen por encima de **3**;
+- «Runas, piedras y engarces» no concede por sí solo Protección permanente;
+- «Runas, piedras y engarces» no reduce Recarga;
+- «Runas, piedras y engarces» no aumenta CapM, CRu, Energía, Caudal ni Maná máximo.
 
 #### Catálogo de Improntas — Grado I
 
@@ -12427,7 +12343,7 @@ Reglas universales:
 - **Compatibilidad:** arma con Penetración.
 - **Activación:** Vinculada a un ataque realizado con el arma.
 - **Coste:** 2 Maná.
-- **Efecto:** **Pen +1** para esa resolución, máximo Pen 3 por CRAFT-07.
+- **Efecto:** **Pen +1** para esa resolución, máximo Pen 3 por «Runas, piedras y engarces».
 - **Apilamiento:** no se acumula con Perfil penetrante, Cámara de penetración u otro aumento equivalente; se usa el mejor.
 
 ##### Guardia Rúnica I
@@ -12461,7 +12377,7 @@ Reglas universales:
 - **Coste:** 1 Maná.
 - **Duración:** Escena.
 - **Efecto:** el objeto no produce por sí mismo ruido incidental ordinario por roce, crujido o vibración.
-- **Apilamiento:** es equivalente a Silenciosa de CRAFT-04 y a la Amortiguación acústica material cuando se aplican a la misma fuente.
+- **Apilamiento:** es equivalente a Silenciosa de «Calidad y modificaciones» y a la Amortiguación acústica material cuando se aplican a la misma fuente.
 - **Límites:** no silencia pasos, voz, disparos, impactos, explosiones ni otras fuentes externas.
 
 ##### Claridad de Oficio I
@@ -12488,7 +12404,7 @@ Reglas universales:
 - **Compatibilidad:** arma con perfil de daño y Penetración.
 - **Activación:** Vinculada a un ataque realizado con el arma.
 - **Coste:** 3 Maná.
-- **Efecto:** **+1 Daño y Pen +1**, con Pen máximo 3 por CRAFT-07. El impacto cuenta como mágicamente potenciado cuando corresponda.
+- **Efecto:** **+1 Daño y Pen +1**, con Pen máximo 3 por «Runas, piedras y engarces». El impacto cuenta como mágicamente potenciado cuando corresponda.
 - **Apilamiento:** cada parte del beneficio usa el mejor efecto disponible y no se suma con Golpe optimizado, Perfil penetrante, Cámara de penetración u otros equivalentes.
 
 ##### Resguardo Térmico II
@@ -12526,7 +12442,7 @@ Cuando exista incertidumbre real:
 - **INT + Arcana** puede interpretar función y patrón;
 - Artefactos mágicos puede ser requisito para Improntas complejas.
 
-Identificar una Piedra no concede su Patrón Rúnico estable ni permite reproducirla automáticamente. Copiar o reconstruir un patrón desconocido pertenece a CRAFT-10.
+Identificar una Piedra no concede su Patrón Rúnico estable ni permite reproducirla automáticamente. Copiar o reconstruir un patrón desconocido pertenece a «Investigación, prototipos y estabilización de diseños».
 
 #### Runas y lanzamiento de hechizos
 
@@ -12541,13 +12457,13 @@ Una Impronta activada:
 
 Una Impronta no puede almacenar o lanzar un hechizo del catálogo sólo porque su nombre o estética se parezcan a ese hechizo.
 
-Reproducir de forma autónoma un hechizo, mantenerlo sin Maná personal o dotar al objeto de una reserva propia pertenece a CRAFT-08/09.
+Reproducir de forma autónoma un hechizo, mantenerlo sin Maná personal o dotar al objeto de una reserva propia pertenece a las reglas de Encantamientos e Ingeniería.
 
 #### Interacción con trampas
 
-CRAFT-07 no crea trampas rúnicas automáticas.
+«Runas, piedras y engarces» no crea trampas rúnicas automáticas.
 
-Una trampa de CRAFT-06 puede contener un objeto rúnico como componente físico, pero:
+Una trampa puede contener un objeto rúnico como componente físico, pero:
 
 - el Armazón no puede gastar Maná remoto del constructor;
 - no obtiene reconocimiento de objetivos;
@@ -12570,13 +12486,13 @@ Una Piedra es un objeto separado con su propio VR y estado. Si se vende instalad
 
 Las reparaciones del soporte pueden utilizar VRF cuando la matriz esté integrada en la parte dañada. Si el daño no afecta físicamente el Engarce/Piedra separable, la Piedra continúa siendo un objeto independiente.
 
-Una Piedra Dañada/Deshabilitada usa las reglas de estado de CRAFT-02 sobre su propio VR.
+Una Piedra Dañada/Deshabilitada usa las reglas de estado de «Economía de fabricación» sobre su propio VR.
 
 #### Recuperación y desmantelamiento
 
 La precisión ritual de una Runa no se convierte íntegramente en materia recuperable.
 
-Además de las recuperaciones ya permitidas por CRAFT-02/05, los componentes rúnicos integrados pueden aportar como máximo:
+Además de las recuperaciones ya permitidas por las reglas de economía y Materiales especiales, los componentes rúnicos integrados pueden aportar como máximo:
 
 | Estado del soporte | VI rúnico recuperable respecto del coste material integrado de Matriz + Inscripción |
 |---|---:|
@@ -12627,21 +12543,21 @@ Borrar una Runa deliberadamente no produce VI.
 - instalada puede gastar 1 Maná y una Acción para emitir luz durante una Escena;
 - puede trasladarse a otro soporte compatible con 10 minutos de extracción y 10 de inserción.
 
-#### Salvaguardas de CRAFT-07
+#### Reglas de aplicación
 
 - Runa y Piedra son dos soportes de Impronta, no dos capas acumulables.
 - Calidad limita CRu máxima.
 - CRu debe prepararse; no aparece gratis.
 - CapM y CRu son independientes.
 - accesorios triviales no crean ranuras.
-- toda Impronta de CRAFT-07 usa Maná personal.
+- toda Impronta de «Runas, piedras y engarces» usa Maná personal.
 - Energía no sustituye Maná.
 - no existe Sobrecarga rúnica.
 - una activación Vinculada no crea una Acción.
 - sólo una Impronta Vinculada puede afectar una resolución.
 - el mismo beneficio no se acumula por provenir de Runa, Piedra, Calidad, Material, hechizo o dispositivo.
-- Pen no supera 3 por CRAFT-07.
-- CRAFT-07 no concede Protección permanente.
+- Pen no supera 3 por «Runas, piedras y engarces».
+- «Runas, piedras y engarces» no concede Protección permanente.
 - no hay reducción de Recarga.
 - no hay ataques automáticos ni sensores mágicos.
 - una Piedra fuera de un Engarce es inerte.
@@ -12651,55 +12567,38 @@ Borrar una Runa deliberadamente no produce VI.
 - borrar una Runa no recupera valor.
 - ninguna Impronta almacena hechizos ni Maná por defecto.
 
-#### Cristales de Resonancia: separación definitiva
+#### Cristales de Resonancia e Improntas
 
 Las Piedras de Impronta se fabrican deliberadamente a partir de matrices arcanas procesadas y **no son Cristales de Resonancia**.
 
-Los Cristales de Resonancia conservan exclusivamente su función canónica vinculada a Familiares y resonancia individual.
+Los Cristales de Resonancia se vinculan exclusivamente a los Familiares y a la resonancia individual.
 
 No existe conversión automática entre ambos sistemas.
 
-#### Límites de CRAFT-07
+### Objetos mágicos, encantamientos y sintonización
 
-CRAFT-07 no define todavía:
-
-- encantamientos autónomos;
-- objetos que mantengan efectos sin pagar Maná personal (definidos en CRAFT-08);
-- objetos con Reserva Encantada propia (definidos en CRAFT-08);
-- Sintonización de objetos mágicos mayores (definida en CRAFT-08);
-- accesorios mágicos dedicados como anillos, amuletos o capas (definidos en CRAFT-08);
-- Hechizos Vinculados desde objetos (definidos en CRAFT-08);
-- sensores mágicos automáticos limitados mediante Sellos de Custodia (definidos en CRAFT-08);
-- trampas mágicas autónomas limitadas mediante Sellos de Custodia (definidas en CRAFT-08);
-- combinación de runas con Energía/Caudal de dispositivos;
-- artefactos únicos.
-
-CRAFT-08 se desarrolla a continuación.
-
-### CRAFT-08 — Objetos mágicos, encantamientos y sintonización
-
-> **VIGENTE · CERRADO.** CRAFT-08 define objetos mágicos autónomos, Encantamientos, accesorios mágicos dedicados, Reserva Encantada, vinculación de hechizos, Sintonización y sellos autónomos de custodia. Mantiene separados Maná personal, Energía/Caudal de dispositivos y magia almacenada en un objeto. Los artefactos únicos, maldiciones complejas e investigación de efectos inéditos permanecen para CRAFT-10.
+Los Encantamientos permiten crear objetos mágicos, accesorios dedicados, reservas mágicas propias, vínculos con hechizos y sellos de custodia. La Reserva Encantada permanece separada del Maná personal y de la Energía de los dispositivos. Los artefactos únicos, maldiciones complejas y efectos inéditos requieren un Perfil específico.
 
 #### Runa frente a Encantamiento
 
-CRAFT-07 y CRAFT-08 cumplen funciones diferentes.
+«Runas, piedras y engarces» y «Objetos mágicos, encantamientos y sintonización» cumplen funciones diferentes.
 
-**Impronta rúnica de CRAFT-07:**
+**Impronta rúnica:**
 
 - utiliza CRu;
 - consume Maná personal al activarse;
 - puede existir como Runa o Piedra de Impronta;
 - no posee reserva autónoma.
 
-**Encantamiento de CRAFT-08:**
+**Encantamiento:**
 
 - no consume CRu ni CapM;
 - utiliza Sintonización cuando tiene potencia mecánica persistente o activa;
 - puede poseer Reserva Encantada propia;
 - puede mantener una propiedad pasiva catalogada;
-- puede reproducir un hechizo canónico compatible mediante un Patrón estable.
+- puede reproducir un hechizo conocido compatible mediante un Patrón estable.
 
-Un objeto ordinario puede contener como máximo **un Encantamiento autónomo de CRAFT-08**, además de las Runas/Piedras que su CRu permita. Un artefacto con varios Encantamientos autónomos es un diseño especial y no se infiere de estas reglas.
+Un objeto ordinario puede contener como máximo **un Encantamiento autónomo**, además de las Runas/Piedras que su CRu permita. Un artefacto con varios Encantamientos autónomos es un diseño especial y no se infiere de estas reglas.
 
 #### Grados de Encantamiento
 
@@ -12754,14 +12653,14 @@ Romper voluntariamente una Sintonización es inmediato. Volver a establecerla re
 
 Un objeto no puede estar Sintonizado con varias criaturas a la vez salvo regla expresa.
 
-**Sólo la criatura con la que el objeto está Sintonizado** puede activar sus Encantamientos que gasten RE o beneficiarse de sus propiedades Pasivas Sintonizadas. Que otra criatura lo sostenga, vista o robe no le transfiere el vínculo ni le permite gastar esa RE. Las propiedades físicas y subsistemas independientes —por ejemplo una Runa de CRAFT-07— siguen sus propias reglas.
+**Sólo la criatura con la que el objeto está Sintonizado** puede activar sus Encantamientos que gasten RE o beneficiarse de sus propiedades Pasivas Sintonizadas. Que otra criatura lo sostenga, vista o robe no le transfiere el vínculo ni le permite gastar esa RE. Las propiedades físicas y subsistemas independientes —por ejemplo una Runa de «Runas, piedras y engarces»— siguen sus propias reglas.
 
 Mientras no está Sintonizado:
 
 - sus Encantamientos que exijan Sintonización permanecen inactivos;
 - no puede gastar RE;
 - sus propiedades físicas normales siguen existiendo;
-- Runas de CRAFT-07 siguen sus propias reglas y no dependen de Sintonización.
+- Runas de «Runas, piedras y engarces» siguen sus propias reglas y no dependen de Sintonización.
 
 #### Reserva Encantada y recarga
 
@@ -12788,7 +12687,7 @@ La RE:
 - no se obtiene conectando un acumulador;
 - no aumenta por VOL.
 
-Una regla futura puede definir un método extraordinario de recarga, pero no se infiere.
+La recarga extraordinaria requiere una regla expresa.
 
 #### Coste y requisitos del Encantamiento
 
@@ -12893,7 +12792,7 @@ Un efecto pasivo con beneficio mecánico requiere Sintonización y un perfil cat
 
 No puede obtenerse simplemente declarando que un hechizo Sostenido es «permanente».
 
-Catálogo inicial:
+Catálogo:
 
 ##### Amuleto de Firmeza — Grado I
 
@@ -12924,11 +12823,11 @@ Catálogo inicial:
 - **Efecto:** una vez por Escena, cuando un efecto mágico intentaría desplazar al portador contra su voluntad, reduce ese desplazamiento en 1 espacio, mínimo 0.
 - **Límites:** no cambia Escala, no afecta fuerza mundana y no vuelve posible resistir un efecto que explícitamente ignore estabilidad o anclaje.
 
-No existen Encantamientos Pasivos III universales en CRAFT-08. Un beneficio pasivo de esa magnitud requiere un Perfil específico e Investigación.
+No existen Encantamientos Pasivos III universales en «Objetos mágicos, encantamientos y sintonización». Un beneficio pasivo de esa magnitud requiere un Perfil específico e Investigación.
 
 #### Hechizo Vinculado
 
-Un objeto puede reproducir **un solo hechizo canónico de Método Directo** mediante un Encantamiento.
+Un objeto puede reproducir **un solo hechizo del catálogo de Método Directo** mediante un Encantamiento.
 
 Correspondencia:
 
@@ -12940,14 +12839,14 @@ Correspondencia:
 
 Los hechizos Legendarios no pueden vincularse mediante el procedimiento estándar.
 
-Los hechizos de Método Ritual tampoco se comprimen en un objeto estándar de CRAFT-08. Crear un artefacto que ejecute un Ritual pertenece a Investigación y diseño específico.
+Los hechizos de Método Ritual tampoco se comprimen en un objeto estándar de «Objetos mágicos, encantamientos y sintonización». Crear un artefacto que ejecute un Ritual pertenece a Investigación y diseño específico.
 
 El Proyecto necesita un **Patrón de Encantamiento estable** para ese hechizo.
 
 El Patrón puede:
 
 - adquirirse como conocimiento protegido;
-- haberse desarrollado previamente por CRAFT-10;
+- haberse desarrollado previamente por «Investigación, prototipos y estabilización de diseños»;
 - derivarse de una investigación en la que participe alguien que conozca y pueda operar el hechizo correspondiente.
 
 Poseer el Patrón terminado no concede el hechizo al artesano.
@@ -12992,7 +12891,7 @@ Cuando un Hechizo Vinculado produce un efecto **Sostenido demandante**:
 
 El objeto paga RE sólo al activar el hechizo salvo que el propio hechizo indique otro coste.
 
-CRAFT-08 no convierte un hechizo Sostenido en permanente.
+«Objetos mágicos, encantamientos y sintonización» no convierte un hechizo Sostenido en permanente.
 
 #### Contramagia
 
@@ -13083,7 +12982,7 @@ El poder comprado en un objeto es acceso material limitado, no desarrollo del pe
 
 #### Sellos Autónomos de Custodia
 
-CRAFT-08 permite una forma limitada de trampa/seguridad mágica autónoma.
+«Objetos mágicos, encantamientos y sintonización» permite una forma limitada de trampa/seguridad mágica autónoma.
 
 Un **Sello de Custodia**:
 
@@ -13099,7 +12998,7 @@ Un Sello III no forma parte del procedimiento estándar.
 El Sello necesita:
 
 - el Proyecto de Encantamiento del Grado correspondiente;
-- un soporte físico o Armazón de CRAFT-06 cuando el disparador lo exija;
+- un soporte físico o Armazón de «Trampas y construcciones» cuando el disparador lo exija;
 - un disparador definido.
 
 Disparadores mágicos estándar:
@@ -13120,7 +13019,7 @@ No puede detectar:
 
 Al activarse, el Sello consume su carga autónoma y queda **Descargado**.
 
-Un mismo evento indivisible —una apertura, contacto o cruce concreto— no puede descargar varios Sellos ordinarios contra el mismo objetivo para multiplicar resoluciones. Varios Sellos pueden proteger puntos o condiciones distintas y activarse secuencialmente; un entramado que pretenda una descarga combinada es un Perfil específico y se audita como un único efecto.
+Un mismo evento indivisible —una apertura, contacto o cruce concreto— no puede descargar varios Sellos ordinarios contra el mismo objetivo para multiplicar resoluciones. Varios Sellos pueden proteger puntos o condiciones distintas y activarse secuencialmente; un entramado que pretenda una descarga combinada requiere un Perfil específico y se resuelve como un único efecto.
 
 Una descarga que requiera tirada utiliza PE del Grado.
 
@@ -13163,9 +13062,9 @@ Reglas universales:
 - una reducción de daño equivalente usa el mejor valor;
 - un Encantamiento no aumenta CapM o CRu;
 - un Encantamiento no aumenta Maná máximo;
-- RE no puede alimentar Runas de CRAFT-07;
+- RE no puede alimentar Runas de «Runas, piedras y engarces»;
 - Maná no recarga RE durante una Escena;
-- Energía/Caudal no alimentan Encantamientos salvo regla futura específica.
+- Energía/Caudal no alimentan Encantamientos salvo regla específica.
 
 #### Estado, reparación y desmantelamiento
 
@@ -13192,9 +13091,9 @@ VI máximo recuperable del Encantamiento integrado:
 
 No se cuenta dos veces un componente especial recuperado por separado.
 
-Un Soporte Dedicado recupera además sus materiales ordinarios conforme a CRAFT-02.
+Un Soporte Dedicado recupera además sus materiales ordinarios conforme a «Economía de fabricación».
 
-#### Auditoría económica
+#### Valor comercial del Encantamiento
 
 El valor añadido por Encantamiento es siempre **2 × CE**.
 
@@ -13204,7 +13103,7 @@ Los Soportes Dedicados usan igualmente CM = 50% de su VR base.
 
 El sistema no presupone compradores automáticos para objetos Restringidos, Raros o Excepcionales.
 
-#### Salvaguardas de CRAFT-08
+#### Reglas de aplicación
 
 - Sintonización máxima universal = 3.
 - VOL no aumenta Sintonización.
@@ -13225,27 +13124,14 @@ El sistema no presupone compradores automáticos para objetos Restringidos, Raro
 - un Sello autónomo tiene una carga y no se rearma solo.
 - los Encantamientos Utilitarios no producen ventajas mecánicas encubiertas.
 - Cristales de Resonancia continúan fuera del sistema de equipo.
-- CRAFT-08 no crea acciones, ataques o Reacciones adicionales.
+- «Objetos mágicos, encantamientos y sintonización» no crea acciones, ataques o Reacciones adicionales.
 
-#### Límites de CRAFT-08
+#### Encantamientos extraordinarios
 
-CRAFT-08 no define todavía:
+Los artefactos únicos con varias propiedades mayores, las maldiciones, los objetos Legendarios reproducibles, las excepciones a Sintonización y los sistemas híbridos o autónomos complejos requieren un Perfil específico. El diseño de efectos inéditos se rige por las reglas de investigación de este capítulo.
+### Ingeniería y dispositivos
 
-- dispositivos híbridos que conviertan Energía en magia de Encantamiento;
-- encantamientos alimentados por acumuladores;
-- torretas o máquinas mágicas de activación repetida;
-- autómatas encantados complejos;
-- investigación de nuevos Encantamientos;
-- maldiciones;
-- artefactos únicos con varias propiedades mayores;
-- objetos Legendarios reproducibles;
-- excepciones a Sintonización.
-
-La integración entre Encantamiento y maquinaria se define a continuación. El diseño de efectos inéditos y artefactos pertenece a **CRAFT-10 — Investigación**.
-
-### CRAFT-09 — Ingeniería y dispositivos
-
-> **VIGENTE · CERRADO.** CRAFT-09 cuantifica acumuladores, Estabilidad, recarga, transferencia, módulos técnicos, dispositivos portátiles y autómatas auxiliares. Conserva la separación entre Energía, Maná y Reserva Encantada y convierte los dispositivos de referencia del capítulo 17 en equipo fabricable y utilizable.
+La ingeniería arcano-industrial integra acumuladores, mecanismos y módulos técnicos para fabricar dispositivos portátiles y maquinaria auxiliar. La Energía, el Maná y la Reserva Encantada son recursos distintos. Las siguientes recetas desarrollan los dispositivos del capítulo 17.
 
 #### Arquitectura energética
 
@@ -13276,11 +13162,11 @@ Los tres acumuladores ya establecidos quedan cuantificados completamente:
 | **Acumulador estándar** | 8 | 3 | 2 | 5 o | Profesional/Restringida | Complejo; Ingeniería Experta · Acumuladores arcanos; 2 Jornadas; Profesional |
 | **Núcleo pesado** | 16 | 5 | 4 | 15 o | Rara/Restringida | Magistral; Ingeniería Maestra · Acumuladores arcanos; 5 Jornadas; Especializada |
 
-La fabricación requiere además Artesanía coherente para carcasa, contactos y cristal cuando no se adquieran como componentes preparados. El CM usa CRAFT-02 y ya incluye la cantidad ordinaria de cristal arcano refinado necesaria para la receta; no se cobra además un SM por ese mismo cristal.
+La fabricación requiere además Artesanía coherente para carcasa, contactos y cristal cuando no se adquieran como componentes preparados. El CM usa «Economía de fabricación» y ya incluye la cantidad ordinaria de cristal arcano refinado necesaria para la receta; no se cobra además un SM por ese mismo cristal.
 
 Los acumuladores se venden y valoran como **hardware vacío**. Una carga energética presente no aumenta automáticamente su VR ni garantiza mayor oferta de reventa.
 
-Calidad Superior/Excepcional puede aplicarse al objeto físico conforme a CRAFT-04, pero **no aumenta Energía, Caudal ni Estabilidad** sin una propiedad específica.
+Calidad Superior/Excepcional puede aplicarse al objeto físico conforme a «Calidad y modificaciones», pero **no aumenta Energía, Caudal ni Estabilidad** sin una propiedad específica.
 
 #### Recarga estable
 
@@ -13350,19 +13236,19 @@ Se conservan:
 
 **Operativo -> Dañado -> Deshabilitado.**
 
-Regla universal de CRAFT-09:
+Regla universal de «Ingeniería y dispositivos»:
 
 - **Operativo:** funcionamiento completo.
 - **Dañado:** puede funcionar normalmente si su Perfil no dice otra cosa, pero no puede utilizar Sobrecarga Controlada ni Carga forzada; un nuevo empeoramiento de estado lo lleva a Deshabilitado.
 - **Deshabilitado:** no puede activar, descargar ni recibir carga hasta ser reparado cuando corresponda.
 
-CRAFT-09 no introduce puntos de durabilidad.
+«Ingeniería y dispositivos» no introduce puntos de durabilidad.
 
-Las reparaciones utilizan CRAFT-02 y la competencia del dispositivo.
+Las reparaciones utilizan «Economía de fabricación» y la competencia del dispositivo.
 
 #### Sobrecarga Controlada
 
-Se conserva la regla del capítulo 17:
+La Sobrecarga Controlada se rige por las condiciones del capítulo 17:
 
 - sólo una construcción compatible y Operativa;
 - debe existir Energía suficiente;
@@ -13447,10 +13333,10 @@ Un **Módulo técnico** se instala en un Host compatible —arma, herramienta, a
 
 Reglas universales:
 
-- un Host ordinario admite **un Módulo técnico activo** mediante CRAFT-09;
+- un Host ordinario admite **un Módulo técnico activo** mediante «Ingeniería y dispositivos»;
 - instalar un segundo Módulo simultáneo requiere un Perfil específico; no se obtiene por Calidad;
 - un Módulo no consume CapM ni CRu;
-- la Modificación **Modular** de CRAFT-04 permite cambiar rápidamente una familia declarada de Módulos compatibles, pero no aumenta el número simultáneo;
+- la Modificación **Modular** de «Calidad y modificaciones» permite cambiar rápidamente una familia declarada de Módulos compatibles, pero no aumenta el número simultáneo;
 - sin Modular, instalar o reemplazar un Módulo requiere normalmente 25% del tiempo base del Host, mínimo 1 h;
 - un Módulo no concede una Acción adicional;
 - si modifica una Acción o ataque existente, su activación es **Vinculada** a esa resolución;
@@ -13484,7 +13370,7 @@ No revela invisibilidad ni detecta magia. Apagarla voluntariamente no devuelve E
 - **Consumo/Caudal:** 1/1 por hora o fracción de trabajo efectivo.
 - **Efecto:** se registra una operación física concreta —taladrar, cortar, pulir, prensar u otra—. Para una etapa realmente dominada por esa operación reduce su tiempo base **25%** y cuenta como herramienta adecuada.
 
-No reduce tiempos de secado, espera, investigación o trabajo no mecanizable. No se acumulan varias herramientas motorizadas para reducir indefinidamente una misma etapa y se mantienen los pisos temporales de CRAFT-01.
+No reduce tiempos de secado, espera, investigación o trabajo no mecanizable. No se acumulan varias herramientas motorizadas para reducir indefinidamente una misma etapa y se mantienen los pisos temporales de «Reglas generales de proyectos».
 
 #### Visor espectral
 
@@ -13513,7 +13399,7 @@ No ve a través de paredes, no concede Visión Arcana completa, no identifica au
 - **Activación:** Vinculada a un ataque.
 - **Efecto:** +1 al ataque si el usuario no gastó Movimiento antes de ese ataque y no está siendo desplazado materialmente.
 
-Es equivalente a **Estabilizada** de CRAFT-04 para apilamiento.
+Es equivalente a **Estabilizada** de «Calidad y modificaciones» para apilamiento.
 
 #### Cámara de penetración
 
@@ -13526,7 +13412,7 @@ Es equivalente a **Estabilizada** de CRAFT-04 para apilamiento.
 - **Tiempo:** 3 Jornadas.
 - **Consumo/Caudal:** 2/2.
 - **Activación:** Vinculada a un disparo.
-- **Efecto:** **Pen +2** para esa resolución, máximo **Pen 5** mediante CRAFT-09.
+- **Efecto:** **Pen +2** para esa resolución, máximo **Pen 5** mediante «Ingeniería y dispositivos».
 
 No se acumula con Perfil penetrante, Aguja Rúnica, Filo Penetrante u otro aumento equivalente; se usa el mejor.
 
@@ -13602,13 +13488,13 @@ Sin Energía puede conservar funciones pasivas que su diseño físico permita, p
 - **Fuente:** Celda menor o Acumulador estándar compatible.
 - **Consumo/Caudal:** 1/1 por hora o fracción de trabajo profesional efectivo.
 
-Un Autómata auxiliar de CRAFT-09 es **equipo**, no un segundo Actor completo.
+Un Autómata auxiliar de «Ingeniería y dispositivos» es **equipo**, no un segundo Actor completo.
 
 Al fabricarlo se registra una función profesional estrecha y las herramientas correspondientes.
 
 Fuera de combate puede elegir por etapa:
 
-- contar como **un colaborador efectivo de Ayuda de trabajo** de CRAFT-01; o
+- contar como **un colaborador efectivo de Ayuda de trabajo** de «Reglas generales de proyectos»; o
 - proporcionar **Ayuda técnica** cuando su función realmente contribuya a la incertidumbre.
 
 No proporciona ambas sobre la misma etapa.
@@ -13635,7 +13521,7 @@ Una duración de Escena no permite mantener gratuitamente un dispositivo durante
 
 #### Integración con Runas
 
-Un dispositivo puede poseer Calidad y CRu si cumple CRAFT-04/07.
+Un dispositivo puede poseer Calidad y CRu si cumple los requisitos de Calidad y Runas.
 
 Sin embargo:
 
@@ -13650,11 +13536,11 @@ Ejemplo válido: Cámara de penetración + Filo Arcano I puede aplicar Pen +2 de
 
 Ejemplo inválido: Cámara de penetración + Aguja Rúnica I no suma Pen +3; se utiliza el mejor aumento compatible.
 
-CRAFT-09 **no establece una conversión universal Energía -> Maná**.
+No hay una conversión universal de Energía a Maná.
 
 #### Integración con Encantamientos
 
-Un dispositivo puede ser soporte de CRAFT-08 si cumple sus requisitos.
+Un dispositivo puede ser soporte de «Objetos mágicos, encantamientos y sintonización» si cumple sus requisitos.
 
 La Reserva Encantada permanece separada:
 
@@ -13664,7 +13550,7 @@ La Reserva Encantada permanece separada:
 - un Hechizo Vinculado conserva su propia Acción/Reacción;
 - activar un dispositivo no activa gratis su Encantamiento.
 
-Una combinación que pretenda una única activación híbrida Energía + Encantamiento necesita un Perfil específico o CRAFT-10. No se infiere.
+Una combinación que pretenda una única activación híbrida Energía + Encantamiento necesita un Perfil específico o «Investigación, prototipos y estabilización de diseños». No se infiere.
 
 #### Integración con Sellos y automatización
 
@@ -13697,13 +13583,13 @@ Competencia habitual:
 - estructuras de vapor: Ingeniería · Vapor;
 - componente arcano desconocido: puede requerir Arcana.
 
-CRAFT-02 fija materiales y tiempo por estado.
+«Economía de fabricación» fija materiales y tiempo por estado.
 
 La Energía almacenada no reaparece al reparar un acumulador. Un acumulador reparado conserva únicamente la Energía que físicamente hubiera quedado o vuelve vacío si el daño justificó pérdida/descarga.
 
 #### Desmantelamiento
 
-El hardware usa CRAFT-02/05.
+El hardware usa las reglas de economía y Materiales especiales.
 
 La Energía restante puede transferirse antes del desmantelamiento si el acumulador funciona y existe un receptor válido.
 
@@ -13713,14 +13599,14 @@ Cristal arcano o componentes especiales recuperables se cuentan una sola vez.
 
 #### Calidad, Material y Módulos
 
-CRAFT-09 no modifica las escalas anteriores:
+«Ingeniería y dispositivos» no modifica las escalas anteriores:
 
 - Calidad no aumenta E/C/Est.
 - Material Especial no aumenta E/C/Est salvo Perfil expreso.
 - CapM no es capacidad energética.
 - CRu no es Caudal.
 - Encantamiento no es una batería industrial.
-- Módulo no es una Modificación de CRAFT-04 aunque pueda ser físicamente intercambiable mediante Modular.
+- Módulo no es una Modificación de «Calidad y modificaciones» aunque pueda ser físicamente intercambiable mediante Modular.
 
 Estas capacidades deben registrarse por separado en la ficha.
 
@@ -13772,7 +13658,7 @@ Con Acoplador de Caudal:
 - Caudal efectivo 3;
 - una activación que realmente use ese tercer punto paga además 1 E de sobrecoste.
 
-#### Salvaguardas de CRAFT-09
+#### Reglas de aplicación
 
 - Energía, Maná y RE son recursos distintos.
 - Estabilidad sólo gobierna recepción segura de Energía.
@@ -13798,28 +13684,12 @@ Con Acoplador de Caudal:
 - reparación no rellena Energía.
 - desmantelar no convierte Energía en VI.
 
-#### Límites de CRAFT-09
+#### Ingeniería de gran escala y diseños extraordinarios
 
-CRAFT-09 no define todavía:
+Los generadores portátiles, redes industriales completas, vehículos, artillería, torretas de combate, autómatas independientes, dispositivos con Caudal superior a 5, diseños híbridos inéditos y tecnología de los Fundadores requieren Perfiles específicos. No hay una conversión universal entre Energía, Maná y Reserva Encantada. Los diseños nuevos requieren investigación.
+### Investigación, prototipos y estabilización de diseños
 
-- generadores portátiles universales;
-- redes eléctricas/arcano-industriales completas;
-- vehículos específicos;
-- artillería;
-- torretas con Perfil de combate;
-- autómatas independientes;
-- conversión Energía <-> Maná o RE;
-- dispositivos de Caudal superior a 5 como receta universal;
-- prototipos híbridos fuera del catálogo;
-- tecnología de los Fundadores.
-
-Esos diseños requieren Perfiles específicos y, cuando sean nuevos, **CRAFT-10 — Investigación, prototipos y estabilización de diseños**.
-
-CRAFT-10 se desarrolla a continuación.
-
-### CRAFT-10 — Investigación, prototipos y estabilización de diseños
-
-> **VIGENTE · CERRADO.** CRAFT-10 define cómo transformar una idea, muestra, efecto desconocido o combinación nueva en conocimiento reproducible. Conserva el ciclo **Concepto -> Viabilidad -> Investigación -> Prototipo -> Fórmula/Plano/Patrón estable**, sin puntos universales de progreso y sin permitir que una tirada alta atraviese límites establecidos por el canon.
+La investigación transforma una idea, muestra, efecto desconocido o combinación nueva en conocimiento reproducible. Sigue el ciclo **Concepto → Viabilidad → Investigación → Prototipo → Fórmula/Plano/Patrón estable**. El proceso no utiliza puntos universales de progreso ni permite superar mediante una tirada un límite establecido por el mundo.
 
 #### Principio de investigación
 
@@ -13827,7 +13697,7 @@ Investigar no significa tirar repetidamente hasta obtener un resultado alto.
 
 Cada Proyecto de Investigación debe responder preguntas distintas y producir cambios verificables de conocimiento.
 
-CRAFT-10 distingue:
+La investigación distingue las siguientes etapas y elementos:
 
 - **Concepto:** qué se intenta descubrir o construir.
 - **Viabilidad:** si el objetivo puede existir con los principios actuales.
@@ -13846,7 +13716,7 @@ Antes de comenzar debe registrarse:
 
 - **Objetivo exacto**.
 - **Perfil mecánico pretendido**, cuando corresponda.
-- **Análogo canónico más cercano**.
+- **Perfil conocido más cercano**.
 - **Clase de novedad**.
 - **Complejidad prevista** del resultado.
 - **Disciplina Principal**.
@@ -13963,7 +13833,7 @@ La Clase tampoco puede rebajarse por redacción:
 - **Adaptación** conserva las propiedades mecánicas ya estabilizadas y cambia ajuste, geometría, soporte o configuración dentro de una compatibilidad conocida;
 - integrar dos subsistemas estables que todavía no poseen una receta conjunta es como mínimo **Combinación**;
 - crear una propiedad mecánica nueva es como mínimo **Innovación**;
-- intentar una excepción a un límite canónico, principio desconocido o tecnología no comprendida es **Frontera** cuando sea viable.
+- intentar una excepción a un límite establecido, principio desconocido o tecnología no comprendida es **Frontera** cuando sea viable.
 
 Renombrar un beneficio existente o describirlo como «ajuste» no convierte una Innovación en Adaptación.
 
@@ -14026,7 +13896,7 @@ Una Pregunta puede ser documental y no consumir materiales. Si requiere experime
 
 El coste debe corresponder a experimentos reales. No se cobra metal o cristal abstracto por una fase puramente archivística.
 
-CRAFT-01 puede reducir tiempo por Ayuda de trabajo sólo cuando la fase sea realmente paralelizable. Más investigadores no convierten una Pregunta conceptual en veinte tiradas simultáneas.
+«Reglas generales de proyectos» puede reducir tiempo por Ayuda de trabajo sólo cuando la fase sea realmente paralelizable. Más investigadores no convierten una Pregunta conceptual en veinte tiradas simultáneas.
 
 #### Resolver una Pregunta
 
@@ -14055,7 +13925,7 @@ Una Hazaña no resuelve Preguntas adicionales automáticamente.
 
 El **CMP** es el coste material estimado de fabricar una unidad estable del resultado pretendido.
 
-Se determina usando CRAFT-02 a 09 siempre que exista un análogo suficiente.
+Se determina usando las reglas de fabricación correspondientes siempre que exista un análogo suficiente.
 
 Puede incluir:
 
@@ -14106,7 +13976,7 @@ Para Clase **Frontera**, utiliza en su lugar:
 
 **Fallo:** no se obtiene un Prototipo funcional del Perfil objetivo y queda identificada al menos una **Falla de Diseño**. Antes de construir otro Prototipo debe resolverse una Pregunta Correctiva específica.
 
-El fallo no destruye automáticamente todos los materiales. El estado físico de lo construido y la recuperación posible se resuelven mediante CRAFT-02/05 y la consecuencia real.
+El fallo no destruye automáticamente todos los materiales. El estado físico de lo construido y la recuperación posible se resuelven mediante las reglas de economía y Materiales especiales y la consecuencia real.
 
 **Pifia:** puede añadir daño de instalación, componente, muestra o peligro contextual cuando ese riesgo existía.
 
@@ -14123,7 +13993,7 @@ Esto significa:
 - no concede un Plano estable;
 - no establece Disponibilidad de mercado;
 - no tiene una tasa universal de reventa;
-- utilizarlo fuera de su envolvente validada puede volver a introducir incertidumbre conforme a CRAFT-01.
+- utilizarlo fuera de su envolvente validada puede volver a introducir incertidumbre conforme a «Reglas generales de proyectos».
 
 Experimental no es un estado de daño.
 
@@ -14223,7 +14093,7 @@ Como el procedimiento todavía no está estabilizado, se realiza una única prue
 
 **Hazaña:** estabiliza el diseño, pero no añade Calidad ni reduce sus futuros costes.
 
-A partir del éxito de Réplica, una fabricación posterior con Plano estable y requisitos completos vuelve a ser rutinaria y **no tira**, conforme a CRAFT-01.
+A partir del éxito de Réplica, una fabricación posterior con Plano estable y requisitos completos vuelve a ser rutinaria y **no tira**, conforme a «Reglas generales de proyectos».
 
 #### Resultado estable
 
@@ -14231,10 +14101,10 @@ El resultado final puede ser:
 
 - **Plano estable** — objeto, mecanismo, arma, herramienta, dispositivo, trampa o construcción.
 - **Fórmula estable** — Alquimia.
-- **Patrón Rúnico estable** — CRAFT-07.
-- **Patrón de Encantamiento estable** — CRAFT-08.
-- **Perfil de Material estable** — CRAFT-05.
-- **Perfil de Dispositivo estable** — CRAFT-09.
+- **Patrón Rúnico estable** — «Runas, piedras y engarces».
+- **Patrón de Encantamiento estable** — «Objetos mágicos, encantamientos y sintonización».
+- **Perfil de Material estable** — «Materiales especiales».
+- **Perfil de Dispositivo estable** — «Ingeniería y dispositivos».
 - **Procedimiento Ritual estable** — cuando el diseño corresponda a Ritualismo.
 - **Hallazgo documentado** — investigación exploratoria sin receta reproducible.
 
@@ -14303,7 +14173,7 @@ La investigación puede producir:
 
 Si una pieza depende de una premisa tecnológica no comprendida, la Viabilidad puede seguir siendo **Posible con condiciones** o **Actualmente imposible**.
 
-CRAFT-10 no convierte «tecnología Fundadora» en un +X genérico.
+«Investigación, prototipos y estabilización de diseños» no convierte «tecnología Fundadora» en un +X genérico.
 
 #### Nuevos materiales de criatura
 
@@ -14344,7 +14214,7 @@ Poseer el documento no convierte automáticamente la Fórmula en una capacidad p
 
 Un nuevo Patrón Rúnico usa normalmente Ritualismo como Principal y Arcana como Auxiliar.
 
-Un nuevo Encantamiento usa CRAFT-08 y debe declarar:
+Un nuevo Encantamiento usa «Objetos mágicos, encantamientos y sintonización» y debe declarar:
 
 - Grado;
 - Sintonización;
@@ -14355,7 +14225,7 @@ Un nuevo Encantamiento usa CRAFT-08 y debe declarar:
 - soporte;
 - límites.
 
-CRAFT-10 no permite que un Encantamiento:
+«Investigación, prototipos y estabilización de diseños» no permite que un Encantamiento:
 
 - ignore Sintonización porque «es experimental»;
 - convierta RE en Maná;
@@ -14367,7 +14237,7 @@ Una excepción sólo existe si la Viabilidad del nuevo Perfil la autoriza expres
 
 #### Investigación de hechizos
 
-CRAFT-10 puede utilizarse para desarrollar una **propuesta completa de hechizo o Ritual** cuando la campaña permita creación mágica.
+Estas reglas de investigación permiten diseñar un hechizo o Ritual completo cuando la campaña admite la creación mágica.
 
 Debe fijar como mínimo:
 
@@ -14387,11 +14257,11 @@ Completar la investigación **no otorga el hechizo gratis**.
 
 El personaje debe adquirirlo mediante el coste normal de desarrollo que corresponda.
 
-Un efecto que contradiga una prohibición canónica —por ejemplo Resurrección estándar actualmente— permanece Actualmente imposible hasta que el canon cambie.
+Un efecto que contradiga un límite del mundo —por ejemplo, la Resurrección estándar— conserva la clasificación «Actualmente imposible» mientras no se establezca una nueva premisa válida.
 
 #### Investigación y PD/PR
 
-CRAFT-10 no convierte:
+«Investigación, prototipos y estabilización de diseños» no convierte:
 
 - dinero en PD;
 - materiales en PD;
@@ -14451,7 +14321,7 @@ Un objeto puede ser perfectamente fabricable y no tener compradores disponibles.
 
 Objetivo: recuperar el Plano estable de una pistola repetidora existente.
 
-- Perfil ya canónico.
+- Perfil conocido.
 - Complejidad: Magistral.
 - Clase: Reconstrucción.
 - Principal: Ingeniería · Armamento.
@@ -14484,7 +14354,7 @@ La investigación puede concluir:
 - que sólo reduce una categoría específica de daño;
 - o que no existe un beneficio persistente.
 
-Sólo un Perfil de Material estabilizado entra después en CRAFT-05.
+Sólo un Perfil de Material estabilizado entra después en «Materiales especiales».
 
 #### Ejemplo — híbrido dispositivo/Encantamiento
 
@@ -14492,7 +14362,7 @@ Concepto:
 
 > un mecanismo cuyo disparador técnico pueda activar un Encantamiento pagando Energía y RE en una única activación.
 
-CRAFT-09 no lo concede automáticamente.
+«Ingeniería y dispositivos» no lo concede automáticamente.
 
 Se clasifica al menos como **Combinación** y debe especificar:
 
@@ -14507,7 +14377,7 @@ Se clasifica al menos como **Combinación** y debe especificar:
 
 La investigación puede producir un Perfil híbrido válido sin crear conversión Energía -> RE.
 
-#### Salvaguardas de CRAFT-10
+#### Reglas de aplicación
 
 - no existen puntos universales de investigación;
 - cada tirada responde una Pregunta distinta;
@@ -14531,46 +14401,33 @@ La investigación puede producir un Perfil híbrido válido sin crear conversió
 - copiar Planos no imprime dinero;
 - un diseño nuevo sigue pagando materiales, tiempo, herramientas e instalación cuando se fabrica.
 
-#### Límites de CRAFT-10
+#### Alcance de la investigación
 
-CRAFT-10 no define por sí solo:
+La investigación no garantiza precio, mercado ni Disponibilidad, ni permite inferir tecnología desconocida de los Fundadores o excepciones a los límites de fabricación. Los artefactos únicos, la producción masiva y los proyectos de industria requieren Perfiles y condiciones concretos del mundo.
+### Catálogo de proyectos y recetas de referencia
 
-- el catálogo futuro de todos los inventos posibles;
-- precio comercial automático de una tecnología nueva;
-- disponibilidad automática;
-- tecnología Fundadora todavía desconocida;
-- excepciones gratuitas a los límites de CRAFT anteriores;
-- artefactos únicos sin Perfil;
-- campañas completas de industria, patentes o producción masiva.
-
-Esos elementos se resuelven mediante Perfiles concretos, mundo y catálogo.
-
-CRAFT-11 se desarrolla a continuación.
-
-### CRAFT-11 — Catálogo de proyectos y recetas de referencia
-
-> **VIGENTE · CERRADO.** CRAFT-11 no añade un motor nuevo. Reúne proyectos listos para usar que aplican CRAFT-01 a CRAFT-10 y completa las ocho Fórmulas alquímicas vigentes con precio y receta de preparación. El catálogo sirve como patrón para crear nuevas entradas sin recalcular cada subsistema durante la partida.
+Las siguientes recetas reúnen proyectos, servicios y preparaciones alquímicas listos para usar. Aplican las reglas de fabricación anteriores y ofrecen ejemplos completos de elaboración sin recalcular cada componente durante la partida.
 
 #### Cómo leer el catálogo
 
 Salvo que una ficha diga otra cosa:
 
-- **Materiales** significa desembolso físico de fabricación, ya con los redondeos de CRAFT-02 a CRAFT-10.
+- **Materiales** significa desembolso físico de fabricación, ya con los redondeos de las reglas de economía y fabricación.
 - no incluye salario del propio PJ;
 - no incluye alquiler de instalación, licencias, transporte, compra del Plano/Patrón ni acceso ilegal/social;
-- los tiempos indicados suponen un responsable principal y etapas secuenciales; colaboradores pueden aplicar CRAFT-01 cuando las etapas sean paralelizables;
+- los tiempos indicados suponen un responsable principal y etapas secuenciales; colaboradores pueden aplicar «Reglas generales de proyectos» cuando las etapas sean paralelizables;
 - poseer componentes como botín o Lotes de Material puede reducir el desembolso mediante VI;
 - una receta conocida con todos sus requisitos se completa sin tirada;
-- las pruebas sólo aparecen donde la propia ficha o CRAFT-01/10 mantienen incertidumbre;
+- las pruebas sólo aparecen donde la propia ficha o las reglas de proyectos e investigación mantienen incertidumbre;
 - un resultado compuesto conserva todas las salvaguardas de apilamiento de sus subsistemas.
 
-El catálogo base de CRAFT-03 ya contiene las recetas ordinarias de armas, armaduras, escudos, munición, herramientas y Kits. CRAFT-11 se concentra en **combinaciones, servicios y proyectos que atraviesan varios CRAFT**.
+Las recetas ordinarias de armas, armaduras, escudos, munición, herramientas y Kits se encuentran en «Armas, armaduras y herramientas». Este catálogo reúne **combinaciones, servicios y proyectos que integran varias técnicas de fabricación**.
 
 ---
 
-## A. Equipo compuesto
+#### A. Equipo compuesto
 
-### REF-EQ-01 — Espada de Guardia de Kharum
+##### Espada de Guardia de Kharum
 
 **Resultado:** Espada larga Superior de Acero de Kharum con **Equilibrada para Parada**.
 
@@ -14586,9 +14443,9 @@ El catálogo base de CRAFT-03 ya contiene las recetas ordinarias de armas, armad
 
 La Tenacidad no aumenta Daño/Pen y Equilibrada no concede una Reacción adicional.
 
-### REF-EQ-02 — Espada Rúnica de Guardia de Kharum
+##### Espada Rúnica de Guardia de Kharum
 
-Parte de REF-EQ-01 y añade **CRu 1 + Filo Arcano I inscrito**.
+Parte de «Espada de Guardia de Kharum» y añade **CRu 1 + Filo Arcano I inscrito**.
 
 - soporte previo: 2 o de materiales y 3 Jornadas;
 - Matriz CRu 1: 5 p; 4 h;
@@ -14602,7 +14459,7 @@ Parte de REF-EQ-01 y añade **CRu 1 + Filo Arcano I inscrito**.
 
 Filo Arcano no se suma con Golpe optimizado u otro +1 Daño equivalente.
 
-### REF-EQ-03 — Malla Superior Silenciosa
+##### Malla Superior Silenciosa
 
 - VR Común: 10 o.
 - **Materiales:** **7 o 5 p**.
@@ -14613,7 +14470,7 @@ Filo Arcano no se suma con Golpe optimizado u otro +1 Daño equivalente.
 - **CapM:** 1, ocupada por **Silenciosa**.
 - **Resultado:** Protección 3, FUE 1; la malla no causa por sí sola Desventaja a Sigilo por ruido ordinario.
 
-### REF-EQ-04 — Placas Excepcionales de Kharum Aligeradas
+##### Placas Excepcionales de Kharum Aligeradas
 
 - VR Común: 40 o.
 - Calidad Excepcional: CM 50 o; VRQ 100 o.
@@ -14628,7 +14485,7 @@ Filo Arcano no se suma con Golpe optimizado u otro +1 Daño equivalente.
 
 No obtiene Protección 6.
 
-### REF-EQ-05 — Placas Excepcionales con Doble Engarce
+##### Placas Excepcionales con Doble Engarce
 
 Placas Excepcionales ordinarias con sus dos puntos de CRu preparados como Engarces I.
 
@@ -14644,7 +14501,7 @@ Placas Excepcionales ordinarias con sus dos puntos de CRu preparados como Engarc
 
 Las Piedras se adquieren/fabrican por separado.
 
-### REF-EQ-06 — Arco Largo de Madera Tratada de Erelia
+##### Arco Largo de Madera Tratada de Erelia
 
 - VR Común: 2 o.
 - CM ordinario: 1 o.
@@ -14656,7 +14513,7 @@ Las Piedras se adquieren/fabrican por separado.
 - **Instalación:** Adecuada.
 - **Resultado:** perfil normal de Arco largo —Daño 5, Potencia 3, 2 manos— más **Estabilidad ambiental**.
 
-### REF-EQ-07 — Catalejo de Vidrio del Desierto
+##### Catalejo de Vidrio del Desierto
 
 - VR Común: 1 o.
 - CM ordinario: 5 p.
@@ -14670,7 +14527,7 @@ Las Piedras se adquieren/fabrican por separado.
 - **Instalación:** Especializada.
 - **Resultado:** catalejo normal más Refracción liminal: Ventaja a PER + Arcana para analizar distorsiones o manifestaciones mágicas visualmente observables a través del instrumento.
 
-### REF-EQ-08 — Kit de Alquimia Superior preparado para campo
+##### Kit de Alquimia Superior preparado para campo
 
 - VR Común: 2 o.
 - **Materiales:** **1 o 5 p**.
@@ -14686,9 +14543,9 @@ No sustituye Alquimia Entrenada · Medicinales, el conocimiento de la Fórmula, 
 
 ---
 
-## B. Fórmulas alquímicas listas para preparar
+#### B. Fórmulas alquímicas listas para preparar
 
-Las siguientes entradas completan el catálogo vigente de Alquimia. Los componentes se expresan deliberadamente como **categorías ficticias de reactivos**, no como formulaciones reales.
+Las siguientes recetas de Alquimia describen preparaciones de Tierra Mágica. Sus componentes son **categorías ficticias de reactivos**, no fórmulas químicas reales.
 
 Salvo indicación contraria:
 
@@ -14696,20 +14553,20 @@ Salvo indicación contraria:
 - el CM es 50% del precio;
 - requiere Kit de Alquimia o instrumental equivalente;
 - la preparación estable no tira;
-- una dosis sellada permanece utilizable mientras el envase y sus condiciones de conservación sigan intactos; CRAFT-11 no introduce caducidad calendaria universal.
+- una dosis sellada permanece utilizable mientras el envase y sus condiciones de conservación sigan intactos; no existe una caducidad universal por tiempo de calendario.
 
-| Código | Fórmula | Precio | CM | Proyecto | Tiempo |
-|---|---|---:|---:|---|---:|
-| REF-ALQ-01 | Bálsamo Restaurador | 5 p | 2 p 5 c | Estándar · Alquimia Entrenada · Medicinales · Adecuada | 2 h |
-| REF-ALQ-02 | Poción Restauradora | 8 p | 4 p | Estándar · Alquimia Entrenada · Medicinales · Adecuada | 2 h |
-| REF-ALQ-03 | Poción de Recuperación Arcana | 1 o 5 p | 7 p 5 c | Complejo · Alquimia Experta · Reactivos · Profesional | 4 h |
-| REF-ALQ-04 | Tónico de Vigor | 8 p | 4 p | Complejo · Alquimia Experta · Potenciadores · Profesional | 4 h |
-| REF-ALQ-05 | Supresor del Dolor | 8 p | 4 p | Complejo · Alquimia Experta · Medicinales · Profesional | 4 h |
-| REF-ALQ-06 | Neutralizante Común | 1 o | 5 p | Complejo · Alquimia Experta · Toxinas · Profesional | 4 h |
-| REF-ALQ-07 | Toxina Debilitante | 1 o 5 p | 7 p 5 c | Complejo · Alquimia Experta · Toxinas · Profesional | 1 Jornada |
-| REF-ALQ-08 | Bomba Incendiaria | 3 o | 1 o 5 p | Complejo · Alquimia Experta · Explosivos · Profesional | 1 Jornada |
+| Fórmula | Precio | CM | Proyecto | Tiempo |
+|---|---:|---:|---|---:|
+| Bálsamo Restaurador | 5 p | 2 p 5 c | Estándar · Alquimia Entrenada · Medicinales · Adecuada | 2 h |
+| Poción Restauradora | 8 p | 4 p | Estándar · Alquimia Entrenada · Medicinales · Adecuada | 2 h |
+| Poción de Recuperación Arcana | 1 o 5 p | 7 p 5 c | Complejo · Alquimia Experta · Reactivos · Profesional | 4 h |
+| Tónico de Vigor | 8 p | 4 p | Complejo · Alquimia Experta · Potenciadores · Profesional | 4 h |
+| Supresor del Dolor | 8 p | 4 p | Complejo · Alquimia Experta · Medicinales · Profesional | 4 h |
+| Neutralizante Común | 1 o | 5 p | Complejo · Alquimia Experta · Toxinas · Profesional | 4 h |
+| Toxina Debilitante | 1 o 5 p | 7 p 5 c | Complejo · Alquimia Experta · Toxinas · Profesional | 1 Jornada |
+| Bomba Incendiaria | 3 o | 1 o 5 p | Complejo · Alquimia Experta · Explosivos · Profesional | 1 Jornada |
 
-### REF-ALQ-01 — Bálsamo Restaurador
+##### Bálsamo Restaurador
 
 - **Grado:** Común; conocimiento 1 PD.
 - **Componentes:** reactivos restaurativos comunes y base tópica estable.
@@ -14718,7 +14575,7 @@ Salvo indicación contraria:
 - **Saturación:** Restaurativa.
 - **Efecto:** +4 Vida; no repara Trauma ni Herida Grave.
 
-### REF-ALQ-02 — Poción Restauradora
+##### Poción Restauradora
 
 - **Grado:** Común; 1 PD.
 - **Vía:** oral.
@@ -14728,7 +14585,7 @@ Salvo indicación contraria:
 
 Bálsamo y Poción comparten Saturación Restaurativa.
 
-### REF-ALQ-03 — Poción de Recuperación Arcana
+##### Poción de Recuperación Arcana
 
 - **Grado:** Refinada; 1 PD.
 - **Componentes:** reactivos arcanos estabilizados.
@@ -14737,7 +14594,7 @@ Bálsamo y Poción comparten Saturación Restaurativa.
 - **Saturación:** Arcana.
 - **Efecto:** +3 Maná hasta máximo; no elimina Fatiga ni Sobrecarga.
 
-### REF-ALQ-04 — Tónico de Vigor
+##### Tónico de Vigor
 
 - **Grado:** Refinada; 1 PD.
 - **Vía:** oral.
@@ -14746,7 +14603,7 @@ Bálsamo y Poción comparten Saturación Restaurativa.
 - **Duración:** hasta aplicarse a una prueba compatible de VIG por esfuerzo prolongado o hasta terminar la Escena.
 - **Efecto:** Ventaja en esa prueba.
 
-### REF-ALQ-05 — Supresor del Dolor
+##### Supresor del Dolor
 
 - **Grado:** Refinada; 1 PD.
 - **Vía:** oral.
@@ -14755,7 +14612,7 @@ Bálsamo y Poción comparten Saturación Restaurativa.
 - **Duración:** Escena.
 - **Efecto:** ignora una Desventaja causada por dolor compatible; no repara la lesión ni elimina Sangrado.
 
-### REF-ALQ-06 — Neutralizante Común
+##### Neutralizante Común
 
 - **Grado:** Refinada; 1 PD.
 - **Vía:** se define al preparar la dosis para una familia de toxina compatible.
@@ -14766,7 +14623,7 @@ Bálsamo y Poción comparten Saturación Restaurativa.
 
 No es un antídoto universal. Tras beneficiarse de una dosis, otra aplicación de Neutralizante de la misma familia no concede una nueva resistencia hasta un Respiro efectivo.
 
-### REF-ALQ-07 — Toxina Debilitante
+##### Toxina Debilitante
 
 - **Grado:** Compleja; 2 PD.
 - **Vía:** Sangre.
@@ -14777,7 +14634,7 @@ No es un antídoto universal. Tras beneficiarse de una dosis, otra aplicación d
 - **Saturación:** —.
 - la primera aplicación válida consume la dosis.
 
-### REF-ALQ-08 — Bomba Incendiaria
+##### Bomba Incendiaria
 
 - **Grado:** Compleja; 2 PD.
 - **Componentes:** reactivos incendiarios ficticios estabilizados y carcasa compatible.
@@ -14791,9 +14648,9 @@ No existe una receta real de explosivos detrás de esta entrada; sus componentes
 
 ---
 
-## C. Runas, Piedras y objetos mágicos
+#### C. Runas, Piedras y objetos mágicos
 
-### REF-RUN-01 — Piedra de Lumen I
+##### Piedra de Lumen I
 
 - **Piedra I:** VR 4 o; CM 2 o.
 - **Tiempo:** 1 Jornada.
@@ -14803,7 +14660,7 @@ No existe una receta real de explosivos detrás de esta entrada; sus componentes
 - **Requisito:** Patrón Rúnico estable de Lumen I.
 - **Uso:** ocupa CRu 1; Acción, 1 Maná; luz durante una Escena.
 
-### REF-RUN-02 — Daga Excepcional de Filo Penetrante II
+##### Daga Excepcional de Filo Penetrante II
 
 Daga Excepcional con **Retención segura + Mantenible**, CRu 2 y Filo Penetrante II inscrito.
 
@@ -14820,7 +14677,7 @@ Daga Excepcional con **Retención segura + Mantenible**, CRu 2 y Filo Penetrante
 - **Activación:** Vinculada, 3 Maná.
 - **Resultado del ataque:** Daño base 3 y Pen 0; al activar, +1 Daño y Pen +1, sujeto a apilamiento normal.
 
-### REF-MAG-01 — Broche de Barrera
+##### Broche de Barrera
 
 Soporte Dedicado I + Encantamiento I de Barrera Cinética.
 
@@ -14836,7 +14693,7 @@ Soporte Dedicado I + Encantamiento I de Barrera Cinética.
 - **Auxiliares:** Arcana Experta · Artefactos mágicos; Artesanía Experta.
 - **Instalación:** Especializada.
 
-### REF-MAG-02 — Brazal de Aguja Gélida
+##### Brazal de Aguja Gélida
 
 Soporte Dedicado II + Encantamiento II.
 
@@ -14850,7 +14707,7 @@ Soporte Dedicado II + Encantamiento II.
 - **Uso:** 5 RE; ataque 2d10 +6; Daño 5, Pen 2, Movimiento -2 conforme al hechizo.
 - **Requisitos:** Ritualismo Gran Maestro; Arcana Maestra · Artefactos mágicos; Artesanía Maestra; instalación Excepcional.
 
-### REF-MAG-03 — Capa de Invisibilidad
+##### Capa de Invisibilidad
 
 Soporte Dedicado III + Encantamiento III de Invisibilidad.
 
@@ -14866,9 +14723,9 @@ Soporte Dedicado III + Encantamiento III de Invisibilidad.
 
 ---
 
-## D. Trampas y construcciones
+#### D. Trampas y construcciones
 
-### REF-TRP-01 — Alarma de perímetro Disimulada
+##### Alarma de perímetro Disimulada
 
 - Armazón Simple: CM 1 p.
 - Ocultación Disimulada: sin material adicional.
@@ -14878,7 +14735,7 @@ Soporte Dedicado III + Encantamiento III de Invisibilidad.
 - **DF Detección:** 10.
 - **Efecto:** señal física perceptible; no ataca.
 
-### REF-TRP-02 — Cable de derribo Oculto
+##### Cable de derribo Oculto
 
 - Armazón Estándar: CM 5 p.
 - Ocultación Oculta: +1 p.
@@ -14891,7 +14748,7 @@ Soporte Dedicado III + Encantamiento III de Invisibilidad.
 - **DF Detección:** 12.
 - **DF Mecanismo:** 12.
 
-### REF-TRP-03 — Golpe oculto con Lanza
+##### Golpe oculto con Lanza
 
 Incluye fabricar una Lanza Común y montar un Armazón Estándar con Ocultación Oculta.
 
@@ -14905,7 +14762,7 @@ Incluye fabricar una Lanza Común y montar un Armazón Estándar con Ocultación
 - **DF Detección:** 12.
 - **Uso:** un disparo; después requiere rearme.
 
-### REF-TRP-04 — Pozo oculto de 4 espacios
+##### Pozo oculto de 4 espacios
 
 En suelo excavable y estable.
 
@@ -14919,14 +14776,14 @@ En suelo excavable y estable.
 
 Suelo difícil, roca, agua o entibado modifican el Proyecto.
 
-### REF-CON-01 — Barricada de cobertura
+##### Barricada de cobertura
 
 - **Materiales:** **5 p**.
 - **Tiempo:** **2 h**.
 - **Principal:** Artesanía Aprendiz o Supervivencia Aprendiz con materiales de campaña.
 - **Resultado:** aproximadamente 1 espacio de frente; +2 Defensa cuando la geometría realmente proporciona cobertura parcial.
 
-### REF-CON-02 — Pasarela/Puente corto
+##### Pasarela/Puente corto
 
 - **Materiales:** **1 o**.
 - **Tiempo:** **4 h**.
@@ -14936,9 +14793,9 @@ Suelo difícil, roca, agua o entibado modifican el Proyecto.
 
 ---
 
-## E. Ingeniería y dispositivos
+#### E. Ingeniería y dispositivos
 
-### REF-ING-01 — Acumulador estándar
+##### Acumulador estándar
 
 - **VR:** 5 o.
 - **CM:** **2 o 5 p**.
@@ -14947,7 +14804,7 @@ Suelo difícil, roca, agua o entibado modifican el Proyecto.
 - **Instalación:** Profesional.
 - **Resultado:** 8 E / C3 / Est2.
 
-### REF-ING-02 — Estación de carga de taller
+##### Estación de carga de taller
 
 - **VR:** 10 o.
 - **CM:** **5 o**.
@@ -14957,7 +14814,7 @@ Suelo difícil, roca, agua o entibado modifican el Proyecto.
 - **Instalación:** Profesional.
 - **Resultado:** Caudal de Carga 4; requiere fuente energética real.
 
-### REF-ING-03 — Escudo de campo completo
+##### Escudo de campo completo
 
 Escudo de campo + Acumulador estándar.
 
@@ -14970,7 +14827,7 @@ Escudo de campo + Acumulador estándar.
 - **Autonomía:** hasta 4 activaciones con acumulador lleno.
 - **Requisitos:** Ingeniería Experta · Acumuladores arcanos; Arcana Entrenada; instalación Profesional.
 
-### REF-ING-04 — Autómata auxiliar de taller
+##### Autómata auxiliar de taller
 
 Autómata auxiliar + Acumulador estándar.
 
@@ -14985,7 +14842,7 @@ Autómata auxiliar + Acumulador estándar.
 - **Instalación:** Especializada.
 - **Resultado:** Ayuda técnica o Ayuda de trabajo en su función registrada; no sustituye prerrequisitos ni posee turno propio.
 
-### REF-ING-05 — Banco portátil de dos Celdas menores
+##### Banco portátil de dos Celdas menores
 
 Incluye Banco simple + dos Celdas menores fabricadas.
 
@@ -14998,7 +14855,7 @@ Incluye Banco simple + dos Celdas menores fabricadas.
 
 No se convierte en Caudal 4.
 
-### REF-ING-06 — Acoplador con dos acumuladores estándar
+##### Acoplador con dos acumuladores estándar
 
 - dos acumuladores estándar: 5 o de materiales; 4 Jornadas.
 - Acoplador: 5 o; 4 Jornadas.
@@ -15011,7 +14868,7 @@ No se convierte en Caudal 4.
 - una activación que use C4 paga además +1 E.
 - no puede alimentar otro Acoplador para repetir el aumento.
 
-### REF-ING-07 — Rifle perforador de precisión
+##### Rifle perforador de precisión
 
 Rifle temprano de Aleación de precisión de Kharum + Cámara de penetración + Acumulador estándar.
 
@@ -15037,13 +14894,13 @@ Rifle temprano de Aleación de precisión de Kharum + Cámara de penetración + 
 - **Cámara activa:** 2 E/C2; Pen 5 para ese disparo.
 - **Autonomía:** 4 activaciones con acumulador lleno.
 
-La Aleación no da Pen adicional; abarata futuras modificaciones compatibles conforme a CRAFT-05.
+La Aleación no da Pen adicional; abarata futuras modificaciones compatibles conforme a «Materiales especiales».
 
 ---
 
-## F. Reparación, mejora y servicio
+#### F. Reparación, mejora y servicio
 
-### REF-SRV-01 — Reparar Placas Comunes Dañadas
+##### Reparar Placas Comunes Dañadas
 
 - VR: 40 o.
 - **Materiales:** 10% = **4 o**.
@@ -15052,7 +14909,7 @@ La Aleación no da Pen adicional; abarata futuras modificaciones compatibles con
 - **Instalación:** Profesional.
 - **Resultado:** Operativas; Protección y Calidad originales restauradas.
 
-### REF-SRV-02 — Reparar Acumulador estándar Dañado
+##### Reparar Acumulador estándar Dañado
 
 - VR: 5 o.
 - **Materiales:** **5 p**.
@@ -15062,7 +14919,7 @@ La Aleación no da Pen adicional; abarata futuras modificaciones compatibles con
 - **Resultado:** Operativo.
 - la reparación no rellena Energía.
 
-### REF-SRV-03 — Espada larga Común a Superior Equilibrada
+##### Espada larga Común a Superior Equilibrada
 
 Retrabajo de Calidad ya existente.
 
@@ -15073,7 +14930,7 @@ Retrabajo de Calidad ya existente.
 - **Valor final:** 3 o.
 - **Resultado:** perfil normal de Espada larga; Parada +3 con esa arma.
 
-### REF-SRV-04 — Añadir CRu 1 + Filo Arcano I a una Espada larga Superior
+##### Añadir CRu 1 + Filo Arcano I a una Espada larga Superior
 
 El soporte ya existe y no tiene Matriz.
 
@@ -15085,7 +14942,7 @@ El soporte ya existe y no tiene Matriz.
 - **Requisitos:** Artesanía Maestra · Forja y metal; Arcana Entrenada · Artefactos mágicos; Ritualismo Experto; Patrón estable; instalación Especializada.
 - **Resultado:** CRu 1 ocupada por Filo Arcano I.
 
-### REF-SRV-05 — Recarga comercial de Acumulador estándar vacío
+##### Recarga comercial de Acumulador estándar vacío
 
 Con Estación de carga suficiente y Energía disponible:
 
@@ -15098,11 +14955,11 @@ Con Estación de carga suficiente y Energía disponible:
 
 ---
 
-## G. Investigación e ingeniería inversa
+#### G. Investigación e ingeniería inversa
 
-### REF-INV-01 — Reconstruir el Plano de una Pistola repetidora
+##### Reconstruir el Plano de una Pistola repetidora
 
-Parte de una muestra existente y usa CRAFT-10 Reconstrucción.
+Parte de una muestra existente y usa las reglas de Reconstrucción por ingeniería inversa.
 
 - Complejidad: Magistral.
 - Principal: Ingeniería · Armamento.
@@ -15132,7 +14989,7 @@ Parte de una muestra existente y usa CRAFT-10 Reconstrucción.
 
 Con éxito de Réplica se obtiene el Plano estable. En una secuencia sin Bloqueos y sin experimentos materiales adicionales en las Preguntas, el trabajo base suma **34 Jornadas**.
 
-### REF-INV-02 — Reconstruir el Patrón de una Piedra de Impronta I
+##### Reconstruir el Patrón de una Piedra de Impronta I
 
 Se parte de una Piedra I identificada cuyo Patrón no se conoce.
 
@@ -15167,9 +15024,9 @@ Una secuencia sin Bloqueos requiere aproximadamente **9 Jornadas** de trabajo ef
 
 ---
 
-## Índice rápido del catálogo
+#### Índice rápido del catálogo
 
-CRAFT-11 añade **41 fichas de referencia** distribuidas así:
+El catálogo reúne **41 fichas de referencia**:
 
 - 8 proyectos de equipo compuesto;
 - 8 Fórmulas alquímicas completas;
@@ -15179,11 +15036,11 @@ CRAFT-11 añade **41 fichas de referencia** distribuidas así:
 - 5 servicios de reparación/mejora/recarga;
 - 2 proyectos de investigación.
 
-Junto con las recetas ordinarias de CRAFT-03, estas fichas cubren el recorrido habitual de un PJ artesano desde equipo básico hasta manufactura Excepcional, magia integrada, dispositivos e investigación.
+Estas fichas complementan las recetas ordinarias y abarcan desde equipo básico hasta manufactura Excepcional, magia integrada, dispositivos e investigación.
 
-#### Uso como plantilla
+##### Uso como plantilla
 
-Al añadir una nueva receta al catálogo debe copiarse la entrada más cercana y cambiar **sólo** las variables que el nuevo Perfil justifique.
+Para elaborar una receta nueva en una campaña, utilizá la más cercana como referencia y ajustá sólo las variables justificadas por su Perfil y las reglas de investigación.
 
 No se debe inferir:
 
@@ -15195,486 +15052,40 @@ No se debe inferir:
 - automatización por añadir un disparador;
 - producción rutinaria mientras el diseño siga Experimental.
 
-#### Salvaguardas de CRAFT-11
+##### Reglas de aplicación
 
-- ninguna ficha reemplaza las reglas de su CRAFT de origen;
+- ninguna receta reemplaza las reglas que rigen sus componentes;
 - los totales no incluyen costes que la ficha declare externos;
 - varios componentes no se cuentan dos veces;
 - las recetas compuestas respetan apilamiento;
 - una receta avanzada no modifica Disponibilidad por sí sola;
 - comprar/fabricar un objeto no concede el Plano si éste es requisito;
 - Fórmulas conocidas siguen exigiendo PD cuando corresponda;
-- el catálogo no convierte Cristales de Resonancia en recursos de crafting;
+- el catálogo no convierte Cristales de Resonancia en materiales de fabricación;
 - un precio de catálogo no garantiza stock, permiso o comprador;
 - las fichas de Investigación no eliminan Bloqueos, Validaciones o Réplica.
 
-#### Resultado de cierre
-
-CRAFT-11 convierte CRAFT-01 a CRAFT-10 en un conjunto directamente utilizable en mesa y elimina la necesidad de reconstruir manualmente los cálculos más frecuentes.
-
-CRAFT-12 se desarrolla a continuación.
-
-### CRAFT-12 — Auditoría integral del sistema de fabricación
-
-> **VIGENTE · CERRADO.** CRAFT-12 audita CRAFT-01 a CRAFT-11 contra economía, progresión, combate, economía de acciones, magia, Energía, reparación, recuperación, trampas, consumibles e Investigación. No añade un motor nuevo: corrige únicamente contradicciones, bypasses o secuencias explotables encontradas durante la auditoría.
-
-#### Objetivo
-
-La auditoría intenta demostrar que el sistema de fabricación no permite, por reglas universales:
-
-- imprimir dinero mediante fabricar -> vender;
-- recuperar más materiales que el valor sacrificado;
-- convertir PEI en materia prima a mitad de precio;
-- comprimir indefinidamente tiempos;
-- sustituir competencia/instalación mediante una sola Ventaja;
-- multiplicar ataques mediante disparadores simultáneos;
-- obtener Acciones/Reacciones adicionales mediante equipo;
-- apilar el mismo beneficio desde varias capas;
-- convertir Maná, RE y Energía entre sí;
-- multiplicar Caudal o Estabilidad conectando fuentes;
-- evitar el coste de estado de una Sobrecarga;
-- convertir Familiares/autómatas en depósitos gratuitos de Sintonización;
-- usar Diseño/Adaptación para saltar CRAFT-10;
-- forzar éxito mediante dosis o Neutralizantes repetidos;
-- usar una herramienta barata como Kit profesional completo;
-- fabricar un Prototipo y tratarlo como Plano estable.
-
-#### Matriz de auditoría
-
-Se revisaron las siguientes fronteras:
-
-1. **CRAFT-01 <-> CRAFT-02:** tiempo, Ayuda, Aceleración, materiales, venta y Encargos.
-2. **CRAFT-02 <-> CRAFT-04/05:** Calidad, Material Especial, reparación, desmantelamiento y reventa.
-3. **CRAFT-04/05 <-> CRAFT-07/08:** CapM, CRu, Runas, Encantamientos y valor agregado.
-4. **CRAFT-06 <-> combate:** disparadores, ataques, Desprevenido, áreas y rearme.
-5. **CRAFT-06 <-> CRAFT-08:** Sellos autónomos y trampas mágicas.
-6. **CRAFT-07 <-> CRAFT-09:** Improntas, Módulos, Sobrecarga y estado.
-7. **CRAFT-08 <-> descanso/progresión:** Sintonización, RE, duplicados y cambio de portador.
-8. **CRAFT-09 <-> infraestructura:** acumuladores, Bancos, Acopladores, recarga y múltiples fuentes/receptores.
-9. **Alquimia <-> economía de acciones:** dosis, Saturación, toxinas, recuperación y Neutralizantes.
-10. **CRAFT-10 <-> CRAFT-01:** Diseño, Adaptación, ingeniería inversa, Prototipo y Plano estable.
-11. **CRAFT-11 <-> todos los anteriores:** totales, requisitos, tiempos, precios y referencias.
-
-#### Auditoría económica automatizada
-
-Se comprobaron valores enteros entre **1 c y 1000 o = 100.000 c**.
-
-Para cada VR se cruzaron:
-
-- Calidad Común, Superior y Excepcional;
-- Material Especial Especializado, Raro y Excepcional;
-- coberturas Componente, Mayor y Dominante;
-- venta directa de referencia;
-- venta rápida;
-- recuperación por estado;
-- capas rúnicas integradas;
-- Encantamientos I/II/III.
-
-Resultado:
-
-- no existe caso en el rango auditado donde la venta directa ordinaria del objeto recién fabricado supere el coste material total de sus capas;
-- no existe caso donde la venta rápida supere lo necesario para producir esas capas;
-- la recuperación genérica + material + rúnica + encantada no supera la venta rápida equivalente del mismo objeto en el estado correspondiente;
-- los redondeos hacia arriba de costes y hacia abajo de ventas/recuperaciones no crean arbitraje.
-
-#### Rutas de Calidad
-
-Se auditaron:
-
-- Común -> Superior;
-- Superior -> Excepcional;
-- Común -> Excepcional directa.
-
-En ningún VR entre 1 c y 1000 o una ruta de mejora consume menos materiales que fabricar directamente la Calidad objetivo.
-
-El único desvío posible por redondeo es que una ruta por etapas cueste hasta **1 c más**, nunca menos.
-
-Por tanto no existe una secuencia rentable basada en ascender Calidad por escalones.
-
-#### Restauración de botín
-
-Comprar o recibir un objeto Dañado/Deshabilitado y repararlo puede aumentar legítimamente su valor.
-
-Esto **no se considera exploit** porque exige:
-
-- existencia real del objeto dañado;
-- materiales;
-- competencia;
-- tiempo;
-- instalación cuando corresponda;
-- comprador real para la venta posterior.
-
-CRAFT-02 no garantiza una oferta infinita de objetos dañados ni compradores.
-
-La restauración es una actividad productiva válida; el sistema sólo evita que se convierta en un bucle sin mercado ni trabajo.
-
-#### Corrección — PEI y fabricación previa
-
-PEI utiliza el **precio de catálogo del equipo terminado**.
-
-No puede convertirse en:
-
-- CM;
-- VI;
-- materias primas;
-- Encargos;
-- alquiler de taller;
-- fabricación previa implícita.
-
-Esto evita gastar 20 o de PEI como materiales y comenzar con aproximadamente 40 o de equipo terminado.
-
-Una campaña puede conceder recursos de fabricación previa, pero debe registrarlos como concesión explícita separada del PEI.
-
-#### Corrección — Tiempo Base Ajustado
-
-Se formaliza el **Tiempo Base Ajustado (TBA)**:
-
-> tiempo de receta después de aumentos obligatorios por Calidad, Material, escala u otros requisitos, pero antes de reducciones porcentuales.
-
-Salvo excepción expresa:
-
-**ninguna combinación de reducciones porcentuales baja de 25% del TBA.**
-
-Esto incluye:
-
-- Ayuda de trabajo;
-- Aceleración;
-- Mantenible;
-- herramienta motorizada;
-- otras reducciones porcentuales futuras.
-
-Un método con tiempo fijo propio —por ejemplo intercambio Modular— no es una reducción porcentual y usa su tiempo escrito.
-
-Una Aceleración fallida exige retrabajo hasta alcanzar **125% del TBA**, no 125% de un tiempo base anterior a Calidad/Material.
-
-#### Corrección — deficiencias y Ayuda
-
-Ventaja/Desventaja siguen cancelándose conforme al motor general.
-
-Sin embargo, cancelar la Desventaja en dados **no elimina las deficiencias materiales**.
-
-Una instalación o herramienta inferior puede seguir:
-
-- aumentando tiempo;
-- restringiendo métodos;
-- empeorando consecuencias;
-- haciendo imposible un procedimiento si el requisito es esencial.
-
-Una Ayuda técnica no transforma una instalación Improvisada en Profesional.
-
-#### Corrección — Base de Reparación Afectada
-
-Se formaliza la **Base de Reparación Afectada (BRA)**.
-
-Sólo entran en el porcentaje de reparación las capas que realmente deben restaurarse:
-
-- Calidad -> VRQ;
-- Material Especial -> su valor cuando la parte que sostiene la propiedad fue afectada;
-- Matriz/Runa -> valor rúnico integrado cuando esa matriz fue dañada;
-- Encantamiento -> valor encantado cuando su matriz fue afectada;
-- componente separable sustituido -> se paga como componente y se excluye de BRA para no duplicarlo.
-
-El tiempo de reparación utiliza igualmente la capa profesional más exigente que deba restaurarse.
-
-#### Corrección — disparadores múltiples
-
-Un mismo evento físico indivisible no produce varias resoluciones ordinarias contra el mismo objetivo.
-
-Ejemplos de un solo evento:
-
-- una pisada;
-- una apertura;
-- retirar un peso;
-- cruzar un punto concreto.
-
-Varias trampas sólo encadenan resoluciones si existen disparadores **distintos y secuenciales**.
-
-La misma salvaguarda se aplica a **Sellos de Custodia**.
-
-Un entramado deliberadamente combinado requiere un Perfil propio y se audita como un único efecto.
-
-#### Corrección — ataques emitidos desde un mismo objeto
-
-Una Runa/Módulo vinculados a un ataque con arma modifican por defecto una resolución que utiliza el **perfil del arma anfitriona/Host**.
-
-No se aplican automáticamente sobre:
-
-- Hechizo Vinculado;
-- descarga de Encantamiento;
-- ataque de dispositivo distinto;
-- otro ataque emitido narrativamente desde el mismo objeto.
-
-Una integración híbrida necesita Perfil expreso.
-
-Esto impide construir un único soporte y aplicar simultáneamente todos sus modificadores a una descarga que no usa el arma.
-
-#### Corrección — Sintonización
-
-La Capacidad automática de Sintonización 3 pertenece a **personajes completos**.
-
-Familiares, invocaciones, Autómatas auxiliares, monturas y vehículos no añaden otros 3 puntos salvo Perfil expreso.
-
-Además:
-
-- sólo la criatura Sintonizada puede activar Encantamientos que gasten RE;
-- sólo esa criatura recibe Pasivos Sintonizados;
-- robar, vestir o sostener el objeto no transfiere el vínculo;
-- no pueden mantenerse Sintonizados simultáneamente duplicados funcionales destinados a multiplicar la reserva del mismo efecto;
-- cambiar nombre, estética o tipo de soporte no evita la regla de duplicados.
-
-#### Corrección — recarga de RE
-
-Para rellenar RE durante un Descanso Completo:
-
-- el objeto debe estar **ya Sintonizado al comenzar el Descanso**;
-- debe permanecer Sintonizado con la misma criatura hasta terminarlo;
-- debe permanecer Operativo.
-
-Sintonizar un objeto durante ese mismo Descanso lo deja en RE 0.
-
-Esto impide cambiar la selección al final del descanso y comenzar inmediatamente con una nueva reserva completa.
-
-#### Corrección — Estabilidad y Caudal de Carga
-
-Estabilidad se aplica a la **Energía total recibida por el acumulador durante el intervalo**, sumando todas las fuentes.
-
-El Caudal de Carga de una fuente se aplica a su **entrega total a todos los receptores combinados**.
-
-Por tanto:
-
-- dos estaciones no permiten recibir dos veces Estabilidad;
-- una estación C4 no entrega 4 E a cada uno de diez acumuladores;
-- repartir la carga no multiplica Energía.
-
-Los canales independientes sólo existen si el Perfil de la infraestructura los declara.
-
-#### Corrección — coste de Sobrecarga
-
-El empeoramiento a Dañado/Deshabilitado causado por:
-
-- Sobrecarga Controlada;
-- Carga forzada;
-- otra activación que declare ese deterioro como coste;
-
-es un **coste intrínseco del procedimiento**.
-
-No puede mitigarse con:
-
-- Estabilidad Rúnica;
-- Tenacidad de material;
-- Mantenible;
-- protección genérica de estado;
-
-salvo regla que mencione expresamente esa interacción.
-
-Esto impide repetir Sobrecarga pagando sólo Maná o una protección del objeto.
-
-#### Corrección — herramientas y Kits
-
-**Herramienta especializada** satisface una herramienta ordinaria dedicada para una operación estrecha.
-
-No sustituye un **Kit profesional completo** cuando una regla exija ese Kit.
-
-Un Kit Superior sí puede registrar Herramienta especializada dentro de su propia familia.
-
-#### Corrección — dosis alquímicas
-
-Una misma exposición física resuelve normalmente **una dosis**.
-
-Apilar varias dosis en:
-
-- una hoja;
-- un proyectil;
-- un recipiente;
-- una superficie;
-- otro mismo vehículo;
-
-no produce varias tiradas o varios efectos simultáneos salvo Perfil de dosificación específico.
-
-Mezclar Fórmulas tampoco crea automáticamente un producto combinado estable.
-
-#### Corrección — Neutralizante Común
-
-Neutralizante Común adquiere Saturación **Antitóxica**.
-
-Después de beneficiarse de una dosis contra una toxina compatible, otra dosis de esa familia no concede una nueva resistencia beneficiosa hasta un Respiro efectivo.
-
-Esto bloquea la secuencia:
-
-> consumir Neutralizantes repetidamente hasta obtener una resistencia exitosa.
-
-#### Corrección — Diseño, Adaptación e Investigación
-
-Una fase genérica de **Diseño** sólo puede documentar un procedimiento que el personaje ya conoce de forma estable.
-
-No:
-
-- descubre tecnología desconocida;
-- reconstruye un objeto ajeno;
-- estabiliza un Prototipo;
-- obtiene un Patrón protegido.
-
-Esas funciones utilizan CRAFT-10.
-
-Asimismo, una **Adaptación** deja de ser adaptación rutinaria cuando intenta crear una propiedad mecánica nueva.
-
-Clasificación mínima:
-
-- conservar propiedades conocidas cambiando ajuste/configuración -> Adaptación;
-- integrar subsistemas estables sin receta conjunta -> Combinación;
-- crear propiedad nueva -> Innovación;
-- intentar excepción a límite canónico/principio desconocido -> Frontera, cuando sea viable.
-
-Renombrar una propiedad no reduce su Clase de novedad.
-
-#### Corrección — catálogo CRAFT-11
-
-REF-EQ-08 se corrige a:
-
-**Kit de Alquimia Superior preparado para campo.**
-
-La propiedad se registra para Bálsamo Restaurador, cuya preparación estable exige normalmente instalación Adecuada.
-
-La versión anterior con Kit de Infiltración y cerraduras no tenía una instalación Adecuada universal que degradar y podía resultar mecánicamente vacía.
-
-También se sincronizan en los capítulos de equipo los precios alquímicos ratificados en CRAFT-11.
-
-#### Auditoría de acciones y Reacciones
-
-Se verificó:
-
-- fabricar/reparar no se convierte en Acción salvo Perfil concreto;
-- disparador manual consume Acción;
-- uso reactivo manual usa Preparar + Reacción;
-- trampa automática paga preparación previa y dispara una vez;
-- Runa Vinculada modifica una resolución existente;
-- sólo una Impronta Vinculada afecta una resolución;
-- Módulo Vinculado modifica una resolución existente;
-- Escudo de campo consume Reacción;
-- Encantamiento conserva Acción/Reacción del hechizo;
-- un objeto Sintonizado no concede Reacciones adicionales;
-- Autómata auxiliar no posee turno independiente;
-- Familiar no genera un segundo inventario de acciones ni Sintonización;
-- un mismo disparador no multiplica ataques ordinarios.
-
-Resultado: **no se encontró una fuente universal de Acción o Reacción adicional mediante crafting**.
-
-#### Auditoría de apilamiento ofensivo
-
-Se verificó:
-
-- Calidad no aumenta Daño universalmente;
-- Golpe optimizado no se acumula con mejoras equivalentes del objeto;
-- Filo Arcano y Propulsor de Impacto respetan sus grupos;
-- Aguja Rúnica/Filo Penetrante no se suman con Cámara de penetración equivalente;
-- Cámara estándar no supera Pen 5;
-- una Runa/Módulo de arma no se monta sobre un Hechizo Vinculado sin Perfil híbrido;
-- una activación no convierte una carga de trampa en una versión superior de su perfil.
-
-Resultado: **no se encontró una cadena universal de fabricación que eleve Daño/Pen sin pagar la fuente correspondiente o ignorando el grupo de apilamiento.**
-
-#### Auditoría defensiva
-
-Se verificó:
-
-- Protección procede de armadura/perfil concreto, no de Calidad universal;
-- Barrera Cinética, Barrera Rúnica, Broche de Barrera y Escudo de campo utilizan el mejor efecto equivalente;
-- cada Reacción consume la Reacción normal;
-- Guardia y cobertura conservan sus costes/condiciones propios;
-- Sintonización no concede defensas por sí sola.
-
-Resultado: **no existe una pila universal de Barreras procedentes de múltiples CRAFT.**
-
-#### Auditoría de recursos
-
-Los tres recursos permanecen separados:
-
-**Maná personal / Reserva Encantada / Energía industrial.**
-
-No existe por regla universal:
-
-- Energía -> Maná;
-- Energía -> RE;
-- RE -> Maná;
-- Maná -> Energía;
-- reparación -> Energía;
-- desmantelamiento -> Energía.
-
-Runas pagan Maná.
-
-Encantamientos pagan RE.
-
-Dispositivos pagan Energía.
-
-Un híbrido necesita Perfil específico.
-
-#### Auditoría de recuperación
-
-Se verificó por estados:
-
-- Operativo;
-- Dañado;
-- Deshabilitado;
-- Arruinado.
-
-Para objetos con Calidad + Material Especial + componentes rúnicos + Encantamiento, la suma máxima de recuperación permitida no supera la venta rápida equivalente en el rango numérico auditado.
-
-Los componentes separables se recuperan como objetos y se excluyen de la base genérica correspondiente para evitar doble conteo.
-
-#### Auditoría del catálogo
-
-CRAFT-11 contiene exactamente **41 códigos REF únicos**:
-
-- 8 EQ;
-- 8 ALQ;
-- 2 RUN;
-- 3 MAG;
-- 4 TRP;
-- 2 CON;
-- 7 ING;
-- 5 SRV;
-- 2 INV.
-
-No existen códigos duplicados.
-
-Los totales compuestos principales se contrastaron contra sus fórmulas de origen.
-
-#### Estado posterior a correcciones
-
-Después de aplicar las correcciones de CRAFT-12:
-
-- no queda un exploit económico universal reproducible;
-- no queda un bypass universal de rango/Plano/Instalación;
-- no queda una conversión universal entre Maná, RE y Energía;
-- no queda una multiplicación universal de acciones mediante objetos/trampas/autómatas;
-- no queda un mecanismo universal para superar CapM, CRu o Sintonización;
-- no queda un bucle de recarga energética por fuentes/receptores múltiples;
-- no queda un método rutinario para tratar Prototipos como Planos;
-- no quedan referencias activas que indiquen que las ocho Fórmulas alquímicas carecen de precio.
-
-Esto no significa que **todo futuro Perfil** esté balanceado. Cada nuevo material, hechizo, Módulo, Encantamiento, criatura o artefacto sigue requiriendo auditoría contra estas fronteras.
-
-#### Resultado de cierre
-
-CRAFT-01 a CRAFT-11 quedan considerados **coherentes entre sí después de las correcciones de CRAFT-12**.
-
-CRAFT-12 queda como auditoría de regresión: cualquier regla futura que afecte crafting debe comprobar al menos:
-
-- coste material;
-- valor/reventa;
-- recuperación;
-- tiempo;
-- competencia;
-- acciones;
-- apilamiento;
-- recursos;
-- Sintonización;
-- compatibilidad con Investigación.
-
-**CRAFT-12 queda cerrado.**
-
-El siguiente bloque es **CRAFT-13 — Implementación Foundry VTT del sistema de fabricación**.
-
+### Interacciones y límites de los proyectos
+
+Cuando un Proyecto combina varias técnicas de fabricación, cada componente debe cumplir sus requisitos. Las siguientes reglas reúnen las interacciones que conviene comprobar antes de iniciar el trabajo.
+
+| Interacción | Regla de aplicación |
+|---|---|
+| Equipo inicial | El PEI se destina al precio de catálogo del equipo terminado, no a CM, VI, materias primas, Encargos, alquileres ni fabricación previa implícita. Una concesión de trabajo y recursos previa a la campaña se registra por separado (capítulo 3). |
+| Tiempo | Calculá el TBA después de los aumentos obligatorios y antes de las reducciones. Salvo excepción expresa, las reducciones porcentuales no bajan del 25% del TBA; una Aceleración fallida exige retrabajo hasta 125% del TBA. Un método alternativo de tiempo fijo usa su tiempo propio. |
+| Ayuda y competencia | La Ayuda técnica puede cancelar Desventaja en los dados, pero no corrige deficiencias materiales ni sustituye requisitos esenciales. Una herramienta especializada no reemplaza un Kit profesional completo. |
+| Valor, reparación y recuperación | Aplicá la BRA sólo a las capas que deben restaurarse. Los componentes separables pagados por separado quedan fuera de esa base. Restaurar botín es una actividad productiva válida, sujeta a materiales, competencia, tiempo, instalación y mercado. |
+| Trampas y Sellos de Custodia | Un mismo evento físico indivisible no produce varias resoluciones ordinarias contra el mismo objetivo. Para encadenarlas deben existir disparadores distintos y secuenciales, o un Perfil combinado expreso que se resuelva como un único efecto. |
+| Ataques emitidos desde un arma | Las Runas y Módulos Vinculados a un arma modifican una resolución que usa el perfil del arma anfitriona. No mejoran automáticamente un Hechizo Vinculado, una descarga de Encantamiento o un ataque de otro dispositivo emitido desde el mismo objeto. |
+| Sintonización | Sólo los personajes completos reciben los 3 puntos por defecto. No se obtienen puntos adicionales por Familiares, invocaciones, Autómatas auxiliares, monturas o vehículos salvo Perfil expreso. Sólo la criatura Sintonizada activa sus Encantamientos con RE y recibe los Pasivos Sintonizados. Los duplicados funcionales no multiplican una reserva. |
+| Descanso y recarga de RE | Para recargarse, el objeto debe permanecer Operativo y Sintonizado con la misma criatura durante todo el Descanso Completo. Si se establece la Sintonización durante éste, la RE comienza en 0. |
+| Carga de acumuladores | La Estabilidad limita la Energía total que recibe un acumulador en cada intervalo, sumadas todas las fuentes. El Caudal de Carga limita la entrega total de la fuente a todos sus receptores. Los canales independientes requieren un Perfil expreso. |
+| Sobrecarga y averías | Dañado o Deshabilitado, cuando constituyen un coste declarado de la Sobrecarga Controlada, Carga forzada u otra activación, no pueden mitigarse con Estabilidad Rúnica, Tenacidad, Mantenible ni protección genérica salvo autorización expresa. |
+| Aplicación alquímica | Una misma exposición resuelve una dosis salvo dosificación específica. Las mezclas no producen fórmulas estables automáticamente. La Saturación Antitóxica del Neutralizante Común impide otra resistencia beneficiosa de esa familia hasta un Respiro efectivo (capítulo 16). |
+| Diseño e investigación | Diseño documenta un procedimiento estable ya conocido. La ingeniería inversa, los patrones protegidos y la estabilización de Prototipos exigen investigación. Adaptación conserva propiedades conocidas; una integración sin receta conjunta exige al menos Combinación, una propiedad nueva Innovación y un principio desconocido o excepción viable Frontera. |
+| Acciones y Reacciones | Ninguna fabricación concede por sí sola Acciones, Reacciones o ataques adicionales. Las activaciones automáticas requieren su preparación y fuente; las Vinculadas modifican una resolución existente. |
+| Apilamiento | Se usa el mejor efecto equivalente. En particular, las Barreras Cinética y Rúnica, el Broche de Barrera y el Escudo de campo respetan el mismo límite; Filo Arcano, Golpe optimizado y Propulsor de impacto respetan sus grupos de Daño, y las mejoras equivalentes de Penetración no se suman. |
+| Recursos | Maná personal, Reserva Encantada y Energía industrial permanecen separados. Las Runas emplean Maná, los Encantamientos que requieren RE emplean su propia Reserva Encantada y los dispositivos emplean Energía. La reparación y el desmantelamiento no recargan ni generan Energía. Un híbrido exige un Perfil específico. |
 
 ### Aplicación integrada y registro final del proyecto
 
@@ -15682,15 +15093,15 @@ Los ejemplos siguientes son ayudas de consulta de las reglas anteriores, no rece
 
 **Control del tiempo.** Supongamos una etapa ficticia cuya receta base requiere 8 h y cuyos aumentos obligatorios por la versión elegida llevan el TBA a 16 h. El piso de las reducciones porcentuales es 4 h (25% de 16 h), aunque el personaje tenga varias ayudas compatibles. Si una Aceleración válida fracasa, el retrabajo lleva el total a 20 h (125% del TBA), salvo consecuencia física específica; no se calcula sobre las 8 h de la versión anterior. Una instalación incapaz de efectuar el proceso no se salva con ese cálculo ni con Ventaja.
 
-**Control de capas.** REF-EQ-02 ya especifica la Espada Rúnica de Guardia de Kharum como proyecto compuesto. Primero se completa el soporte de REF-EQ-01 (2 o de materiales, 3 Jornadas), después la Matriz CRu 1 (5 p, 4 h) y por último Filo Arcano I (1 o, 4 h). El total es 3 o 5 p y 4 Jornadas conforme a la ficha, con VR final de 7 o. La Matriz no aparece por tener Calidad Superior; se prepara. El efecto de Filo Arcano I consume 2 Maná por activación Vinculada, no concede un ataque adicional y no se suma a otro aumento de Daño equivalente.
+**Control de capas.** La Espada Rúnica de Guardia de Kharum es un proyecto compuesto. Primero se completa el soporte de «Espada de Guardia de Kharum» (2 o de materiales, 3 Jornadas), después la Matriz CRu 1 (5 p, 4 h) y por último Filo Arcano I (1 o, 4 h). El total es 3 o 5 p y 4 Jornadas conforme a la ficha, con VR final de 7 o. La Matriz no aparece por tener Calidad Superior; se prepara. El efecto de Filo Arcano I consume 2 Maná por activación Vinculada, no concede un ataque adicional y no se suma a otro aumento de Daño equivalente.
 
-**Control de investigación.** Un personaje que pretende integrar dos subsistemas conocidos sin receta conjunta no tiene todavía una ruta rutinaria de producción: CRAFT-10 exige como mínimo tratarlo como Combinación, si es viable. Un Prototipo funcional puede ser Operativo y Experimental a la vez. Sólo después de completar las validaciones y superar la réplica de estabilización se obtiene el procedimiento estable; un fallo de réplica no destruye por sí mismo el Prototipo original. Si no se dispone de Perfil que autorice una interacción híbrida, no se resuelve pagando ambas reservas e improvisando el resultado.
+**Control de investigación.** Un personaje que pretende integrar dos subsistemas conocidos sin receta conjunta no tiene todavía una ruta rutinaria de producción: «Investigación, prototipos y estabilización de diseños» exige como mínimo tratarlo como Combinación, si es viable. Un Prototipo funcional puede ser Operativo y Experimental a la vez. Sólo después de completar las validaciones y superar la réplica de estabilización se obtiene el procedimiento estable; un fallo de réplica no destruye por sí mismo el Prototipo original. Si no se dispone de Perfil que autorice una interacción híbrida, no se resuelve pagando ambas reservas e improvisando el resultado.
 
 #### Datos a conservar al terminar
 
 | Registro | Contenido cuando corresponda |
 |---|---|
-| Resultado del Proyecto | Receta o código REF; Perfil, Calidad y material. |
+| Resultado del Proyecto | Nombre de receta; Perfil, Calidad y material. |
 | Economía | CM, componentes adquiridos por separado, VI utilizado, trabajo e infraestructura realmente pagados. |
 | Trabajo | TBA, tiempo efectivo invertido, etapas concluidas y pendientes. |
 | Capacidad estructural | CapM y CRu anotadas por separado; no se ganan ranuras mediante una tirada. |
@@ -15699,9 +15110,7 @@ Los ejemplos siguientes son ayudas de consulta de las reglas anteriores, no rece
 | Investigación | Conocimiento inicial, preguntas resueltas, Prototipo, validaciones y estado del Plano/Patrón. |
 | Destino comercial | Uso propio, venta de objeto terminado o Encargo acordado; disponibilidad real y comprador cuando proceda. |
 
-Las 41 fichas REF del catálogo CRAFT-11 constituyen procedimientos de referencia: 8 EQ, 8 ALQ, 2 RUN, 3 MAG, 4 TRP, 2 CON, 7 ING, 5 SRV y 2 INV. Registrá el código exacto cuando exista en vez de reconstruir su presupuesto con porcentajes genéricos.
-
-El bloque CRAFT-13 anunciado en el cierre de CRAFT-12 corresponde a la implementación digital, no a una condición para utilizar las reglas de mesa del capítulo 18. La lectura del libro continúa con el capítulo 19. El cierre editorial no certifica una implementación de Foundry ni el balance de nuevos Perfiles.
+Las 41 fichas del catálogo constituyen procedimientos de referencia. Registrá el nombre exacto de la receta trabajada en vez de reconstruir su presupuesto con porcentajes genéricos.
 
 ## 19. Economía, disponibilidad y equipo
 
