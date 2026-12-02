@@ -311,22 +311,19 @@ Además, cuando termina la preparación del equipo, el personaje recibe una Rese
 
 Estos recursos de creación no se convierten entre sí. El paquete racial jugable se equilibra por separado y no consume los 25 Puntos de Desarrollo (PD) ni los 3 Puntos de Rasgo (PR) generales del personaje.
 
-### Guía de creación en doce pasos
+### Guía de creación en nueve pasos
 
-1. **Definí tu concepto.** Registrá exactamente una Ascendencia, un Origen y un Trasfondo. Aplicá el paquete racial, elegí las Facetas correspondientes y anotá los idiomas iniciales.
-2. **Distribuí los Atributos.** Repartí los seis aumentos disponibles entre tus siete Atributos iniciales siguiendo sus reglas.
-3. **Planificá los PD.** Decidí cómo utilizar tus 25 Puntos de Desarrollo y comprobá los requisitos de cada elección antes de adquirirla.
-4. **Adquirí Habilidades.** Elegí las competencias que representan el entrenamiento y los conocimientos de tu personaje.
-5. **Elegí Especializaciones y Técnicas.** Desarrollá sus capacidades particulares respetando los requisitos de cada una.
-6. **Desarrollá su magia, si corresponde.** Adquirí las Disciplinas y los Hechizos que el personaje pueda aprender.
-7. **Elegí los Rasgos.** Utilizá los 3 PR generales de creación según las reglas correspondientes.
-8. **Definí su Familiar Mágico, si posee uno.** Registrá el vínculo y el perfil simplificado del Familiar.
-9. **Prepará su equipo.** Utilizá el Presupuesto de Equipo Inicial (PEI) de 20 o y cerrá la preparación material según sus reglas.
-10. **Calculá los valores derivados.** Completá los valores de la ficha que dependen de tus elecciones.
-11. **Completá su identidad.** Añadí los datos narrativos que definen al personaje.
-12. **Revisá la ficha.** Utilizá la lista final de comprobación de requisitos y legalidad antes de comenzar a jugar.
+1. **Definí tu concepto.** Elegí exactamente una Ascendencia, un Origen y un Trasfondo; aplicá el paquete racial, elegí las Facetas y anotá los idiomas iniciales.
+2. **Distribuí los Atributos.** Repartí los seis aumentos entre los siete Atributos iniciales siguiendo sus reglas.
+3. **Invertí los Puntos de Desarrollo.** Utilizá los 25 PD para adquirir Habilidades, Especializaciones, Técnicas y, si corresponde, Disciplinas y Hechizos; comprobá los requisitos antes de cada compra.
+4. **Elegí los Rasgos.** Utilizá los 3 PR generales según las reglas de creación.
+5. **Definí tu Familiar Mágico, si poseés uno.** Registrá su vínculo y perfil.
+6. **Prepará tu equipo.** Utilizá el Presupuesto de Equipo Inicial (PEI) de 20 o conforme a las reglas de compra y registrá la Reserva por separado al terminar.
+7. **Calculá los valores derivados.** Completá los valores de la ficha que dependen de tus elecciones.
+8. **Completá tu identidad.** Añadí los datos narrativos que dan vida a tu personaje.
+9. **Revisá tu ficha.** Comprobá los requisitos y valores con la lista final antes de jugar.
 
-Este orden sirve como guía. Si una elección requiere otra, primero debés cumplir el requisito correspondiente; el orden de presentación no permite ignorarlo.
+Si una elección requiere otra, primero debés cumplir el requisito correspondiente.
 
 ### Paso 1 — Concepto, Ascendencia, Origen y Trasfondo
 
@@ -387,11 +384,11 @@ Detectar una presencia sobrenatural, por ejemplo, no significa conocer automáti
 
 #### Ascendencias jugables
 
-Las siguientes doce familias reúnen las opciones de Ascendencia disponibles para crear personajes. Algunas contienen variantes mecánicas con sus propios paquetes. Las variantes culturales, regionales o de linaje no modifican las reglas de una Ascendencia salvo que su entrada lo indique expresamente. Recordá elegir y registrar un único paquete racial o variante mecánica, según las reglas de creación.
+Las siguientes doce familias reúnen las opciones de Ascendencia disponibles para crear personajes. Todas conservan los seis aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo; sus competencias profesionales, Rasgos y magia adicionales se adquieren según las reglas y requisitos habituales. Algunas contienen variantes mecánicas con sus propios paquetes. Las variantes culturales, regionales o de linaje no modifican las reglas de una Ascendencia salvo que su entrada lo indique expresamente. Recordá elegir y registrar un único paquete racial o variante mecánica, según las reglas de creación.
 
 ##### Cómo elegir tu Ascendencia y leer este apartado
 
-Si es tu primera partida, no necesitás memorizar las historias de los doce pueblos para crear tu personaje. Podés comenzar por la tabla de orientación, elegir la familia que más te interese y leer su presentación. Luego buscá **Características raciales** dentro de esa entrada y anotá la opción exacta indicada en tu ficha. Consultá las reglas transversales y el cierre normativo cuando una capacidad remita a ellos. Después continuá con Origen y Trasfondo.
+Si es tu primera partida, no necesitás memorizar las historias de los doce pueblos para crear tu personaje. Podés comenzar por la tabla de orientación, elegir la familia que más te interese y leer su presentación. Luego buscá **Características raciales** dentro de esa entrada y anotá la opción exacta indicada en tu ficha. Consultá las reglas comunes y las interacciones de Ascendencia cuando una capacidad remita a ellas. Después continuá con Origen y Trasfondo.
 
 Si preferís conocer el mundo antes de decidir, leé las historias, culturas y tradiciones a tu ritmo. Cada entrada reúne ejemplos de cómo viven sus integrantes, preguntas para construir tu personaje y referencias al capítulo **Historia de Tierra Mágica**. Esas costumbres pueden inspirar tu historia, pero no te obligan a repetirla.
 
@@ -714,7 +711,7 @@ Sangre de Metal no protege de heridas, hambre, sueño insuficiente ni daño gene
 
 La ascendencia no concede Visión en la Oscuridad ni rangos gratuitos de Habilidades. Forja, minería, Ingeniería y Artesanía son conocimientos que debe adquirir normalmente.
 
-**Para crear tu personaje:** elegí una Ascendencia, un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Una guardiana de pasos puede adquirir Supervivencia y una Habilidad de arma; un cronista con Origen Kharumita puede registrar Común de Concordia, Kharumita y una Faceta cultural válida. Ninguno obtiene conocimientos profesionales, Recursos, Fuentes o dispositivos gratuitos por su ascendencia.
+**Para crear tu personaje:** elegí un Origen y un Trasfondo. Una guardiana de pasos puede adquirir Supervivencia y una Habilidad de arma; un cronista con Origen Kharumita puede registrar Común de Concordia, Kharumita y una Faceta cultural válida. Ninguno obtiene conocimientos profesionales, Recursos, Fuentes o dispositivos gratuitos por su Ascendencia.
 
 ##### Élficos
 
@@ -885,7 +882,7 @@ Resonancia de la Savia no revela automáticamente el hechizo, la Fuente, el resp
 
 Ser Alto, Silvano, Oscuro o Común no concede INT, AGI, rangos de Naturaleza, Arcana o Sigilo, magia ni moral automática. Las reglas generales de sustento, descanso, Vida, Incapacitación, Trauma y equipo siguen aplicándose.
 
-**Para crear tu personaje:** elegí una Ascendencia, un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Los conocimientos, las Habilidades, la magia, las profesiones y cualquier Rasgo adicional se adquieren conforme a sus reglas y requisitos.
+**Para crear tu personaje:** registrá Elfo como Ascendencia y elegí tu Origen y Trasfondo según la trayectoria de tu personaje.
 
 ##### Orcos
 
@@ -958,7 +955,7 @@ Las tradiciones orcas reconocen diferentes poblaciones y linajes. Entre ellos se
 
 **Grandes Orcos.** Comprenden familias de constitución extraordinaria anteriores al Dominio del Yugo y linajes descendientes de individuos que experimentaron transformaciones arcanas durante aquel régimen. No son Ogros ni Gigantes, ni representan una forma superior de la ascendencia orca. Sus cuerpos y orígenes son diversos. No poseen todavía un paquete racial independiente ni proporcionan gratuitamente una Escala mayor o bonificaciones adicionales.
 
-Estas identidades no establecen una jerarquía de pureza, una profesión obligatoria ni una moral hereditaria. Las diferencias históricas y físicas no modifican por sí solas las reglas del paquete racial vigente.
+Estas identidades no establecen una jerarquía de pureza, una profesión obligatoria ni una moral hereditaria. Las diferencias históricas y físicas no modifican por sí solas las capacidades de la Ascendencia.
 
 ###### Cuatro maneras de vivir el legado
 
@@ -974,7 +971,7 @@ No todos los Grises viven entre cenizas, ni todos necesitan asumir una vida aust
 
 **Entre los Grandes Orcos**, la diversidad de procedencias influye en las historias familiares. Algunas familias recuerdan generaciones de personas de talla extraordinaria anteriores al Dominio; otras preservan testimonios de ancestros transformados contra su voluntad. Hay quienes hablan abiertamente de esa historia y quienes desean que se respete su intimidad. Ninguna procedencia constituye una marca de culpa ni autoriza a exigir explicaciones sobre su cuerpo.
 
-En lugares donde conviven personas de constituciones diversas, la adaptación de espacios, mobiliario y herramientas puede formar parte de la vida comunitaria. El bienestar y el diseño de espacios accesibles interesan a muchos pueblos, no sólo a los Grandes Orcos. El tamaño no determina la profesión: entre ellos puede haber docentes, artistas, comerciantes o personas que rechazan por completo las ocupaciones físicas. El Manual Básico mantiene su paquete de Escala Mediana; las constituciones extraordinarias no obtienen reglas adicionales por descripción.
+En lugares donde conviven personas de constituciones diversas, la adaptación de espacios, mobiliario y herramientas puede formar parte de la vida comunitaria. El bienestar y el diseño de espacios accesibles interesan a muchos pueblos, no sólo a los Grandes Orcos. El tamaño no determina la profesión: entre ellos puede haber docentes, artistas, comerciantes o personas que rechazan por completo las ocupaciones físicas. La Ascendencia Orco tiene Escala Mediana; una constitución extraordinaria descrita en la historia del personaje no modifica por sí sola su Escala ni sus capacidades.
 
 ###### Familia, hospitalidad y maneras de resolver conflictos
 
@@ -1055,7 +1052,7 @@ Voluntad del Colmillo no concede Ventaja, no elimina la condición que originó 
 
 Un Orco no obtiene Intimidación, competencia marcial ni una conducta violenta por nacimiento. Tampoco adquiere gratuitamente magia, Maná, Vínculo Divino, familiares ni conocimientos profesionales. Las reglas generales de sustento, descanso, Vida, Incapacitación, Trauma y equipo siguen aplicándose.
 
-**Para crear tu personaje:** elegí una Ascendencia, un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Un Orco de Sangre que desee Afinidad Sobrenatural debe adquirirla conforme a sus costes y requisitos; cualquier otro Rasgo adicional se adquiere por sus reglas normales, sin acumular beneficios incompatibles.
+**Para crear tu personaje:** registrá Orco como Ascendencia y elegí tu Origen y Trasfondo. Un Orco de Sangre que desee Afinidad Sobrenatural debe adquirirla conforme a sus costes y requisitos, como cualquier otro Rasgo adicional.
 
 ##### Goblinoides
 
@@ -1231,7 +1228,7 @@ Ese tránsito cuenta como terreno difícil y no podés terminar tu Movimiento de
 
 El paquete racial del Hobgoblin incluye Ojo para la Oportunidad y no posee una segunda capacidad racial automática.
 
-Las tradiciones de organización y disciplina no conceden Liderazgo, Ingeniería, logística, competencias con armas, Acciones adicionales ni otras Habilidades gratuitas. Señal de Coordinación y Disciplina Preparada no forman parte de los Rasgos raciales jugables vigentes.
+Las tradiciones de organización y disciplina no conceden Liderazgo, Ingeniería, logística, competencias con armas, Acciones adicionales ni otras Habilidades gratuitas.
 
 ###### Bugbear: Complexión Bugbear
 
@@ -1249,9 +1246,9 @@ Tu Escala real continúa siendo Mediana. No obtenés alcance, daño, Defensa, bo
 
 Los Goblinoides no reciben gratuitamente rangos de Habilidad, Maná, Visión en la Oscuridad, familiares, recetas ni conocimientos profesionales. Ojo para la Oportunidad no concede Acciones o Reacciones adicionales. Las reglas generales de sustento, descanso, Fatiga, Vida, Incapacitación, Trauma, curación y equipo siguen aplicándose.
 
-**Para crear tu personaje:** registrá Goblin, Hobgoblin o Bugbear como tu Ascendencia, y elegí un Origen y un Trasfondo. Conservás los aumentos iniciales de Atributo, los 25 PD, los 3 PR generales y el presupuesto ordinario de equipo. Las profesiones, los Rasgos adicionales, la magia y las Habilidades requieren sus costes y condiciones habituales.
+**Para crear tu personaje:** registrá Goblin, Hobgoblin o Bugbear como tu Ascendencia, y elegí un Origen y un Trasfondo.
 
-**Kobolds:** no forman parte de las opciones goblinoides jugables del Manual Básico. Su origen permanece abierto hasta desarrollar la cosmología dracónica.
+**Kobolds:** no forman parte de las opciones goblinoides jugables.
 
 ##### Terios / Anihombres
 
@@ -1389,9 +1386,9 @@ Todos estos orígenes son recursos para la interpretación. Ninguno modifica las
 3. Si una Variedad reemplaza una adaptación, sustituila dentro del mismo presupuesto; no sumes una prestación adicional.
 4. Anotá el ámbito exacto de las adaptaciones elegidas en tu ficha. Una extremidad adicional no crea una Acción adicional.
 
-Para los sentidos especializados, verificá el estímulo, el medio, las barreras y qué información puede proporcionar realmente el órgano. Una advertencia de presencia no significa identificar automáticamente su origen o ubicación exacta (B5-I03).
+Para los sentidos especializados, verificá el estímulo, el medio, las barreras y qué información puede proporcionar realmente el órgano. Una advertencia de presencia no significa identificar automáticamente su origen o ubicación exacta (véase «Sentidos y ocultación»).
 
-**Respiración y locomoción.** Nadar no permite respirar bajo el agua. Locomoción Especializada (nado 6) concede únicamente ese movimiento. Las branquias anatómicamente funcionales, registradas y compatibles con tu Linaje y Variedad, permiten respirar agua ordinaria; no conceden nado, respiración aérea sin mecanismo apropiado ni inmunidad a presión, tóxicos o exposición. El Rasgo general **Anfibio (1 PR)** permite respirar aire y agua ordinarios, pero no otorga nado ni hidratación. Las prestaciones idénticas no se acumulan ni se cobran dos veces por la misma función (B5-I05 y B5-I11). Si combinás medios de desplazamiento, aplicá el presupuesto fraccional de Movimiento del cierre normativo (B5-I01), no dos reservas completas.
+**Respiración y locomoción.** Nadar no permite respirar bajo el agua. Locomoción Especializada (nado 6) concede únicamente ese movimiento. Las branquias anatómicamente funcionales, registradas y compatibles con tu Linaje y Variedad, permiten respirar agua ordinaria; no conceden nado, respiración aérea sin mecanismo apropiado ni inmunidad a presión, tóxicos o exposición. El Rasgo general **Anfibio (1 PR)** permite respirar aire y agua ordinarios, pero no otorga nado ni hidratación. Las prestaciones idénticas no se acumulan ni se cobran dos veces por la misma función (véase «Respiración Teria, Coralios y Anfibio» y «Rasgos equivalentes»). Si combinás medios de desplazamiento, aplicá el presupuesto fraccional de Movimiento (véase «Movimiento entre medios»), no dos reservas completas.
 
 ###### Ejemplos de utilización
 
@@ -1404,7 +1401,7 @@ Para los sentidos especializados, verificá el estímulo, el medio, las barreras
 
 La anatomía no elimina las necesidades de sustento, descanso, hidratación ni las reglas de exposición, Fatiga, Vida, Incapacitación, Trauma o curación. El equipo debe ser compatible con el cuerpo. Protección Natural no se suma con armadura. Los sentidos, órganos y extremidades no conceden automáticamente Habilidades, equipo, inmunidades, Maná, Acciones, Reacciones ni ataques adicionales. Aplicá los límites normativos de cada facultad y las reglas generales.
 
-**Para crear tu personaje:** registrá Terio como tu Ascendencia, junto con el Linaje, la Variedad y las adaptaciones elegidas. Elegí tu Origen y Trasfondo independientemente. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales y otros beneficios requieren sus costes y condiciones habituales.
+**Para crear tu personaje:** registrá Terio/Anihombre como Ascendencia, junto con el Linaje, la Variedad y las adaptaciones elegidas. Elegí Origen y Trasfondo por separado.
 
 ##### Feéricos
 
@@ -1512,7 +1509,7 @@ No todos los Silfos llevan una vida nómada. Un maestro puede preferir enseñar 
 
 Más allá de las cuatro variantes iniciales, los relatos del mundo conservan una diversidad aún mayor. Los Trents pertenecen a la familia feérica, pero son distintos de las Dríades y los Verdantes. Náyades y Nereidas aparecen en numerosas tradiciones vinculadas a aguas interiores o marítimas, respectivamente. Los duendes del bosque, los linajes centáuricos, los espíritus florales y las ramas estacionales enriquecen los paisajes y las historias de comunidades variadas.
 
-No son pueblos intercambiables. Cada uno representa posibilidades de desarrollo futuro; sus orígenes particulares, capacidades y organizaciones no quedan fijados por estas menciones. Podés encontrarlos en relatos, encuentros y personajes del mundo, pero no se habilitan como variantes iniciales jugables en este apartado.
+No son pueblos intercambiables. Podés encontrar a sus integrantes en relatos y encuentros del mundo; para la creación de un personaje feérico, elegí entre Hada, Sátiro, Dríade y Silfo.
 
 ###### Las celebraciones de la Hoja
 
@@ -1550,7 +1547,7 @@ Las Hadas son Feéricos pequeños, frecuentemente alados, asociados en muchas tr
 - **Movimiento terrestre:** 5.
 - **Movimiento aéreo inicial:** 6. Debe comenzar y terminar cada turno apoyada en una superficie capaz de sostenerla o permitirle posarse. Puede cruzar huecos y desniveles, pero no permanecer suspendida al terminar el turno. Carga Pesada o Excesiva impide usar este Movimiento aéreo.
 
-**Ejemplo:** podés cruzar un hueco hasta un balcón que te permita posarte, pero no terminar tu turno suspendida sobre el vacío. Si combinás desplazamiento terrestre y aéreo, usá el presupuesto fraccional de Movimiento (B5-I01): recorrer 2 espacios en tierra y 3 por el aire consume 2/5 + 3/6 = 9/10 del presupuesto, en ausencia de sobrecostes.
+**Ejemplo:** podés cruzar un hueco hasta un balcón que te permita posarte, pero no terminar tu turno suspendida sobre el vacío. Si combinás desplazamiento terrestre y aéreo, usá el presupuesto fraccional de Movimiento (véase «Movimiento entre medios»): recorrer 2 espacios en tierra y 3 por el aire consume 2/5 + 3/6 = 9/10 del presupuesto, en ausencia de sobrecostes.
 
 ###### Sátiro
 
@@ -1572,7 +1569,7 @@ Las Dríades mantienen vínculos con árboles concretos, arboledas o bosques par
 - **Vínculo Arbóreo:** mediante contacto con vegetación significativa perteneciente a su vínculo puede conocer su estado general: saludable, dañada, enferma, ardiendo, muriendo o afectada por magia evidente. No concede sentidos remotos, diálogo, ubicación, historia ni identificación del efecto.
 - **Enraizar:** Acción sobre suelo apropiado; mientras permanece enraizada se considera +1 categoría de Escala efectiva sólo para resistir Empujar, Derribar y desplazamiento físico impuesto. Liberarse cuesta 1 punto de Movimiento.
 
-**Aclaración de Enraizar (B5-I02):** mientras el anclaje sea válido sobre suelo apropiado, obtenés además +1 circunstancial a Defensa de Maniobra únicamente contra Derribar. No se aplica a Empujar, Agarrar ni Desarmar, ni aumenta tu Defensa general. En Empujar se calcula normalmente la distancia por diferencia de Escala. Si perdés el soporte, aplicá el orden de resolución del cierre normativo; no podés liberarte voluntariamente estando Incapacitado. Enraizar no recupera Vida ni Maná.
+**Enraizar y Derribar:** mientras el anclaje sea válido sobre suelo apropiado, obtenés además +1 circunstancial a Defensa de Maniobra únicamente contra Derribar. No se aplica a Empujar, Agarrar ni Desarmar, ni aumenta tu Defensa general. En Empujar se calcula normalmente la distancia por diferencia de Escala. Si perdés el soporte, aplicá el orden de resolución indicado en «Escala efectiva, Enraizar y Derribar»; no podés liberarte voluntariamente estando Incapacitado. Enraizar no recupera Vida ni Maná.
 
 **Ejemplo:** al tocar un árbol perteneciente a tu vínculo, podés reconocer que está enfermo, pero el rasgo no te revela la causa exacta, el culpable ni la cura. Enraizar antes de resistir Derribar mejora tu defensa en los términos indicados; no impide automáticamente que la maniobra tenga éxito.
 
@@ -1588,9 +1585,9 @@ Los Silfos están vinculados a vientos, alturas y tormentas. Algunas de sus comu
 
 ###### Límites y restricciones
 
-Los rasgos raciales no conceden inmunidad general a la exposición, el hambre, Fatiga, daño, Trauma o Incapacitación. La afinidad con el entorno no otorga Habilidades, magia entrenada, Vínculos, equipo ni Acciones gratuitas. A 0 Vida rigen las reglas generales de Incapacitado y Trauma; las facultades pasivas sólo se mantienen mientras se cumplan sus requisitos físicos (B5-I10).
+Los rasgos raciales no conceden inmunidad general a la exposición, el hambre, Fatiga, daño, Trauma o Incapacitación. La afinidad con el entorno no otorga Habilidades, magia entrenada, Vínculos, equipo ni Acciones gratuitas. A 0 Vida rigen las reglas generales de Incapacitado y Trauma; las facultades pasivas sólo se mantienen mientras se cumplan sus requisitos físicos (véase «0 Vida y simultaneidad»).
 
-**Para crear tu personaje:** registrá Feérico como tu Ascendencia y elegí una de las cuatro variantes. Seleccioná un Origen y un Trasfondo por tu propia historia. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales y otros beneficios requieren sus costes y condiciones habituales.
+**Para crear tu personaje:** registrá una de las cuatro Ascendencias feéricas jugables: Hada, Sátiro, Dríade o Silfo. Seleccioná un Origen y un Trasfondo según tu historia.
 
 ##### Ankar
 
@@ -1735,7 +1732,7 @@ Un Ankar puede trabajar como ingeniero, médico, aventurero, comerciante, agricu
 
 ###### Comprender tus capacidades
 
-**Sentido del Umbral** advierte presencia general, no identifica automáticamente el número de presencias ni descubre información oculta sobre ellas. Un alma es la continuidad espiritual de un mortal; un espíritu puede tener otros orígenes y un eco puede ser sólo una impresión residual. Una aparición no demuestra necesariamente que haya un alma retenida. Respetá el alcance, medio, barreras y límites de percepción aplicables (B5-I03): advertir una presencia no equivale a atravesar cualquier sello ni a obtener un objetivo válido para un ataque.
+**Sentido del Umbral** advierte presencia general, no identifica automáticamente el número de presencias ni descubre información oculta sobre ellas. Un alma es la continuidad espiritual de un mortal; un espíritu puede tener otros orígenes y un eco puede ser sólo una impresión residual. Una aparición no demuestra necesariamente que haya un alma retenida. Respetá el alcance, medio, barreras y límites de percepción aplicables (véase «Sentidos y ocultación»): advertir una presencia no equivale a atravesar cualquier sello ni a obtener un objetivo válido para un ataque.
 
 **Custodia del Alma** y Sentido del Umbral tienen disparadores diferentes. Una posesión puede activar Custodia aunque no exista ninguna presencia detectable por Sentido. El +1 se aplica sólo a la Defensa Mental contra los efectos indicados, no a toda prueba mental ni a la defensa de otros personajes. No implica inmunidad ni concede facultades para expulsar o controlar almas.
 
@@ -1750,7 +1747,7 @@ Un Ankar puede trabajar como ingeniero, médico, aventurero, comerciante, agricu
 
 La herencia Ankar no concede Fuente, Maná, hechizos, Vínculo Divino, conocimiento automático sobre los muertos ni autoridad para decidir su destino. Tampoco elimina las reglas generales de sustento, enfermedad, exposición, Fatiga, daño, Vida, Incapacitación, Trauma, muerte o curación. No otorga Acciones ni Reacciones adicionales.
 
-**Para crear tu personaje:** registrá Ankar como tu Ascendencia. Elegí tu Origen y Trasfondo conforme a tu sociedad y trayectoria. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Las Habilidades, Rasgos generales y facultades mágicas requieren sus costes y condiciones habituales.
+**Para crear tu personaje:** registrá Ankar como Ascendencia y elegí tu Origen y Trasfondo conforme a tu sociedad y trayectoria.
 
 ##### Cristálidos
 
@@ -1884,20 +1881,20 @@ El paquete siguiente corresponde exclusivamente al **Cristálido de Matriz Mixta
 
 ###### Utilizar Resonancia Arcana
 
-Para emplear esta facultad necesitás contacto directo con el objeto, cristal, mineral, estructura o dispositivo pertinente. Podés reconocer los estados energéticos descritos por el rasgo; no podés medir la cantidad de energía, descubrir a distancia otros objetos ni identificar automáticamente hechizos, riesgos o mecanismos de funcionamiento. Detectar energía no significa que tocar un dispositivo sea seguro ni sustituye una prueba de investigación o las Habilidades apropiadas (B5-I03).
+Para emplear esta facultad necesitás contacto directo con el objeto, cristal, mineral, estructura o dispositivo pertinente. Podés reconocer los estados energéticos descritos por el rasgo; no podés medir la cantidad de energía, descubrir a distancia otros objetos ni identificar automáticamente hechizos, riesgos o mecanismos de funcionamiento. Detectar energía no significa que tocar un dispositivo sea seguro ni sustituye una prueba de investigación o las Habilidades apropiadas (véase «Sentidos y ocultación»).
 
 ###### Utilizar Conductor Vivo
 
 Esta facultad permite que tu cuerpo participe como puente en un procedimiento expresamente compatible; no es una Forma de magia, una Fuente ni una reserva adicional de energía.
 
-Antes de utilizarla, verificá las condiciones establecidas en el cierre normativo B5-I08:
+Antes de utilizarla, verificá estas condiciones:
 
 1. El dispositivo, ritual, proyecto o fenómeno debe estar diseñado para admitir un conductor vivo.
 2. Su especificación debe determinar el operador, la Acción requerida, los recursos y su propietario, los costes, los límites de Energía y Caudal, la ventana de consentimiento, las condiciones de mantenimiento y corte, y la sobrecarga cuando corresponda. Si falta un requisito imprescindible, no podés improvisar la operación mediante este rasgo.
 3. El conductor debe consentir antes de declarar. Luego se sigue el flujo universal: declarar, pagar, comprobar requisitos, Reacciones, prueba y efecto.
 4. Retirar el consentimiento antes de declarar no consume recursos. Si se retira después del pago, no hay reembolso salvo regla expresa y cesan las aportaciones voluntarias futuras. Cada intervalo sostenido requiere consentimiento y los recursos correspondientes.
 
-Conductor Vivo no elimina las consecuencias de una sobrecarga ni sustituye la formación del operador. Si alcanzás 0 Vida, se aplican Incapacitado y Trauma y no podés iniciar nuevas aportaciones voluntarias. Un dispositivo autónomo o efecto Sostenido sólo continúa según sus propias reglas y recursos (B5-I10).
+Conductor Vivo no elimina las consecuencias de una sobrecarga ni sustituye la formación del operador. Si alcanzás 0 Vida, se aplican Incapacitado y Trauma y no podés iniciar nuevas aportaciones voluntarias. Un dispositivo autónomo o efecto Sostenido sólo continúa según sus propias reglas y recursos (véase «0 Vida y simultaneidad»).
 
 ###### Ejemplos de utilización
 
@@ -1910,7 +1907,7 @@ Conductor Vivo no elimina las consecuencias de una sobrecarga ni sustituye la fo
 
 Matriz Mixta no concede Protección natural, inmunidad a toxinas, resistencia a Trauma ni reparación automática mediante herramientas. Utilizá las reglas generales de sustento, descanso, Fatiga, exposición, Medicina, Vida, curación e Incapacitación. Poseer estructuras cristalinas no otorga equipos, materiales de fabricación, Habilidades, hechizos, Fuente, Maná ni Acciones adicionales. La afinidad corporal no convierte al Cristálido en acumulador de energía.
 
-**Para crear tu personaje:** registrá Cristálido de Matriz Mixta como tu Ascendencia y describí tu anatomía. Elegí Origen y Trasfondo según tu historia personal. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales, competencias y facultades mágicas requieren sus costes y condiciones habituales.
+**Para crear tu personaje:** registrá Cristálido de Matriz Mixta como Ascendencia y describí tu anatomía. Elegí Origen y Trasfondo según tu historia.
 
 ##### Verdantes
 
@@ -2075,7 +2072,7 @@ Tu linaje no predetermina tu Origen ni tu Trasfondo. Podés ser aventurero, nave
 
 ###### Sustento y adaptación
 
-Aunque tu cuerpo sea vegetal, necesitás agua, luz suficiente y nutrientes compatibles. Podés satisfacer parte de esas necesidades mediante el entorno cuando sea adecuado o mediante provisiones apropiadas. No se obtienen curación, Maná ni Descanso Completo automáticamente por fotosíntesis, agua o contacto con tierra. Si faltan recursos, aplicá las reglas generales de exposición, Fatiga y descanso según la situación, sin inventar un plazo racial fijo de daño (B5-I09).
+Aunque tu cuerpo sea vegetal, necesitás agua, luz suficiente y nutrientes compatibles. Podés satisfacer parte de esas necesidades mediante el entorno cuando sea adecuado o mediante provisiones apropiadas. No se obtienen curación, Maná ni Descanso Completo automáticamente por fotosíntesis, agua o contacto con tierra. Si faltan recursos, aplicá las reglas generales de exposición, Fatiga y descanso según la situación, sin inventar un plazo racial fijo de daño (véase «Sustento y biomas»).
 
 En creación registrá un bioma y **una sola modalidad** de Adaptación de Bioma: +1 VIG contra una exposición ambiental concreta o eliminación de una causa específica de terreno difícil. Precisá cuál. Elegir pantano, por ejemplo, no otorga simultáneamente ventajas contra barro, agua somera, humedad, venenos, enfermedades o criaturas de ese ambiente. Respirar, nadar, hidratarse y desplazarse son facultades diferentes.
 
@@ -2083,7 +2080,7 @@ En creación registrá un bioma y **una sola modalidad** de Adaptación de Bioma
 
 Para Enraizar necesitás una Acción y suelo apropiado. Mientras el anclaje se mantenga, permanecés inmóvil y se aplica la mejora de Escala efectiva indicada en el rasgo. Liberarte cuesta un punto de Movimiento.
 
-**Contra Derribar**, aplicá además +1 circunstancial a Defensa de Maniobra mientras el anclaje siga siendo válido (B5-I02). No se extiende a Empujar, Agarrar ni Desarmar ni modifica la Defensa general, Escala real, ataque, daño, alcance o Carga. Para Empujar, calculá la distancia por diferencia de Escala conforme a las reglas generales.
+**Contra Derribar**, aplicá además +1 circunstancial a Defensa de Maniobra mientras el anclaje siga siendo válido (véase «Escala efectiva, Enraizar y Derribar»). No se extiende a Empujar, Agarrar ni Desarmar ni modifica la Defensa general, Escala real, ataque, daño, alcance o Carga. Para Empujar, calculá la distancia por diferencia de Escala conforme a las reglas generales.
 
 Si el soporte desaparece antes del ataque, no existe anclaje. Si desaparece como parte de la resolución del mismo efecto, usá el estado inicial para resolver la resistencia y después deshacé el anclaje o aplicá Caídas si corresponde. Si estás Incapacitado, no podés liberarte voluntariamente. El anclaje no proporciona Protección ni recuperación automática.
 
@@ -2096,9 +2093,9 @@ Si el soporte desaparece antes del ataque, no existe anclaje. Si desaparece como
 
 ###### Límites y restricciones
 
-La naturaleza vegetal no concede inmunidad general a toxinas, enfermedad, exposición, hambre, Fatiga, daño, Sangrado, Trauma o Incapacitación. Poseer corteza, espinas o raíces no otorga Protección, ataques naturales, armas, equipo ni Habilidades por sí mismo. A 0 Vida se aplican las reglas generales de Incapacitado y Trauma; las facultades pasivas dependen de que se mantengan sus requisitos físicos (B5-I10).
+La naturaleza vegetal no concede inmunidad general a toxinas, enfermedad, exposición, hambre, Fatiga, daño, Sangrado, Trauma o Incapacitación. Poseer corteza, espinas o raíces no otorga Protección, ataques naturales, armas, equipo ni Habilidades por sí mismo. A 0 Vida se aplican las reglas generales de Incapacitado y Trauma; las facultades pasivas dependen de que se mantengan sus requisitos físicos (véase «0 Vida y simultaneidad»).
 
-**Para crear tu personaje:** registrá Verdante como tu Ascendencia, su aspecto corporal y la Adaptación de Bioma elegida. Seleccioná Origen y Trasfondo según tu historia personal. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales y otras facultades requieren sus costes y condiciones habituales.
+**Para crear tu personaje:** registrá Verdante como Ascendencia, su aspecto corporal y la Adaptación de Bioma elegida. Elegí Origen y Trasfondo por separado.
 
 ##### Micelios
 
@@ -2260,9 +2257,9 @@ Podés ser guía, investigadora, comerciante, artesano, músico, navegante o cua
 
 ###### Sustento y Quimiosensibilidad
 
-Sustento Fúngico exige humedad y nutrientes orgánicos compatibles. Podés obtenerlos en condiciones apropiadas o llevar provisiones. La disponibilidad de materia orgánica no garantiza que puedas consumirla de inmediato ni que sea compatible con tu cuerpo. El Enlace Micelial no produce alimento, recupera Vida o elimina Fatiga. Aplicá las reglas generales de exposición, sustento y Descanso Completo según las condiciones reales (B5-I09), sin inventar plazos raciales fijos de daño.
+Sustento Fúngico exige humedad y nutrientes orgánicos compatibles. Podés obtenerlos en condiciones apropiadas o llevar provisiones. La disponibilidad de materia orgánica no garantiza que puedas consumirla de inmediato ni que sea compatible con tu cuerpo. El Enlace Micelial no produce alimento, recupera Vida o elimina Fatiga. Aplicá las reglas generales de exposición, sustento y Descanso Completo según las condiciones reales (véase «Sustento y biomas»), sin inventar plazos raciales fijos de daño.
 
-Quimiosensibilidad concede +1 PER sólo en las circunstancias expresadas en el rasgo. Debe existir una señal química pertinente que pueda percibirse; respetá las barreras, el medio y el acceso aplicables (B5-I03). No uses automáticamente 12 espacios como alcance de Quimiosensibilidad: ese número pertenece al Enlace Micelial. Advertir una señal no establece su causa, identidad, peligro exacto ni tratamiento.
+Quimiosensibilidad concede +1 PER sólo en las circunstancias expresadas en el rasgo. Debe existir una señal química pertinente que pueda percibirse; respetá las barreras, el medio y el acceso aplicables (véase «Sentidos y ocultación»). No uses automáticamente 12 espacios como alcance de Quimiosensibilidad: ese número pertenece al Enlace Micelial. Advertir una señal no establece su causa, identidad, peligro exacto ni tratamiento.
 
 ###### Cómo utilizar Enlace Micelial
 
@@ -2272,7 +2269,7 @@ Quimiosensibilidad concede +1 PER sólo en las circunstancias expresadas en el r
 4. Mientras se mantengan las condiciones, podés comunicar mensajes simples, conceptos o impresiones sensoriales básicas. No obtenés los demás sentidos, recuerdos o conocimientos del receptor.
 5. Si cualquiera pierde contacto, se interrumpe la continuidad o retira su consentimiento, el intercambio termina antes del siguiente mensaje. Restablecer las condiciones no reinicia el Enlace: hace falta una nueva Acción de conexión.
 
-Aplicá el cierre normativo B5-I04. No existe un relé gratuito mediante otros Micelios, telepatía a distancia, nueva línea de efecto ni transferencia de Maná, Fuentes o hechizos. Las redes capaces de transmitir información compleja o mágica requieren infraestructuras y procedimientos desarrollados mediante sus reglas. No obtenés Acciones o Reacciones adicionales por pertenecer a una red.
+Consultá las reglas de Enlace Micelial en «Interacciones de las capacidades de Ascendencia». No existe un relé gratuito mediante otros Micelios, telepatía a distancia, nueva línea de efecto ni transferencia de Maná, Fuentes o hechizos. Las redes capaces de transmitir información compleja o mágica requieren infraestructuras y procedimientos desarrollados mediante sus reglas. No obtenés Acciones o Reacciones adicionales por pertenecer a una red.
 
 ###### Ejemplos de utilización
 
@@ -2280,13 +2277,13 @@ Aplicá el cierre normativo B5-I04. No existe un relé gratuito mediante otros M
 - **El filamento cortado:** un derrumbe interrumpe la continuidad de la red. El intercambio termina antes del siguiente mensaje; si reparan la conexión física, deben conectarse con una nueva Acción.
 - **El receptor distante:** dos Micelios separados por trece espacios no pueden usar Enlace entre sí aunque compartan una red continua. Introducir un intermediario no amplía gratuitamente el alcance racial.
 - **La señal química:** una Micelio percibe una señal cercana de descomposición orgánica. Si corresponde una prueba para detectarla, aplica +1 PER. No descubre automáticamente qué produjo la descomposición; debe investigar.
-- **La pérdida de conciencia:** al alcanzar 0 Vida, un Micelio queda Incapacitado y no puede emitir nuevos mensajes voluntarios por Enlace (B5-I04 y B5-I10).
+- **La pérdida de conciencia:** al alcanzar 0 Vida, un Micelio queda Incapacitado y no puede emitir nuevos mensajes voluntarios por Enlace (véase «Enlace Micelial» y «0 Vida y simultaneidad»).
 
 ###### Límites y restricciones
 
 La naturaleza fúngica no concede inmunidad a daño, Sangrado, enfermedad, toxinas, Fatiga, Trauma o Incapacitación. No otorga automáticamente producción de esporas ofensivas, armas naturales, Protección, Habilidades, Maná, Fuente, equipo ni conocimientos profesionales. La red tampoco sustituye alimento, descanso, investigación o tratamiento. Las reglas generales de supervivencia, Vida y recuperación siguen aplicándose.
 
-**Para crear tu personaje:** registrá Micelio como tu Ascendencia y describí su anatomía. Elegí Origen y Trasfondo según tu experiencia individual. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Los Rasgos generales, Habilidades y facultades mágicas requieren sus costes y condiciones habituales.
+**Para crear tu personaje:** registrá Micelio como Ascendencia y describí su anatomía. Elegí Origen y Trasfondo según tu experiencia individual.
 
 ##### Coralios
 
@@ -2395,21 +2392,21 @@ Tu personaje puede ser explorador, médica, artista, constructora, soldado, come
 - **Respiración Anfibia:** puede respirar agua y aire mientras se mantenga razonablemente hidratado. No concede inmunidad a presión, temperatura, corrientes, contaminación ni desecación.
 - **Esqueleto Coralino:** Protección Natural 1; no se suma con armadura.
 - **Sentido de Corriente:** +1 PER cuando corrientes, vibraciones o cambios de presión del agua sean el medio determinante para percibir algo. No es Percepción general.
-- La capacidad histórica de ciertos Coralios para relacionarse con magia oceánica no forma parte del paquete base; una futura Resonancia Oceánica debe aparecer como Rasgo, linaje o capacidad específica.
+- La relación histórica de ciertos Coralios con la magia oceánica no concede una capacidad mágica dentro de este paquete de Ascendencia.
 
 ###### Respiración, hidratación y protección
 
-Respiración Anfibia depende de que permanezcas razonablemente hidratado. La necesidad de hidratación no desaparece porque puedas respirar agua. Aplicá las reglas generales de exposición, Fatiga y sustento según la situación; no existe un reloj racial universal de daño por horas (B5-I09).
+Respiración Anfibia depende de que permanezcas razonablemente hidratado. La necesidad de hidratación no desaparece porque puedas respirar agua. Aplicá las reglas generales de exposición, Fatiga y sustento según la situación; no existe un reloj racial universal de daño por horas (véase «Sustento y biomas»).
 
-El Rasgo general **Anfibio (1 PR)** puede proporcionar una fuente de respiración independiente de la hidratación racial (B5-I05). Permite respirar aire y agua ordinarios, pero no hidrata ni cura la deshidratación, Fatiga o exposición y no concede inmunidades. Las prestaciones idénticas no se acumulan ni se cobran dos veces por la misma función; esta compra representa una fuente independiente cuando la respiración racial no funciona por deshidratación.
+El Rasgo general **Anfibio (1 PR)** puede proporcionar una fuente de respiración independiente de la hidratación racial (véase «Respiración Teria, Coralios y Anfibio»). Permite respirar aire y agua ordinarios, pero no hidrata ni cura la deshidratación, Fatiga o exposición y no concede inmunidades. Las prestaciones idénticas no se acumulan ni se cobran dos veces por la misma función; esta compra representa una fuente independiente cuando la respiración racial no funciona por deshidratación.
 
 Esqueleto Coralino concede Protección Natural 1. Si utilizás una armadura con Protección 2, aplicás 2 y no 3. No concede armas naturales, aumento de Escala ni resistencia automática a la presión o Trauma.
 
 ###### Movimiento y Sentido de Corriente
 
-Al combinar desplazamiento terrestre y acuático en un mismo Movimiento, sumá las fracciones del presupuesto consumidas en cada medio (B5-I01). Con Movimiento terrestre 5 y acuático 6, recorrer dos espacios en tierra y tres en agua consume 2/5 + 3/6 = 9/10, si no hay sobrecostes. Recorrer tres y tres consume 11/10 y excede la reserva disponible.
+Al combinar desplazamiento terrestre y acuático en un mismo Movimiento, sumá las fracciones del presupuesto consumidas en cada medio (véase «Movimiento entre medios»). Con Movimiento terrestre 5 y acuático 6, recorrer dos espacios en tierra y tres en agua consume 2/5 + 3/6 = 9/10, si no hay sobrecostes. Recorrer tres y tres consume 11/10 y excede la reserva disponible.
 
-Sentido de Corriente requiere que las corrientes, vibraciones o cambios de presión del agua sean determinantes para la percepción. Aplicá el +1 PER sólo cuando exista acceso al estímulo y se cumplan sus condiciones. No funciona como sonar universal, localización precisa automática, detección de magia ni identificación del causante de una vibración (B5-I03).
+Sentido de Corriente requiere que las corrientes, vibraciones o cambios de presión del agua sean determinantes para la percepción. Aplicá el +1 PER sólo cuando exista acceso al estímulo y se cumplan sus condiciones. No funciona como sonar universal, localización precisa automática, detección de magia ni identificación del causante de una vibración (véase «Sentidos y ocultación»).
 
 ###### Ejemplos de utilización
 
@@ -2420,47 +2417,47 @@ Sentido de Corriente requiere que las corrientes, vibraciones o cambios de presi
 
 ###### Límites y restricciones
 
-Respiración y locomoción no eliminan peligros de profundidad, presión, contaminación, temperatura o corrientes. Se mantienen las reglas generales de Vida, Fatiga, sustento, descanso, Trauma, Incapacitación, curación y equipo. Resonancia Oceánica sigue fuera del paquete racial vigente: requeriría una capacidad explícita con condiciones y costes propios.
+Respiración y locomoción no eliminan peligros de profundidad, presión, contaminación, temperatura o corrientes. Se mantienen las reglas generales de Vida, Fatiga, sustento, descanso, Trauma, Incapacitación, curación y equipo.
 
-**Para crear tu personaje:** registrá Coralio como tu Ascendencia y describí su anatomía, comunidad y experiencia. Elegí Origen y Trasfondo por separado. Conservás los seis aumentos iniciales de Atributo, 25 PD, 3 PR y el presupuesto ordinario de equipo. Las Habilidades, Rasgos generales, magia y conocimientos profesionales requieren sus costes y requisitos habituales.
+**Para crear tu personaje:** registrá Coralio como Ascendencia y describí su anatomía, comunidad y experiencia. Elegí Origen y Trasfondo por separado.
 
-#### Notas de balance y progresión racial
+#### Desarrollo de las capacidades de Ascendencia
 
-Los paquetes anteriores son una **base estática**. Subir de nivel no aumenta automáticamente sus bonos, alcances, usos, daño, Protección, Movimiento ni capacidades. Una evolución posterior requiere un Rasgo, Técnica, Hechizo, Proyecto, transformación o acontecimiento de ficción con coste y requisitos propios.
+Las capacidades de Ascendencia no progresan por sí solas. Subir de nivel no aumenta automáticamente sus bonos, alcances, usos, daño, Protección, Movimiento ni capacidades. Una evolución posterior requiere un Rasgo, Técnica, Hechizo, Proyecto, transformación o acontecimiento de ficción con coste y requisitos propios.
 
 Los paquetes raciales no conceden rangos de Habilidad ni rompen el máximo inicial de Atributo. Cuando una capacidad racial y un Rasgo general describan exactamente la misma propiedad, no se acumulan ni se cobra dos veces por la misma característica.
 
-#### Cierre normativo de Ascendencias — integración editorial aprobada (18-11-2026)
+#### Interacciones de las capacidades de Ascendencia
 
-Estas reglas complementan los doce paquetes raciales jugables. Son aclaraciones **vigentes de este Manual Maestro** aprobadas por el creador tras la auditoría global B5. Las reglas específicas de efectos, maniobras, Técnicas, Hechizos y dispositivos conservan sus requisitos y costes propios. Ninguna Ascendencia añade por inferencia Habilidades, Maná, acciones, equipo o un segundo paquete racial; todas respetan el presupuesto normal de **25 PD y 3 PR**.
+Estas reglas complementan las capacidades de las doce familias de Ascendencia jugables y explican cómo se relacionan con las demás reglas del juego. Las reglas específicas de efectos, maniobras, Técnicas, Hechizos y dispositivos conservan sus requisitos y costes propios. Ninguna Ascendencia añade por inferencia Habilidades, Maná, acciones, equipo o un segundo paquete racial; todas respetan el presupuesto normal de **25 PD y 3 PR**.
 
-**Movimiento entre medios (B5-I01).** Varias velocidades de terreno no conceden reservas de Movimiento independientes. Si se recorren medios distintos en un Movimiento, sumá las fracciones exactas `puntos gastados en el medio / MOV efectivo en ese medio` y exigí **total ≤ 1**, incorporando sobrecostes de terreno antes de dividir; no redondees fracciones intermedias. Coralio tierra 5/agua 6: 2 puntos de tierra y 3 de agua equivalen a `2/5+3/6=9/10`, legal; 3 y 3 equivalen a `11/10`, ilegal. Para **Retirada**, la suma es **≤ 1/2** y cada tramo homogéneo respeta además `floor(MOV efectivo del medio/2)` puntos. **Correr** requiere Acción y no reinicia una velocidad. Los costes ya gastados no se reembolsan porque una Reacción válida detenga el desplazamiento. Una criatura no termina dentro de la casilla ocupada de otra; si un Goblin es interrumpido durante Escurridizo, se conserva la última posición **libre y legal** alcanzada, sin teletransporte ni devolución. El vuelo racial sigue restringido por Carga, apoyo cuando lo exija el paquete y condiciones reales de sustentación; una caída sólo causa daño si hubo altura efectiva.
+**Movimiento entre medios.** Varias velocidades de terreno no conceden reservas de Movimiento independientes. Si se recorren medios distintos en un Movimiento, sumá las fracciones exactas `puntos gastados en el medio / MOV efectivo en ese medio` y exigí **total ≤ 1**, incorporando sobrecostes de terreno antes de dividir; no redondees fracciones intermedias. Coralio tierra 5/agua 6: 2 puntos de tierra y 3 de agua equivalen a `2/5+3/6=9/10`, legal; 3 y 3 equivalen a `11/10`, ilegal. Para **Retirada**, la suma es **≤ 1/2** y cada tramo homogéneo respeta además `floor(MOV efectivo del medio/2)` puntos. **Correr** requiere Acción y no reinicia una velocidad. Los costes ya gastados no se reembolsan porque una Reacción válida detenga el desplazamiento. Una criatura no termina dentro de la casilla ocupada de otra; si un Goblin es interrumpido durante Escurridizo, se conserva la última posición **libre y legal** alcanzada, sin teletransporte ni devolución. El vuelo racial sigue restringido por Carga, apoyo cuando lo exija el paquete y condiciones reales de sustentación; una caída sólo causa daño si hubo altura efectiva.
 
-**Escala efectiva, Enraizar y Derribar (B5-I02).** Si una facultad expresa eleva Escala efectiva **para resistir Derribar**, obtené **+1 circunstancial a Defensa de Maniobra sólo contra esa maniobra**. Aplica a Enano con Cuerpo de Piedra y a Dríade/Verdante efectivamente Enraizados en suelo apto, una sola vez por mejora equivalente. **No** aumenta la Defensa general ni afecta Empujar, Agarrar, Desarmar, ataque o daño. En Empujar usá el cálculo normal de **distancia** por diferencia de Escala, sin ese +1. Enraizar cuesta Acción; Dríade y Verdante permanecen anclados hasta liberarse voluntariamente con **1 Movimiento**. Si el soporte desapareció antes del ataque, no hay anclaje. Si desaparece como efecto de la misma resolución, usá el estado de soporte inicial para resistir, resolvé el efecto y después deshacé el anclaje o aplicá Caídas si procede. Incapacitado no puede liberar voluntariamente.
+**Escala efectiva, Enraizar y Derribar.** Si una facultad expresa eleva Escala efectiva **para resistir Derribar**, obtené **+1 circunstancial a Defensa de Maniobra sólo contra esa maniobra**. Aplica a Enano con Cuerpo de Piedra y a Dríade/Verdante efectivamente Enraizados en suelo apto, una sola vez por mejora equivalente. **No** aumenta la Defensa general ni afecta Empujar, Agarrar, Desarmar, ataque o daño. En Empujar usá el cálculo normal de **distancia** por diferencia de Escala, sin ese +1. Enraizar cuesta Acción; Dríade y Verdante permanecen anclados hasta liberarse voluntariamente con **1 Movimiento**. Si el soporte desapareció antes del ataque, no hay anclaje. Si desaparece como efecto de la misma resolución, usá el estado de soporte inicial para resistir, resolvé el efecto y después deshacé el anclaje o aplicá Caídas si procede. Incapacitado no puede liberar voluntariamente.
 
-**Enlace Micelial (B5-I04).** El límite de **12 espacios** se mide entre emisor y receptor según la métrica real del tablero, incluida altura representada, no según la longitud del filamento. Se necesita además contacto directo de ambos con **la misma red micelial viva, compatible y continua**, receptores voluntarios y una **Acción para conectar o reconectar**. La pérdida de contacto, continuidad o consentimiento termina el intercambio antes del siguiente mensaje; restablecer el medio no reinicia el Enlace sin nueva Acción. No hay relé gratuito, telepatía, sensor remoto, transmisión de Hechizos/Maná/Fuente ni nueva línea de efecto. Con 0 Vida no se emiten mensajes voluntarios nuevos.
+**Enlace Micelial.** El límite de **12 espacios** se mide entre emisor y receptor según la métrica real del tablero, incluida altura representada, no según la longitud del filamento. Se necesita además contacto directo de ambos con **la misma red micelial viva, compatible y continua**, receptores voluntarios y una **Acción para conectar o reconectar**. La pérdida de contacto, continuidad o consentimiento termina el intercambio antes del siguiente mensaje; restablecer el medio no reinicia el Enlace sin nueva Acción. No hay relé gratuito, telepatía, sensor remoto, transmisión de Hechizos/Maná/Fuente ni nueva línea de efecto. Con 0 Vida no se emiten mensajes voluntarios nuevos.
 
-**Respiración Teria, Coralios y Anfibio (B5-I05).** `Locomoción Especializada (nado 6)` no concede respiración. Un Terio con **branquias anatómicamente funcionales** registradas y compatibles con su Linaje/Variedad puede respirar **agua ordinaria mediante esas branquias**, pero no obtiene automáticamente nado, aire si carece del mecanismo físico apropiado, resistencia a presión, tóxicos o todos los efectos del Rasgo `Anfibio`. **Anfibio cuesta 1 PR** y permite respirar aire y agua ordinarios, sin hidratación ni inmunidad ambiental. Un Coralio puede comprarlo como fuente general **independiente** de respiración cuando esté deshidratado; la compra **no elimina ni cura** deshidratación, Fatiga, exposición o otras privaciones. Fuentes idénticas de respiración no se suman ni se cobran dos veces por la misma función.
+**Respiración Teria, Coralios y Anfibio.** `Locomoción Especializada (nado 6)` no concede respiración. Un Terio con **branquias anatómicamente funcionales** registradas y compatibles con su Linaje/Variedad puede respirar **agua ordinaria mediante esas branquias**, pero no obtiene automáticamente nado, aire si carece del mecanismo físico apropiado, resistencia a presión, tóxicos o todos los efectos del Rasgo `Anfibio`. **Anfibio cuesta 1 PR** y permite respirar aire y agua ordinarios, sin hidratación ni inmunidad ambiental. Un Coralio puede comprarlo como fuente general **independiente** de respiración cuando esté deshidratado; la compra **no elimina ni cura** deshidratación, Fatiga, exposición o otras privaciones. Fuentes idénticas de respiración no se suman ni se cobran dos veces por la misma función.
 
-**Hobgoblin y Ojo (B5-I06).** Hobgoblin conserva sólo el paquete racial publicado: `Ojo para la Oportunidad`, sin una segunda prestación automática. `Señal de Coordinación` y `Disciplina Preparada` no son Rasgos raciales jugables. La asimetría con Goblin/Bugbear es una decisión de diseño reconocida y **no demuestra equivalencia estadística**. Ojo ofrece **+1 a prueba propia 1/Escena**, anunciado antes de lanzar dados, cuando existe oportunidad concreta por información nueva, cambio real o debilidad descubierta; no crea información, Ayuda ni bonificaciones automáticas a Iniciativa.
+**Hobgoblin y Ojo para la Oportunidad.** El Hobgoblin posee únicamente Ojo para la Oportunidad como capacidad racial automática. Ojo ofrece **+1 a prueba propia 1/Escena**, anunciado antes de lanzar dados, cuando existe oportunidad concreta por información nueva, cambio real o debilidad descubierta; no crea información, Ayuda ni bonificaciones automáticas a Iniciativa.
 
-**Conductor Vivo (B5-I08).** Un Cristálido sólo puede participar voluntariamente como puente si el proyecto o dispositivo es **expresamente compatible**. Su especificación debe precisar operador, Acción, recursos y propietario, coste, límites de Energía/Caudal, ventana de consentimiento, condiciones de mantenimiento/corte y sobrecarga cuando corresponda. Sin campos imprescindibles, la operación no está habilitada; no improvises Energía infinita. El consentimiento se obtiene **antes de declarar**, y después se respeta el flujo universal: declarar, pagar, comprobar requisitos, Reacciones, prueba y efecto. Retirar consentimiento antes de declarar no consume recursos; retirar tras pago **no reembolsa** salvo regla escrita y detiene aportes voluntarios futuros. Cada intervalo sostenido requiere consentimiento y recursos propios. El Cristálido no crea Maná, Energía ni resistencia a sobrecarga por ascendencia.
+**Conductor Vivo.** Un Cristálido sólo puede participar voluntariamente como puente si el proyecto o dispositivo es **expresamente compatible**. Su especificación debe precisar operador, Acción, recursos y propietario, coste, límites de Energía/Caudal, ventana de consentimiento, condiciones de mantenimiento/corte y sobrecarga cuando corresponda. Si faltan esas condiciones imprescindibles, la operación no está permitida. El consentimiento se obtiene **antes de declarar**, y después se respeta el flujo universal: declarar, pagar, comprobar requisitos, Reacciones, prueba y efecto. Retirar consentimiento antes de declarar no consume recursos; retirar tras pago **no reembolsa** salvo regla escrita y detiene aportes voluntarios futuros. Cada intervalo sostenido requiere consentimiento y recursos propios. El Cristálido no crea Maná, Energía ni resistencia a sobrecarga por ascendencia.
 
-**0 Vida y simultaneidad (B5-I10).** Alcanzar **0 Vida** aplica **Incapacitado** inmediatamente y Trauma según el núcleo; no permite usar una nueva Acción/Reacción voluntaria. Para una resolución compleja: fijá estado y soporte inicial, seguí declaración/costes/requisitos/Reacciones, resolvé prueba/daño y 0 Vida cuando suceda, luego los desplazamientos/pérdida de soporte definidos por ese efecto, y sólo calculá Caídas si existe altura efectiva. Si un efecto tiene orden especial explícito, respetalo. Rasgos pasivos, Protección y anclajes ya establecidos pueden continuar sólo mientras existan los requisitos físicos; Micelio/Conductor no emiten nuevas cooperaciones voluntarias. Dispositivos autónomos y magia Sostenida siguen únicamente **según sus fichas y recursos**, nunca por ser racial.
+**0 Vida y simultaneidad.** Alcanzar **0 Vida** aplica **Incapacitado** inmediatamente y Trauma según el núcleo; no permite usar una nueva Acción/Reacción voluntaria. Para una resolución compleja: fijá estado y soporte inicial, seguí declaración/costes/requisitos/Reacciones, resolvé prueba/daño y 0 Vida cuando suceda, luego los desplazamientos/pérdida de soporte definidos por ese efecto, y sólo calculá Caídas si existe altura efectiva. Si un efecto tiene orden especial explícito, respetalo. Rasgos pasivos, Protección y anclajes ya establecidos pueden continuar sólo mientras existan los requisitos físicos; Micelio/Conductor no emiten nuevas cooperaciones voluntarias. Dispositivos autónomos y magia Sostenida siguen únicamente **según sus fichas y recursos**, nunca por ser racial.
 
-**Sentidos y ocultación (B5-I03).** Verificá estímulo concreto, medio, acceso/contacto, alcance expreso, barreras y máximo dato otorgado por cada sentido. Advertencia de presencia **no** es localización exacta, identificación de hechizo, diagnóstico o neutralización. No transferir la percepción de un Rasgo por Familiar o Enlace sin permiso. Un muro opaco impide vista cuando corresponda; no crea por sí solo inmunidad espiritual universal ni permite a Ankar atravesar cualquier sello.
+**Sentidos y ocultación.** Verificá estímulo concreto, medio, acceso/contacto, alcance expreso, barreras y máximo dato otorgado por cada sentido. Advertencia de presencia **no** es localización exacta, identificación de hechizo, diagnóstico o neutralización. No transfieras la percepción de un Rasgo por Familiar o Enlace salvo que una regla lo permita. Un muro opaco impide vista cuando corresponda; no crea por sí solo inmunidad espiritual universal ni permite a Ankar atravesar cualquier sello.
 
-**Voluntad, Ojo y Ayuda (B5-I07).** Antes de resolver una prueba, registrá **todas las fuentes de Ventaja y Desventaja**. Voluntad del Colmillo 1/Escena sólo se puede declarar antes de dados si las fuentes de Desventaja proceden **exclusivamente de dolor, miedo o agotamiento físico**; ignora **una fuente elegible** («esa fuente») para esa prueba, no todas. Consume el uso incluso si otra fuente elegible mantiene Desventaja; no cura condición. Después se agrupan Ventajas/Desventajas equivalentes y se cancelan normalmente. Ayuda debe ser significativa y no transmite Ojo; Ojo sólo se aplica a prueba propia con oportunidad real previa, no universalmente a Iniciativa.
+**Voluntad, Ojo y Ayuda.** Antes de resolver una prueba, registrá **todas las fuentes de Ventaja y Desventaja**. Voluntad del Colmillo 1/Escena sólo se puede declarar antes de dados si las fuentes de Desventaja proceden **exclusivamente de dolor, miedo o agotamiento físico**; ignora **una fuente elegible** («esa fuente») para esa prueba, no todas. Consume el uso incluso si otra fuente elegible mantiene Desventaja; no cura condición. Después se agrupan Ventajas/Desventajas equivalentes y se cancelan normalmente. Ayuda debe ser significativa y no transmite Ojo; Ojo sólo se aplica a prueba propia con oportunidad real previa, no universalmente a Iniciativa.
 
-**Sustento y biomas (B5-I09).** Respiración, hidratación, nutrición, descanso y locomoción son facultades separadas. Verdantes requieren agua, luz y nutrientes; Micelios, humedad y nutrientes orgánicos; Coralios precisan hidratación razonable para su respiración racial. Aplicá las reglas generales de exposición, Fatiga y Descanso según los hechos; **no inventar relojes raciales universales de daño**, recuperación automática por raíces o alimento producido por Enlace. Adaptación de Bioma da **una modalidad** elegida, no inmunidad general.
+**Sustento y biomas.** Respiración, hidratación, nutrición, descanso y locomoción son facultades separadas. Verdantes requieren agua, luz y nutrientes; Micelios, humedad y nutrientes orgánicos; Coralios precisan hidratación razonable para su respiración racial. Aplicá las reglas generales de exposición, Fatiga y Descanso según los hechos; no existe un plazo racial universal de daño, ni recuperación automática por raíces, ni alimento producido por Enlace. Adaptación de Bioma da **una modalidad** elegida, no inmunidad general.
 
-**Rasgos equivalentes (B5-I11).** Compará disparador, medio, objetivo, coste, alcance, resultado y límites. Las prestaciones **exactamente iguales** no acumulan bonos ni se cobran dos veces durante la creación; distintas funciones (p. ej., nado y respirar) pueden coexistir pagando su coste normal. Protección Natural y armadura no se suman. Miembros extra no otorgan Acciones ni ataques adicionales. Dos defensas parecidas no se transforman por inferencia en +2 universal: aplicá el texto y ámbito de cada fuente.
+**Rasgos equivalentes.** Compará disparador, medio, objetivo, coste, alcance, resultado y límites. Las prestaciones **exactamente iguales** no acumulan bonos ni se cobran dos veces durante la creación; distintas funciones (p. ej., nado y respirar) pueden coexistir pagando su coste normal. Protección Natural y armadura no se suman. Miembros extra no otorgan Acciones ni ataques adicionales. Dos defensas parecidas no se transforman por inferencia en +2 universal: aplicá el texto y ámbito de cada fuente.
 
-**Costes profesionales (B5-I12).** Ascendencia, Origen, Trasfondo, cultura y religión no añaden por inferencia rangos de Habilidad, dinero, equipo, poderes, Fuentes, Vínculos, materiales, proyectos ni competencias de fabricación. Los paquetes raciales siguen estáticos salvo progresión o compra expresa. Estas decisiones fueron aprobadas editorialmente; su implementación Foundry y su equilibrio empírico son verificaciones técnicas independientes, no efectos automáticos de esta redacción.
+**Costes profesionales.** Ascendencia, Origen, Trasfondo, cultura y religión no añaden por inferencia rangos de Habilidad, dinero, equipo, poderes, Fuentes, Vínculos, materiales, proyectos ni competencias de fabricación. Las capacidades raciales sólo cambian cuando una regla contempla expresamente su progresión o adquisición.
 
-#### Identidad estructurada de creación: Ascendencia, Origen y Trasfondo
+#### Cómo registrar tu Ascendencia, Origen y Trasfondo
 
-Para que la creación del Manual y la ficha de Foundry utilicen el mismo lenguaje, todo PJ de nivel 1 registra **exactamente una Ascendencia, un Origen y un Trasfondo**.
+Todo personaje jugador (PJ) de nivel 1 registra **exactamente una Ascendencia, un Origen y un Trasfondo**.
 
 - **Ascendencia** = el paquete racial o variante mecánica elegida. No describe automáticamente cultura ni profesión.
 - **Origen** = la sociedad o región donde el personaje se formó principalmente. Entrega Familiaridad Cultural, Perfil Lingüístico y una Faceta de Origen, pero ningún rango de Habilidad.
@@ -2544,7 +2541,7 @@ No concede rangos de Habilidad. Una cirugía, un disparo, una reparación comple
 
 ##### Trasfondos de creación
 
-Elige exactamente un Trasfondo y después **dos Facetas** de su fila. Una de esas dos puede sustituirse por **Lengua de trabajo**.
+Elegí exactamente un Trasfondo y después **dos Facetas** de su fila. Una de esas dos puede sustituirse por **Lengua de trabajo**.
 
 | Trasfondo | Familiaridad Práctica | Facetas disponibles |
 |---|---|---|
@@ -2756,7 +2753,7 @@ Ejemplos: Espadas, Hachas, Lanzas; Cirugía, Traumatología, Toxicología; Vapor
 
 #### Técnicas
 
-Costes normales: **Básica 2 PD, Avanzada 3 PD, Maestra 5 PD, Legendaria 8+ PD**. Cada Técnica establece sus propios requisitos. El catálogo vigente se encuentra en el capítulo de Técnicas.
+Costes normales: **Básica 2 PD, Avanzada 3 PD, Maestra 5 PD, Legendaria 8+ PD**. Cada Técnica establece sus propios requisitos. Consultá el capítulo 13 para conocer el catálogo de Técnicas.
 
 #### Magia, Disciplinas y Hechizos
 
@@ -2800,7 +2797,7 @@ Referencia de costes: Menor 1 PR, Significativo 2 PR, Mayor 3 PR, Excepcional 4+
 
 Para creación estándar de nivel 1, un Rasgo sólo puede elegirse si su entrada del capítulo **5. Rasgos y Puntos de Rasgo** está marcada como **Disponible en creación**. Toda elección obligatoria del Rasgo debe quedar escrita en la ficha al adquirirlo.
 
-Resumen del catálogo cerrado en CREA-14:
+Rasgos y costes de creación:
 
 | Rasgo | Coste | Estado |
 |---|---:|---|
@@ -2928,25 +2925,25 @@ Al terminar, comprobá que el coste de creación sea 3 PR, que exista un solo pe
 
 La preparación material utiliza **PEI 20 o = 2.000 c**. El PEI es presupuesto de creación, no dinero del personaje: no puede convertirse en PD, PR, Reserva ni efectivo posterior.
 
-La creación estándar utiliza una única ruta cerrada: **Compra libre** en el catálogo de equipo con precio exacto, hasta un máximo total de **2.000 c**.
+Para la creación estándar, utilizá la **Compra libre** del catálogo de equipo, con sus precios exactos, hasta un máximo de **2.000 c**.
 
 Procedimiento:
 
-1. elige objetos físicos del catálogo que el personaje pueda adquirir razonablemente al comenzar la campaña;
-2. suma su precio exacto en cobres;
-3. comprueba que el total no exceda 2.000 c;
-4. comprueba FUE mínima, Escala, anatomía, requisitos y acceso cuando correspondan;
-5. anota cantidad, munición y consumibles reales;
-6. marca qué armadura, escudo o equipo está preparado/equipado;
-7. descarta cualquier PEI no utilizado.
+1. Elegí objetos físicos del catálogo que el personaje pueda adquirir razonablemente al comenzar la campaña;
+2. Sumá su precio exacto en cobres;
+3. Comprobá que el total no exceda 2.000 c;
+4. Comprobá FUE mínima, Escala, anatomía, requisitos y acceso cuando correspondan;
+5. Anotá cantidad, munición y consumibles reales;
+6. Marcá qué armadura, escudo o equipo está preparado/equipado;
+7. Descartá cualquier PEI no utilizado.
 
 **PEI utiliza el precio terminado de catálogo.** No puede gastarse como CM, VI, materias primas, alquiler de taller, Encargo o «fabricación previa a la campaña» para obtener a mitad de precio un objeto cuyo precio terminado exceda el presupuesto. Si una campaña concede explícitamente tiempo y recursos de fabricación antes de la primera sesión, se registra como concesión de campaña fuera del PEI.
 
-Los antiguos **Paquetes de Preparación** dejan de ser una modalidad mecánica separada durante CREA-14. Un grupo puede publicar listas recomendadas de equipo, pero cada objeto de esas listas se compra y contabiliza con las mismas reglas de Compra libre. Así no existe una segunda economía, descuento oculto ni contenido necesario fuera del Manual.
+El grupo puede utilizar listas de equipo recomendado como orientación. Cada objeto se compra y contabiliza según las mismas reglas de Compra libre, sin descuentos ni presupuestos adicionales.
 
 Después de cerrar el inventario inicial, el personaje recibe una sola vez una **Reserva líquida de 2 o = 200 c**. Esa Reserva ya es dinero de juego y no forma parte del PEI.
 
-La moneda mecánica usa **10 c = 1 p; 10 p = 1 o; 100 c = 1 o**. c/p/o normaliza valor de juego; no elimina las monedas regionales del canon. Precio, Disponibilidad y acceso social/legal siguen siendo comprobaciones independientes.
+La moneda mecánica usa **10 c = 1 p; 10 p = 1 o; 100 c = 1 o**. Estas abreviaturas expresan el valor de los recursos de juego sin sustituir las monedas regionales del mundo. Precio, Disponibilidad y acceso social/legal siguen siendo comprobaciones independientes.
 
 #### Preparar el equipo según tu historia
 
@@ -3024,7 +3021,7 @@ El **umbral informativo de Daño Grave** es 5 + VIG, equivalente a la mitad de l
 2. Buscá el rango base más alto entre las cuatro Habilidades marciales enumeradas en este paso. Convertí ese rango en el Bono Defensivo mediante la tabla anterior. Si dos Habilidades comparten el rango máximo, utilizá el bono una sola vez.
 3. Calculá las cuatro Defensas ordinarias. Registrá por separado los modificadores de equipo, Rasgos, estados y circunstancias; aplicalos sólo a la Defensa y a la situación que indique su regla.
 4. Anotá el bono de Iniciativa, que normalmente parte de PER. Los 2d10 se tiran al determinar la Iniciativa durante la partida: no se fijan mediante una tirada durante la creación.
-5. Tomá Movimiento y Escala del paquete de Ascendencia elegido, incluidas sus variantes y adaptaciones regladas cuando correspondan. No sustituyas valores explícitos por la referencia humana. Si el personaje tiene distintos medios de movimiento, anotá cada uno y aplicá las reglas de desplazamiento entre medios (B5-I01).
+5. Tomá Movimiento y Escala del paquete de Ascendencia elegido, incluidas sus variantes y adaptaciones regladas cuando correspondan. No sustituyas valores explícitos por la referencia humana. Si el personaje tiene distintos medios de movimiento, anotá cada uno y aplicá las reglas de desplazamiento entre medios (véase «Movimiento entre medios»).
 6. Calculá el umbral informativo de Daño Grave. No es una reserva adicional de Vida ni un número contra el que se hace una tirada.
 
 La **Defensa** representa la dificultad para impactarte cuando se resuelve un ataque contra ella. La **Protección**, en cambio, interviene al resolver el daño después de un impacto; no se añade a la Defensa por el mero hecho de llevar armadura. El equipo puede modificar valores concretos si sus propias reglas lo establecen.
@@ -3394,7 +3391,7 @@ Este ejemplo utiliza los mismos presupuestos que Iria, pero construye un persona
 
 **Darek** es un Enano guardián de convoyes acostumbrado a rutas montañosas. Su Familiar, **Bruma**, adopta la apariencia de una pequeña ave espiritual. Esa apariencia no añade capacidades fuera de su Perfil Inicial.
 
-Registra:
+Registrá:
 
 - **Ascendencia:** Enano;
 - **Origen:** Kharumita;
@@ -3517,7 +3514,7 @@ Respuestas y capacidades preparadas:
 - **Parada:** Reacción contra un ataque cuerpo a cuerpo parable, con arma apropiada; +2 Defensa (16 si parte de 14 sin otros cambios).
 - **Intercepción:** Reacción ante un ataque perceptible dirigido a un aliado cercano; se desplaza por una trayectoria válida lo mínimo para interponerse, sin exceder su Movimiento disponible, y pasa a ser objetivo. No concede Defensa adicional ni funciona contra áreas.
 - **Recibir Carga:** Reacción con la lanza preparada cuando un enemigo entra voluntariamente en su alcance mediante desplazamiento directo hacia Darek. Realiza su ataque de lanza antes de que concluya la aproximación; el impacto no detiene automáticamente el movimiento.
-- **Cuerpo de Piedra:** se trata como Mediano sólo para Carga y para resistir Empujar, Derribar o desplazamiento impuesto. Contra Derribar su Defensa de Maniobra ordinaria 14 pasa a 15 por el +1 circunstancial aplicable (B5-I02); ese bono no se extiende a otras maniobras.
+- **Cuerpo de Piedra:** se trata como Mediano sólo para Carga y para resistir Empujar, Derribar o desplazamiento impuesto. Contra Derribar su Defensa de Maniobra ordinaria 14 pasa a 15 por el +1 circunstancial aplicable (véase «Escala efectiva, Enraizar y Derribar»); ese bono no se extiende a otras maniobras.
 - **Sangre de Metal:** +1 a pruebas de VIG contra toxinas, enfermedades y agotamiento ambiental apropiado. Si el efecto ataca expresamente Defensa Corporal, ésta pasa de 14 a 15 frente a ese efecto. No es un aumento permanente ni se aplican ambos beneficios sin sus propios disparadores.
 
 **Ejemplo de decisión táctica:** si Darek usa Recibir Carga y obtiene 5 y 6 en los dados, su ataque totaliza 16 (11 + 5). Contra Defensa 15 y Protección 2 hipotéticas, impacta y causa 6 de daño (8 − 2, Pen 0). Si ya utilizó su Reacción para ese ataque, no puede gastar de nuevo esa misma Reacción en Parada, Intercepción o una Acción Vinculada de Bruma. Debe decidir qué respuesta priorizar cuando se presente su disparador.
@@ -3563,15 +3560,15 @@ No existe un bono universal por nivel a ataque, Defensa, Vida, Maná, Iniciativa
 
 Procedimiento:
 
-1. **Aumenta el nivel en 1.**
-2. **Aumenta el total de PD disponibles en 4.**
-3. Calcula: **PD disponibles = PD totales del nivel - PD ya gastados**.
-4. Decide si gastarlos ahora o conservarlos.
-5. Antes de comprar, comprueba requisitos y puertas de nivel.
-6. Realiza las compras elegidas.
-7. Recalcula cualquier valor derivado afectado.
-8. Revisa recursos actuales: aumentar un máximo no rellena automáticamente Vida o Maná.
-9. Anota las capacidades nuevas y su procedencia.
+1. **Aumentá el nivel en 1.**
+2. **Aumentá el total acumulado de PD en 4.**
+3. Calculá: **PD disponibles = PD totales del nivel - PD ya gastados**.
+4. Decidí si los gastás ahora o los conservás.
+5. Antes de comprar, comprobá los requisitos y el nivel mínimo exigido.
+6. Realizá las compras elegidas.
+7. Recalculá los valores derivados afectados.
+8. Revisá los recursos actuales: aumentar un máximo no rellena automáticamente Vida o Maná.
+9. Anotá las capacidades nuevas y su procedencia.
 
 Subir de nivel no concede automáticamente:
 
@@ -3643,11 +3640,11 @@ Antes de gastar, pensá qué experiencia de la aventura querés reflejar: una ru
 
 ### Cómo se usan las Habilidades
 
-Una Habilidad no es una lista cerrada de botones. Representa entrenamiento en un campo y se combina con el Atributo que describa **cómo** se intenta la acción.
+Una Habilidad no se limita a una lista fija de acciones. Representa entrenamiento en un campo y se combina con el Atributo que describa **cómo** se intenta la acción.
 
 La estructura normal es:
 
-**2d10 + Atributo pertinente + Habilidad + modificadores >= DF**
+**2d10 + Atributo pertinente + Habilidad + modificadores ≥ DF**
 
 o una prueba enfrentada cuando dos actores compiten directamente y no existe una Defensa pasiva apropiada. La Habilidad aporta el bono de su rango base, no el coste en PD. Utilizá un solo Atributo y una sola Habilidad principal en una prueba ordinaria; no sumes dos Habilidades porque ambas parezcan pertinentes. Cuando una regla establece una fórmula, oposición o requisito concreto, esa regla prevalece.
 
@@ -3746,7 +3743,7 @@ Por sí sola **no concede un bono numérico universal**. Puede:
 
 No se suma automáticamente +1, Ventaja ni un segundo bono por poseerla. Por ejemplo, Darek tiene Supervivencia Entrenada y Especialización Montaña: su bono de Habilidad sigue siendo +2. Su experiencia en montaña puede permitir reconocer una ruta rutinaria cuando la situación lo autoriza, pero no garantiza superar una tormenta o encontrar un paso inexistente.
 
-#### Habilidades sociales y agencia
+#### Habilidades sociales y libertad de decisión
 
 Persuasión, Engaño e Intimidación no son control mental.
 
@@ -3771,7 +3768,7 @@ Historia, Religión, Naturaleza, Medicina, Arcana, Ingeniería y otras Habilidad
 - puede inferirse de las pruebas disponibles;
 - pertenece razonablemente al campo del personaje.
 
-Un Dominante no vuelve omnisciente al personaje. Un investigador puede advertir que dos registros disponibles se contradicen; sin acceso a otro documento o testimonio, conocer quién los alteró puede seguir siendo imposible. La calidad del éxito mejora lo que ese intento podía descubrir, no genera evidencias que no existen.
+Un éxito Dominante no proporciona información que el personaje no pueda descubrir. Un investigador puede advertir que dos registros disponibles se contradicen; sin acceso a otro documento o testimonio, conocer quién los alteró puede seguir siendo imposible. La calidad del éxito mejora lo que ese intento podía descubrir, no genera evidencias que no existen.
 
 #### Referencia para el DJ y los jugadores
 
@@ -4090,7 +4087,7 @@ Historia no revela automáticamente secretos actuales ni sustituye Investigació
 
 **Aplicación en juego.** Un personaje examina una construcción en ruinas con un emblema reconocible. INT + Historia puede situar sus motivos en una tradición o período conocido, siempre que disponga de conocimiento y evidencias suficientes. No determina automáticamente quién ocupó el edificio ayer ni qué hay detrás de una puerta cerrada.
 
-**Frontera con otras competencias.** Historia aporta el contexto de sucesos y sociedades; Investigación relaciona documentos o evidencias concretas; Religión interpreta símbolos doctrinales y Arcana estudia mecanismos sobrenaturales. Consultá la historia canónica de Edria en la Parte II como referencia del Director de Juego, no como conocimiento automático de todos los personajes.
+**Frontera con otras competencias.** Historia aporta el contexto de sucesos y sociedades; Investigación relaciona documentos o evidencias concretas; Religión interpreta símbolos doctrinales y Arcana estudia mecanismos sobrenaturales. Consultá la historia de Edria en la Parte II como referencia del Director de Juego, no como conocimiento automático de todos los personajes.
 
 **Especializaciones:** Historia antigua; Historia política; Historia militar.
 
