@@ -1,81 +1,32 @@
-# Tierra Mágica — Manual Maestro Único de Trabajo
+# Tierra Mágica — Manual básico
 
-> **FUENTE ÚNICA ACTIVA DE DISEÑO Y EDICIÓN.** Desde esta consolidación, este archivo es la guía operativa única para construir, revisar y preparar el libro de **Tierra Mágica / Foundry T.M.**. Las reglas vigentes, el canon narrativo vigente, el material editorial y el archivo de recuperación se reúnen aquí. Los documentos anteriores permanecen sólo como respaldo histórico en Git/GitHub y no deben volver a usarse como autoridad paralela.
+## Cómo utilizar este libro
 
-## 0. Cómo usar este documento
+Tierra Mágica reúne las reglas necesarias para crear personajes, emprender aventuras y explorar un mundo en el que conviven la magia y la ingeniería arcano-industrial.
 
-### Regla de fuente única
+La **Parte I** presenta el sistema de juego: desde las pruebas y la creación de personajes hasta el combate, la magia, los oficios, la dirección de aventuras y las divinidades. La **Parte II** recorre el mundo, su historia, sus sociedades y los conflictos que dan forma al presente. Al final del libro encontrarás herramientas de consulta para tus partidas.
 
-Toda decisión nueva que afecte reglas, creación de personaje, magia, equipo, Familiares, mundo, religiones, pueblos, economía o cualquier otra parte del juego debe incorporarse **primero en este archivo**. Foundry VTT, referencias rápidas, hojas, PDFs, DOCX y futuras maquetas son derivados: implementan o presentan lo definido aquí, pero no crean canon por sí mismos.
+Si es tu primera partida de rol, comenzá por los capítulos 1 y 2. A continuación, el capítulo 3 te guiará en la creación de tu personaje. Si vas a dirigir una aventura, consultá también el capítulo 24 y los capítulos de la Parte II relacionados con el escenario que elijas.
 
-Si se descubre una contradicción, no se corrige silenciosamente en otro documento. Se corrige aquí, se registra el motivo en Git y después se propaga a la implementación.
+### Guía de consulta
 
-### Anexos técnicos controlados
+Las referencias sin prefijo de la Parte I remiten a capítulos de esa misma parte. El prefijo II identifica los capítulos dedicados al mundo.
 
-El Manual Maestro puede delegar **especificaciones técnicas extensas y reproducibles** a anexos especializados cuando duplicarlas aquí perjudicaría su mantenimiento. Esa delegación no crea una segunda autoridad narrativa.
-
-Para símbolos visuales, el registro técnico autorizado es:
-
-`docs/visual/SIMBOLOS_CANONICOS.md`
-
-Ese archivo sólo puede desarrollar entidades y símbolos previamente autorizados por este Manual. Una ficha visual adquiere estado **CANON** únicamente después de aprobación explícita y de que este Manual registre o remita a esa definición. Si ambos documentos entran en contradicción, prevalece el Manual Maestro y la ficha técnica debe marcarse como inconsistente hasta corregirse.
-
-Los activos `SVG/PNG` derivados implementan la ficha técnica; no crean canon por sí mismos.
-
-
-### Protección contra pérdida de información
-
-Ninguna fuente histórica vuelve a eliminarse por considerarse «vieja» hasta comprobar que su contenido útil está integrado o archivado dentro de este Manual. El historial de Git constituye el respaldo de versiones anteriores.
-
-Este Manual distingue tres clases de contenido:
-
-1. **VIGENTE:** regla o canon que se usa para jugar y desarrollar.
-2. **EN DESARROLLO:** material que puede evolucionar, pero está aquí para trabajarse.
-3. **ARCHIVO RECUPERADO / NO NORMATIVO:** texto histórico conservado para que ninguna idea se pierda; no prevalece sobre el contenido vigente hasta ser ratificado e integrado.
-
-### Fuentes recuperadas revisadas
-
-| Fuente | Estado dentro de este Manual |
+| Tema | Capítulos |
 |---|---|
-| Manual Básico v0.2 Playtest — Panteón Unificado — Rev. Familiares | Fuente principal de recuperación de redacción extensa, mitología y material histórico. Sus mecánicas incompatibles con 1.0 no se reintroducen. |
-| Manual Básico v0.2 Playtest — Panteón Unificado | Sustituido por la revisión de Familiares; no aporta contenido vigente adicional que justifique una segunda fuente. |
-| Manual Básico v0.1 Playtest — Panteón Primordial | Antecedente histórico; su contenido útil está contenido o superado por v0.2 Rev. |
-| Manual Básico v0.1 Playtest — Actualizado Eïra | Antecedente histórico; su desarrollo útil de Eïra está contenido o superado por v0.2 Rev. |
-| Manual Básico v0.1 Playtest | Antecedente histórico; sustituido por versiones posteriores. |
-| Canon del Mundo v1.2 — Panteón Unificado | Canon narrativo vigente. Su contenido completo se integra en la Parte II. |
-| Canon del Mundo v1.1 — Panteón Unificado | Sustituido por v1.2; no contiene desarrollo sustantivo exclusivo que deba prevalecer. |
-| Manual Básico 1.0 + auditorías 1.0.14 de GitHub | Autoridad mecánica usada para corregir y consolidar el núcleo vigente en la Parte I. |
-
-### Estructura de trabajo
-
-- **Parte I:** reglas y procedimientos vigentes para jugar.
-- **Parte II:** Canon del Mundo v1.2 integrado íntegramente como referencia narrativa.
-- **Anexo histórico externo:** el antiguo archivo narrativo de la Parte III fue retirado del circuito activo y se conserva en el repositorio únicamente para trazabilidad.
-- **Anexo de doce Ascendencias:** antecedente editorial conservado, subordinado a I.3 y B5; no se publica como duplicación de las fichas vigentes.
-- **Referencia rápida, glosario e índice temático:** ayudas de consulta derivadas del contenido vigente.
-- **Estado de consolidación y notas técnicas:** documentación interna de producción, no parte del cuerpo de lectura.
-
----
-
-## Estructura del libro y numeración de consulta
-
-La edición de lectura conserva la numeración de los 52 capítulos principales que ya están organizados en este Manual. Las referencias de capítulo sin prefijo en la Parte I apuntan a esa misma parte; para los temas del mundo se usa el prefijo II.
-
-| Bloque | Capítulos |
-|---|---|
-| Fundamentos y creación | I.1–I.5 |
+| Fundamentos y creación de personajes | I.1–I.5 |
 | Movimiento, maniobras, combate, equipo y recuperación | I.6–I.10 |
 | Magia, Grimorio, Técnicas, Familiares y Ritualismo | I.11–I.15 |
 | Alquimia, ingeniería, proyectos y economía | I.16–I.19 |
 | Pueblos, identidad, vehículos, PNJ y dirección de juego | I.20–I.24 |
 | Cosmología, Primordiales y Luminarias | I.25–I.38 |
 | Mundo, historia, sociedades y vida material | II.1–II.9 |
-| Conflictos, exploración, ley, vida cotidiana y continuidad del canon | II.10–II.14 |
-| Consulta | Hoja rápida, índice B5, glosario e índice temático |
+| Conflictos, exploración, ley y vida cotidiana | II.10–II.14 |
+| Ayudas de consulta | Referencia rápida, glosario e índice temático |
 
-El número definitivo de página pertenece a la edición maquetada y no se anticipa en esta fuente.
+---
 
-# PARTE I — REGLAS VIGENTES Y GUÍA DE JUEGO
+# PARTE I — REGLAS Y GUÍA DE JUEGO
 
 ## 1. Qué es Tierra Mágica
 
@@ -87,7 +38,7 @@ El número definitivo de página pertenece a la edición maquetada y no se antic
 
 **En Tierra Mágica, esa decisión está en tus manos.**
 
-Tierra Mágica es un juego de rol ambientado en un mundo de fantasía medieval arcano-industrial, donde la magia convive con la tecnología de vapor, la ingeniería arcana, las armas tradicionales y las criaturas fantásticas. Es un mundo de dioses, pactos y familiares mágicos, donde el conocimiento, la preparación y las decisiones pueden cambiar el destino de una aventura.
+Tierra Mágica es un juego de rol ambientado en un mundo de fantasía medieval arcano-industrial, donde la magia convive con la tecnología de vapor, la ingeniería arcana, las armas tradicionales y las criaturas fantásticas. En este mundo de dioses, pactos y Familiares mágicos, el conocimiento, la preparación y las decisiones pueden cambiar el destino de una aventura.
 
 ### ¿Qué es un juego de rol?
 
@@ -97,24 +48,24 @@ Los **jugadores** interpretan a sus personajes y deciden cómo actúan. El **Dir
 
 Entre todos construyen una aventura cuyo desenlace no está escrito de antemano.
 
-Cuando el resultado de una acción es incierto y tiene importancia, las reglas y los dados ayudan a resolverlo.
+Cuando el resultado de una acción importante es incierto, las reglas y los dados ayudan a determinar qué sucede.
 
 ### Tu personaje, tu camino
 
-En Tierra Mágica no estás obligado a elegir una clase de personaje. Podés construir su identidad y desarrollar distintas capacidades según su historia, tus decisiones y los requisitos de las reglas.
+En Tierra Mágica no tenés que elegir una clase de personaje. Su identidad y sus capacidades se construyen a partir de su historia, de tus decisiones y de los requisitos de las reglas.
 
 Un personaje puede aprender a combatir, investigar, fabricar objetos o utilizar la magia, combinando competencias a medida que se desarrolla.
 
-El juego busca que los personajes puedan convertirse en héroes sin que cada nuevo nivel les otorgue automáticamente una bonificación a todas sus capacidades.
+Los personajes pueden convertirse en héroes sin recibir automáticamente una bonificación a todas sus capacidades con cada nuevo nivel.
 
 La experiencia amplía sus opciones y conocimientos, pero incluso un veterano debe respetar los peligros reales del mundo. Su Defensa, Protección, posición, Reacciones y preparación pueden ser decisivas.
 
 ### Principios del juego
 
-- **Coherencia antes que complicación.** las reglas buscan representar situaciones de manera consistente, sin intentar simular cada detalle de la realidad.
-- **Tirar cuando importa.** los dados intervienen cuando existe incertidumbre significativa, no para cada acción cotidiana.
+- **Coherencia antes que complicación.** Las reglas buscan representar situaciones de manera consistente, sin intentar simular cada detalle de la realidad.
+- **Tirar cuando importa.** Los dados intervienen cuando existe incertidumbre significativa, no para cada acción cotidiana.
 - **La situación determina las posibilidades.** También establece qué competencia necesita el personaje.
-- **La táctica empieza antes de tirar.** las decisiones sobre posición, preparación y método influyen en el resultado.
+- **La táctica empieza antes de tirar.** Las decisiones sobre posición, preparación y método influyen en el resultado.
 - **Modificadores controlados.** Las bonificaciones y penalizaciones circunstanciales se mantienen contenidas; normalmente su total queda entre -3 y +3.
 - **Ventaja y Desventaja.** Representan circunstancias importantes sin acumular bonificaciones indefinidamente.
 - **Progresión controlada.** Subir de nivel no concede una bonificación universal.
@@ -128,11 +79,11 @@ La experiencia amplía sus opciones y conocimientos, pero incluso un veterano de
 
 Para resolver muchas situaciones se utilizan dos dados de diez caras (2d10). Cada dado tiene resultados del 1 al 10; al sumar ambos, se obtiene un valor entre 2 y 20.
 
-A ese resultado se añaden el Atributo, que representa una capacidad propia del personaje, la Habilidad pertinente, que representa su competencia, y los modificadores que correspondan a la situación.
+Sumá el Atributo que representa la capacidad del personaje, la Habilidad pertinente que refleja su competencia y los modificadores que correspondan a la situación.
 
-El resultado se compara con la Dificultad (DF) establecida para la prueba.
+Compará el total con la Dificultad (DF) establecida para la prueba.
 
-**2d10 + Atributo + Habilidad + modificadores >= DF**
+**2d10 + Atributo + Habilidad + modificadores ≥ DF**
 
 Si el total alcanza o supera la Dificultad, la acción tiene éxito. Si queda por debajo, falla.
 
@@ -187,7 +138,7 @@ También puede superar una prueba con una Pifia: alcanza su objetivo, pero puede
 
 ### Margen y grados de resultado
 
-Cuando una regla requiere medir el grado de éxito, restá la Dificultad al total de una prueba exitosa:
+Cuando una regla requiere medir el grado de éxito, restá la Dificultad del total de una prueba exitosa:
 
 **Margen de éxito = total de la prueba - DF**
 
@@ -237,7 +188,7 @@ No se tienen en cuenta los dados ni los modificadores circunstanciales u otros m
 
 Si el empate persiste, se mantiene la situación anterior o prevalece el defensor, según corresponda.
 
-#### Ejemplo práctico
+#### Ejemplo de desempate
 
 | | Personaje A | Personaje B |
 |---|---:|---:|
@@ -250,7 +201,7 @@ Aunque ambos participantes obtuvieron un resultado total de 17, gana el primero 
 
 ### Flujo de resolución
 
-Cuando una acción requiere una resolución completa, se sigue este procedimiento:
+Cuando una acción requiere una resolución completa, seguí este procedimiento:
 
 1. Declará qué intenta hacer el personaje.
 2. Pagá los costes obligatorios.
@@ -267,7 +218,7 @@ Los costes ya pagados no se recuperan por fallar, salvo que una regla indique ex
 
 Iria, la exploradora que conoceremos en el capítulo de creación de personajes, atraviesa con su grupo una zona boscosa inundada.
 
-Acompañaremos sus decisiones para comprender cuándo se realiza una prueba, cómo intervienen la Ayuda, la Ventaja y las Especializaciones, qué representa el margen y cuándo puede repetirse un intento.
+A través de sus decisiones veremos cuándo hace falta una prueba, cómo intervienen la Ayuda, la Ventaja y las Especializaciones, qué representa el margen y cuándo se puede repetir un intento.
 
 #### Primera escena: encontrar el camino
 
