@@ -7305,3 +7305,13 @@ Cuando una historia familiar incluya varias tradiciones, describilas en la ficci
 
 
 - Estado: RJ-098 cerrada editorialmente. Segunda pasada narrativa de Ascendencias no reabierta. Siguiente RJ-099: «## 22. Vehículos, monturas y autómatas». Anexo y Foundry intactos.
+
+
+### RJ-098 — Precisión editorial complementaria
+
+- Durante la preparación del cierre se detectó una actualización concurrente (2a67dcbb3f03170f7313365acbc2486c2ffb15c4 / d25de353d52ff0af1948cfe4c5d3b47bb2e9278b). Se conservó íntegramente el contenido incorporado por esa ejecución y sólo se corrigieron dos formulaciones de I.20.
+- El Paso 1 distingue **12 familias de ascendencias** y **17 opciones registrables** (incluye tres variantes goblinoides y cuatro feéricas); no doce paquetes mecánicos idénticos a las familias. Se verificaron también 10 Orígenes y 14 Trasfondos. No se modifica ninguna regla ni opción.
+- Cambios exactos:
+  - «Los **12 paquetes raciales jugables v0.3** están definidos de forma completa» → «Las **12 familias de ascendencias jugables v0.3**, con **17 opciones de Ascendencia registrables** según las variantes mecánicas de cada familia, están definidas de forma completa»
+  - «Ninguno de los doce pueblos jugables constituye una cultura única.» → «Ninguna de las doce familias de ascendencias jugables constituye una cultura única.»
+- Verificación: sustitución inversa reproduce el Maestro inmediatamente anterior; lectura íntegra de main coincide con la versión preparada. Blob 17a80523c500dbb672623ca7e9ff530b13f061e5 → 990baaa69220c7899b5ee1672cbce555704397fe; commit 013ea6fb9ec69f216da94dc6231a4bb155c3505e. RJ-098 permanece cerrada; siguiente RJ-099, I.22 «Vehículos, monturas y autómatas».
