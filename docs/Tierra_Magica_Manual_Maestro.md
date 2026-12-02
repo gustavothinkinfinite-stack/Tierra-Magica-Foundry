@@ -16150,6 +16150,21 @@ Las categorías de amenaza son **Trivial, Favorable, Equilibrada, Peligrosa y Ex
 
 Un enemigo dominante se distingue por presencia táctica, capacidades, posición y opciones, no por inflar Vida arbitrariamente ni por una Resistencia Legendaria universal.
 
+### Preparar un PNJ para una escena
+
+Empezá por su función, objetivo y capacidades realmente necesarias. Un PNJ que participa exclusivamente en una conversación no necesita un repertorio de ataques; uno que interviene en combate sí necesita los valores y procedimientos que esa escena utilizará. Los once perfiles de referencia y sus encuentros permiten preparar situaciones sin reconstruir un PJ con PD.
+
+| Información | Qué conviene definir |
+|---|---|
+| Identidad y objetivo | Qué quiere conseguir, defender, evitar o negociar. |
+| Recursos y posición inicial | Equipo, aliados, cobertura y acceso que de verdad posee. |
+| Perfil de resolución | Vida, Defensas aplicables, Protección, Movimiento, Iniciativa y Escala cuando resulten pertinentes. |
+| Ataques y capacidades | Bono, Daño, Penetración, alcance, condiciones, activación y efectos pertinentes según el Perfil. |
+| Límites | Recursos, frecuencia, Acción/Reacción, requisitos y resistencias expresamente definidas. |
+| Conducta | Qué puede observar, cómo responde y qué circunstancias justificarían negociar, retirarse o cambiar de objetivo. |
+
+Un dato contextual o un intervalo de referencia se concreta para la escena antes de usarlo como estadística. Si una capacidad especial no está definida, empleá las opciones ya válidas o prepará un Perfil específico; no atribuyas inmunidades, ataques de área o Reacciones adicionales por la apariencia o nombre de la criatura.
+
 ### Perfiles de referencia
 
 | PNJ / criatura | Vida | Def | Corp | Mental | Maniobra | Prot | Mov | Inic. | Ataque principal |
@@ -16347,6 +16362,26 @@ El mismo proceso de compilación incluye **12 Actores adicionales de diseño ori
 **Pendiente de cierre técnico:** verificar que el compendio generado abra correctamente en una instalación compatible de Foundry, comprobar tiradas/recursos/efectos en escenas y revisar que los estados de canon o propuesta sigan identificables dentro del paquete publicado. Los ejemplos editoriales de encuentros 10 y 11 no se transfieren automáticamente a los Actores base.
 
 
+### Leer la amenaza según la situación
+
+Las cinco categorías siguientes son referencias cualitativas para el Director; no constituyen una fórmula de presupuesto, un nivel obligatorio ni un ajuste de estadísticas.
+
+| Categoría | Lectura contextual |
+|---|---|
+| Trivial | El objetivo parece fácilmente alcanzable con los recursos y métodos disponibles. |
+| Favorable | El grupo dispone de ventajas importantes, aunque todavía pueden importar sus decisiones. |
+| Equilibrada | Hay oposición significativa y varias decisiones tácticas o narrativas pueden cambiar el resultado. |
+| Peligrosa | El grupo puede sufrir pérdidas importantes; información, preparación y alternativas de retirada cobran especial importancia. |
+| Extrema | La confrontación directa puede superar claramente sus capacidades; evitarla, negociar, cambiar el objetivo o buscar ayuda pueden ser opciones válidas. |
+
+Evaluá la escena completa, no sólo una criatura. Un Guardia que protege un acceso sin apoyo presenta un problema distinto del mismo Guardia acompañado de Tiradores en posiciones defendidas. Si los PJ sólo necesitan recuperar un objeto y escapar, sus opciones difieren de aquellas de una batalla cuyo propósito es derrotar a todos los adversarios. Estas diferencias pueden cambiar la categoría estimada sin modificar ninguna estadística.
+
+**Ejemplo de resolución transversal.** Un Guardia realiza un ataque válido con Lanza (+4, Daño 7, Pen 1) contra un objetivo hipotético de Defensa 14 y Protección 3. Si sus dados suman 11, obtiene total 15 e impacta. La Protección efectiva es 2 y el daño tras Protección es 5, antes de otras mitigaciones o efectos aplicables. El bono de Ataque no se añade al Daño. Si hubiera una Reacción defensiva válida, se resolvería en su ventana antes de determinar el resultado definitivo del ataque.
+
+Un enfrentamiento puede concluir con retirada, rendición, acuerdo, rescate, cumplimiento del objetivo o derrota según el desarrollo de la escena. La motivación de una criatura no equivale a obediencia absoluta ni existe un umbral universal de Vida que obligue automáticamente a todos los PNJ a rendirse.
+
+La tabla y los ejemplos de este capítulo siguen siendo referencias del Manual. La conciliación técnica del Compendio descrita anteriormente conserva su fecha y alcance: los 11 perfiles, los 11 encuentros ilustrativos y los Actores originales adicionales no constituyen una afirmación de que todos sean fichas exhaustivas, nuevas entradas canónicas o una prueba de ejecución en Foundry.
+
 ## 24. Dirección de juego
 
 El Director determina primero qué está ocurriendo en la ficción, si una acción es posible y si existe incertidumbre significativa. La tirada resuelve incertidumbre; no sustituye causalidad, competencia o información.
@@ -16373,6 +16408,48 @@ Los jefes no reciben inmunidades arbitrarias contra control. El catálogo ordina
 
 No se crea un subsistema nuevo para anticipar un problema hipotético. Primero se usa el núcleo, después una propiedad o Técnica concreta y sólo se añade una regla nueva cuando exista una necesidad reproducible que el sistema actual no resuelva bien.
 
+
+### Procedimiento rápido para arbitrar una escena
+
+El Director puede recurrir al siguiente orden cuando una acción no tenga un procedimiento especial. No reemplaza los costes, ventanas o requisitos de combate, magia, fabricación u otros subsistemas.
+
+| Paso | Decisión |
+|---|---|
+| 1. Describir | Qué puede percibir el personaje y qué elementos de la situación conoce. |
+| 2. Aclarar | Qué objetivo persigue y mediante qué método. |
+| 3. Comprobar | Posibilidad física o sobrenatural, competencia, herramientas y recursos exigidos. |
+| 4. Elegir resolución | Sin prueba si es rutinario; prueba contra DF, Defensa u oposición si existe incertidumbre. |
+| 5. Establecer el riesgo | Qué puede cambiar si el intento falla o tiene una consecuencia extraordinaria. |
+| 6. Resolver | Aplicar costes, Reacciones, resultado y efectos en el orden del procedimiento vigente. |
+| 7. Continuar | Describir la situación resultante y ofrecer las decisiones que ahora sean posibles. |
+
+Una acción imposible no adquiere una pequeña probabilidad de éxito sólo porque existan dados. Una acción fácil con una consecuencia importante tampoco exige automáticamente una dificultad alta. La DF representa la incertidumbre de la acción declarada; los costes y consecuencias representan aquello que está en juego.
+
+### Casos prácticos de arbitraje
+
+**La información no es una recompensa aleatoria.** Un PJ consulta un registro público al que tiene acceso y que contiene claramente el dato solicitado. Si puede leerlo y no hay incertidumbre, obtiene la información sin prueba. Si el registro está incompleto, dañando su legibilidad y con tiempo limitado antes de evacuar el edificio, el Director puede plantear una prueba de Investigación con DF adecuada; establece antes si el riesgo es perder tiempo, abandonar documentos o quedar expuesto a otro peligro. Una tirada alta no inventa un documento inexistente.
+
+**Un nuevo intento necesita un cambio real.** Una puerta cerrada tiene un mecanismo que el personaje intenta manipular con herramientas adecuadas. Falla una prueba válida. Repetir exactamente la misma manipulación no concede nuevas tiradas. Si consigue información sobre el mecanismo, accede a la otra cara de la puerta o emplea otro procedimiento físicamente viable, puede existir una nueva resolución. No es necesario bloquear todas las alternativas para que el fallo tenga consecuencias.
+
+**Ventaja y Desventaja.** Un personaje con bono total +4 intenta una acción incierta contra DF 14. Si tiene Ventaja y obtiene 2, 6 y 9, conserva 6 + 9: total 19, éxito Claro (margen 5). Con Desventaja conservaría 2 + 6: total 12, fallo. Si ambas circunstancias estuvieran presentes se cancelarían y tiraría 2d10 normalmente; no existe una resta entre cantidades de fuentes. No se añade un modificador por la misma causa únicamente para agravar o premiar dos veces una circunstancia.
+
+**Éxito y resultado extraordinario.** Un personaje con bono +2 enfrenta una DF 24 válida: obtener 10 y 10 naturales totaliza 22. La Hazaña no alcanza el objetivo principal, pero podría revelar una pista útil si encaja con el intento. En una situación distinta, una prueba con bono +7 contra DF 8 y dados naturales 1 y 1 suma 9: se consigue el objetivo y la Pifia puede introducir una complicación grave pero plausible. No se intercambian el éxito y el fallo por el resultado extraordinario.
+
+### Diseñar un encuentro que admita decisiones
+
+Un encuentro no necesita una solución única. Como ejemplo, los PJ necesitan llevar medicinas a un asentamiento aislado. Un puesto de control impide utilizar el puente hasta recibir una autorización. El Director puede preparar quién custodia el paso, qué sabe sobre la situación, si hay alternativas de camino y qué recursos perderían los viajeros al demorarse.
+
+Negociar, presentar documentación, buscar otra ruta o intentar cruzar sin autorización son métodos diferentes. Cada uno tiene requisitos, riesgos y posibles resultados propios. Si comienza un combate, se utiliza el sistema de combate vigente y las estadísticas aplicables del capítulo 23. La dificultad narrativa puede variar sin modificar Vida, Defensa o Daño de los guardias para igualar el nivel del grupo.
+
+Al preparar cualquier escena, conviene dejar claro qué información permite reconocer el peligro y qué circunstancias pueden cambiarlo. No todos los encuentros deben ser combates ni ofrecer un obstáculo acorde al poder del grupo. Las consecuencias de aceptar un riesgo, evitar una lucha o cambiar de objetivo forman parte del desarrollo de la aventura.
+
+### Mantener la coherencia durante una campaña
+
+Registrá las consecuencias que importan después de cada escena: estado de los personajes y sus recursos, cambios en los objetivos, tiempo transcurrido, relaciones afectadas e información efectivamente obtenida. No conviertas ese registro en un nuevo sistema de puntos.
+
+Cuando surja una interacción no contemplada, distinguí entre una adjudicación local basada en las reglas generales y una modificación permanente del sistema. La primera resuelve la situación concreta; la segunda necesita un Perfil o una regla explícita, con requisitos y límites verificables. Si una decisión anterior se demuestra incompatible con el canon, corregila y explicá su alcance, en lugar de modificar silenciosamente las reglas para defenderla.
+
+El Director puede consultar los capítulos anteriores para compatibilidad de acciones, recuperación, viaje, subsistemas y perfiles. Los capítulos siguientes presentan la cosmología y la historia del mundo: ese contenido explica el contexto de las decisiones del personaje, pero sus relatos no conceden automáticamente capacidades mecánicas.
 
 ## 25. Cosmología: los Principios Primordiales
 
