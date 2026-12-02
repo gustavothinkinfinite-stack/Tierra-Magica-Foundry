@@ -7315,3 +7315,61 @@ Cuando una historia familiar incluya varias tradiciones, describilas en la ficci
   - «Los **12 paquetes raciales jugables v0.3** están definidos de forma completa» → «Las **12 familias de ascendencias jugables v0.3**, con **17 opciones de Ascendencia registrables** según las variantes mecánicas de cada familia, están definidas de forma completa»
   - «Ninguno de los doce pueblos jugables constituye una cultura única.» → «Ninguna de las doce familias de ascendencias jugables constituye una cultura única.»
 - Verificación: sustitución inversa reproduce el Maestro inmediatamente anterior; lectura íntegra de main coincide con la versión preparada. Blob 17a80523c500dbb672623ca7e9ff530b13f061e5 → 990baaa69220c7899b5ee1672cbce555704397fe; commit 013ea6fb9ec69f216da94dc6231a4bb155c3505e. RJ-098 permanece cerrada; siguiente RJ-099, I.22 «Vehículos, monturas y autómatas».
+
+
+## RJ-099 — Vehículos, monturas y autómatas; cierre de I.22
+
+- Fecha: 2026-12-02 (Argentina). Modo acelerado; alcance exclusivo I.22 hasta antes de I.23. Una inserción de 880 unidades separadas por espacios, incluidos marcadores Markdown. Preservación íntegra del contenido anterior.
+- Consejo (cinco perspectivas internas): Interrogador, separar viaje, resolución táctica y construcción; Investigador, contrastar capítulo 6, Manejo/Pilotaje y CRAFT-09/10; Creador, incorporar tablas y cuatro ejemplos; Auditor, impedir Defensa transferida sin regla, segundos turnos, capacidad universal y perfiles inventados; Estratega, cerrar capítulo sin abrir un subsistema vehicular o de combate masivo.
+- Contraargumento: fijar velocidades, precios, carga y estadísticas para todos los vehículos durante el cierre editorial produciría nuevas mecánicas sin perfiles ratificados. Las cifras específicas no definidas siguen requiriendo diseño de Perfil; no se confunde cierre editorial con balance empírico ni implementación digital.
+- Seis comprobaciones conformes: inversión exacta, inserción única, alcance exclusivo, cálculo de viaje 24 × 0,75 = 18, prueba ilustrativa de Pilotaje 2 + 4 + 11 = 17 y cuatro bloques energéticos de autómata auxiliar. Lectura íntegra en main coincide exactamente. Blob previo 39f31c0735d1fb1bb07c81b14f10b9db9887dedc; nuevo 64a6d3662e714429cc5458bc633c25f825d5402c; commit 4e53edd6413e7571d11a9aea043858e957655da8.
+- Texto incorporado:
+
+### Elegir el procedimiento de transporte
+
+Antes de resolver un desplazamiento, definí qué medio se utiliza, quién lo controla, cuál es el objetivo inmediato y qué circunstancias vuelven incierto el resultado. No toda navegación es una maniobra de combate ni toda maniobra requiere calcular una jornada de viaje.
+
+| Situación | Regla de referencia |
+|---|---|
+| Viaje terrestre a pie, a caballo o en carreta | Capítulo 6: medio limitante, terreno, ritmo, logística y progreso real. |
+| Control inmediato de montura, carro o maquinaria móvil | Manejo; verificá animal, trayecto y condiciones. |
+| Navegación o control de dirigible, embarcación o ferrocarril | Pilotaje cuando exista incertidumbre; consultá la ruta o Perfil. |
+| Diagnóstico de una avería | Ingeniería, con la especialización y condiciones pertinentes. |
+| Reparación de un componente | Competencia y procedimiento de Proyectos del capítulo 18; no una maniobra de Pilotaje. |
+| Intervención táctica de una montura o equipo automatizado | Economía de acciones normal y Perfil correspondiente. |
+
+Manejo y Pilotaje no sustituyen el conocimiento de una ruta, combustible, Energía, una tripulación indispensable ni un paso físicamente viable. El Atributo de la prueba depende del método: AGI para el control inmediato, PER para anticipar obstáculos y, en Pilotaje, INT cuando la incertidumbre principal sea interpretar instrumental.
+
+### Perfil reducido y condiciones de uso
+
+| Campo del Perfil | Qué representa |
+|---|---|
+| Escala y Movimiento | Tamaño y desplazamiento táctico propio; no velocidad universal de viaje. |
+| Vida, Defensa, Protección y Maniobra | Valores del medio o entidad; no hereda automáticamente los del controlador. |
+| Tripulación | Personas necesarias para las funciones que requiera el Perfil. |
+| Capacidad | Carga o pasajeros admitidos por ese medio, con limitaciones físicas. |
+| Sistemas/Rasgos | Tracción, controles, fuente energética, capacidades especiales y restricciones expresas. |
+
+Separá la ficha del vehículo de las fichas de ocupantes, pasajeros o animales de tiro. Cuando una amenaza afecta a uno de ellos, identificá el objetivo real de la resolución y aplicá las reglas pertinentes de alcance, cobertura, protección, Escala y oposición. Transportarse en un vehículo no transmite automáticamente todas sus defensas a sus ocupantes.
+
+Si un Perfil no establece determinada cifra, capacidad o interacción, no existe un valor universal por el mero nombre del medio. CRAFT-09 no define recetas generales para vehículos, artillería o autómatas independientes. Esos diseños necesitan un Perfil específico y, si representan conocimiento nuevo en el mundo, el procedimiento de investigación de CRAFT-10.
+
+### Ejemplos de aplicación
+
+**Viaje con carga.** Una carreta acompañada por jinetes atraviesa un sendero firme a ritmo Normal. Como deben permanecer juntos, la referencia de planificación es 24 × 0,75 = 18 km/día. Los caballos de silla no elevan la velocidad de la carreta. Si se encuentra un puente intransitable, una tirada alta de Manejo no elimina el obstáculo: el grupo necesita una ruta viable, reparación u otro medio. El alimento, agua, fatiga y descanso de las monturas siguen el capítulo 6.
+
+**Montura bajo presión.** Una jinete dispone de su Acción y de una montura entrenada y controlada. Usa el Movimiento de ésta para aproximarse a una posición alcanzable y puede emplear su Acción en una actividad compatible propia. Si, en cambio, dirige una intervención táctica significativa de la montura, normalmente emplea esa Acción del jinete; no obtiene además un ataque propio gratuito ni una Reacción independiente por montar. Ante un animal asustado o una maniobra incierta, se resuelve el control mediante Manejo. Los efectos de una maniobra contra un objetivo se rigen por sus reglas específicas y la Escala pertinente.
+
+**Dirigible en una emergencia.** Un piloto con INT 2 y Pilotaje Experto (+4) intenta interpretar sus instrumentos para conservar el rumbo. Si el Director fija hipotéticamente DF 17 por las circunstancias, una suma de 11 en 2d10 da total 17 y alcanza el éxito. La maniobra no repara los sistemas averiados ni concede Defensa adicional. La resolución y las consecuencias deben corresponder al peligro declarado y al Perfil del dirigible; no se deducen de la velocidad de un caballo ni se inventa una tabla universal de averías.
+
+**Autómata auxiliar de taller.** El Perfil de CRAFT-09 dispone de una función profesional estrecha. Con una Celda menor compatible cargada a 4 E, puede sufragar hasta cuatro bloques de trabajo de una hora o fracción a Consumo/Caudal 1/1, siempre que los demás requisitos se cumplan. Para una misma etapa aporta Ayuda de trabajo o Ayuda técnica, no ambas. Es equipo: no sustituye al profesional obligatorio, no tiene turno, no ataca ni concede Acciones gratuitas. Un constructo verdaderamente independiente se resuelve conforme a su propio Perfil de PNJ, no como mejora automática de ese equipo.
+
+### Escenas de gran escala
+
+En una persecución, convoy, abordaje o batalla, delimitá primero el objetivo relevante para los PJ: alcanzar un punto, proteger pasajeros, mantener un paso abierto o inutilizar un sistema. Resolvé las acciones y condiciones conforme a las reglas vigentes. Una descripción narrativa de numerosas unidades no vuelve disponible una economía de acciones adicional ni establece un subsistema de combate masivo.
+
+El capítulo cierra el tratamiento de los medios de transporte como herramientas, vehículos o entidades con Perfil. Los perfiles de PNJ y criaturas se consultan en el capítulo 23; los proyectos de construcción, alimentación energética y reparación en el 18.
+
+
+
+- Estado: RJ-099 cerrada editorialmente. Próximo bloque acelerado propuesto RJ-100: I.23 «PNJ y criaturas» e I.24 «Dirección de juego», antes de I.25. Sin modificaciones mecánicas, de canon, perfiles, precios, Foundry ni maquetación.
