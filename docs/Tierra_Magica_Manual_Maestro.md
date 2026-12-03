@@ -15456,6 +15456,21 @@ La tabla anterior reúne **11 perfiles de referencia**, no once fichas exhaustiv
 
 Antes de utilizar un adversario, definí las elecciones que su perfil deja abiertas y consultá las reglas de sus acciones y recursos.
 
+### Selecciones listas para dirigir
+
+Las siguientes variantes concretan las elecciones de los perfiles anteriores para utilizarlos directamente en una partida. No sustituyen sus estadísticas generales ni añaden capacidades universales.
+
+| Variante | Equipo y resolución | Conducta |
+|---|---|---|
+| Civil evacuado | Sin arma ni ataque asignado; utiliza sus Defensas, Movimiento e Iniciativa de la tabla. | Busca refugio, advierte del peligro y acepta ayuda. No es un adversario de combate. |
+| Soldado de línea | Espada larga, FUE 2 y Armas Marciales 3: Ataque +5, Daño 7 (base 5 + FUE 2), Pen 1; Versátil. Protección 3 del perfil. | Defiende su posición; puede negociar una rendición o retirarse si pierde el objetivo. |
+| Canalizador de vigilancia | Fuente Alma, Disciplina Evocación, Método Directo, INT 3 y Canalización 3; Protección 0, Maná 15. Conoce Luz Arcana, Barrera Cinética y Proyectil Ígneo. | Ilumina su posición, protege su retirada y utiliza Proyectil Ígneo contra una amenaza efectiva. |
+| Troll del desfiladero | Garra +7, Daño 9, Pen 1; martillo +7, Daño 11, Pen 2. Sólo ataques ordinarios en contacto físicamente válido; sin capacidades especiales adicionales. | Defiende el paso; puede aceptar que los intrusos se retiren sin perseguirlos. |
+
+El canalizador puede utilizar Proyectil Ígneo mediante su Acción, por 3 Maná, a alcance Medio: 2d10 + 6 contra Defensa normal; Daño 6, Pen 2 al impactar. Luz Arcana y Barrera Cinética conservan sus costes, activaciones y límites del capítulo de magia. Registra el Maná restante después de cada lanzamiento conforme al procedimiento general. No dispone de otros hechizos en esta variante.
+
+El soldado y el troll eligen un ataque ordinario por Acción, sin ataques adicionales derivados de su equipo. Para los cuatro perfiles se conservan Vida, Defensas, Movimiento e Iniciativa de la tabla general. Las elecciones de equipo y formación son propias de estas variantes; no constituyen requisitos nuevos de creación de personajes.
+
 ### Once encuentros de referencia
 
 Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de PNJ y criaturas. Los encuentros 10 y 11 concretan algunas elecciones propias de esas escenas, sin convertirlas en características universales. Las situaciones narrativas son ejemplos, no acontecimientos canónicos de Edria. **Cuando existe un ataque declarado**, se resuelve mediante la regla universal **2d10 + bono de Ataque contra Defensa**; el daño sólo se aplica después de acertar, con la Protección y Penetración correspondientes. El encuentro civil no tiene ataque numérico fijado. No se asignan capacidades especiales no escritas.
