@@ -17708,38 +17708,35 @@ La historia de Edria, sus ciudades, instituciones, sociedades y conflictos se de
 
 ---
 
-# PARTE II — CANON DEL MUNDO v1.2 INTEGRADO
+# PARTE II — EL MUNDO DE TIERRA MÁGICA
 
-> **VIGENTE — CANON NARRATIVO.** Esta Parte reproduce e integra el contenido del Canon del Mundo v1.2 recuperado de las fuentes del proyecto. Si una sección resumida de la Parte I entra en conflicto con esta Parte en una cuestión puramente narrativa, prevalece esta Parte. Las consecuencias mecánicas, en cambio, deben estar expresamente definidas en la Parte I.
+Edria es una tierra de antiguas ruinas, pactos, ciudades industriales y rutas que atraviesan fronteras disputadas. Para comprender su presente, es necesario conocer la historia de sus pueblos, las fuerzas que transformaron el continente y los acuerdos que sostienen una paz imperfecta. Las reglas de juego se encuentran en la Parte I.
 
-## 1. Los pilares canónicos
-• La magia existe en toda persona como potencial, pero el uso competente requiere formación,
-conocimiento, Maná, método y acceso. No toda la población es lanzadora de hechizos.
-• La civilización combina fantasía medieval tardía, ingeniería de vapor y tecnología arcana.
-Ferrocarriles, dirigibles, armas de fuego, autómatas y acumuladores existen junto a castillos,
-gremios, órdenes religiosas y criaturas fantásticas.
-• La magia no reemplaza la economía ni las profesiones. Los grandes efectos exigen especialistas,
-infraestructura, materiales, energía, permisos o pactos.
-• El mundo es antiguo y parcialmente conocido. Ruinas, rutas olvidadas y zonas alteradas preceden a
-los estados actuales y son fuentes reales de riqueza, peligro y disputa.
-• Los dioses, espíritus y entidades externas pueden conceder poder, pero ningún culto posee una
-demostración absoluta y completa de la cosmología. La fe convive con evidencia mágica sin eliminar
-el misterio.
-• La expansión tecnológica no ha producido una modernidad segura. Un rifle, una bestia enorme, una
-mala expedición o una guerra industrial siguen siendo amenazas letales.
-• Las fronteras importan. Leyes, gremios, licencias, peajes, idiomas de corte, monedas regionales y
-derechos de paso afectan el viaje y la aventura.
-La región principal de juego
-La mayoría de campañas comienzan en el continente de Edria, una masa continental rodeada por
-archipiélagos y rutas oceánicas todavía incompletamente cartografiadas. Edria concentra seis grandes
-potencias, varias ciudades libres y una red de corredores comerciales construidos sobre calzadas
-antiguas. La cartografía común representa bien sus costas y centros poblados, pero las montañas,
-bosques profundos, ruinas subterráneas y regiones de alta saturación mágica siguen siendo imprecisas.
-Fecha presente
-El presente canónico es el año 612 de la Concordia (612 C.). La Concordia no marca el origen del mundo:
-fue el tratado que terminó la Guerra de las Coronas Rotas y estableció el calendario diplomático usado
-hoy por las principales potencias.
+## 1. Los pilares del mundo
 
+- **Potencial mágico.** La magia existe en toda persona como potencial, pero el uso competente requiere formación, conocimiento, Maná, método y acceso. No toda la población es lanzadora de hechizos.
+- **Magia e industria.** La civilización combina fantasía medieval tardía, ingeniería de vapor y tecnología arcana. Ferrocarriles, dirigibles, armas de fuego, autómatas y acumuladores existen junto a castillos, gremios, órdenes religiosas y criaturas fantásticas.
+- **Economía y oficios.** La magia no reemplaza la economía ni las profesiones. Los grandes efectos exigen especialistas, infraestructura, materiales, energía, permisos o pactos.
+- **Un mundo antiguo.** Ruinas, rutas olvidadas y zonas alteradas preceden a los estados actuales y son fuentes reales de riqueza, peligro y disputa. El mundo sólo se conoce parcialmente.
+- **Divinidades y misterio.** Los dioses, espíritus y entidades externas pueden conceder poder, pero ningún culto posee una demostración absoluta y completa de la cosmología. La fe convive con la evidencia mágica sin eliminar el misterio.
+- **Un progreso peligroso.** La expansión tecnológica no ha producido una modernidad segura. Un rifle, una bestia enorme, una mala expedición o una guerra industrial siguen siendo amenazas letales.
+- **Fronteras y jurisdicciones.** Leyes, gremios, licencias, peajes, idiomas de corte, monedas regionales y derechos de paso afectan el viaje y la aventura.
+
+### La región principal de juego
+
+La mayoría de las campañas comienzan en Edria, un continente rodeado por archipiélagos y rutas oceánicas todavía incompletamente cartografiadas. Edria reúne seis grandes potencias, varias ciudades libres y una red de corredores comerciales construidos sobre calzadas antiguas. La cartografía común representa bien sus costas y centros poblados, pero las montañas, los bosques profundos, las ruinas subterráneas y las regiones de alta saturación mágica siguen siendo imprecisas.
+
+### La geografía de Edria y el Territorio Oriental
+
+Edria posee una silueta asimétrica, con el Espinazo del Mundo como eje montañoso central de orientación norte-sur y un litoral meridional recortado. Al este-sudeste se extiende el **Territorio Oriental**, una gran isla de forma alargada, menor que Edria pero mucho mayor que las islas comunes, separada del continente por un mar navegable. En ella existen sociedades de Anihombres y, en su sector meridional, pantanos y humedales. La denominación Territorio Oriental es geográfica y descriptiva: su nombre propio definitivo, sus divisiones políticas, su historia completa, sus dimensiones, su relieve detallado y sus relaciones culturales más específicas no se determinan en este mapa.
+
+Alrededor de Nacariel se extiende un amplio archipiélago. El mapa sitúa un único asentamiento denominado **Vigilia Alta**, en tierra, distinto del **Cinturón Flotante de Vigilia**, situado al norte.
+
+El mapa general muestra costas, islas, relieve, aguas, regiones y lugares reconocibles. Los nombres regionales sirven de orientación sin delimitar fronteras políticas ni representar caminos, vías férreas o itinerarios marítimos y aéreos. Su ausencia en el mapa no implica que esas conexiones o jurisdicciones no existan. La silueta, las proporciones generales y la ubicación relativa de las dos masas terrestres orientan la lectura, pero no permiten deducir coordenadas métricas, una proyección planetaria, distancias exactas, límites administrativos, trazados detallados, contornos costeros precisos, detalles de islas menores meramente ilustrativas, biomas, hidrografía ni emplazamientos que el texto o el mapa no determinen.
+
+### El año 612 de la Concordia
+
+El presente es el año 612 de la Concordia (612 C.). La Concordia no marca el origen del mundo: fue el tratado que terminó la Guerra de las Coronas Rotas y estableció el calendario diplomático utilizado hoy por las principales potencias.
 
 ### Los pilares en la mesa de juego
 
@@ -17757,36 +17754,26 @@ Los siete pilares anteriores deben leerse conjuntamente. Definen qué clase de m
 
 #### Escala y perspectiva
 
-Edria es el continente principal de juego, no la totalidad del mundo. La descripción canónica de sus centros, rutas y potencias no debe extrapolarse automáticamente a cada región ni a los territorios exteriores. La cartografía disponible tampoco equivale a un conocimiento exhaustivo del terreno.
+Edria es el continente principal de juego, no la totalidad del mundo. La descripción de sus centros, rutas y potencias no debe extrapolarse automáticamente a cada región ni a los territorios exteriores. La cartografía disponible tampoco equivale a un conocimiento exhaustivo del terreno.
 
 El año **612 C.** es la referencia para la situación contemporánea. Las fechas antiguas se expresan mediante el calendario de la Concordia de forma retrospectiva cuando corresponde. El año 0 C., inicio de las Coronas Rotas, no es la fecha de firma del tratado: esta se sitúa en 12 C. (capítulo II.3).
 
-**Ejemplo de ambientación (ilustrativo, no un acontecimiento canónico):** una comunidad situada junto a una vía comercial necesita reparar una instalación de bombeo. La existencia de ingenieros, acumuladores y transporte ofrece distintas posibilidades, pero la intervención depende de quién conozca el equipo, de los repuestos disponibles y de las condiciones de acceso. Un personaje puede ayudar mediante conocimiento técnico, negociación, transporte o magia apropiada. No se deduce de ello un precio, una licencia universal ni una resolución automática: se aplican las reglas pertinentes de la Parte I y las circunstancias concretas del lugar.
+**Ejemplo de ambientación:** una comunidad situada junto a una vía comercial necesita reparar una instalación de bombeo. La existencia de ingenieros, acumuladores y transporte ofrece distintas posibilidades, pero la intervención depende de quién conozca el equipo, de los repuestos disponibles y de las condiciones de acceso. Un personaje puede ayudar mediante conocimiento técnico, negociación, transporte o magia apropiada. No se deduce de ello un precio, una licencia universal ni una resolución automática: se aplican las reglas pertinentes de la Parte I y las circunstancias concretas del lugar.
 
 ## 2. Historia de Tierra Mágica
-Antes de la Concordia: las edades antiguas
-Los registros más antiguos hablan de la Edad de los Fundadores, civilizaciones capaces de construir
-observatorios, caminos ciclópeos y complejos de canalización ambiental. No se sabe si fueron una única
-cultura o varias tradiciones conectadas. Sus obras aparecen en territorios separados por miles de
-kilómetros y comparten una obsesión por medir corrientes mágicas, cuerpos celestes y geometrías que
-hoy resultan parcialmente incomprensibles.
-La Edad de los Pactos siguió a su desaparición. Reinos tempranos, pueblos nómadas, clanes de montaña
-y ciudades costeras establecieron vínculos con dioses, espíritus y entidades externas. De esta época
-proceden los primeros juramentos divinos reconocibles, muchos linajes de familiares y las
-prohibiciones rituales que aún conservan templos y colegios arcanos.
-Los primeros vínculos familiares
-Durante la Edad de los Pactos también se documentaron los primeros Vínculos Familiares. Algunas
-comunidades observaron que ciertos niños y jóvenes con una resonancia mágica especialmente intensa
-sufrían episodios de inestabilidad antes de alcanzar su madurez arcana. La presencia de determinadas
-criaturas, espíritus o entidades compatibles podía estabilizar ese flujo. De esas prácticas surgieron
-tradiciones familiares, rituales de búsqueda y los linajes de familiares mencionados en los registros
-antiguos.
-Este fenómeno no afecta a toda la población. La mayoría de las personas atraviesa el crecimiento sin
-necesitar un Familiar. En quienes presentan riesgo, la Saturación Mágica juvenil describe una
-dificultad para estabilizar la resonancia propia durante el desarrollo; no representa una reserva de
-Maná que crece por encima de su máximo. En humanos se vigila especialmente durante la infancia y
-antes de los quince años; otros pueblos siguen ritmos acordes con su propia madurez biológica y
-mágica.
+
+### Antes de la Concordia: las edades antiguas
+
+Los registros más antiguos hablan de la Edad de los Fundadores, civilizaciones capaces de construir observatorios, caminos ciclópeos y complejos de canalización ambiental. No se sabe si fueron una única cultura o varias tradiciones conectadas. Sus obras aparecen en territorios separados por miles de kilómetros y comparten una obsesión por medir corrientes mágicas, cuerpos celestes y geometrías que hoy resultan parcialmente incomprensibles.
+
+La Edad de los Pactos siguió a su desaparición. Reinos tempranos, pueblos nómadas, clanes de montaña y ciudades costeras establecieron vínculos con dioses, espíritus y entidades externas. De esta época proceden los primeros juramentos divinos reconocibles, muchos linajes de familiares y las prohibiciones rituales que aún conservan templos y colegios arcanos.
+
+### Los primeros Vínculos Familiares
+
+Durante la Edad de los Pactos también se documentaron los primeros Vínculos Familiares. Algunas comunidades observaron que ciertos niños y jóvenes con una resonancia mágica especialmente intensa sufrían episodios de inestabilidad antes de alcanzar su madurez arcana. La presencia de determinadas criaturas, espíritus o entidades compatibles podía estabilizar ese flujo. De esas prácticas surgieron tradiciones familiares, rituales de búsqueda y los linajes de familiares mencionados en los registros antiguos.
+
+Este fenómeno no afecta a toda la población. La mayoría de las personas atraviesa el crecimiento sin necesitar un Familiar. En quienes presentan riesgo, la Saturación Mágica juvenil describe una dificultad para estabilizar la resonancia propia durante el desarrollo; no representa una reserva de Maná que crece por encima de su máximo. En humanos se vigila especialmente durante la infancia y antes de los quince años; otros pueblos siguen ritmos acordes con su propia madurez biológica y mágica.
+
 ### El Cisma de la Savia
 
 #### Antes de la separación
@@ -17947,32 +17934,20 @@ En el presente, año 612 C., existen comunidades goblinoides independientes, ali
 
 La herencia del Ojo no dicta qué debe hacerse con una oportunidad. La historia de sus tres pueblos muestra que comprender una dificultad puede ser el comienzo de una solución, pero elegir qué hacer con ese conocimiento sigue siendo responsabilidad de cada individuo.
 
-La Fractura del Cielo
-Hace aproximadamente mil quinientos años ocurrió la Fractura del Cielo, el acontecimiento más
-importante de la historia conocida. Durante tres noches se observaron auroras a plena luz del día,
-cambios de gravedad local, tormentas de energía y el surgimiento de islas flotantes en varias regiones.
-Grandes depósitos de cristal arcano aparecieron donde antes no existían y numerosas ruinas antiguas
-se activaron o quedaron expuestas.
-La Fractura no creó la magia, pero alteró su distribución. Algunas zonas se volvieron ricas en energía
-ambiental y otras quedaron inestables. La navegación, la religión y el estudio arcano cambiaron para
-siempre. Ninguna explicación es universalmente aceptada: los colegios hablan de una reconfiguración
-de corrientes; varios cultos la consideran una herida entre mundos; ciertas tradiciones antiguas
-afirman que fue una corrección deliberada de los Fundadores.
-Los Cristales de Resonancia
-Entre los depósitos arcanos expuestos o formados tras la Fractura aparecieron formaciones
-excepcionalmente raras capaces de responder a la resonancia de un individuo. Los estudiosos las
-denominan Cristales de Resonancia. En el habla popular también reciben nombres como huevos de
-familiar por su forma cerrada y por el proceso de vínculo que puede comenzar a su alrededor, aunque
-no son huevos ni contienen una criatura gestándose.
-El cristal no crea al Familiar. Actúa como ancla de resonancia que facilita el encuentro, la
-manifestación estable o la consolidación del vínculo entre una persona y una entidad compatible. Esta
-distinción conserva los linajes de familiares anteriores a la Fractura: los vínculos existían antes que
-estos yacimientos, pero la disponibilidad de cristales adecuados permitió que la tradición se volviera
-más segura, sistemática y accesible en determinadas regiones.
-Los Cristales de Resonancia útiles son escasos. Los yacimientos conocidos se encuentran sometidos a
-custodia, regulación o tradición local estricta, y su extracción exige identificar piezas intactas sin
-destruir su patrón resonante. No se fija todavía un único yacimiento principal para todo Edria; distintos
-estados, órdenes y comunidades pueden proteger fuentes diferentes.
+### La Fractura del Cielo
+
+Hace aproximadamente mil quinientos años, hacia -900 C., ocurrió la Fractura del Cielo, el acontecimiento más importante de la historia conocida. Durante tres noches se observaron auroras a plena luz del día, cambios de gravedad local, tormentas de energía y el surgimiento de islas flotantes en varias regiones. Grandes depósitos de cristal arcano aparecieron donde antes no existían y numerosas ruinas antiguas se activaron o quedaron expuestas.
+
+La Fractura no creó la magia, pero alteró su distribución. Algunas zonas se volvieron ricas en energía ambiental y otras quedaron inestables. La navegación, la religión y el estudio arcano cambiaron para siempre. Ninguna explicación es universalmente aceptada: los colegios hablan de una reconfiguración de corrientes; varios cultos la consideran una herida entre mundos; ciertas tradiciones antiguas afirman que fue una corrección deliberada de los Fundadores.
+
+### Los Cristales de Resonancia
+
+Entre los depósitos arcanos expuestos o formados tras la Fractura aparecieron formaciones excepcionalmente raras capaces de responder a la resonancia de un individuo. Los estudiosos las denominan Cristales de Resonancia. En el habla popular también reciben nombres como «huevos de familiar» por su forma cerrada y por el proceso de vínculo que puede comenzar a su alrededor, aunque no son huevos ni contienen una criatura gestándose.
+
+El cristal no crea al Familiar. Actúa como ancla de resonancia que facilita el encuentro, la manifestación estable o la consolidación del vínculo entre una persona y una entidad compatible. Los Vínculos Familiares existían antes que estos yacimientos, pero la disponibilidad de cristales adecuados permitió que la tradición se volviera más segura, sistemática y accesible en determinadas regiones.
+
+Los Cristales de Resonancia útiles son escasos. Los yacimientos conocidos se encuentran sometidos a custodia, regulación o tradición local estricta, y su extracción exige identificar piezas intactas sin destruir su patrón resonante. Distintos estados, órdenes y comunidades pueden proteger fuentes diferentes; no se identifica un único yacimiento principal para todo Edria.
+
 ### La recomposición tras la Fractura — c. -900 a -700 C.
 
 La Fractura del Cielo no destruyó una civilización continental unificada. Su impacto fue desigual. Algunas regiones conservaron ciudades, caminos y estructuras políticas; otras perdieron rutas enteras por alteraciones del terreno, fenómenos mágicos, desplazamientos de población o aparición de zonas que dejaron de ser habitables.
@@ -17995,7 +17970,7 @@ En algunos lugares, la experiencia condujo a establecer obligaciones de conserva
 
 La memoria de la Contienda persistió como una discusión acerca de la relación entre autoridad, responsabilidad y acceso a recursos necesarios. Algunas tradiciones familiares reivindican la continuidad de las casas que asumieron el mantenimiento de las obras; otras subrayan la participación de quienes aportaron trabajo sin ser reconocidos como titulares. Ambas pueden ofrecer relatos incompatibles de un mismo episodio. Su transmisión a través de escuelas de oficio, archivos y relatos orales varía por localidad.
 
-Este proceso histórico se limita a sociedades locales del Territorio Oriental. No establece una autoridad insular, fronteras, ciudades, una dinastía común ni derechos políticos vigentes para todos los Anihombres. Tampoco concede adaptaciones o prestaciones raciales adicionales.
+La Contienda fue un proceso local del Territorio Oriental. De sus relatos no se deducen una autoridad insular, fronteras o ciudades concretas, una dinastía común ni derechos políticos para todos los Anihombres. Su legado no modifica las capacidades de Ascendencia.
 
 ### El Reencuentro de los Filamentos
 
@@ -18005,10 +17980,9 @@ Los grupos separados afrontaron períodos en los que desconocían el destino de 
 
 El reencuentro tuvo lugar gradualmente mediante viajeros, testimonios, cartas y la recuperación de rutas. Algunos grupos reconstruyeron redes locales cuando fue posible; otros prefirieron conservar los medios y vínculos desarrollados durante la separación. La experiencia dio lugar a desacuerdos sobre la posibilidad de volver a las relaciones anteriores y sobre qué obligaciones existían hacia los hogares formados desde entonces.
 
-Las tradiciones posteriores recuerdan estos acontecimientos como el Reencuentro de los Filamentos. Para ciertas comunidades miceliales, representan una enseñanza acerca de la distinción entre persona, comunidad y sustrato de comunicación. Otros pueblos incorporaron a sus relatos la importancia de disponer de caminos y medios diversos para mantener el contacto. No se reconoce una fundación común de los Círculos de Desprendimiento ni una autoridad suprarregional originada en este episodio.
+Las tradiciones posteriores recuerdan estos acontecimientos como el Reencuentro de los Filamentos. Para ciertas comunidades miceliales, representan una enseñanza acerca de la distinción entre persona, comunidad y sustrato de comunicación. Otros pueblos incorporaron a sus relatos la importancia de disponer de caminos y medios diversos para mantener el contacto. El episodio no se identifica con una fundación común de los Círculos de Desprendimiento ni con el nacimiento de una autoridad suprarregional.
 
-No se establece una única red ancestral, conciencia colectiva, fecha exacta, asentamiento o soberanía. La reconstrucción histórica de caminos y redes no implica que el Enlace racial permita transmitir recuerdos, extender indefinidamente su alcance o funcionar sin contacto directo y consentimiento. Las redes de comunicación compleja siguen requiriendo infraestructura especializada.
-
+El Reencuentro no describe una única red ancestral ni una conciencia colectiva. Su fecha exacta, su emplazamiento y cualquier soberanía común permanecen indeterminados. La reconstrucción histórica de caminos y redes no implica que el Enlace racial permita transmitir recuerdos, extender indefinidamente su alcance o funcionar sin contacto directo y consentimiento. Las redes de comunicación compleja siguen requiriendo infraestructura especializada.
 
 ### La Vigilia de las Aguas Turbias y los Cuadernos de Dos Orillas
 
@@ -18114,7 +18088,7 @@ Estas iniciativas no pertenecieron exclusivamente a un linaje; tampoco todos sus
 
 Una serie de acuerdos entre comunidades resistentes fue recordada como el Pacto de los Caminos Libres. Sus participantes se comprometieron a no entregar a personas perseguidas al Dominio y a mantener abiertas rutas de evacuación y abastecimiento siempre que pudieran defenderlas.
 
-#### La Guerra de las Cadenas
+#### La caída del Dominio del Yugo
 
 El Dominio intentó recuperar los corredores que escapaban de su control y destruir las comunidades que se negaban a reconocer su autoridad.
 
@@ -18180,7 +18154,7 @@ La artillería obligó a modificar murallas y métodos de asedio. Las fundicione
 
 El resultado fue una relación cada vez más estrecha entre gobierno, minería, crédito, ingeniería y guerra. Las campañas largas comenzaron a depender tanto de contratos y cadenas de suministro como de ejércitos.
 
-Durante este periodo fueron tomando forma los antecedentes políticos de las seis potencias actuales, pero **no se fijan fechas únicas de fundación**. Ninguna necesita haber existido durante siglos con exactamente las mismas fronteras, instituciones o dinastías que posee en 612 C.
+Durante este periodo fueron tomando forma los antecedentes políticos de las seis potencias actuales, pero no hay fechas únicas de fundación establecidas para las seis potencias. Ninguna necesita haber existido durante siglos con exactamente las mismas fronteras, instituciones o dinastías que posee en 612 C.
 
 ### La primera integración mecánica — c. -150 a -40 C.
 
@@ -18204,22 +18178,20 @@ Los ferrocarriles y dirigibles existentes demostraron aquí su doble naturaleza.
 
 El continente llegó al año 0 C. con una capacidad logística mayor que en cualquier guerra anterior y con instituciones políticas todavía incapaces de controlar sus consecuencias.
 
-
-
-### Cómo leer y utilizar la historia antigua
+### Las edades antiguas y su memoria
 
 La historia de Tierra Mágica no es una sucesión de culturas que desaparecen de manera uniforme cada vez que comienza una nueva edad. Las denominaciones de los períodos organizan los testimonios disponibles y sus grandes transformaciones. Las técnicas, memorias, comunidades y formas de vida pueden persistir, cambiar o coexistir en regiones diferentes.
 
-| Período o proceso | Relación histórica que conviene conservar | Límite del conocimiento |
+| Período o proceso | Transformación histórica | Límite del conocimiento |
 |---|---|---|
-| Fundadores | Restos de obras y sistemas de medición o canalización anteriores a los estados actuales. | No se establece una única civilización fundadora ni una interpretación definitiva de todas sus estructuras. |
+| Fundadores | Restos de obras y sistemas de medición o canalización anteriores a los estados actuales. | Se desconoce si los Fundadores pertenecieron a una sola civilización; no existe una interpretación definitiva de todas sus estructuras. |
 | Edad de los Pactos | Desarrollo de vínculos religiosos, arcanos y familiares; Cisma de la Savia y Travesía de los Siete Pasos. | No hay fecha exacta para esos episodios ni una secuencia demostrada entre ambos. |
 | Fractura del Cielo (c. -900 C.) | Alteración de territorios, corrientes mágicas y conexiones preexistentes. | Su causa permanece sin determinar. |
-| Recomposición (c. -900 a -700 C.) | Desplazamientos, recuperación de conexiones, disputas por recursos y reconstrucción de relaciones. | Los episodios de un mismo intervalo no deben ordenarse con fechas inventadas. |
+| Recomposición (c. -900 a -700 C.) | Desplazamientos, recuperación de conexiones, disputas por recursos y reconstrucción de relaciones. | No se conoce el orden exacto de los episodios de un mismo intervalo. |
 | Recuperación de redes (c. -700 a -320 C.) | Expansión de corredores y de instalaciones especializadas, a partir de los avances descritos. | La recuperación no implica uniformidad territorial ni acceso universal. |
 | Pólvora y metalurgia (c. -320 a -150 C.) | Fomento de la producción de precisión y transformación de la capacidad técnica y militar. | No se deduce que todas las sociedades adoptaran simultáneamente las mismas tecnologías. |
 | Integración mecánica (c. -150 a -40 C.) | Ferrocarriles regionales y dirigibles útiles para la actividad económica; creciente dependencia entre regiones. | No existía todavía una red ferroviaria continental. |
-| Décadas anteriores a la guerra (c. -40 a 0 C.) | Convergencia de rivalidades dinásticas, financieras, mineras y territoriales en el corredor central. | Las identidades de las tres casas y los detalles de la sucesión permanecen abiertos. |
+| Décadas anteriores a la guerra (c. -40 a 0 C.) | Convergencia de rivalidades dinásticas, financieras, mineras y territoriales en el corredor central. | Las identidades de las tres casas y los detalles de la sucesión siguen sin determinarse. |
 
 #### Memoria, testimonios y ascendencias
 
@@ -18227,9 +18199,9 @@ Los acontecimientos vinculados con las ascendencias no describen destinos bioló
 
 Para tratar un relato del pasado se distinguen tres planos:
 
-- **Hecho establecido por el canon:** aquello que el Manual Maestro ratifica que sucedió, incluso cuando no toda persona del mundo lo conoce.
-- **Testimonio o tradición interna:** aquello que una comunidad, institución o personaje transmite, recuerda o interpreta. Su existencia puede estar establecida sin que todas sus afirmaciones lo estén.
-- **Cuestión abierta:** aquello que el canon aún no determina. Una hipótesis de campaña puede utilizarse localmente sin resolver por ello el misterio para todo Tierra Mágica.
+- **Hecho establecido:** un acontecimiento que sucedió, aunque no toda persona del mundo lo conozca.
+- **Testimonio o tradición:** lo que una comunidad, institución o personaje transmite, recuerda o interpreta. Que exista una tradición no demuestra todas sus afirmaciones.
+- **Misterio sin resolver:** aquello que no posee una explicación definitiva. El Director puede utilizar una hipótesis en su campaña sin convertirla en una verdad universal del mundo.
 
 Las tradiciones de las Mesas de las Raíces Separadas, las Marcas del Camino Cambiante y la Jornada del Eslabón Abierto permiten presentar memoria y continuidad sin asumir que todas las comunidades celebran lo mismo. Las Cartas de Hogar, la Contienda de las Compuertas y el Reencuentro de los Filamentos muestran distintas dimensiones de la recomposición; compartir un período no significa haber ocurrido en el mismo lugar ni obedecer a una única organización.
 
@@ -18251,11 +18223,11 @@ También hizo visible una limitación fundamental: ninguna potencia poseía por 
 
 Ciudades enteras quedaron endeudadas con gremios de ingenieros y casas mercantiles. Al mismo tiempo, templos y hospitales civiles desarrollaron redes de ayuda que sobrevivieron a la guerra. De ese entramado surgió la red neutral que daría origen al **Círculo de Sanadores de la Lámpara Blanca**.
 
-No se fijan por ahora los nombres de las tres casas dinásticas, la sucesión concreta que inició la guerra ni un mapa campaña por campaña.
+Las identidades de las tres casas dinásticas, los detalles de la sucesión que inició la guerra y los itinerarios de sus campañas permanecen indeterminados.
 
 ### El expediente de las Voces Cautivas
 
-En los últimos años de la Guerra de las Coronas Rotas (0–11 C.), una instalación militar provisional fue objeto de denuncias por prácticas destinadas a obtener información de personas fallecidas. La expansión de la guerra mágica había dado lugar a procedimientos experimentales cuya naturaleza y fiabilidad eran desiguales. No se fija por ahora la ubicación de la instalación, su nombre, el bando responsable ni los procedimientos arcanos utilizados.
+En los últimos años de la Guerra de las Coronas Rotas (0–11 C.), una instalación militar provisional fue objeto de denuncias por prácticas destinadas a obtener información de personas fallecidas. La expansión de la guerra mágica había dado lugar a procedimientos experimentales cuya naturaleza y fiabilidad eran desiguales. La ubicación y el nombre de la instalación, el bando responsable y los procedimientos arcanos utilizados permanecen sin determinar.
 
 La investigación inicial partió de discrepancias entre las declaraciones oficiales, las cartas recibidas por familias y testimonios de trabajadores que habían abandonado o se negaban a continuar determinadas tareas. Participaron personas de distintas ascendencias, entre ellas varios Ankar procedentes de entornos familiares y profesionales diferentes. Algunas buscaban a desaparecidos; otras deseaban documentar posibles abusos.
 
@@ -18265,7 +18237,7 @@ El cese de las actividades de la instalación permitió intervenir para asistir 
 
 Su memoria adquirió especial importancia para comunidades Ankar vinculadas con las Tres Obligaciones. La historia también fue discutida por investigadores arcanos, familias y personas dedicadas a preservar testimonios. Para algunos, el caso mostraba la necesidad de distinguir efectos residuales, conciencias y coacción; para otros, constituía una advertencia contra procedimientos espirituales experimentales sin garantías.
 
-El caso no se establece como causa directa de ninguna cláusula de la Concordia de Auraval, ni crea un tribunal, una orden Ankar o una prohibición universal de comunicación con muertos. Ilustra un antecedente histórico de los conflictos entre el principio de Tránsito de Vaelun y las prácticas de apropiación espiritual asociadas a Nereth, sin exigir que todos los protagonistas fueran devotos de una u otra divinidad.
+No existe una relación directa establecida entre este caso y una cláusula de la Concordia de Auraval. El caso no permite deducir la existencia de un tribunal, una orden Ankar ni una prohibición universal de comunicación con muertos. Ilustra un antecedente histórico de los conflictos entre el principio de Tránsito de Vaelun y las prácticas de apropiación espiritual asociadas a Nereth, sin exigir que todos los protagonistas fueran devotos de una u otra divinidad.
 
 ### El Tratado de Concordia — 12 C.
 
@@ -18293,7 +18265,7 @@ Las cuatro denominaciones recordaban las procedencias ambientales de algunas fam
 
 Su memoria se conservó en tradiciones locales vinculadas con arquitectura, acogida y cooperación, y sirvió de inspiración para ciertos patios, jardines de reunión y espacios de asistencia a viajeros. Experiencias semejantes pudieron surgir de forma independiente en otros lugares. El episodio destacó la importancia de reconocer diferencias fisiológicas y necesidades concretas al preparar un espacio común sin convertirlas en barreras culturales.
 
-No se establece fecha exacta, ciudad, soberanía ni organización continental. El Jardín no ofrece adaptaciones adicionales, curación, abastecimiento automático, producción de Maná, condiciones de descanso especiales ni una técnica universal de recreación de biomas. Su legado es histórico y cultural.
+La fecha exacta, la ciudad y la soberanía del Jardín permanecen indeterminadas; no se trató de una organización continental. El Jardín no ofrece adaptaciones adicionales, curación, abastecimiento automático, producción de Maná, condiciones de descanso especiales ni una técnica universal de recreación de biomas. Su legado es histórico y cultural.
 
 ### Los siglos de estandarización — c. 150 a 447 C.
 
@@ -18313,7 +18285,7 @@ Las rivalidades internacionales se desplazaron progresivamente hacia concesiones
 
 Durante los siglos de estandarización de Edria (c. 150 a 447 C.), varias comunidades de los pasos y galerías del Espinazo del Mundo desarrollaron acuerdos para enfrentar fallos de infraestructura que superaban la capacidad de una localidad. La existencia de rutas, talleres y dispositivos incompatibles podía retrasar tanto la reparación como el acceso a refugios.
 
-Entre los testimonios asociados a estos acuerdos aparece el relato de una compuerta que no pudo abrirse a tiempo porque sus responsables y los trabajadores que conocían el mecanismo quedaron aislados. Las versiones no coinciden sobre el emplazamiento, los daños ni si se trató de un solo accidente o de varios. No se fija por tanto una fecha o localidad precisa.
+Entre los testimonios asociados a estos acuerdos aparece el relato de una compuerta que no pudo abrirse a tiempo porque sus responsables y los trabajadores que conocían el mecanismo quedaron aislados. Las versiones no coinciden sobre el emplazamiento, los daños ni si se trató de un solo accidente o de varios. Por tanto, su fecha y localidad exactas permanecen indeterminadas.
 
 La respuesta de algunas comunidades consistió en preparar vías alternativas, registrar procedimientos comprensibles para personal de relevo y acordar de antemano quién podía acceder a refugios y suministros durante una emergencia. Los compromisos se conocieron posteriormente como Acuerdos de la Segunda Llave. Participaron personas de varias ascendencias; el nombre adquirió especial relevancia en tradiciones enanas vinculadas con la responsabilidad y continuidad de las obras.
 
@@ -18323,7 +18295,7 @@ Los Acuerdos no establecieron un tratado continental ni fundaron necesariamente 
 
 ### La Exposición de las Formas Vivas
 
-Durante los siglos de estandarización (c. 150 a 447 C.), una reunión comercial y técnica de Edria incluyó una exhibición de minerales arcanos, instrumentos y representaciones de anatomías cristálidas. El aumento del intercambio entre talleres y regiones propiciaba la comparación de materiales y el interés por fisiologías capaces de interactuar con ciertas corrientes mágicas. No se fija la ciudad, la fecha particular ni una organización responsable única.
+Durante los siglos de estandarización (c. 150 a 447 C.), una reunión comercial y técnica de Edria incluyó una exhibición de minerales arcanos, instrumentos y representaciones de anatomías cristálidas. El aumento del intercambio entre talleres y regiones propiciaba la comparación de materiales y el interés por fisiologías capaces de interactuar con ciertas corrientes mágicas. La ciudad, la fecha precisa y la identidad de una organización responsable única permanecen indeterminadas.
 
 Parte de la presentación clasificaba representaciones corporales según la apariencia de sus estructuras minerales. Algunos participantes cuestionaron que esas categorías pudieran confundirse con el valor material de una persona o utilizarse para atribuirle capacidades sin examinarlas. Artistas y familias cristálidas, con apoyo de participantes de otras ascendencias, prepararon una exhibición diferente en la que quienes eran representados podían decidir qué historias acompañaban sus retratos.
 
@@ -18339,7 +18311,7 @@ La Línea del Espinazo no fue el primer ferrocarril de Edria. Fue el primer sist
 
 Su importancia estuvo tanto en los acuerdos como en la ingeniería: gálibos, cargas, transferencias, seguridad, mantenimiento, horarios, derechos de tránsito y responsabilidad por accidentes tuvieron que funcionar entre jurisdicciones diferentes.
 
-El trazado exacto de la Línea permanece deliberadamente abierto.
+El trazado exacto de la Línea permanece sin especificar.
 
 La apertura redujo tiempos de transporte, amplió mercados y volvió económicamente viables explotaciones que antes estaban demasiado alejadas de centros de consumo.
 
@@ -18353,7 +18325,7 @@ No fue una segunda revolución mágica. Fue una revolución de **escala, manteni
 
 Tecnologías conocidas desde hacía siglos pudieron fabricarse, repararse y desplegarse con mayor regularidad. Crecieron los ferrocarriles, estaciones, redes de bombeo, elevadores, manufacturas, dirigibles mercantes y sistemas urbanos especializados.
 
-El **Colegio de Ingenieros de la Segunda Forja** expresa esa nueva necesidad de profesionales cuyo trabajo pudiera ser reconocido fuera de una sola ciudad o estado. No se fija todavía una fecha exacta de fundación.
+El **Colegio de Ingenieros de la Segunda Forja** expresa esa nueva necesidad de profesionales cuyo trabajo pudiera ser reconocido fuera de una sola ciudad o estado. La fecha exacta de su fundación permanece indeterminada.
 
 La industrialización también produjo conflictos nuevos. Los talleres tradicionales compitieron con fábricas; los propietarios de patentes con quienes defendían conocimiento común; las ciudades con las regiones proveedoras de carbón, alimento y materias primas; y las comunidades locales con proyectos que atravesaban territorios utilizados durante generaciones.
 
@@ -18361,7 +18333,7 @@ La tecnología no avanzó de forma uniforme. En 612 C. pueden coexistir una esta
 
 ### La Vigilia de las Ramas Marcadas
 
-Durante la Segunda Forja (c. 460 a 612 C.), la ampliación de redes de transporte y de otras infraestructuras de Edria planteó conflictos sobre usos del suelo, propiedad y lugares significativos para sus habitantes. Entre los episodios conservados en tradiciones feéricas se encuentra la Vigilia de las Ramas Marcadas, relacionada con una obra de transporte proyectada junto a una arboleda utilizada por varias familias. No se fija todavía su emplazamiento ni fecha exactos.
+Durante la Segunda Forja (c. 460 a 612 C.), la ampliación de redes de transporte y de otras infraestructuras de Edria planteó conflictos sobre usos del suelo, propiedad y lugares significativos para sus habitantes. Entre los episodios conservados en tradiciones feéricas se encuentra la Vigilia de las Ramas Marcadas, relacionada con una obra de transporte proyectada junto a una arboleda utilizada por varias familias. Su emplazamiento y fecha exactos permanecen indeterminados.
 
 Los planes de la obra incluían la retirada de árboles identificados mediante marcas. Algunos ejemplares pertenecían a vínculos arbóreos de Dríades; otros formaban parte de la memoria familiar, de terrenos cultivados y de espacios de reunión. La controversia no se limitaba a la titularidad legal: los criterios utilizados para valorar la obra no reconocían todas las relaciones y responsabilidades existentes alrededor del lugar.
 
@@ -18383,7 +18355,7 @@ Esta expansión también fortaleció a ciudades libres y organizaciones capaces 
 
 ### La Crisis de Nacre — 598 C.
 
-Tres expediciones desaparecieron en un archipiélago de ruinas emergentes. El canon **no determina todavía qué ocurrió**.
+Tres expediciones desaparecieron en un archipiélago de ruinas emergentes. **Su destino sigue siendo un misterio.**
 
 La consecuencia conocida fue la contraria a una retirada general. El precio de seguros, escoltas, mapas y contratos aumentó; gobiernos y universidades exigieron mayores garantías; y la presencia de mercenarios y especialistas creció.
 
@@ -18401,47 +18373,11 @@ La Concordia sigue funcionando porque una guerra total resultaría extraordinari
 
 Por eso los principales conflictos del presente adoptan la forma de **espionaje, concesiones, sabotaje, expediciones, conflictos laborales, disputas legales, guerras periféricas y luchas por controlar información o infraestructura**.
 
-Eso coloca a Edria exactamente en el punto apropiado para el juego: suficientemente conectada para que las acciones locales tengan consecuencias continentales y suficientemente fragmentada para que todavía existan fronteras, ruinas, misterios y territorios donde una pequeña expedición pueda cambiar algo importante.
+Edria es un continente en el que las acciones locales pueden tener consecuencias lejanas, pero donde todavía existen fronteras, ruinas, misterios y territorios en los que una pequeña expedición puede cambiar el destino de una comunidad.
 
-### Límites deliberadamente abiertos
+### Misterios y cuestiones sin resolver
 
-Permanecen sin fijar los nombres de las tres casas de las Coronas Rotas, las fronteras históricas exactas, fechas fundacionales de las seis potencias, coordenadas y fronteras precisas de Lysendra, trazado de la Línea del Espinazo, causa de la Fractura, causa de la vitrificación del Desierto de Vidrio, historias individuales de las Ciudades Hundidas, yacimientos concretos de Cristales de Resonancia y explicación de la Crisis de Nacre.
-
-### Ratificación del Mapa Maestro — macroformas de Edria y Oriente Insular (2026-10-09)
-
-**VIGENTE — CANON GEOGRÁFICO DE MACROFORMA.** Tras la selección previa del Modelo C ampliado, quedan **aprobadas las siluetas generales de las dos masas terrestres** representadas en `Tierra_Magica_Mapa_Fisico_Maestro_Borrador_V1.png` (Atlas Maestro de Trabajo V1, referencia visual aprobada el 2026-10-09; SHA-256: `367b260f554dbdb99f0289a1ebdfd1d0ec0f75a0528f2db8ed8b9cc48bec32d6`).
-
-1. **Edria:** se ratifica su silueta asimétrica del Modelo C como continente principal, con el Espinazo del Mundo como eje montañoso central de orientación norte-sur y el litoral meridional recortado. Permanecen vigentes las relaciones espaciales de sus seis potencias, ciudades y accidentes geográficos preexistentes.
-2. **Territorio Oriental de los Anihombres:** se ratifica la existencia de una gran masa **insular**, menor que Edria y mucho mayor que las islas comunes; se conserva su silueta general alargada y su posición **al este-sudeste de Edria**, separada por un espacio marítimo navegable. Se destina al desarrollo de las sociedades anihombres de inspiración japonesa feudal aprobadas conceptualmente. Su nombre propio, divisiones políticas, historia, dimensiones, relieve detallado y relaciones culturales más específicas siguen abiertos. La designación `Territorio Oriental de los Anihombres` es descriptiva y provisional.
-
-**Alcance exacto de la aprobación:** se fijan **forma global reconocible, proporciones visuales relativas y disposición espacial** tal como aparecen en la referencia indicada. Los perfiles costeros de alta precisión, coordenadas métricas, proyección planetaria, distancia marítima exacta, islas menores ilustrativas, biomas regionales detallados, hidrografía, emplazamientos puntuales de ciudades, lago de Lys, fronteras y rutas no quedan ratificados por esta aprobación. Las capas de simulación y el GeoJSON del Atlas V1 continúan siendo herramientas de trabajo, no autoridad independiente del Manual Maestro. Los derivados posteriores deberán preservar estas dos macroformas, salvo modificación canónica explícita.
-
-### Dirección editorial del mapa principal (2026-10-09)
-
-**VIGENTE — DECISIÓN EDITORIAL Y DE PRESENTACIÓN DEL ATLAS.** El mapa principal de Tierra Mágica será **un mapa geográfico ilustrado único**, limpio y legible, sobre las macroformas aprobadas de Edria y el territorio insular oriental. Su finalidad es mostrar el mundo y facilitar la exploración, no documentar divisiones administrativas ni itinerarios.
-
-- **Mostrar:** costas, islas, cordilleras, relieve, ríos, lagos, bosques, desiertos, anomalías mágicas geográficas reconocibles, y símbolos/rótulos discretos de ciudades y lugares canónicos.
-- **No dibujar sobre el mapa principal:** líneas o zonas de fronteras políticas, divisiones de estados, rutas de caminos, ferrocarriles, tráfico marítimo, rutas aéreas ni flechas de circulación. Tampoco incluir una leyenda dedicada a estas capas.
-- **Permitido:** rótulos de Valdoria, Erelia, Solenar, Lysendra, Kharum y Liga de Bronce como nombres de regiones, sin contornos políticos; rotulación mínima en una capa editorial separada de la base ilustrada.
-- **Control de coherencia fuera de la imagen:** las relaciones políticas, comerciales, distancias y conexiones existentes en el canon continúan siendo válidas; si es necesario modelarlas para comprobar ciudades, puertos y cuencas, hacerlo en datos técnicos separados que no se superponen en el producto editorial.
-- **Producción:** no se requieren mapas político y de rutas como entregables finales. El objetivo es una base geográfica maestra coherente y una edición ilustrada final (y, si conviene, la misma sin rótulos). No confundir omisión gráfica con eliminación de instituciones, caminos o ferrocarriles del mundo narrativo.
-
-### Mapa Maestro único y original — ratificación final (2026-10-09)
-
-**VIGENTE — CANON VISUAL CARTOGRÁFICO, PRIORIDAD SOBRE MAPAS PREVIOS.** Por aprobación expresa de su creador, se establece **un solo mapa general oficial y original** para Tierra Mágica:
-
-- **Archivo único autorizado:** `docs/cartografia/Tierra_Magica_Mapa_Maestro.png`
-- **SHA-256 del archivo exacto:** `e1d27cae1979c44c8cd6d11ac77e37056f522658d8967816f543ed867d57a34a`
-- **SHA de objeto binario Git:** `0ace3abfbb358041568da03fe54d54bbf53e3eb9`
-- **Formato/resolución nativa:** PNG RGB, 1448 × 1086 píxeles, 3.641.728 bytes.
-
-**Este PNG reemplaza como referencia visual cartográfica** todos los bocetos de Edria y Oriente, los mapas generales provisionales C1/C2, los mapas ilustrados anteriores y cualquier versión de prueba. La ratificación antigua del `Tierra_Magica_Mapa_Fisico_Maestro_Borrador_V1.png` documenta una etapa histórica de aprobación de macroformas, pero **ya no autoriza usar esa imagen como mapa original vigente**. Esas fuentes permanecen como archivos históricos para trazabilidad.
-
-Se ratifican visualmente en el mapa único las formas y la distribución general de Edria y **Territorio Oriental** (nombre descriptivo oficial en la rotulación, sin extensión «de los anihombres»), el archipiélago más extenso alrededor de Nacariel, los pantanos del sector sur del Territorio Oriental y **un único asentamiento Vigilia Alta en tierra**, diferenciado del **Cinturón Flotante de Vigilia** situado al norte. El mapa principal **no mostrará fronteras políticas ni rutas**. Los nombres regionales son rótulos geográficos sin delimitación dibujada.
-
-**Relación entre autoridades:** el Manual Maestro sigue siendo la autoridad narrativa y mecánica. Esta imagen es la única autoridad visual del mapa general. Coordenadas métricas, simulaciones climáticas, límites administrativos y recorridos no visibles no deben deducirse como datos científicos o mecánicos cerrados únicamente a partir de sus píxeles.
-
-**Control de versiones:** el archivo maestro original no debe retocarse, regenerarse, reemplazarse, reescalarse ni recomprimirse sin aprobación explícita. Copias de impresión, ampliaciones y mapas parciales serán derivados identificados como tales, con vínculo al PNG canónico. Ver `docs/cartografia/README.md` para huellas y reglas de integridad.
+La causa de la Fractura del Cielo, la vitrificación del Desierto de Vidrio, el destino de las expediciones de Nacre y las historias individuales de las Ciudades Hundidas permanecen sin una explicación definitiva. Tampoco se especifican los nombres de las tres casas de las Coronas Rotas, las fronteras históricas exactas, las fechas fundacionales de las seis potencias, las coordenadas y fronteras precisas de Lysendra, el trazado completo de la Línea del Espinazo ni la ubicación de yacimientos concretos de Cristales de Resonancia. Son cuestiones que el Director puede explorar sin deducir respuestas universales a partir de testimonios parciales.
 
 ### Cronología esencial
 
@@ -18464,12 +18400,12 @@ Se ratifican visualmente en el mapa único las formas y la distribución general
 | 447 C. | Apertura de la Línea del Espinazo, primer corredor ferroviario transcontinental de Edria. |
 | c. 460–612 C. | Segunda Forja; expansión de producción estandarizada, redes ferroviarias, bombeo, elevadores, dirigibles mercantes e infraestructura arcano-industrial. |
 | finales del siglo VI C. | Intensificación de la Carrera de Nacre y de las expediciones a ruinas e islas emergentes. |
-| 598 C. | Crisis de Nacre: desaparición de tres expediciones; su causa permanece abierta. |
-| 612 C. | Presente canónico. |
+| 598 C. | Crisis de Nacre: desaparición de tres expediciones; su causa sigue siendo desconocida. |
+| 612 C. | Presente. |
 
 ### Cronología complementaria de las Ascendencias
 
-Los siguientes episodios permiten localizar la historia de los pueblos sin convertir cada tradición local en un hecho de alcance continental. Las fechas aproximadas indican períodos conocidos de la historia general; no establecen años, lugares o instituciones que todavía permanecen abiertos.
+Los siguientes episodios permiten localizar la historia de los pueblos sin convertir cada tradición local en un hecho de alcance continental. Las fechas aproximadas indican períodos conocidos de la historia general; no determinan años, lugares o instituciones que no se identifican en los relatos.
 
 | Período | Acontecimiento o tradición | Relación principal |
 |---|---|---|
@@ -18486,21 +18422,19 @@ Los siguientes episodios permiten localizar la historia de los pueblos sin conve
 | Siglos de estandarización (c. 150 a 447 C.) | Exposición de las Formas Vivas: representación del cuerpo y de la identidad personal. | Cristálidos |
 | Segunda Forja (c. 460 a 612 C.) | Vigilia de las Ramas Marcadas: conflicto y negociación por una obra próxima a una arboleda significativa. | Feéricos |
 
-La cronología esencial precedente recoge el Cisma de la Savia, la Travesía de los Siete Pasos, la Guerra de las Cadenas y la Crisis de Nacre (598 C.), esta última de interés especial para numerosas historias de los Coralios. No se conoce el orden preciso de los episodios que pertenecen a un mismo intervalo. Sus desarrollos completos se encuentran en las secciones de Historia de Tierra Mágica y su contexto narrativo en las entradas de Ascendencias.
-
-
+La cronología esencial precedente recoge el Cisma de la Savia, la Travesía de los Siete Pasos, la Guerra de las Cadenas y la Crisis de Nacre (598 C.), esta última de interés especial para numerosas historias de los Coralios. No se conoce el orden preciso de los episodios que pertenecen a un mismo intervalo. Los relatos completos se encuentran en el capítulo 2 de esta parte y su relación con cada pueblo en las fichas de Ascendencia de la Parte I.
 
 ### La Concordia como marco del presente
 
 La edad moderna debe entenderse como una transformación de las relaciones entre las potencias, no como la desaparición de sus diferencias. La Guerra de las Coronas Rotas mostró el costo de movilizar recursos interdependientes; el Tratado de Concordia de Auraval estableció instrumentos de negociación; y la estandarización posterior permitió ampliar las redes sin eliminar las rivalidades.
 
-| Hito | Alcance establecido | Lo que no debe deducirse |
+| Hito | Consecuencias | Límites |
 |---|---|---|
 | Guerra de las Coronas Rotas (0–11 C.) | Conflicto dinástico convertido en guerra de gran escala con sistemas militares y logísticos coordinados. | Identidad de las tres casas, mapas completos de campaña o responsabilidad exclusiva de una potencia actual. |
 | Tratado de Concordia (12 C.) | Reconocimiento de seis potencias mayores, normas mínimas y creación de la Mesa de Concordia. | Un gobierno continental soberano, legislación uniforme o paz permanente. |
 | Primera Concordia (12 a c. 150 C.) | Recuperación y estabilización diplomática; desarrollo de procedimientos comunes. | Reconstrucción simultánea de todos los lugares. |
 | Estandarización (c. 150 a 447 C.) | Mayor compatibilidad técnica, financiera y logística. | Identidad de especificaciones o accesibilidad equivalente en todo el continente. |
-| Línea del Espinazo (447 C.) | Apertura del primer corredor ferroviario transcontinental. | Trazado completo o fronteras precisas no ratificadas. |
+| Línea del Espinazo (447 C.) | Apertura del primer corredor ferroviario transcontinental. | Trazado completo o fronteras precisas no especificadas. |
 | Segunda Forja (c. 460 a 612 C.) | Expansión de infraestructura y producción arcano-industrial. | Abundancia ilimitada, sustitución total de los oficios o industrialización uniforme. |
 | Crisis de Nacre (598 C.) | Desaparición de tres expediciones y aumento de los costes y exigencias de seguridad. | Identificación de una causa, un culpable o el destino de las expediciones. |
 
@@ -18514,72 +18448,57 @@ Las Voces Cautivas, el Jardín de los Cuatro Suelos, los Acuerdos de la Segunda 
 
 #### Del contexto a una campaña contemporánea
 
-Los siguientes casos son situaciones posibles, no sucesos adicionales del canon:
+Los siguientes ejemplos ofrecen puntos de partida para una campaña:
 
 - Una interrupción de suministros obliga a varias partes a negociar una solución provisional. Los personajes pueden investigar el origen de la interrupción o facilitar el acceso a una alternativa.
 - Una expedición relacionada con las ruinas de Nacre intenta obtener apoyo pese al riesgo conocido. La negociación puede girar en torno a responsabilidades, garantías y fiabilidad de testimonios; no presupone una explicación de la desaparición de 598 C.
 - Una intervención sobre infraestructura útil para varias comunidades provoca un desacuerdo entre quienes dependen de ella. El problema puede abordarse mediante investigación técnica, protección de personas y negociación, sin asumir que la Mesa de Concordia sea competente para resolverlo directamente.
 
-La interpretación de estos casos debe respetar las seis potencias y sus dependencias descritas en este capítulo, el mapa maestro ratificado y los límites expresamente abiertos. Las competencias institucionales, las ciudades, las economías y los conflictos concretos se desarrollan en los capítulos siguientes de la Parte II. La resolución de acciones de los personajes corresponde a la Parte I; este marco no introduce tiradas, costes ni reglas adicionales.
+Al utilizar estos ejemplos, tené en cuenta las seis potencias, sus dependencias, la geografía y la información disponible sobre cada región. Las competencias institucionales, las ciudades, las economías y los conflictos se desarrollan en los capítulos siguientes. Las acciones de los personajes se resuelven con las reglas de la Parte I.
 
 ## 4. Las seis potencias de Edria
-Reino de Valdoria
-Valdoria ocupa las tierras fértiles del centro occidental. Es una monarquía de tradición feudal
-reformada: la Corona comparte poder con Cortes regionales, ciudades con fueros y colegios
-profesionales. Su legitimidad descansa en proteger rutas interiores y mantener un equilibrio entre
-nobleza, ejército y gremios.
-Su capital, Auraval, aloja la Mesa de Concordia. Valdoria posee la red de caminos más extensa de Edria,
-buena caballería, artillería competente y una burocracia obsesionada con licencias. Su debilidad es
-política: cada reforma nacional debe negociarse con territorios acostumbrados a privilegios propios.
-Liga de Bronce
-La Liga de Bronce es una federación de ciudades industriales del litoral sur. No tiene rey. Cada ciudad
-conserva sus leyes y envía delegados a un Directorio común responsable de aduanas, moneda
-comercial, defensa naval y grandes obras. Las familias mercantes compiten con sindicatos de oficio,
-cooperativas de taller y casas bancarias.
-La Liga fabrica armas de fuego, calderas, locomotoras y componentes de autómata. Su riqueza depende
-de importaciones de alimento, carbón y cristal. Es la región donde más claramente se ve la vida arcano-industrial: chimeneas, grúas, tranvías de cable, fábricas, puertos y laboratorios conviven con templos
-medievales y barrios amurallados.
-Principado de Lysendra
-**Ubicación geográfica ratificada (2026-10-09):** el Principado de Lysendra se sitúa en la **vertiente oriental del Espinazo del Mundo**, **al sudoeste de Erelia y al noroeste de Solenar**. Esta relación espacial es canon vinculante. Permanecen abiertos el perímetro político detallado, las coordenadas, el trazado de sus ríos y el origen, la forma, las cotas y las dimensiones del lago profundo de Lys. Los modelos lacustres de las Etapas 7–10 son propuestas técnicas, no datos canónicos.
 
-Lysendra es un pequeño estado de valles altos y lagos profundos, gobernado por una casa principesca
-apoyada por academias arcanas. Posee pocos recursos agrícolas, pero sus observatorios, bibliotecas y
-laboratorios son referentes continentales. La ciudadanía valora el estudio formal, los contratos escritos
-y la competencia técnica.
-El Principado regula con severidad las investigaciones sobre conjuración, entidades externas y
-manipulación de memoria. Sus detractores lo consideran arrogante y secreto; sus defensores sostienen
-que muchas catástrofes se evitaron gracias a sus protocolos.
-Confederación de Erelia
-Erelia reúne valles boscosos, pueblos ribereños y ciudades antiguas del nordeste. La Confederación
-carece de capital permanente: un Consejo de Rutas se reúne por rotación en distintas ciudades. Cada
-comunidad mantiene gran autonomía, pero comparte normas de comercio, cuidado de bosques y
-defensa de pasos.
-Erelia domina botánica, alquimia medicinal, navegación fluvial y manejo de recursos ambientales. Los
-familiares mágicos son socialmente comunes entre exploradores, guardianes y familias dedicadas a
-rutas antiguas. Su principal disputa interna enfrenta a quienes desean industrializar más rápido con
-quienes temen dañar zonas de saturación estable.
-Dominio de Solenar
-Solenar ocupa las mesetas orientales y los corredores que conducen al desierto interior. Es una
-monarquía sacra limitada por un Sínodo de órdenes religiosas, magistrados y representantes urbanos.
-No es una teocracia unificada: varios cultos reconocidos comparten instituciones civiles y compiten por
-influencia.
-Solenar mantiene la mayor red de hospicios y hospitales de Edria, además de órdenes armadas
-especializadas en escolta de peregrinos y contención de amenazas externas. Su fuerza diplomática
-procede de sus mediadores, archivos genealógicos y control de rutas hacia santuarios y ruinas del este.
-Holdas de Kharum
-Kharum es una confederación de ciudades-fortaleza excavadas en el Espinazo del Mundo. Cada Holda
-gobierna sus minas y túneles, mientras un Consejo de Martillos coordina defensa, estándares de
-ingeniería y comercio exterior. Sus habitantes consideran que una obra pública debe poder
-mantenerse durante generaciones, no solo inaugurarse.
-Kharum produce acero, piezas de precisión, maquinaria pesada y gran parte del carbón de alta calidad
-de Edria. Sus ferrocarriles de montaña son admirados y temidos. La expansión minera ha despertado
-criaturas, sellos y complejos de los Fundadores; por eso la frontera subterránea es uno de los mayores
-focos de aventura del continente.
-Equilibrio continental
-Ninguna potencia domina todos los recursos estratégicos. Valdoria controla rutas y agricultura; la Liga,
-manufactura y puertos; Lysendra, conocimiento; Erelia, recursos vivos y fluviales; Solenar, corredores
-orientales y redes religiosas; Kharum, metales y pasos montañosos. La interdependencia sostiene la paz
-tanto como los tratados.
+### Reino de Valdoria
+
+Valdoria ocupa las tierras fértiles del centro occidental. Es una monarquía de tradición feudal reformada: la Corona comparte poder con Cortes regionales, ciudades con fueros y colegios profesionales. Su legitimidad descansa en proteger rutas interiores y mantener un equilibrio entre nobleza, ejército y gremios.
+
+Su capital, Auraval, aloja la Mesa de Concordia. Valdoria posee la red de caminos más extensa de Edria, buena caballería, artillería competente y una burocracia obsesionada con licencias. Su debilidad es política: cada reforma nacional debe negociarse con territorios acostumbrados a privilegios propios.
+
+### Liga de Bronce
+
+La Liga de Bronce es una federación de ciudades industriales del litoral sur. No tiene rey. Cada ciudad conserva sus leyes y envía delegados a un Directorio común responsable de aduanas, moneda comercial, defensa naval y grandes obras. Las familias mercantes compiten con sindicatos de oficio, cooperativas de taller y casas bancarias.
+
+La Liga fabrica armas de fuego, calderas, locomotoras y componentes de autómata. Su riqueza depende de importaciones de alimento, carbón y cristal. Es la región donde más claramente se ve la vida arcano-industrial: chimeneas, grúas, tranvías de cable, fábricas, puertos y laboratorios conviven con templos medievales y barrios amurallados.
+
+### Principado de Lysendra
+
+El Principado de Lysendra se sitúa en la **vertiente oriental del Espinazo del Mundo**, **al sudoeste de Erelia y al noroeste de Solenar**. El perímetro político detallado, las coordenadas, el trazado de sus ríos y el origen, la forma, las cotas y las dimensiones del lago profundo de Lys no están especificados.
+
+Lysendra es un pequeño estado de valles altos y lagos profundos, gobernado por una casa principesca apoyada por academias arcanas. Posee pocos recursos agrícolas, pero sus observatorios, bibliotecas y laboratorios son referentes continentales. La ciudadanía valora el estudio formal, los contratos escritos y la competencia técnica.
+
+El Principado regula con severidad las investigaciones sobre conjuración, entidades externas y manipulación de memoria. Sus detractores lo consideran arrogante y secreto; sus defensores sostienen que muchas catástrofes se evitaron gracias a sus protocolos.
+
+### Confederación de Erelia
+
+Erelia reúne valles boscosos, pueblos ribereños y ciudades antiguas del nordeste. La Confederación carece de capital permanente: un Consejo de Rutas se reúne por rotación en distintas ciudades. Cada comunidad mantiene gran autonomía, pero comparte normas de comercio, cuidado de bosques y defensa de pasos.
+
+Erelia domina botánica, alquimia medicinal, navegación fluvial y manejo de recursos ambientales. Los familiares mágicos son socialmente comunes entre exploradores, guardianes y familias dedicadas a rutas antiguas. Su principal disputa interna enfrenta a quienes desean industrializar más rápido con quienes temen dañar zonas de saturación estable.
+
+### Dominio de Solenar
+
+Solenar ocupa las mesetas orientales y los corredores que conducen al desierto interior. Es una monarquía sacra limitada por un Sínodo de órdenes religiosas, magistrados y representantes urbanos. No es una teocracia unificada: varios cultos reconocidos comparten instituciones civiles y compiten por influencia.
+
+Solenar mantiene la mayor red de hospicios y hospitales de Edria, además de órdenes armadas especializadas en escolta de peregrinos y contención de amenazas externas. Su fuerza diplomática procede de sus mediadores, archivos genealógicos y control de rutas hacia santuarios y ruinas del este.
+
+### Holdas de Kharum
+
+Kharum es una confederación de ciudades-fortaleza excavadas en el Espinazo del Mundo. Cada Holda gobierna sus minas y túneles, mientras un Consejo de Martillos coordina defensa, estándares de ingeniería y comercio exterior. Sus habitantes consideran que una obra pública debe poder mantenerse durante generaciones, no solo inaugurarse.
+
+Kharum produce acero, piezas de precisión, maquinaria pesada y gran parte del carbón de alta calidad de Edria. Sus ferrocarriles de montaña son admirados y temidos. La expansión minera ha despertado criaturas, sellos y complejos de los Fundadores; por eso la frontera subterránea es uno de los mayores focos de aventura del continente.
+
+### Equilibrio continental
+
+Ninguna potencia domina todos los recursos estratégicos. Valdoria controla rutas y agricultura; la Liga, manufactura y puertos; Lysendra, conocimiento; Erelia, recursos vivos y fluviales; Solenar, corredores orientales y redes religiosas; Kharum, metales y pasos montañosos. La interdependencia sostiene la paz tanto como los tratados.
 
 ### Las potencias desde la perspectiva de un viajero
 
@@ -18600,9 +18519,9 @@ La especialización de una potencia expresa su posición estratégica, no un mon
 
 Para establecer la situación inicial de una aventura que involucre más de una potencia, conviene identificar quién controla físicamente el lugar, quién posee o administra los recursos afectados y quién tiene capacidad para aceptar un acuerdo. Esos actores pueden ser distintos. La Corona de Valdoria, el Directorio de la Liga, el Consejo de Rutas, el Sínodo y el Consejo de Martillos no deben tratarse como instituciones intercambiables: sus competencias proceden de sistemas políticos diferentes.
 
-El mapa maestro ratificado sirve como referencia para establecer la procedencia y las conexiones geográficas. No deben deducirse fronteras exactas, distancias ni recorridos no establecidos a partir de la tabla de especializaciones. En particular, la ubicación aprobada de Lysendra no determina todavía la geometría del lago Lys.
+El mapa general y las descripciones geográficas permiten orientar la procedencia y las conexiones entre regiones. La especialización económica no delimita fronteras exactas ni determina distancias o recorridos. La posición de Lysendra tampoco especifica la geometría del lago Lys.
 
-**Situación de juego:** si se interrumpe el transporte de carbón de montaña hacia talleres costeros, una empresa puede contratar a los personajes para averiguar si falla una instalación, falta un repuesto o existe una disputa contractual. La intervención no exige identificar de entrada a un estado enemigo. El problema puede repercutir en empleos, abastecimiento y relaciones diplomáticas, según su alcance. Es un ejemplo posible, no un nuevo incidente de la cronología.
+**Situación de juego:** si se interrumpe el transporte de carbón de montaña hacia talleres costeros, una empresa puede contratar a los personajes para averiguar si falla una instalación, falta un repuesto o existe una disputa contractual. La intervención no exige identificar de entrada a un estado enemigo. El problema puede repercutir en empleos, abastecimiento y relaciones diplomáticas, según su alcance.
 
 ### La vida entre las seis potencias
 
@@ -18630,7 +18549,7 @@ En Kharum, el funcionamiento de los pasos y las instalaciones compartidas hace e
 
 Los pliegos conservados por familias y asociaciones de oficio pueden contener testimonios de migraciones, acuerdos incumplidos o mercancías que nunca llegaron. Su valor histórico reside en las relaciones que documentan, no en una autoridad sobrenatural. Un registro puede ser auténtico y, aun así, estar incompleto o reflejar una versión interesada de los hechos.
 
-Para una campaña, un pliego contradictorio puede vincular a personajes de distintos orígenes: una heredera busca el último destino de un familiar, un taller reclama una entrega y una comunidad necesita demostrar que cumplió su parte de un acuerdo. Ninguna de estas situaciones presupone culpables ni introduce reglas nuevas.
+Para una campaña, un pliego contradictorio puede vincular a personajes de distintos orígenes: una heredera busca el último destino de un familiar, un taller reclama una entrega y una comunidad necesita demostrar que cumplió su parte de un acuerdo. Ninguna de estas situaciones presupone culpables.
 
 ## 5. Ciudades canónicas
 Ciudad Estado Identidad y función
