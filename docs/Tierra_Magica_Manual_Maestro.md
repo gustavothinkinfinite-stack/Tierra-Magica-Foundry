@@ -3527,6 +3527,79 @@ Este segundo ejemplo demuestra además que **Familiar Mágico no exige ser canal
 
 Iria y Darek muestran dos formas válidas de utilizar los mismos presupuestos iniciales sin elegir una clase. A partir de aquí, el capítulo 4 explica cómo desarrollar sus competencias y adquirir nuevas capacidades durante la campaña.
 
+### Ficha de personaje — modelo reproducible
+
+Copiá estas tablas para registrar un personaje. Las filas de capacidades e inventario pueden repetirse tantas veces como sea necesario; los espacios vacíos no conceden beneficios. Consultá los pasos de creación anteriores para calcular los valores.
+
+| Identidad | Registro |
+|---|---|
+| Nombre / jugador / nivel | |
+| Ascendencia, variante y adaptación | |
+| Origen / Faceta de Origen | |
+| Trasfondo / dos Facetas | |
+| Idiomas y lengua de trabajo, si corresponde | |
+| Oficio, apariencia y motivación | |
+| Vínculos, contactos, obligaciones y convicciones | |
+
+| Atributo | Valor |
+|---|---|
+| FUE | |
+| AGI | |
+| VIG | |
+| INT | |
+| PER | |
+| VOL | |
+| PRE | |
+
+| Recursos y valores derivados | Registro |
+|---|---|
+| PD totales / gastados / disponibles | |
+| PR iniciales / gastados | |
+| PEI inicial / utilizado (sólo creación) | |
+| Vida actual / máxima (10 + 2 × VIG) | |
+| Maná actual / máximo (6 + 3 × VOL) | |
+| Bono Defensivo (mayor rango base de armas) | |
+| Defensa (11 + AGI + Bono Defensivo + equipo aplicable) | |
+| Defensa Corporal (11 + VIG) | |
+| Defensa Mental (11 + VOL) | |
+| Defensa de Maniobra (11 + AGI + Bono Defensivo) | |
+| Bono de Iniciativa (PER + modificadores) | |
+| Movimiento por medio / Escala real | |
+| Protección por fuente / umbral informativo de Daño Grave (5 + VIG) | |
+| Fatiga / Trauma / Heridas Graves / estados y duración | |
+
+| Habilidad | Rango | Bono | PD acumulados | Especialización y coste |
+|---|---|---|---|---|
+| | | | | |
+
+| Rasgo, adaptación o Técnica | Coste y presupuesto | Requisito / disparador | Efecto y límite |
+|---|---|---|---|
+| | | | |
+
+| Ataque preparado | Atributo y Habilidad / bono | Daño | Pen | Alcance / manos / munición |
+|---|---|---|---|---|
+| | | | | |
+
+| Magia (si corresponde) | Registro |
+|---|---|
+| Fuente / Método / Habilidad y rango | |
+| Disciplinas adquiridas y PD | |
+| Foco, componentes y condiciones | |
+
+| Hechizo | Disciplina / PD | Maná | Acción / alcance | Efecto / duración / sostenimiento |
+|---|---|---|---|---|
+| | | | | |
+
+| Equipo y suministros | Cantidad / cargas | Precio o PEI utilizado | Propiedades / ubicación |
+|---|---|---|---|
+| | | | |
+
+**Dinero líquido:** oro ___ / plata ___ / cobre ___. Registralo separado del PEI.
+
+**Familiar, si corresponde:** nombre, especie, Vínculo, perfil completo, Vida y demás recursos actuales y máximos pertinentes, capacidades, Movimiento y condiciones de actuación. Usá las reglas del Paso 5 y del capítulo de Familiares; no traslades sus recursos al personaje.
+
+**Seguimiento de partida:** anotá modificadores situacionales y sus condiciones por separado de los valores ordinarios, así como efectos sostenidos, recuperación utilizada, munición, compromisos y recompensas pendientes. Al subir de nivel, registrá las compras y recalculá únicamente los valores afectados. La ficha no sustituye los requisitos de las capacidades ni altera los presupuestos.
+
 ## 4. Desarrollo y subida de nivel
 
 Tierra Mágica no usa clases. Subir de nivel **no entrega un paquete fijo de clase ni un bono universal a las tiradas**. El personaje crece gastando PD en las capacidades que decide desarrollar.
