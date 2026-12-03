@@ -18551,66 +18551,25 @@ Los pliegos conservados por familias y asociaciones de oficio pueden contener te
 
 Para una campaña, un pliego contradictorio puede vincular a personajes de distintos orígenes: una heredera busca el último destino de un familiar, un taller reclama una entrega y una comunidad necesita demostrar que cumplió su parte de un acuerdo. Ninguna de estas situaciones presupone culpables.
 
-## 5. Ciudades canónicas
-Ciudad Estado Identidad y función
-Auraval Valdoria Capital diplomática construida en
-terrazas sobre dos ríos. Sede de la
-Corona, la Mesa de Concordia y
-archivos internacionales. Mezcla
-palacios antiguos con estaciones,
-puentes de hierro y barrios
-gremiales.
-Cobravia Liga de Bronce Mayor puerto industrial del sur.
-Astilleros, fábricas, mercados de
-componentes y barrios obreros. Su
-cielo está cruzado por grúas,
-chimeneas y dirigibles de carga.
-Lys Lysendra Ciudad universitaria levantada
-alrededor de un lago profundo y un
-observatorio de los Fundadores.
-Conocida por sus torres arcanas,
-bibliotecas y severos distritos de
-investigación.
-Verdelinde Erelia Centro fluvial edificado entre árboles
-monumentales, canales y muelles
-escalonados. Mercado de alquimia,
-madera tratada, plantas raras y
-expediciones al bosque antiguo.
-Heliara Solenar Ciudad de plazas de piedra clara,
-santuarios, hospitales y caravasares.
-Punto de salida hacia el este y sede
-del Sínodo de las Luminarias.
-Kar-Dur Kharum Ciudad-fortaleza en una garganta del
-Espinazo. Sus barrios descienden al
-interior de la montaña y conectan
-con fundiciones, talleres y líneas
-ferroviarias subterráneas.
-Nacariel Ciudad Libre Puerto neutral en una isla de bahía
-profunda. Centro de seguros,
-cartografía y comercio con
-expediciones oceánicas. Su
-neutralidad es protegida por
-contratos y cañones costeros.
-Vigilia Alta Ciudad Libre Asentamiento elevado en torno a una
-antigua torre astronómica. Principal
-centro de rutas de dirigibles y
-observación de islas flotantes.
-Risco de Ceniza Frontera Ciudad minera nacida tras una
-erupción arcana. Oficialmente bajo
-Valdoria, pero dominada por
-compañías, buscadores y guardias
-privados.
-Puerto Umbral Frontera oriental Último puerto seguro antes de rutas
-hacia archipiélagos y ruinas
-emergentes. Lugar de mercenarios,
-académicos, religiosos y
-contrabandistas.
-Principio urbano
-Las grandes ciudades de Tierra Mágica no son decorados homogéneos. Tienen barrios con funciones
-diferentes: casco amurallado, estación, mercado mayorista, muelles, talleres, templos, viviendas,
-depósitos, hospitales y zonas de infraestructura arcana. La tecnología está integrada en el
-funcionamiento urbano y no existe como ornamentación gratuita.
-Movilidad dentro de las ciudades
+## 5. Ciudades de Edria
+| Ciudad | Estado | Identidad y función |
+|---|---|---|
+| Auraval | Valdoria | Capital diplomática construida en terrazas sobre dos ríos. Sede de la Corona, la Mesa de Concordia y archivos internacionales. Mezcla palacios antiguos con estaciones, puentes de hierro y barrios gremiales. |
+| Cobravia | Liga de Bronce | Mayor puerto industrial del sur. Astilleros, fábricas, mercados de componentes y barrios obreros. Su cielo está cruzado por grúas, chimeneas y dirigibles de carga. |
+| Lys | Lysendra | Ciudad universitaria levantada alrededor de un lago profundo y un observatorio de los Fundadores. Conocida por sus torres arcanas, bibliotecas y severos distritos de investigación. |
+| Verdelinde | Erelia | Centro fluvial edificado entre árboles monumentales, canales y muelles escalonados. Mercado de alquimia, madera tratada, plantas raras y expediciones al bosque antiguo. |
+| Heliara | Solenar | Ciudad de plazas de piedra clara, santuarios, hospitales y caravasares. Punto de salida hacia el este y sede del Sínodo de las Luminarias. |
+| Kar-Dur | Kharum | Ciudad-fortaleza en una garganta del Espinazo. Sus barrios descienden al interior de la montaña y conectan con fundiciones, talleres y líneas ferroviarias subterráneas. |
+| Nacariel | Ciudad Libre | Puerto neutral en una isla de bahía profunda. Centro de seguros, cartografía y comercio con expediciones oceánicas. Su neutralidad es protegida por contratos y cañones costeros. |
+| Vigilia Alta | Ciudad Libre | Asentamiento elevado en torno a una antigua torre astronómica. Principal centro de rutas de dirigibles y observación de islas flotantes. |
+| Risco de Ceniza | Frontera | Ciudad minera nacida tras una erupción arcana. Oficialmente bajo Valdoria, pero dominada por compañías, buscadores y guardias privados. |
+| Puerto Umbral | Frontera oriental | Último puerto seguro antes de rutas hacia archipiélagos y ruinas emergentes. Lugar de mercenarios, académicos, religiosos y contrabandistas. |
+
+### La vida urbana
+
+Las ciudades de Tierra Mágica reúnen barrios de funciones diversas: cascos amurallados, estaciones, mercados mayoristas, muelles, talleres, templos, viviendas, depósitos, hospitales e instalaciones arcanas. La tecnología forma parte de su funcionamiento cotidiano.
+### Movilidad dentro de las ciudades
+
 Carros, animales de tiro, ascensores de contrapeso, tranvías de cable y pequeños sistemas de vapor
 comparten las calles. Los dispositivos arcanos de transporte son caros y especializados. La mayoría de
 la población se desplaza por medios mundanos mejorados, no mediante teletransporte cotidiano.
@@ -18645,32 +18604,46 @@ Los motivos de visita describen escenas posibles: no garantizan permisos, servic
 Una visita a Cobravia no requiere que todos los barrios tengan fábricas. De igual modo, la importancia de los hospitales de Heliara no convierte cada edificio en un santuario. Los elementos característicos orientan el ambiente sin sustituir la diversidad de una ciudad habitada. Las ciudades libres no se consideran potencias mayores adicionales; Risco de Ceniza sigue oficialmente bajo Valdoria y la condición fronteriza de Puerto Umbral no establece por sí sola su soberanía.
 
 ## 6. Gremios, órdenes e instituciones
-Colegio de Ingenieros de la Segunda Forja
+
+### Colegio de Ingenieros de la Segunda Forja
+
 Organización transnacional que certifica ingenieros, inspectores de calderas y diseñadores de sistemas
 arcanos integrados. Sus sellos permiten trabajar en obras públicas de varios estados. El Colegio
 defiende estándares comunes, aunque sus delegaciones nacionales compiten ferozmente.
-Hermandad de Cartógrafos del Horizonte
+
+### Hermandad de Cartógrafos del Horizonte
+
 Gremio de exploradores, pilotos, topógrafos y astrónomos. Mantiene cartas de rutas terrestres, aéreas y
 marítimas. Paga por información verificable y conserva versiones históricas de mapas para detectar
 cambios mágicos en el terreno. Sus mapas más precisos son secretos comerciales.
-Círculo de Sanadores de la Lámpara Blanca
+
+### Círculo de Sanadores de la Lámpara Blanca
+
 Red de médicos, restauradores, cirujanos y boticarios nacida durante la Guerra de las Coronas Rotas.
 Opera hospitales neutrales en varias ciudades. Su código prohíbe usar pacientes como sujetos de
 experimentación sin consentimiento y exige distinguir curación mágica de tratamiento médico real.
-Consorcio de Acumuladores
+
+### Consorcio de Acumuladores
+
 Coalición de fabricantes y refinadores que controla gran parte del mercado de cristales, reguladores y
 baterías arcanas. No es una compañía única, sino un cartel legal en algunos estados y sospechoso en
 otros. Su influencia política es inmensa porque casi toda infraestructura avanzada depende de piezas
 normalizadas.
-Orden del Umbral Sereno
+
+### Orden del Umbral Sereno
+
 Institución especializada en entidades externas, lugares sellados y pactos peligrosos. Sus miembros
 incluyen religiosos, arcanistas y juristas. Pueden clausurar temporalmente una zona con autorización
 estatal, pero su poder fuera de Solenar depende de convenios locales.
-Liga de Maestros Artesanos
+
+### Liga de Maestros Artesanos
+
 Confederación de talleres que protege estándares de calidad, aprendizaje y propiedad de planos.
 Rivaliza con fábricas que buscan producción masiva y con inventores que consideran excesivos sus
 controles. Una pieza con marca de Maestro conserva prestigio incluso en mercados industriales.
-Compañía de Rutas Libres
+
+### Compañía de Rutas Libres
+
 No es un ejército nacional, sino una red de escoltas, guías y contratistas con cartas de operación en casi
 toda Edria. Sus miembros protegen caravanas, trenes, expediciones y convoyes. Aventureros
 independientes suelen comenzar aquí porque la Compañía reconoce experiencia de campo aunque
@@ -18699,7 +18672,9 @@ Las instituciones permiten además generar conflictos que no son guerras entre e
 **Situación de juego:** una compañía ha contratado una escolta para transportar un acumulador. Si el equipo llega dañado, sus integrantes pueden recurrir a un técnico del Colegio, al proveedor o a las autoridades pertinentes, según su función y los términos del contrato. Ninguno tiene por definición acceso a toda la información. El encargo puede convertirse en una investigación con testigos, documentación y decisiones sobre la seguridad de terceros.
 
 ## 7. Magia, religión y cosmología social
-La Trama
+
+### La Trama
+
 La palabra “Trama” es el término común para describir el conjunto de relaciones entre alma, ambiente,
 divinidad y entidades externas. No es una sustancia única demostrada, sino un modelo compartido por
 estudiosos y religiosos para hablar de fenómenos mágicos sin afirmar que todas las fuentes son
@@ -18708,69 +18683,50 @@ La magia personal nace del Alma; la magia Ambiental depende de energía presente
 materiales y fenómenos; la Divina requiere vínculo, dominio o juramento; la Externa procede de
 pactos, espíritus, planos o entidades. Estas cuatro fuentes son conocidas en todo Edria y forman parte
 del lenguaje legal y académico.
-El Panteón Primordial
+
+### El Panteón Primordial
+
 El nivel cosmológico superior está formado por siete Dioses Primordiales vinculados a principios
-fundacionales de la realidad consciente. Con Vaelun queda cerrado este Panteón Primordial. El rango
+fundacionales de la realidad consciente. Vaelun integra este conjunto de siete deidades. El rango
 primordial describe función cosmológica, no número de fieles, poder político ni exclusividad sobre un
 dominio.
-Primordial Principio Acontecimiento / creación
-asociada
-Eïra, la Madre de la Primera
-Semilla
-Vida / Naturaleza Primera Semilla; Feéricos,
-Élficos y Terios
-Khorun, el Primer Forjador Materia y Forma Primera Forja; Enanos, Gigantes
-y Elementales
-Varkor, el Señor de la Primera
-Guerra
-Conflicto Primer Desafío / Primera
-Guerra; Orcos, Trolls, Ogros y
-Goblinoides
-Aster, el Señor de las Mil Sendas Elección Primera Elección; Humanidad
-Ilyr, el Portador de la Primera
-Luz
-Bien Primera Luz / Primer
-Juramento; Celestiales o
-Ángeles
-Nereth, el Señor de la Primera
-Profanación
-Corrupción / Mal Primera Profanación; Demonios
-y origen de la No Muerte
-Vaelun, el Guardián del Último
-Umbral
-Tránsito Primer Tránsito; Ankar
-Las Cinco Luminarias
-La religión más extendida en Edria venera a las Cinco Luminarias. A partir de esta versión, las
-Luminarias quedan establecidas como cinco Dioses Menores reales, posteriores al Panteón Primordial.
+| Primordial | Principio | Acontecimiento y creación asociados |
+|---|---|---|
+| Eïra, la Madre de la Primera Semilla | Vida / Naturaleza | Primera Semilla; Feéricos, Élficos y Terios |
+| Khorun, el Primer Forjador | Materia y Forma | Primera Forja; Enanos, Gigantes y Elementales |
+| Varkor, el Señor de la Primera Guerra | Conflicto | Primer Desafío / Primera Guerra; Orcos, Trolls, Ogros y Goblinoides |
+| Aster, el Señor de las Mil Sendas | Elección | Primera Elección; Humanidad |
+| Ilyr, el Portador de la Primera Luz | Bien | Primera Luz / Primer Juramento; Celestiales o Ángeles |
+| Nereth, el Señor de la Primera Profanación | Corrupción / Mal | Primera Profanación; Demonios y origen de la No Muerte |
+| Vaelun, el Guardián del Último Umbral | Tránsito | Primer Tránsito; Ankar |
+
+### Las Cinco Luminarias
+
+La religión más extendida en Edria venera a las Cinco Luminarias. Las Luminarias son cinco Dioses Menores reales, posteriores al Panteón Primordial.
 No son nombres alternativos, avatares ni aspectos de los Primordiales, aunque algunos dominios
 puedan solaparse. Sus cultos difieren en teología, ritual y organización, y sus Vínculos Divinos
 producen magia verificable en seguidores apropiados.
-Luminaria Ámbitos asociados
-Aurea, la Llama vida, hogar, valor, renovación, juramentos de protección
-Nemor, el Guardián muerte, memoria, ancestros, límites, custodia de tumbas
-Oria, la Balanza ley, intercambio, acuerdos, conocimiento registrado
-Vael, el Navegante viaje, cambio, tormentas, descubrimiento, fortuna incierta
-Selene, la Velada sueño, misterio, percepción, secretos, fronteras entre
-mundos
-Existen otros dioses, espíritus regionales, santos, ancestros, héroes divinizados y cultos fuera del
-Panteón Central. Su existencia no contradice la jerarquía establecida: los siete Primordiales son
-fundacionales; las Cinco Luminarias son Dioses Menores reales; otras entidades pueden ocupar niveles
-posteriores o regionales sin quedar automáticamente incorporadas al Panteón Central.
-Los Doce - siete Primordiales y cinco Dioses Menores/Luminarias - forman el Panteón Central canónico
-conocido. Pueden existir otras divinidades menores, espíritus regionales, santos, ancestros, héroes
-divinizados y entidades planares, pero su incorporación al Panteón Central requiere una ampliación
-expresa del canon.
+| Luminaria | Ámbitos asociados |
+|---|---|
+| Aurea, la Llama | vida, hogar, valor, renovación, juramentos de protección |
+| Nemor, el Guardián | muerte, memoria, ancestros, límites, custodia de tumbas |
+| Oria, la Balanza | ley, intercambio, acuerdos, conocimiento registrado |
+| Vael, el Navegante | viaje, cambio, tormentas, descubrimiento, fortuna incierta |
+| Selene, la Velada | sueño, misterio, percepción, secretos, fronteras entre mundos |
+
+Los Doce, siete Primordiales y cinco Luminarias, forman el Panteón Central conocido. Existen otros dioses, espíritus regionales, santos, ancestros, héroes divinizados y entidades planares. Su existencia no los convierte en integrantes del Panteón Central ni altera el carácter fundacional de los Primordiales.
+
 La creación de un pueblo por una deidad expresa origen cosmológico, no obligación religiosa.
 Cualquier pueblo puede venerar, rechazar o establecer Vínculos con otras divinidades cuando la ficción
 y sus juramentos lo permitan.
-Ejemplos canónicos de solapamiento: Eïra y Aurea comparten aspectos de vida; Ilyr y Aurea,
+Los ámbitos divinos pueden solaparse: Eïra y Aurea comparten aspectos de vida; Ilyr y Aurea,
 protección; Vaelun y Nemor, muerte y memoria; Aster y Vael, viaje y descubrimiento; Ilyr y Oria,
 justicia y ley; Vaelun y Selene, fronteras espirituales. Estos solapamientos no implican identidad.
 Los dominios divinos no son propiedades exclusivas. Dos deidades pueden actuar sobre fenómenos
 relacionados sin ser la misma entidad. La diferencia se encuentra en el principio que cada una expresa
 y en la relación concreta que mantiene con sus fieles.
-Reglas de continuidad divina
-Límites religiosos
+### Límites religiosos
+
 Ninguna iglesia puede crear Maná ilimitado, resucitar de forma rutinaria a los muertos o eliminar
 todas las consecuencias de una lesión grave. Los milagros poderosos existen, pero son excepcionales,
 condicionados y políticamente significativos. La muerte conserva peso social y narrativo.
