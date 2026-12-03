@@ -16969,7 +16969,7 @@ La investigación documental puede involucrar las tradiciones de Oria; la custod
 
 Sus ámbitos tradicionales son **ley, intercambio, acuerdos y conocimiento registrado**.
 
-Oria representa la posibilidad de que individuos, comunidades e instituciones establezcan reglas y compromisos suficientemente claros como para permitir cooperación incluso cuando no existe confianza absoluta entre las partes.
+El principio de Oria permite que individuos, comunidades e instituciones establezcan reglas y compromisos claros para cooperar incluso cuando no existe confianza absoluta entre las partes.
 
 Una enseñanza tradicional afirma:
 
@@ -16981,15 +16981,11 @@ Una norma puede existir legítimamente dentro de un sistema jurídico y continua
 
 **Legal y justo no son sinónimos.**
 
-> **Símbolo religioso canónico:** **La Medida Acordada** (`SYM-DIV-ORIA-001`, CANON v1.0). Su geometría, cromática, variante `REDUCED-01`, escalas, área de protección, materiales, perspectiva y reglas de deterioro están fijadas en `docs/visual/SIMBOLOS_CANONICOS.md`. La versión principal se usa desde 32 px; `REDUCED-01` entre 16 y 31 px; por debajo de 16 px no se reproduce el símbolo completo.
+**Símbolo religioso:** la **Medida Acordada**.
 
 ### La Balanza
 
-La Balanza de Oria no representa igualdad matemática entre todas las partes.
-
-Representa la capacidad de hacer comparables obligaciones diferentes.
-
-Dinero puede intercambiarse por trabajo; acceso por información; protección por contribuciones; derechos por responsabilidades; riesgo por compensación.
+La Balanza de Oria no exige igualdad matemática entre las partes. Representa la capacidad de hacer comparables obligaciones diferentes: dinero por trabajo, acceso por información, protección por contribuciones, derechos por responsabilidades y riesgo por compensación.
 
 Lo importante es que las partes puedan comprender qué se entrega, qué se recibe y qué consecuencias produce el acuerdo.
 
@@ -17029,7 +17025,7 @@ Una frase atribuida a aquel episodio afirma:
 
 **«Lo que sólo uno recuerda puede discutirse. Lo que ambos aceptan puede medirse.»**
 
-El canon no determina todavía si Oria nació durante este acontecimiento o si una divinidad anterior fue reconocida entonces por primera vez.
+No se sabe con certeza si aquel acontecimiento dio origen a Oria o si fue entonces cuando una divinidad preexistente recibió por primera vez ese nombre y reconocimiento.
 
 ### Acuerdo y consentimiento
 
@@ -17089,7 +17085,7 @@ Cambiar deliberadamente una regla después de conocer a quién perjudicará cons
 
 ### Conocimiento registrado
 
-Oria protege especialmente conocimiento que debe sobrevivir a la memoria individual y permanecer disponible para consulta, comparación o auditoría.
+Oria protege especialmente el conocimiento que debe sobrevivir a la memoria individual y permanecer disponible para su consulta, comparación y examen.
 
 Entre sus ámbitos frecuentes se encuentran contratos, actas, censos, registros de propiedad, tratados, protocolos, manuales, licencias, patentes, sentencias, libros contables y archivos institucionales.
 
@@ -17169,7 +17165,7 @@ Estos ámbitos no conceden capacidades mecánicas por sí mismos.
 
 Un Vínculo con Oria no proporciona automáticamente detección universal de mentiras, lectura de intenciones, conocimiento perfecto de toda ley, compulsión a obedecer contratos ni creación de obligaciones sobrenaturales sin consentimiento.
 
-Los milagros, Vínculos específicos, ritos contractuales y demás efectos mecánicos permanecen abiertos hasta desarrollo posterior.
+La devoción por Oria no otorga milagros ni ritos contractuales con efectos definidos por sí sola. Las capacidades de un Vínculo Divino requieren reglas específicas.
 
 ### Oria en una historia de campaña
 
@@ -17177,7 +17173,7 @@ La Medida Acordada inspira preguntas concretas: qué entrega cada parte, qué re
 
 **Situación ilustrativa — una reclamación de transporte.** Una carga asegurada no llega a destino. El comprador, transportista y asegurador poseen documentos aparentemente incompatibles. Los personajes pueden contrastar versiones, fechas, términos y hechos, investigar posibles alteraciones y distinguir lo prometido de lo esperado. La existencia de un contrato firmado no demuestra que sus términos sean justos ni que todas las partes hayan consentido libremente.
 
-Vael aporta la perspectiva del viaje incierto; Ilyr, la responsabilidad moral; Selene, los límites de acceso a información reservada. Ni la Concordia ni las instituciones mercantiles civiles se convierten por ello en organizaciones religiosas. El conflicto utiliza las Habilidades y reglas comerciales vigentes, no una detección automática de fraude ni una compulsión sobrenatural derivada de la devoción.
+Vael aporta la perspectiva del viaje incierto; Ilyr, la responsabilidad moral; Selene, los límites de acceso a información reservada. Ni la Concordia ni las instituciones mercantiles civiles se convierten por ello en organizaciones religiosas. El conflicto se resuelve mediante las Habilidades y reglas comerciales, no una detección automática de fraude ni una compulsión sobrenatural derivada de la devoción.
 
 ## 36. Vael, el Navegante
 
@@ -17199,7 +17195,7 @@ Vael representa aquello que sucede después de partir: desvío, incertidumbre, t
 
 **Aster abre el camino. Vael gobierna lo que ocurre cuando realmente lo recorres.**
 
-> **Símbolo religioso canónico:** **El Rumbo Desviado** (`SYM-DIV-VAEL-001`, CANON v1.0). Su geometría, cromática, variante `REDUCED-01`, escalas, área de protección, materiales, perspectiva y reglas de deterioro están fijadas en `docs/visual/SIMBOLOS_CANONICOS.md`. La versión principal se usa desde 32 px; `REDUCED-01` entre 16 y 31 px; por debajo de 16 px no se reproduce el símbolo completo.
+**Símbolo religioso:** el **Rumbo Desviado**.
 
 ### Viaje
 
@@ -17235,9 +17231,7 @@ La **fortuna incierta** expresa la realidad de actuar cuando una parte significa
 
 Clima, corrientes, encuentros, fallos, oportunidades, cambios de ruta y fenómenos mágicos pueden alterar incluso un plan cuidadosamente preparado.
 
-Preparación, conocimiento y habilidad importan.
-
-No eliminan por completo la incertidumbre.
+Preparación, conocimiento y habilidad importan, pero no eliminan por completo la incertidumbre.
 
 Por ello los cultos de Vael no consideran la prudencia contraria a su principio.
 
@@ -17267,21 +17261,17 @@ Según el relato, una de las viajeras señaló una dirección que no figuraba en
 
 La expedición continuó y encontró una ruta nueva.
 
-Aquello que descubrió permanece deliberadamente sin establecer.
+El descubrimiento permanece sin identificar.
 
 En ese acontecimiento Vael apareció, fue reconocido o adquirió identidad divina según la tradición que narre el mito.
 
-El canon no decide cuál de esas interpretaciones es correcta.
+No existe certeza sobre cuál de esas interpretaciones es correcta.
 
 La Primera Ruta Perdida representa el momento en que el viaje dejó de entenderse únicamente como movimiento entre dos puntos conocidos y comenzó a reconocerse también como relación consciente con lo incierto.
 
 ### Mapas y rutas
 
-Los cultos de Vael respetan la cartografía.
-
-Un buen mapa puede salvar vidas.
-
-Pero ningún mapa constituye una descripción eterna del mundo.
+Los cultos de Vael respetan la cartografía. Un buen mapa puede salvar vidas, pero ninguno constituye una descripción eterna del mundo.
 
 Costas cambian, pasos se cierran, bosques alteran rutas, islas aparecen y fenómenos mágicos modifican territorios.
 
@@ -17295,9 +17285,7 @@ El Descubrimiento de Vael incluye aquello que se busca y también aquello que ap
 
 Una expedición puede buscar mineral y encontrar ruinas. Un navegante puede perseguir una ruta y descubrir un pueblo. Un viajero puede investigar un fenómeno y revelar un peligro.
 
-Descubrir no significa necesariamente encontrar algo beneficioso.
-
-El mundo contiene conocimientos y lugares cuya existencia puede producir nuevas responsabilidades o amenazas.
+Descubrir no significa necesariamente encontrar algo beneficioso: el mundo contiene conocimientos y lugares cuya existencia puede producir nuevas responsabilidades o amenazas.
 
 ### La Ley del Camino
 
@@ -17350,7 +17338,7 @@ El **Día de la Partida** es una tradición presente en distintas regiones para 
 
 Muchas comunidades poseen además celebraciones asociadas con el **Regreso**, especialmente después de temporadas marítimas, caravaneras o expedicionarias peligrosas. Sus nombres y fechas varían ampliamente.
 
-No existe por ahora un calendario universal de Vael.
+Vael no posee un calendario litúrgico universal.
 
 ### Vael y los otros principios
 
@@ -17378,7 +17366,7 @@ Los cultos de Vael pueden encontrarse en puertos, estaciones, aeródromos, carav
 
 Regiones como el **Mar de Nacre**, el **Desierto de Vidrio** y el **Cinturón Flotante de Vigilia** poseen condiciones especialmente relevantes para sus tradiciones, pero ningún territorio pertenece religiosamente a Vael por definición.
 
-La desaparición de expediciones durante la **Crisis de Nacre de 598 C.** puede tener importancia religiosa para sus seguidores, pero el canon todavía no establece qué ocurrió ni cómo reaccionaron sus organizaciones.
+La desaparición de expediciones durante la **Crisis de Nacre de 598 C.** puede tener importancia religiosa para sus seguidores. Lo ocurrido y la reacción de sus organizaciones permanecen indeterminados.
 
 ### Vael y la magia divina
 
@@ -17390,7 +17378,7 @@ Estos ámbitos no conceden capacidades mecánicas por sí mismos.
 
 Un Vínculo con Vael no permite automáticamente conocer la ruta correcta, predecir el futuro, ignorar tormentas, teletransportarse sin límites, manipular la fortuna de manera universal ni saber qué existe más allá de un territorio desconocido.
 
-Los milagros, Vínculos específicos, ritos de viaje y efectos relacionados con fortuna permanecen abiertos hasta su desarrollo posterior.
+Los milagros, los Vínculos específicos, los ritos de viaje y las alteraciones de la fortuna requieren efectos propios expresamente definidos.
 
 ### Vael en una historia de campaña
 
@@ -17398,7 +17386,7 @@ La Ley del Camino comprende costumbres de auxilio, señales y refugios important
 
 **Situación ilustrativa — una ruta que dejó de existir.** Una expedición encuentra un paso alterado y una señal antigua que ya no describe el terreno. Puede buscar una alternativa, advertir a quienes vengan después o regresar antes de comprometer sus provisiones. La decisión prudente puede ser no continuar. La incertidumbre no autoriza a ignorar terreno, tiempo, monturas, combustible, instrumental o capacidad de carga.
 
-Aster expresa la posibilidad de escoger otro rumbo; Vael, la incertidumbre y transformación del trayecto. Los capítulos 6 y 22 establecen los procedimientos de viaje, Manejo y Pilotaje. La devoción no concede mapas correctos, éxito garantizado ni información no obtenida. El descubrimiento de la Primera Ruta Perdida y las incógnitas de la Crisis de Nacre conservan su estado abierto.
+Aster expresa la posibilidad de escoger otro rumbo; Vael, la incertidumbre y transformación del trayecto. Los capítulos 6 y 22 establecen los procedimientos de viaje, Manejo y Pilotaje. La devoción no concede mapas correctos, éxito garantizado ni información no obtenida. El descubrimiento de la Primera Ruta Perdida y la Crisis de Nacre siguen siendo misterios sin resolver.
 
 ## 37. Selene, la Velada
 
@@ -17414,7 +17402,7 @@ Una enseñanza tradicional afirma:
 
 El concepto central de sus tradiciones es **el Velo**: aquello que separa sin necesariamente destruir la relación entre ambos lados.
 
-> **Símbolo religioso canónico:** **El Velo Entreabierto** (`SYM-DIV-SELENE-001`, CANON v1.0). Su geometría, cromática, variante `REDUCED-01`, escalas, área de protección, materiales, perspectiva y reglas de deterioro están fijadas en `docs/visual/SIMBOLOS_CANONICOS.md`. La versión principal se usa desde 32 px; `REDUCED-01` entre 16 y 31 px; por debajo de 16 px no se reproduce el símbolo completo.
+**Símbolo religioso:** el **Velo Entreabierto**.
 
 ### Misterio
 
@@ -17440,19 +17428,17 @@ Una imagen puede ser verdadera pero incompleta. Una voz puede ser real sin que s
 
 Por ello las tradiciones de Selene distinguen entre **señal** e **interpretación**.
 
-La percepción proporciona acceso parcial a la realidad.
+La percepción ofrece un acceso parcial a la realidad, pero no garantiza su comprensión.
 
-No garantiza comprensión.
-
-Este principio no modifica las reglas generales de Percepción, Ilusión o magia sensorial del sistema.
+Este principio no altera las reglas generales de Percepción, de ilusión ni de magia sensorial.
 
 ### Selene y las ilusiones
 
 Las ilusiones poseen afinidad temática con Selene porque exploran la diferencia entre percepción y realidad.
 
-Sin embargo, **Selene no es la propietaria divina de la magia de Ilusión**.
+Sin embargo, **Selene no posee en exclusiva la magia de ilusión**.
 
-La disciplina arcana de Percepción e Ilusión puede practicarse sin Vínculo religioso, y venerar a Selene no concede automáticamente acceso a sus hechizos.
+La Disciplina de Percepción, que abarca las ilusiones, puede practicarse sin Vínculo religioso, y venerar a Selene no concede automáticamente acceso a sus hechizos.
 
 Dominio religioso y Disciplina mágica permanecen separados.
 
@@ -17468,7 +17454,7 @@ No constituyen automáticamente profecías, mensajes divinos, viajes planares ni
 
 Sin embargo, determinadas entidades y fenómenos mágicos pueden utilizar estados de sueño como vía de comunicación, influencia o manifestación.
 
-El canon no establece todavía la existencia de un único plano universal de los sueños visitado por toda criatura que duerme.
+La existencia de un único plano universal de los sueños, visitado por toda criatura al dormir, no está demostrada.
 
 Las diferentes tradiciones pueden proponer cosmologías oníricas incompatibles sin que ninguna haya recibido confirmación definitiva.
 
@@ -17520,7 +17506,7 @@ La mente también posee límites.
 
 Los cultos selenitas pueden considerar especialmente delicadas las prácticas capaces de acceder, modificar o extraer recuerdos, sueños, emociones o pensamientos sin consentimiento.
 
-Esto no convierte toda magia mental en una Arte Prohibida ni crea por sí solo una regla jurídica universal.
+Esto no convierte toda magia mental en un Arte Prohibida ni crea por sí solo una regla jurídica universal.
 
 ### La Primera Veladura
 
@@ -17528,7 +17514,7 @@ Las tradiciones de Selene recuerdan un acontecimiento posterior a la era primord
 
 En una comunidad antigua, varias personas comenzaron a experimentar sueños extraordinariamente similares.
 
-En ellos aparecía un mismo lugar, una abertura y algo que parecía encontrarse al otro lado.
+En los sueños aparecían un mismo lugar, una abertura y algo que parecía encontrarse al otro lado.
 
 Con el tiempo se descubrió una anomalía real relacionada con aquellas visiones.
 
@@ -17544,9 +17530,7 @@ Preservó la existencia del peligro, sus señales y aquello necesario para vigil
 
 Entonces Selene apareció, fue reconocida o adquirió identidad divina, según la tradición que narre el acontecimiento.
 
-El canon no decide todavía cuál de estas interpretaciones es correcta.
-
-Tampoco determina qué existía al otro lado, dónde ocurrió la Primera Veladura ni qué naturaleza poseía la frontera.
+No se sabe con certeza cuál de estas interpretaciones es correcta. Permanecen sin respuesta la identidad de aquello que existía al otro lado, el lugar de la Primera Veladura y la naturaleza de la frontera.
 
 ### Conservar no significa permitir acceso
 
@@ -17576,7 +17560,7 @@ Cuando ocultar información sólo permite continuar una transgresión grave, dis
 
 El opuesto de guardar un secreto no es necesariamente hacerlo público.
 
-Una información puede revelarse únicamente a quien posee necesidad, responsabilidad o derecho de conocerla.
+La información puede revelarse únicamente a quien necesita conocerla, tiene la responsabilidad de hacerlo o posee ese derecho.
 
 Por ello los cultos de Selene desarrollan conceptos de **acceso limitado**, **custodia** y **revelación responsable**.
 
@@ -17626,9 +17610,7 @@ Algunas tradiciones registran sueños recurrentes o compartidos y comparan sus p
 
 Estas prácticas distinguen observación de interpretación.
 
-Que varias personas hayan soñado una misma imagen constituye un dato.
-
-Determinar qué significa continúa requiriendo investigación.
+Que varias personas hayan soñado una misma imagen constituye un dato; comprender su significado requiere investigación.
 
 No existe una gramática universal e infalible de los sueños.
 
@@ -17662,7 +17644,7 @@ Un Vínculo con Selene no permite automáticamente detectar mentiras, leer pensa
 
 **La diosa del Misterio no elimina mecánicamente el misterio.**
 
-Los milagros, Vínculos específicos, ritos oníricos, capacidades de custodia y efectos relacionados con Umbrales permanecen abiertos hasta su desarrollo posterior.
+Los milagros, los Vínculos específicos, los ritos oníricos, las capacidades de custodia y los efectos relacionados con Umbrales requieren reglas particulares; no se deducen de la devoción.
 
 ### Selene en una historia de campaña
 
@@ -17672,9 +17654,9 @@ El Velo permite distinguir la búsqueda de conocimiento de la decisión de divul
 
 Oria ofrece criterios de registro y responsabilidad; Selene plantea límites de conocimiento y revelación responsable. Vaelun custodia el tránsito de las almas, no toda frontera entre mundos. Las reglas de percepción, investigación, ilusión y magia se aplican según corresponda, sin acceso automático a secretos. La Primera Veladura y el Problema de los Umbrales mantienen sus incógnitas.
 
-## 38. Relaciones del Panteón y límites de canon
+## 38. Relaciones del Panteón
 
-Los siete Primordiales y las cinco Luminarias forman los **Doce del Panteón Central canónico conocido**.
+Los siete Primordiales y las cinco Luminarias forman los **Doce del Panteón Central conocido**.
 
 Los siete principios Primordiales forman una secuencia cosmológica: Eïra y Khorun describen Vida y Forma; Varkor introduce Conflicto; Aster, Elección; Ilyr, responsabilidad moral; Nereth, la corrupción deliberada de esos límites; Vaelun, el derecho al final y al tránsito.
 
@@ -17686,21 +17668,23 @@ Los cultos no son equivalentes a las deidades. Instituciones religiosas pueden e
 
 Las deidades pueden actuar como **Fuente Divina** para personajes con un Vínculo apropiado. Esto concede acceso narrativo/mágico según las reglas correspondientes, no autoridad moral automática, inmunidad a consecuencias ni un paquete universal de poderes.
 
-### Estado de símbolos religiosos de las Cinco Luminarias
+### Símbolos religiosos de las Cinco Luminarias
 
-**CERRADO — cinco símbolos doctrinales CANON v1.0.** El Manual Maestro y el registro técnico `docs/visual/SIMBOLOS_CANONICOS.md` reconocen las siguientes fichas completas:
+Cada una de las Cinco Luminarias posee un símbolo doctrinal propio:
 
-| Luminaria | Símbolo | Identificador | Estado |
-|---|---|---|---|
-| Aurea | La Llama Custodiada | `SYM-DIV-AUREA-001` | CANON v1.0 |
-| Nemor | El Umbral de Piedra | `SYM-DIV-NEMOR-001` | CANON v1.0 |
-| Oria | La Medida Acordada | `SYM-DIV-ORIA-001` | CANON v1.0 |
-| Vael | El Rumbo Desviado | `SYM-DIV-VAEL-001` | CANON v1.0 |
-| Selene | El Velo Entreabierto | `SYM-DIV-SELENE-001` | CANON v1.0 |
+| Luminaria | Símbolo |
+|---|---|
+| Aurea | La Llama Custodiada |
+| Nemor | El Umbral de Piedra |
+| Oria | La Medida Acordada |
+| Vael | El Rumbo Desviado |
+| Selene | El Velo Entreabierto |
 
-La construcción, geometría, color, variantes, pruebas y activos maestros se rigen por el **Estándar Universal de Símbolos Canónicos** del registro técnico. Esta corrección sincroniza un resumen editorial desactualizado con fichas y menciones canónicas ya existentes; **no aprueba símbolos nuevos**. Sigue pendiente una auditoría de coherencia conjunta de los Doce del Panteón Central, sin suponer que los siete Primordiales ya posean símbolos religiosos completos.
+Estas cinco representaciones no forman por sí solas una iconografía universal de los Doce. No debe atribuirse un símbolo religioso específico a uno de los siete Primordiales por simple analogía.
 
-Permanecen abiertos para desarrollo futuro los elementos que el canon vigente mantiene expresamente sin fijar: avatares y manifestaciones no definidas, estructuras universales de culto, calendarios exactos de festividades, milagros detallados, Vínculos Divinos específicos, planos, destino último de las almas, Archidemonios concretos, mecánicas completas de corrupción/posesión/Necromancia y numerosos paquetes jugables de pueblos primordiales. El Manual Maestro no rellena esos huecos por inferencia.
+### Misterios y límites de la religión
+
+No todas las manifestaciones divinas, avatares, estructuras de culto ni calendarios de festividades son conocidos o universales. El destino último de las almas, la naturaleza de diversos planos y la identidad de Archidemonios concretos permanecen entre las cuestiones indeterminadas. Tampoco existen reglas universales que permitan deducir milagros detallados, Vínculos Divinos específicos, capacidades de corrupción, posesión o Necromancia, ni perfiles jugables de pueblos primordiales que no estén descritos expresamente.
 
 ### Consultar el Panteón en una escena
 
@@ -17714,17 +17698,13 @@ Una situación puede relacionarse con varias deidades sin asumir que son una sol
 | Viaje y descubrimiento | Aster: elección de caminos; Vael: incertidumbre del recorrido; Oria: obligaciones ante el riesgo; Selene: límites de la percepción. |
 | Conocimiento y secretos | Oria: conservación y contraste del registro; Selene: custodia y revelación; Aster: posibilidad de buscar y comprender. |
 
-La existencia real de los Doce no garantiza la interpretación correcta de sus fieles. Los casos ilustrativos de estos capítulos permiten al Director utilizar las tradiciones como contexto para las decisiones de los personajes sin introducir dogmas, hechos históricos ni poderes nuevos.
+La existencia real de los Doce no garantiza la interpretación correcta de sus fieles. Los casos ilustrativos de estos capítulos permiten al Director utilizar las tradiciones como contexto para las decisiones de los personajes sin convertir las interpretaciones religiosas en hechos históricos o poderes que las reglas no contemplen.
 
-#### Símbolos y límites de desarrollo
-
-Los cinco símbolos completos de las Luminarias deben reproducirse conforme a sus fichas y al Estándar Universal de Símbolos Canónicos. No se rediseñan por analogía ni se considera aprobada la iconografía de todos los Doce por disponer de cinco fichas cerradas. La revisión visual conjunta sigue siendo una tarea específica de producción.
-
-Los acontecimientos confirmados, las interpretaciones religiosas y las cuestiones expresamente abiertas son categorías diferentes. La pertenencia a un culto no equivale a un Vínculo Divino, y una representación visual no concede un Perfil mecánico.
+Distinguí los acontecimientos conocidos de las interpretaciones religiosas y los misterios sin resolver. La pertenencia a un culto no equivale a un Vínculo Divino, y una representación visual no concede un Perfil mecánico.
 
 ### Del Panteón al mundo habitado
 
-Con este capítulo termina la Parte I. La Parte II presenta la historia, el presente de Edria, sus ciudades, instituciones, sociedades y conflictos. La cosmología explica el contexto de distintas creencias sin determinar automáticamente leyes, culturas, profesiones o conductas de sus habitantes.
+La historia de Edria, sus ciudades, instituciones, sociedades y conflictos se desarrolla en la Parte II. La cosmología explica el contexto de distintas creencias sin determinar automáticamente leyes, culturas, profesiones o conductas de sus habitantes.
 
 ---
 
