@@ -15722,6 +15722,66 @@ Cuando surja una interacción no contemplada, distinguí entre una adjudicación
 
 El Director puede consultar los capítulos anteriores para compatibilidad de acciones, recuperación, viaje, subsistemas y perfiles. Los capítulos siguientes presentan la cosmología y la historia del mundo: ese contenido explica el contexto de las decisiones del personaje, pero sus relatos no conceden automáticamente capacidades mecánicas.
 
+
+### Aventura introductoria: El puente de la última luz
+
+Una aventura para tres o cuatro personajes recién creados, pensada para una sesión de tres a cuatro horas. Enseña resolución de pruebas, cooperación, investigación, negociación, combate opcional y administración de recursos. Puede situarse en cualquier ruta comercial de Edria sin alterar la historia del mundo.
+
+#### Preparación del Director
+
+Pedí a cada jugador que explique por qué su personaje aceptaría ayudar a una comunidad aislada. Tené a mano los capítulos 2, 6–11 y los perfiles de civil, bandido y lobo del capítulo 23. Los personajes comienzan con sus recursos normales de creación. No necesitan una disciplina mágica ni una profesión específica.
+
+Una tormenta ha dañado un puente que comunica un pequeño puesto de mantenimiento con el camino comercial. Dos trabajadores quedaron aislados al otro lado. Una caja de medicinas espera ser entregada en el puesto. Mara, encargada del transporte, ofrece al grupo 1 o por entregar la caja y ayudar a los trabajadores a regresar. Dispone de cuerda y herramientas ordinarias que presta para la misión. La recompensa es un contrato local, no una regla de progresión.
+
+#### Escena 1 — El camino interrumpido
+
+*La lluvia golpea los restos de una baranda. Más allá del río, una lámpara se balancea en la ventana de un edificio bajo. Una mujer señala el puente: «Hay dos personas ahí. No podemos esperar a que vuelva a subir el agua».*
+
+Mara explica sin tirada que el puente sufrió daños, que existe un sendero de mantenimiento río arriba y que los trabajadores conocen el mecanismo de cierre de la pasarela. Si los personajes examinan el puente, ven que una sección del piso está desprendida. No ocultes estas pistas esenciales detrás de pruebas.
+
+Una inspección de Ingeniería o Investigación, DF 12, puede identificar qué apoyos siguen firmes y permitir preparar un cruce más seguro. Si falla, el grupo no obtiene esa certeza y puede elegir el sendero. Un compañero que pueda colaborar realmente proporciona Ayuda conforme al capítulo 2. No se repite una prueba idéntica.
+
+#### Escena 2 — Dos caminos
+
+El puente tiene dos accesos separados por ocho espacios, con una sección central dañada de dos espacios. Los personajes pueden asegurar una cuerda desde terreno firme y cruzar de uno en uno, si su método lo permite. Una prueba de Atletismo DF 12 representa un cruce incierto con apoyo adecuado. Antes de tirar, advertí que un fallo obliga a retroceder y deja la cuerda enganchada en la estructura; recuperarla exige cambiar el enfoque. Si alguien propone saltar o cruzar sin protección, aplicá las reglas de movimiento y caída según la situación real, sin conceder éxito a una acción imposible.
+
+El sendero alternativo rodea el río hasta una pasarela intacta. Es más largo, pero no requiere atravesar el puente roto. Una prueba de Supervivencia DF 12 permite localizar un atajo practicable; un fallo obliga a seguir el camino conocido. En ambos casos se llega al puesto. No es necesario tirar por caminar sobre terreno seguro.
+
+#### Escena 3 — La caseta
+
+Los trabajadores, Ivo y Lena, utilizan el perfil de civil del capítulo 23 si se necesitan estadísticas. Ivo está consciente y puede caminar, pero tiene dolor en una pierna; Lena permanece ilesa. No se asigna una Herida Grave sin aplicar las reglas correspondientes. Una revisión de Medicina DF 10, si existe incertidumbre, permite determinar que Ivo necesita apoyo para caminar. Incluso sin éxito, puede ser acompañado por sus compañeros. La caja de medicinas se entrega intacta en esta escena.
+
+Lena explica que una palanca interior permite cerrar una compuerta de mantenimiento y acceder a un paso protegido. El mecanismo está atascado por una rama visible. Retirarla con herramientas adecuadas y sin presión inmediata no exige prueba si el procedimiento es seguro. Si el grupo intenta hacerlo desde una posición inestable o bajo presión, Ingeniería DF 12 puede resolver la incertidumbre; el fallo deja la compuerta cerrada y obliga a utilizar la ruta exterior. No inventes costes de Energía ni propiedades mágicas para este mecanismo ordinario.
+
+#### Escena 4 — El precio del regreso
+
+Un bandido espera junto al acceso exterior, buscando apropiarse de suministros abandonados. No desea morir por ellos. Puede ser descubierto sin tirada si los personajes tienen visión clara del acceso; si intenta ocultarse, utilizá las reglas de percepción y ocultación. El bandido pide la caja de herramientas de los trabajadores a cambio de dejarlos pasar.
+
+El grupo puede negociar, ofrecer una alternativa razonable, utilizar el paso protegido o combatir. Una propuesta que el bandido considere claramente aceptable no requiere tirada; si duda, Persuasión DF 12 puede convencerlo. Un fallo mantiene su exigencia, no inicia automáticamente el combate.
+
+Si hay combate, utilizá un único bandido: Vida 12, Defensa 13, Corporal 12, Mental 12, Maniobra 13, Protección 1, Movimiento 6, Iniciativa +2; espada corta o arco corto, Ataque +4 y Daño 6. Consultá las propiedades del arma en el capítulo 9. En el acceso exterior, situá al bandido a seis espacios del primer personaje, con espacio para retroceder. Determiná Iniciativa y aplicá Movimiento, Acción y Reacción normales. El bandido intenta retirarse si pierde la mitad de su Vida o si queda claramente superado; no obtiene una retirada gratuita. No añadas enemigos durante el combate para forzar una dificultad.
+
+Ejemplo: contra Defensa 14, una tirada de 5 y 6 más Ataque 4 suma 15 y acierta. Aplicá después el daño y la mitigación según el capítulo 8. Una Hazaña o Pifia modifica las consecuencias según las reglas generales, pero no invierte automáticamente el resultado.
+
+#### Escena 5 — Regreso y consecuencias
+
+Los personajes pueden regresar por el sendero seguro, por el paso protegido si lo abrieron o por el puente si establecieron un método viable. No repitas pruebas de un obstáculo ya resuelto cuando las condiciones no cambiaron. Mara paga la recompensa acordada si se cumplen ambos objetivos. Si sólo se cumple uno, negociá el resultado según lo sucedido; no impongas una recompensa parcial universal.
+
+Registrá Vida, Maná, Fatiga, equipo consumido y consecuencias pendientes. Si el grupo descansa, aplicá el capítulo 10: un Respiro no recupera automáticamente Vida ni Maná. La progresión se resuelve según las reglas generales, sin conceder PD o PR especiales por esta aventura.
+
+#### Referencia de dirección
+
+| Escena | Aprendizaje | Alternativa sin bloqueo |
+|---|---|---|
+| Camino interrumpido | Información, DF y Ayuda | Sendero conocido |
+| Dos caminos | Movimiento y riesgo | Pasarela intacta |
+| Caseta | Competencia, herramientas y asistencia | Ruta exterior |
+| Regreso | Negociación o combate | Paso protegido o retirada |
+| Cierre | Contratos, recursos y recuperación | Consecuencias según objetivos |
+
+Las DF, distancias, nombres y remuneración de esta aventura son decisiones de escenario. No constituyen reglas nuevas ni fijan acontecimientos históricos de Edria.
+
+
 ## 25. Cosmología: los Principios Primordiales
 
 Los relatos sobre el origen del mundo sitúan a los Principios Primordiales en el centro de la cosmología de Tierra Mágica.
