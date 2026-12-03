@@ -18809,38 +18809,44 @@ Una campaña puede comenzar cuando dos familias reclaman los efectos de un viaje
 Estas situaciones admiten personajes de cualquier ascendencia y convicción religiosa. La custodia, la despedida y el testimonio son prácticas sociales: no conceden Vínculos Divinos, hechizos ni ventajas automáticas, ni modifican las condiciones canónicas de la muerte y la recuperación.
 
 ## 8. Tecnología, comercio y vida material
-Nivel tecnológico
+### Nivel tecnológico
+
 La tecnología civil de Edria corresponde a una industrialización temprana desigual. Hay zonas con
 talleres manuales y caminos de tierra a pocas jornadas de ciudades con fábricas, estaciones de vapor y
 redes de bombeo. La industria depende de carbón, agua, metal y mano de obra especializada; la magia
 mejora sistemas concretos, no reemplaza toda la ingeniería.
-Ferrocarril y dirigibles
+### Ferrocarril y dirigibles
+
 Las principales potencias están conectadas por corredores ferroviarios, pero la red no cubre el
 territorio completo. Montañas, bosques, fronteras y mantenimiento limitan su expansión. Los dirigibles
 son útiles para carga de alto valor, correo, reconocimiento y acceso a zonas sin carretera, aunque
 siguen siendo vulnerables al clima, sabotaje y criaturas aéreas.
-Armas de fuego
+### Armas de fuego
+
 Pistolas y rifles tempranos son conocidos en todos los grandes estados. Las armas repetidoras existen,
 pero requieren manufactura de precisión y son caras. Ejércitos y fuerzas urbanas mezclan armas
 tradicionales con pólvora porque coste, mantenimiento, entrenamiento y situación táctica siguen
 importando.
-Autómatas
+### Autómatas
+
 Los autómatas son máquinas especializadas, no personas mecánicas comunes. Se usan en minería
 peligrosa, carga, talleres, vigilancia fija y laboratorios. Los modelos autónomos capaces de decisiones
 complejas son raros, costosos y objeto de debate legal. Nadie ha demostrado de forma concluyente que
 una máquina construida posea Alma.
-Economía arcana
+### Economía arcana
+
 Los acumuladores distinguen Capacidad, Caudal y Estabilidad. Una gran reserva no sirve si no puede
 entregar energía al ritmo necesario; un sistema potente puede ser inseguro si su estabilidad es baja.
 Esta realidad técnica explica por qué la magia industrial requiere infraestructura, inspecciones y
 especialistas.
-Comercio estratégico
-• Cristal arcano: refinado para acumuladores, instrumentos y laboratorios.
-• Carbón y coque: base de la industria pesada y el transporte terrestre.
-• Acero y aleaciones: Kharum domina la producción de mayor calidad.
-• Reactivos alquímicos: Erelia y varios archipiélagos exportan sustancias raras.
-• Planos y fórmulas: conocimiento protegido por gremios, academias y estados.
-• Cartas de ruta: un mapa fiable puede valer tanto como una carga de mercancías.
+### Comercio estratégico
+
+- Cristal arcano: refinado para acumuladores, instrumentos y laboratorios.
+- Carbón y coque: base de la industria pesada y el transporte terrestre.
+- Acero y aleaciones: Kharum domina la producción de mayor calidad.
+- Reactivos alquímicos: Erelia y varios archipiélagos exportan sustancias raras.
+- Planos y fórmulas: conocimiento protegido por gremios, academias y estados.
+- Cartas de ruta: un mapa fiable puede valer tanto como una carga de mercancías.
 
 ### Infraestructura, abastecimiento y trabajo
 
@@ -18869,7 +18875,7 @@ La cuestión del Alma de los autómatas avanzados permanece abierta. Una máquin
 
 Una expedición hacia una región apartada puede necesitar diferentes medios de transporte para sus distintos tramos, materiales de reparación, conocimientos locales y provisiones suficientes. Un contrato para recuperar mercancías puede exigir decidir entre reparar un mecanismo, buscar otra vía o negociar ayuda. Antes de asignar cifras, debe comprobarse qué bienes y servicios están realmente disponibles; las reglas de equipo, economía, viajes y fabricación aportan los procedimientos pertinentes.
 
-**Ejemplo ilustrativo:** una localidad dependiente de una instalación de bombeo pierde parte de su suministro. El equipo descubre que hay energía almacenada, pero la entrega requerida no se sostiene en las condiciones presentes. Un informe técnico, la búsqueda de una pieza compatible o una solución provisional pueden formar parte de la aventura. La descripción no presupone el valor del acumulador ni modifica las reglas de ingeniería; tampoco obliga a que exista una conspiración tras cada avería.
+**Ejemplo ilustrativo:** una localidad dependiente de una instalación de bombeo pierde parte de su suministro. El equipo descubre que hay energía almacenada, pero la entrega requerida no se sostiene en las condiciones presentes. Un informe técnico, la búsqueda de una pieza compatible o una solución provisional pueden formar parte de la aventura. Los valores del acumulador se determinan mediante las reglas de ingeniería. No toda avería esconde una conspiración.
 
 ### Los oficios del intervalo
 
@@ -18896,30 +18902,26 @@ En 612 C., estos conflictos ofrecen motivos para viajar más allá de las grande
 ## 9. Pueblos, culturas y pertenencia
 Tierra Mágica no vincula automáticamente cultura, nación y especie. Las grandes ciudades son
 diversas, las fronteras han cambiado muchas veces y familias enteras han migrado siguiendo guerras,
-minas, rutas y oportunidades. Los paquetes raciales del sistema **describen** anatomía, sentidos, adaptaciones y relaciones mágicas; sus reglas completas están unificadas en **3. Creación de personaje > Paso 1**. La cultura se define aparte y no altera automáticamente el paquete.
-Identidades culturales frecuentes
-Identidad Rasgos culturales
-Valdoriana tradición de fueros, servicio cívico, caballería, burocracia
-y orgullo regional
-Broncina cultura urbana mercantil, oficios industriales,
-asociaciones laborales y pragmatismo comercial
-Lysendrina prestigio académico, debates formales, archivos,
-disciplina de laboratorio y rivalidad entre escuelas
-Ereliana autonomía local, navegación fluvial, manejo de bosques,
-vínculos familiares extensos y tradición de exploradores
-Solenaria hospitalidad reglada, peregrinación, órdenes religiosas,
-caravanas y fuerte cultura contractual
-Kharumita comunidad de taller, memoria genealógica, ingeniería
-conservadora y responsabilidad colectiva sobre obras
-públicas
-Libre de Nacariel cosmopolitismo portuario, seguros, navegación y lealtades
-contractuales más que dinásticas
-Idiomas
+minas, rutas y oportunidades. La Ascendencia describe la anatomía, los sentidos, las adaptaciones y las relaciones mágicas del personaje. Sus reglas se encuentran en el paso 1 del capítulo 3, «Creación de personaje». La cultura se define por separado y no altera automáticamente esas capacidades.
+### Identidades culturales frecuentes
+
+| Identidad | Rasgos culturales |
+|---|---|
+| Valdoriana | Tradición de fueros, servicio cívico, caballería, burocracia y orgullo regional. |
+| Broncina | Cultura urbana mercantil, oficios industriales, asociaciones laborales y pragmatismo comercial. |
+| Lysendrina | Prestigio académico, debates formales, archivos, disciplina de laboratorio y rivalidad entre escuelas. |
+| Ereliana | Autonomía local, navegación fluvial, manejo de bosques, vínculos familiares extensos y tradición de exploradores. |
+| Solenaria | Hospitalidad reglada, peregrinación, órdenes religiosas, caravanas y fuerte cultura contractual. |
+| Kharumita | Comunidad de taller, memoria genealógica, ingeniería conservadora y responsabilidad colectiva sobre obras públicas. |
+| Libre de Nacariel | Cosmopolitismo portuario, seguros, navegación y lealtades contractuales más que dinásticas. |
+### Idiomas
+
 La lengua franca de comercio y diplomacia se conoce simplemente como Común de Concordia. Cada
 región conserva idiomas, dialectos y escrituras propias. Los documentos técnicos importantes suelen
 incluir terminología normalizada del Colegio de Ingenieros, mientras que los textos arcanos antiguos
 pueden exigir lenguas muertas o notación de los Fundadores.
-Clase y movilidad social
+### Clase y movilidad social
+
 El nacimiento todavía importa, sobre todo en Valdoria y Solenar, pero la industrialización ha abierto
 nuevas vías de poder: títulos profesionales, patentes, contratos, riqueza mercantil, expediciones y
 servicio público. Un maestro ingeniero o sanador puede negociar de igual a igual con nobles menores.
@@ -18951,7 +18953,7 @@ El Común de Concordia facilita el encuentro entre viajeros y comerciantes, pero
 - Una persona de ascendencia goblin nacida en Auraval que ha aprendido un oficio urbano y mantiene recuerdos familiares de tradiciones goblinoides. Su ascendencia no determina su posición política.
 - Una persona de ascendencia humana vinculada a un taller de Cobravia que viaja a Heliara por convicciones religiosas o razones profesionales. Su lugar de nacimiento no decide qué deidad venera.
 
-Estos ejemplos no incorporan personajes oficiales al canon. Muestran cómo las elecciones de la Parte I pueden convivir con las circunstancias de Edria. La pregunta más útil al presentar a una persona no es qué deben hacer todos los miembros de su pueblo, sino qué aprendió esa persona, qué desea y qué está dispuesta a defender.
+Estos ejemplos muestran cómo las elecciones de la Parte I pueden convivir con las circunstancias de Edria. La pregunta más útil al presentar a una persona no es qué deben hacer todos los miembros de su pueblo, sino qué aprendió esa persona, qué desea y qué está dispuesta a defender.
 
 ### Hogares compartidos y comunidades de llegada
 
@@ -18976,32 +18978,43 @@ La diversidad de ascendencias se manifiesta en cuestiones concretas de arquitect
 Para una aventura, un desalojo tras el cierre de un taller, una crecida que obliga a compartir refugios o una disputa por la reparación de una vivienda pueden revelar alianzas y rivalidades que no aparecen en los mapas políticos. Los personajes pueden intervenir como vecinos, mediadores, trabajadores o viajeros, sin que su ascendencia determine de antemano a quién deben apoyar.
 
 ## 10. Conflictos activos del presente
-La Guerra Fría del Cobre
+
+### La Guerra Fría del Cobre
+
 La Liga de Bronce y Valdoria compiten por controlar tarifas, patentes y rutas ferroviarias. Ninguna
 desea una guerra abierta, pero ambas financian espionaje industrial, compañías privadas y campañas
 diplomáticas. Un accidente en una estación fronteriza puede convertirse en crisis internacional.
-La Disputa del Espinazo
+
+### La Disputa del Espinazo
+
 Kharum ha encontrado complejos de los Fundadores debajo de minas activas. Lysendra exige acceso
 académico; empresas de la Liga ofrecen capital; Valdoria reclama derechos por antiguos tratados. Las
 Holdas sostienen que todo lo hallado bajo sus montañas pertenece a quienes asumen el riesgo de
 abrirlo.
-Las Fronteras Verdes
+
+### Las Fronteras Verdes
+
 Erelia debate hasta dónde industrializar sus bosques. Nuevas líneas ferroviarias prometen riqueza,
 pero atraviesan zonas ambientales estables y territorios vinculados a espíritus. Sabotajes, protestas,
 concesiones dudosas y desapariciones de equipos han vuelto la situación explosiva.
-El Problema de los Umbrales
+
+### El Problema de los Umbrales
+
 La Orden del Umbral Sereno informa de un aumento de pactos externos no autorizados y lugares
 donde la frontera entre planos parece debilitada. No está claro si se trata de un fenómeno natural, una
 consecuencia tardía de la Fractura o una campaña deliberada de alguna entidad.
-La Carrera de Nacre
+
+### La Carrera de Nacre
+
 Nuevas islas y ruinas emergen periódicamente en el archipiélago de Nacre. Estados, universidades,
 compañías y cultos envían expediciones. La desaparición de equipos en 598 C. no detuvo la carrera;
 solo aumentó el precio de los contratos y la presencia de mercenarios.
-La Cuestión de los Autómatas
+
+### La Cuestión de los Autómatas
+
 Un pequeño número de autómatas avanzados ha mostrado conductas que sus constructores no pueden
 explicar con facilidad. Los ingenieros hablan de patrones emergentes, algunos religiosos de posible
-alma y varios gobiernos de fraude o espionaje. No existe una respuesta canónica definitiva sobre
-conciencia artificial.
+alma y varios gobiernos de fraude o espionaje. La cuestión de la conciencia artificial sigue abierta.
 
 ### Conflictos para los personajes, no respuestas predeterminadas
 
@@ -19012,7 +19025,7 @@ En 612 C. los seis conflictos descritos siguen abiertos. Su importancia reside e
 | Guerra Fría del Cobre | Investigación de una pérdida industrial, disputa por una patente o transporte comprometido. | La responsabilidad por un incidente concreto y su posible escalada dependen de la campaña. |
 | Disputa del Espinazo | Hallazgos bajo minas activas, acceso académico, financiación y reclamaciones de soberanía. | La propiedad de cada hallazgo, su finalidad antigua y los detalles de los acuerdos no se resuelven por anticipado. |
 | Fronteras Verdes | Protección de recursos o continuidad de obras que afectan a comunidades y territorios vinculados con espíritus. | No todos los partidarios de la industria ni todos sus opositores tienen intereses idénticos. |
-| Problema de los Umbrales | Indicios de pactos no autorizados o fenómenos de una frontera planar debilitada. | No se ratifica una causa única ni que una entidad sea responsable de todos los episodios. |
+| Problema de los Umbrales | Indicios de pactos no autorizados o fenómenos de una frontera planar debilitada. | Se desconoce si existe una causa única o una entidad responsable de todos los episodios. |
 | Carrera de Nacre | Competencia por rutas, testimonios, hallazgos y recursos de una expedición. | Continúa sin determinarse qué sucedió exactamente en la Crisis de Nacre de 598 C. |
 | Cuestión de los Autómatas | Una conducta inesperada plantea problemas para constructores, propietarios y observadores. | No se establece si los autómatas avanzados poseen Alma o conciencia. |
 
@@ -19020,36 +19033,48 @@ En 612 C. los seis conflictos descritos siguen abiertos. Su importancia reside e
 
 Una amenaza comercial puede significar para un trabajador la pérdida de su sustento; una disputa por ruinas puede obligar a un grupo de mineros a suspender sus labores; una concesión ferroviaria puede dividir a vecinos por los beneficios y riesgos que cada uno anticipa. Presentar estas consecuencias permite comprender lo que está en juego sin convertir a toda una nación, especie o institución en antagonista.
 
-Cuando los personajes acepten un encargo, el Director de Juego puede presentar sus circunstancias mediante tres elementos: un hecho observable, una parte interesada y una incertidumbre significativa. Los testimonios posteriores permiten corroborar o cuestionar la primera explicación. Las consecuencias deberían depender de los actos de los personajes, la reacción de los actores implicados y la evolución de las circunstancias, no de un vencedor canónico fijado de antemano.
+Cuando los personajes acepten un encargo, el Director de Juego puede presentar sus circunstancias mediante tres elementos: un hecho observable, una parte interesada y una incertidumbre significativa. Los testimonios posteriores permiten corroborar o cuestionar la primera explicación. Las consecuencias deberían depender de los actos de los personajes, la reacción de los actores implicados y la evolución de las circunstancias, no de un vencedor fijado de antemano.
 
-**Situación ilustrativa:** en una explotación del Espinazo se interrumpen los trabajos al descubrir un complejo antiguo. Quienes sostienen el lugar quieren evitar una nueva pérdida de ingresos; los responsables de seguridad necesitan determinar si abrirlo es peligroso; una parte interesada en estudiarlo ofrece asistencia. Los personajes pueden recoger información, negociar condiciones o intervenir ante una amenaza inmediata. El desenlace no adjudica automáticamente todos los complejos a una potencia ni implica que el incidente haya ocurrido en la historia oficial.
+**Situación ilustrativa:** en una explotación del Espinazo se interrumpen los trabajos al descubrir un complejo antiguo. Quienes sostienen el lugar quieren evitar una nueva pérdida de ingresos; los responsables de seguridad necesitan determinar si abrirlo es peligroso; una parte interesada en estudiarlo ofrece asistencia. Los personajes pueden recoger información, negociar condiciones o intervenir ante una amenaza inmediata. El desenlace de este incidente no adjudica automáticamente todos los complejos a una potencia.
 
 Es posible combinar conflictos cuando las dependencias establecidas lo justifiquen: un hallazgo puede necesitar transporte, capital y expertos de varias regiones. Esa relación no demuestra la existencia de una conspiración común detrás de los seis problemas.
 
 ## 11. Fronteras, ruinas y regiones peligrosas
-El Espinazo del Mundo
+
+### El Espinazo del Mundo
+
 Cordillera central que divide Edria de norte a sur. Contiene minas, ciudades de Kharum, glaciares,
 pasos fortificados y una red de túneles cuya extensión real nadie conoce. En profundidad aparecen
 puertas selladas, cámaras gravitatorias y maquinaria de los Fundadores.
-Bosque de las Mil Voces
+
+### Bosque de las Mil Voces
+
 Gran bosque al nordeste de Erelia. Su nombre procede de fenómenos acústicos y mágicos que alteran la
 percepción de distancia. Es hogar de fauna extraordinaria, ruinas cubiertas de raíces y comunidades
 que siguen rutas invisibles para extranjeros. Los mapas cambian con demasiada frecuencia para ser
 completamente fiables.
-Mar de Nacre
+
+### Mar de Nacre
+
 Archipiélago occidental donde bancos de niebla, corrientes arcanas y islas emergentes dificultan la
 navegación. Los restos de estructuras antiguas aparecen bajo el agua y en acantilados recién formados.
 Es una de las regiones más lucrativas y letales para expediciones.
-Desierto de Vidrio
+
+### Desierto de Vidrio
+
 Al este de Solenar, una antigua región de dunas quedó parcialmente vitrificada por un evento mágico
 anterior a la Concordia. Las noches son extremadamente frías, la orientación es difícil y algunas zonas
 reflejan imágenes de lugares que no están presentes. Caravanas atraviesan corredores seguros
 marcados por santuarios.
-Cinturón Flotante de Vigilia
+
+### Cinturón Flotante de Vigilia
+
 Conjunto de islas suspendidas a distintas alturas al norte de Vigilia Alta. Algunas son estables y poseen
 pequeños asentamientos; otras cambian lentamente de posición. Los pilotos de dirigible estudian
 corrientes invisibles que pueden levantar o precipitar una nave.
-Las Ciudades Hundidas
+
+### Las Ciudades Hundidas
+
 Bajo varios lagos y estuarios se conocen restos urbanos anteriores a la Fractura. No todas pertenecen a
 la misma cultura. Algunas permanecen secas detrás de barreras inexplicables; otras solo son accesibles
 durante cambios de marea o fenómenos astronómicos.
@@ -19071,7 +19096,7 @@ Los territorios peligrosos de Tierra Mágica no son espacios vacíos. Pueden con
 
 Una carta puede mostrar un camino observado anteriormente sin garantizar que continúe transitable. El relato de un habitante puede describir una amenaza real sin precisar su causa. Un vestigio puede pertenecer a una cultura antigua todavía no identificada. El valor de esas pistas aumenta cuando se comparan y se distinguen las observaciones directas de las suposiciones.
 
-Los peligros ambientales, encuentros, suministros y desplazamientos se resuelven con los procedimientos correspondientes de la Parte I. Los rasgos regionales no establecen por sí solos modificadores, dificultades, frecuencias de encuentros ni inmunidades. No se deben improvisar distancias o ubicaciones como si fueran datos ratificados del mapa maestro.
+Los peligros ambientales, encuentros, suministros y desplazamientos se resuelven con los procedimientos correspondientes de la Parte I. Los rasgos regionales no establecen por sí solos modificadores, dificultades, frecuencias de encuentros ni inmunidades. Para establecer distancias y ubicaciones, consultá el mapa de Edria y distinguí los lugares conocidos de aquellos que aún no han sido cartografiados con precisión.
 
 **Situación ilustrativa:** una expedición alcanza una ruina del entorno de Nacre señalada en una carta anterior. Las condiciones de acceso difieren de las descritas en el documento; parte del grupo necesita permanecer en un punto seguro mientras otros consideran explorar. La aventura puede girar en torno a reconocer el entorno, decidir qué riesgos aceptar y recuperar información sin perder la retirada. No presupone quién construyó la ruina ni resuelve las causas de la Crisis de Nacre.
 
