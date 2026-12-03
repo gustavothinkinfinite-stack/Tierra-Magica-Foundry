@@ -15677,6 +15677,28 @@ Negociar, presentar documentación, buscar otra ruta o intentar cruzar sin autor
 
 Al preparar cualquier escena, conviene dejar claro qué información permite reconocer el peligro y qué circunstancias pueden cambiarlo. No todos los encuentros deben ser combates ni ofrecer un obstáculo acorde al poder del grupo. Las consecuencias de aceptar un riesgo, evitar una lucha o cambiar de objetivo forman parte del desarrollo de la aventura.
 
+### Recompensas y tesoros
+
+Una recompensa debe corresponder al objetivo, al acuerdo alcanzado y a los recursos de quienes la entregan. Antes de una misión remunerada, definí quién paga, cuánto ofrece, qué considera cumplimiento y qué gastos cubre. Una recompensa puede consistir en moneda, suministros, acceso a instalaciones, información o servicios concretos. No equivale automáticamente a PD, PR ni a una capacidad nueva.
+
+Para valorar un tesoro material, identificá los objetos mediante los perfiles y precios del capítulo 9. Distinguí el precio de referencia de una oferta efectiva de compra: el estado del objeto, su procedencia y la existencia de compradores importan. No presupongas que todo enemigo lleva su equipo completo en condiciones de venta ni que el grupo puede convertirlo inmediatamente en moneda.
+
+| Ejemplo de recompensa | Contenido | Condición |
+|---|---|---|
+| Escolta local | 1 o para el grupo | Entrega de la carga acordada |
+| Recuperación de herramientas | 5 p y una lanza del catálogo | Devolución de las herramientas a su propietario |
+| Auxilio a un puesto aislado | Alojamiento y suministros disponibles | Restablecimiento del acceso al puesto |
+
+Estos importes son ejemplos de contratos, no una escala universal por nivel. El Director puede acordar otros valores antes de la misión. Una solución negociada o una retirada que preserve el objetivo puede satisfacer el contrato tanto como una victoria en combate. La progresión se administra por separado conforme a las reglas de desarrollo del personaje.
+
+### Ajustar la oposición antes de jugar
+
+Compará los perfiles del capítulo 23 con las Defensas, Vida, Protección, recursos y opciones reales del grupo. Para estimar el peligro de un ataque ordinario, calculá primero qué suma de 2d10 necesita para alcanzar la Defensa y luego el daño tras Protección y Penetración. Considerá cuántos adversarios pueden actuar contra un mismo objetivo antes de que éste pueda responder. No conviertas esta comparación en un presupuesto obligatorio.
+
+Por ejemplo, un bandido con Ataque +4 necesita sumar 10 contra Defensa 14: sin modificadores ni Ventaja o Desventaja, lo consigue en 64 de 100 combinaciones equiprobables. Su espada corta de Daño 6 causa 4 puntos contra Protección 2, antes de otras mitigaciones. Dos bandidos capaces de atacar al mismo personaje presentan un riesgo distinto de uno solo. La comparación no incluye Reacciones, posición, resultados extraordinarios ni otras capacidades.
+
+Si la oposición parece excesiva, prepará rutas de retirada, objetivos alternativos o menos adversarios presentes desde el comienzo. No cambies en secreto las estadísticas de una criatura durante el combate para imponer un resultado. Una amenaza extrema puede seguir existiendo si los personajes tienen información suficiente para decidir cómo afrontarla.
+
 ### Mantener la coherencia durante una campaña
 
 Registrá las consecuencias que importan después de cada escena: estado de los personajes y sus recursos, cambios en los objetivos, tiempo transcurrido, relaciones afectadas e información efectivamente obtenida. No conviertas ese registro en un nuevo sistema de puntos.
