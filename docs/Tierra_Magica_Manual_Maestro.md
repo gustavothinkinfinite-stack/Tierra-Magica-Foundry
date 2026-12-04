@@ -20083,6 +20083,10 @@ Este apéndice es una **herramienta de consulta** derivada de las reglas de este
 | Caídas | Caída ordinaria: 1 espacio o menos normalmente **0**; desde 2 espacios, **2×(espacios efectivos−1)** antes de mitigaciones especiales. |
 | Recuperación | **Respiro ~10 min** no recupera Vida/Maná automáticamente; **Descanso ~1 h** recupera VIG+2 Vida y VOL+1 Maná (cada componente una vez antes del siguiente Descanso Completo); **Descanso Completo ~8 h**: recuperación ordinaria de Vida según lesiones, Maná al máximo y Fatiga normalmente Fresco. |
 | Equipo | **10 c = 1 p; 10 p = 1 o**. Precio, Disponibilidad y permiso de acceso son cosas distintas; PEI no es moneda. |
+| Ataque | Declarar objetivo, arma y opciones; comprobar alcance y requisitos; abrir ventana de Reacción defensiva; tirar contra la Defensa aplicable. Igualarla basta. (§8) |
+| Daño | Protección efectiva = max(0, Protección − Penetración). Daño tras Protección = max(0, daño bruto − Protección efectiva). Si hay Inmunidad al tipo, daño final 0; si no, max(0, daño tras Protección + Vulnerabilidad − Resistencia). (§8–9) |
+| Daño Grave | El umbral 5 + VIG indica evaluar una lesión, no imponerla automáticamente. Aplicar las excepciones del Modo No letal y las reglas de Trauma. (§10) |
+| Reacción | Normalmente una entre inicios de turnos propios; requiere disparador válido. No se renueva por el mero cambio de ronda. (§8) |
 
 ## Índice de aclaraciones normativas B5
 
