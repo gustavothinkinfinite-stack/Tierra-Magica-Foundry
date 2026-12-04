@@ -182,6 +182,12 @@
       "sha256": "e9e342f675bdf7d0cc1719775eceed8f727afb48822642f0211f01b3f3cb3f09",
       "prior_use": "v09",
       "registry_category": "retrato"
+    },
+    "welcome_landscape": {
+      "path": "assets/editorial/general/bienvenida_puente.png",
+      "source": "repository",
+      "sha256": "fd9c0b648beabff66c4ed871998e7ef9d1a51d3ed37b967f97ea869f5d873029",
+      "usage": "Viñeta de bienvenida; PNG a resolución nativa, sin reescalar la fuente."
     }
   },
   "map": {

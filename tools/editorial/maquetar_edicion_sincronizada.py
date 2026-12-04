@@ -20,12 +20,14 @@ import fitz
 
 p=argparse.ArgumentParser(description=__doc__)
 for n in ['master','assets','manifest','map','output']: p.add_argument('--'+n, required=True, type=Path)
+p.add_argument('--editorial-root', type=Path, default=Path(__file__).resolve().parents[2],
+               help='Raíz del repositorio con los nuevos activos editoriales.')
 a=p.parse_args()
 manifest=json.loads(a.manifest.read_text())
 def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 assets={}
 for k,v in manifest['assets'].items():
-    path=a.assets/v['path']
+    path=(a.editorial_root if v.get('source')=='repository' else a.assets)/v['path']
     if digest(path)!=v['sha256']: raise ValueError('Hash de arte no coincide: '+k)
     assets[k]=path
 assert digest(a.map)==manifest['map']['sha256'], 'Mapa distinto del canónico'
@@ -154,10 +156,27 @@ def plain_par(p):
 def add_region(kind,txt,rect,**more):
     regions.append({'kind':kind,'page':page,'text':txt,'rect':list(rect),**more})
 
+def general_header():
+    # Vector cartouche derived from the general TM astrolabe motif.
+    x=W/2; cy=H-42
+    C.saveState()
+    C.setStrokeColor(GOLD);C.setLineWidth(.55)
+    C.line(64,cy,x-48,cy);C.line(x+48,cy,W-64,cy)
+    C.setLineWidth(.32)
+    C.line(117,cy-3,x-55,cy-3);C.line(x+55,cy-3,W-117,cy-3)
+    for side in (-1,1):
+        star(x+side*43,cy,3.5)
+        flour(x+side*15,cy,.35,side,GOLD)
+    C.setFillColor(BLUE);C.setStrokeColor(GOLD);C.setLineWidth(.8)
+    C.circle(x,cy,14,stroke=1,fill=1)
+    compass(x,cy,10.5,LIGHT)
+    star(x,cy,2.3,LIGHT)
+    C.restoreState()
+
 def background(num):
     C.drawImage(paper,0,0,W,H);refined_frame(num)
     if num==1 and section==WELCOME:
-        divider(LEFT,H-44,WIDTH)
+        general_header()
     else:
         running(section[:94])
 def finish():
@@ -177,24 +196,41 @@ def draw_par(p,x,yy,w):
     p.drawOn(C,x,yy-h)
     if C._filename==str(raw):add_region('paragraph',plain_par(p),(x,H-yy,x+w,H-(yy-h)),source_id=p._tm_id)
     return yy-h-p.style.spaceAfter
-def draw_wide(p,keep=0):
+def draw_wide(p,keep=0,center_page=False):
     global y,page_content
     _,h=p.wrap(WIDTH,10000)
     ensure(h+p.style.spaceAfter+keep)
-    y=draw_par(p,LEFT,y,WIDTH);page_content+=1
+    y=draw_par(p,(W-WIDTH)/2 if center_page else LEFT,y,WIDTH);page_content+=1
 def welcome_paragraph(inl):
     # One reading column on the welcome page; the regular book grid is unchanged.
     global y,page_content
     lead=inl and inl[0]['t']=='Strong'
-    st=style('BienvenidaRuta' if lead else 'Bienvenida',12.7,20,spaceAfter=16)
+    st=style('BienvenidaRuta' if lead else 'Bienvenida',11,16.5,spaceAfter=12)
     p=paragraph(inl,st)
     inset=33
     width=WIDTH-2*inset
     _,h=p.wrap(width,10000)
     if y-h-st.spaceAfter<BOTTOM or page!=1:
         raise RuntimeError('La bienvenida debe caber en el folio 1')
-    y=draw_par(p,LEFT+inset,y,width)
+    y=draw_par(p,(W-width)/2,y,width)
     page_content+=1
+def welcome_landscape():
+    global y,page_content
+    key='welcome_landscape'; source=assets[key]
+    with Image.open(source) as im: iw,ih=im.size
+    width=min(472,iw*72/300)
+    height=width*ih/iw
+    if page!=1 or y-height-16<BOTTOM:
+        raise RuntimeError('La viñeta debe caber junto al título de bienvenida')
+    # The supplied alpha fades into the real page texture; never frame this art.
+    C.drawImage(str(encoded_art(key)),(W-width)/2,y-height,width,height,mask='auto')
+    x=(W-width)/2
+    pictures.append({'asset':key,'body_page':page,'pixel_dimensions':[iw,ih],
+        'display_pt':[round(width,2),round(height,2)],'effective_ppi':round(72*iw/width,1),
+        'rect':[round(x,2),round(H-y,2),round(x+width,2),round(H-y+height,2)]})
+    y-=height+17
+    page_content+=1
+
 def art_size(key,maxwidth,maxheight):
     path=a.map if key=='map' else assets[key]
     with Image.open(path) as im:iw,ih=im.size
@@ -396,13 +432,16 @@ for b in blocks:
                     if not (section.startswith('PARTE I —') and page_content==1):finish()
                 section=label
                 if label.startswith('PARTE II'):part='II'
-                pp=paragraph(inl,heads[lvl])
+                is_welcome=lvl==1 and label==WELCOME
+                heading_style=style('Título de bienvenida',25,32,fontName='Display',
+                                    textColor=BLUE,spaceAfter=9,alignment=1) if is_welcome else heads[lvl]
+                pp=paragraph(inl,heading_style)
                 ensure(pp.wrap(WIDTH,10000)[1]+pp.style.spaceAfter+25)
                 if lvl==2 and re.match(r'^\d+\.',label):
                     chapter_folios[(part,int(label.split('.')[0]))]=page
                 toc.append((lvl,label,page))
-                draw_wide(pp,25)
-                if lvl==1 and label==WELCOME:y-=14
+                draw_wide(pp,25,center_page=is_welcome)
+                if is_welcome:welcome_landscape()
                 if lvl==1 and label.startswith('PARTE II'):art('map',390)
                 if lvl==2:
                     for i,name in enumerate(deities,26):
