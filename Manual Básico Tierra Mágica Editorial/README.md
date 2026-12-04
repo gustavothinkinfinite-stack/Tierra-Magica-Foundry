@@ -15,4 +15,8 @@ Carpeta de producción del Manual Básico ilustrado. El texto canónico sigue en
 
 ## Punto de partida
 
-La [Hoja 001 · Bienvenida](Hoja%20001/) está aprobada y archivada: fuente editable y PDF de imprenta a 300 ppp. La autorización de tirada queda sujeta a la prueba física. La siguiente hoja para revisar es la 002.
+La [Hoja 001 · Bienvenida](Hoja%20001/) está aprobada y archivada: fuente editable y PDF de imprenta a 300 ppp. La autorización de tirada queda sujeta a la prueba física. La [Hoja 002 · Qué es Tierra Mágica](Hoja%20002/) está aprobada y archivada. La siguiente hoja para revisar es la 003.
+
+## Marco oficial
+
+Las hojas generales reutilizan el marco vectorial de la Hoja 001 sin alterar sus trazados: solo cambia el número de folio. Las variantes para el panteón se evalúan por separado.
