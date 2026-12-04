@@ -4,7 +4,7 @@ Carpeta de producción del Manual Básico ilustrado. El texto canónico sigue en
 
 ## Flujo acordado
 
-1. Trabajar únicamente la hoja en curso. Mostrar el resultado en el enlace único de revisión compartido en privado, actualizando la misma revisión y sin crear un PDF de descarga por cada ajuste.
+1. Trabajar en la hoja o el par de hojas en curso. Las aprobaciones se pueden dar por separado y cada hoja se archiva por separado. Mostrar el resultado en el enlace único de revisión compartido en privado, actualizando la misma revisión y sin crear un PDF de descarga por cada ajuste.
 2. Recoger las correcciones del responsable editorial, aplicarlas y volver a mostrar la hoja en el mismo enlace. No pasar a la siguiente ni archivar esta hoja como definitiva sin su aprobación explícita.
 3. Con la aprobación, comprobar el archivo editable y el PDF contra la ficha técnica. Entregar un solo ZIP de la hoja con ambos: el SVG editable para Illustrator y el PDF/X-4 de salida. La aprobación visual no sustituye el control técnico ni la prueba física; una limitación pendiente se informa y no se etiqueta ese PDF como final de imprenta.
 4. Guardar en esta carpeta las fuentes y la salida aprobada, no los borradores ni copias del ZIP. Usar nombres consecutivos con tres cifras, para conservar el orden a lo largo de todo el libro. Ejemplo:
@@ -15,7 +15,7 @@ Carpeta de producción del Manual Básico ilustrado. El texto canónico sigue en
 
 ## Punto de partida
 
-La [Hoja 001 · Bienvenida](Hoja%20001/) está aprobada y archivada: fuente editable y PDF de imprenta a 300 ppp. La autorización de tirada queda sujeta a la prueba física. La [Hoja 002 · Qué es Tierra Mágica](Hoja%20002/) está aprobada y archivada. La [Hoja 003 · Principios del juego](Hoja%20003/) está aprobada y archivada. La [Hoja 004 · Regla fundamental](Hoja%20004/) está aprobada y archivada. La [Hoja 005 · Hazañas y Pifias](Hoja%20005/) está aprobada y archivada. La siguiente hoja para revisar es la 006.
+La [Hoja 001 · Bienvenida](Hoja%20001/) está aprobada y archivada: fuente editable y PDF de imprenta a 300 ppp. La autorización de tirada queda sujeta a la prueba física. La [Hoja 002 · Qué es Tierra Mágica](Hoja%20002/) está aprobada y archivada. La [Hoja 003 · Principios del juego](Hoja%20003/) está aprobada y archivada. La [Hoja 004 · Regla fundamental](Hoja%20004/) está aprobada y archivada. La [Hoja 005 · Hazañas y Pifias](Hoja%20005/) está aprobada y archivada. La [Hoja 006 · De la regla a la mesa](Hoja%20006/) está aprobada y archivada. Las siguientes para revisar son la 007 y la 008.
 
 ## Marco oficial
 
