@@ -1,0 +1,137 @@
+{
+  "source_sha256": "e849fac05de7db9612902fc162d544414a1321c1e13d2134c307a2d9445a0816",
+  "pdf_sha256": "0fdaadbcd6f891e852350f708e9d12bf449cdef38fc7016a7589f401b0070788",
+  "pages": 552,
+  "front_pages": 3,
+  "body_pages": 549,
+  "tables": 321,
+  "data_rows": 1966,
+  "cells": 6992,
+  "main_chapters": 52,
+  "illustrations": [
+    {
+      "asset": "Humanos",
+      "body_page": 12
+    },
+    {
+      "asset": "Enanos",
+      "body_page": 17
+    },
+    {
+      "asset": "Enanos:placa",
+      "body_page": 18
+    },
+    {
+      "asset": "Élficos",
+      "body_page": 23
+    },
+    {
+      "asset": "Orcos",
+      "body_page": 29
+    },
+    {
+      "asset": "Goblinoides",
+      "body_page": 35
+    },
+    {
+      "asset": "Goblinoides:placa",
+      "body_page": 36
+    },
+    {
+      "asset": "Terios / Anihombres",
+      "body_page": 42
+    },
+    {
+      "asset": "Feéricos",
+      "body_page": 48
+    },
+    {
+      "asset": "Feéricos:placa",
+      "body_page": 49
+    },
+    {
+      "asset": "Ankar",
+      "body_page": 56
+    },
+    {
+      "asset": "Cristálidos",
+      "body_page": 63
+    },
+    {
+      "asset": "Verdantes",
+      "body_page": 70
+    },
+    {
+      "asset": "Micelios",
+      "body_page": 78
+    },
+    {
+      "asset": "Coralios",
+      "body_page": 86
+    },
+    {
+      "asset": "Coralios:placa",
+      "body_page": 87
+    },
+    {
+      "asset": "Eïra",
+      "body_page": 426
+    },
+    {
+      "asset": "Khorun",
+      "body_page": 430
+    },
+    {
+      "asset": "Varkor",
+      "body_page": 434
+    },
+    {
+      "asset": "Aster",
+      "body_page": 439
+    },
+    {
+      "asset": "Ilyr",
+      "body_page": 443
+    },
+    {
+      "asset": "Nereth",
+      "body_page": 448
+    },
+    {
+      "asset": "Vaelun",
+      "body_page": 453
+    },
+    {
+      "asset": "Aurea",
+      "body_page": 458
+    },
+    {
+      "asset": "Nemor",
+      "body_page": 463
+    },
+    {
+      "asset": "Oria",
+      "body_page": 468
+    },
+    {
+      "asset": "Vael",
+      "body_page": 473
+    },
+    {
+      "asset": "Selene",
+      "body_page": 478
+    },
+    {
+      "asset": "map",
+      "body_page": 486
+    }
+  ],
+  "outline_entries": 61,
+  "expected_words": 226700,
+  "missing_word_occurrences": 0,
+  "missing_words": [],
+  "replacement_characters": 0,
+  "out_of_page_spans": [],
+  "out_of_page_span_count": 0,
+  "pdf_bytes": 159183193
+}

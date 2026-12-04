@@ -1,0 +1,137 @@
+{
+  "source_package": {
+    "name": "Tierra_Magica_Fuentes_Editorial_v063.zip",
+    "sha256": "7c8604762a03bd4f2fef47fe91e5a0a64a4424bb4eeafd3d3841088d2417855a",
+    "library_file_id": "libfile_90a7d683c2a881918ef9e8c095e6a9bd"
+  },
+  "assets": {
+    "cover": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tierra_mágica_ciudad_de_los_cielos.png",
+      "sha256": "defb77be1180e55d4194a9046a38506ab8b35d9ee4b326c7f0e1c9c0916cfe27"
+    },
+    "paper": {
+      "path": "Enanos_Fuentes_v19/paper.jpg",
+      "sha256": "241ced894bffe2280ea7f1451e9d987e42f0bd294d9a7cf04c1a1ed94751a212"
+    },
+    "style": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/build.py",
+      "sha256": "00cedc88571b3fa6c05bf4d906c50433a55d6ceb18e8866f8fd976a22ac1189a"
+    },
+    "Eïra": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/Eïra, la Madre de la Primera Semilla.png",
+      "sha256": "5a270d2f89bc76500d3285eb12a2d26119b0af6b4e31e9dd1f1c435da5fab5a3"
+    },
+    "Khorun": {
+      "path": "v37/khorun_apertura.jpg",
+      "sha256": "6e55071c3182633c83a746513c88a68142a2ff2856ec7dbead3e425b514cbcd5"
+    },
+    "Varkor": {
+      "path": "v38/varkor_original.png",
+      "sha256": "118d3bed933f904e4e944844193b4158f43995768cee5714768b6794f349f254"
+    },
+    "Aster": {
+      "path": "v39/aster_original.png",
+      "sha256": "36f3681900b0a006a838ab093c35711be6199ad9cac4f10eb9b72fc61ce46a79"
+    },
+    "Ilyr": {
+      "path": "v40/ilyr_original.png",
+      "sha256": "9dfb877f6370bb4083ad101906f80a0e35a8e32df4295a618b44d9d94d3cae53"
+    },
+    "Nereth": {
+      "path": "v41/nereth_original.png",
+      "sha256": "9888e3c6e47dd79e4dedaeeaf7105d15e95e76a43bf5a183b5e9ef95c07e84be"
+    },
+    "Vaelun": {
+      "path": "v42/vaelun_original.png",
+      "sha256": "18e9560cd142e6caad87ad4b7fd04f4e893b04f220df405947cd48018a619c17"
+    },
+    "Aurea": {
+      "path": "v43/aurea_original.png",
+      "sha256": "67dd0ad0fbcf9bbf7d3830e7b07854d0d9ad24225ffeff945ac9b95954da6fb8"
+    },
+    "Nemor": {
+      "path": "v44/nemor_original.png",
+      "sha256": "a2065bbf7a1a46af227900abad5eee04e679a964c3f78f9ae397a7da18283360"
+    },
+    "Oria": {
+      "path": "v45/oria_original.png",
+      "sha256": "2d3913ec469a7abbc9bea12d391e75934275fd45c64d72cfec52f7be51e5e85a"
+    },
+    "Vael": {
+      "path": "v46/vael_original.png",
+      "sha256": "a8b570b31704b9db3e671c11cef20ec4d3f83521de5aa7cd9572405b4e3b30fa"
+    },
+    "Selene": {
+      "path": "v47/selene_original.png",
+      "sha256": "b5c9ec3d47fd98250c8efe0172e7cde5e1f3cd4d1f40193b42e709d8dafa6693"
+    },
+    "Humanos": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/humanos-apertura-v01.png",
+      "sha256": "8eeeab75b27b02437db727cf3b8f0dde816c05efa95127750591e73e499d8d1e"
+    },
+    "Enanos": {
+      "path": "Enanos_Fuentes_v19/enanos-apertura-v01.png",
+      "sha256": "b81733030627d356fb08f9b7b79819e8d1672bab1cc694b89641f310376444dc"
+    },
+    "Élficos": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/elficos-apertura-v01.png",
+      "sha256": "c51f68a712f63e8990c48659c22af85b67e6570e9e983b2bb1ae145eb1372fd4"
+    },
+    "Orcos": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/orcos-apertura-v01.png",
+      "sha256": "da9f7c7523b89913d07e44b411e03d3d5c5812f8067dad815fadb69715f73452"
+    },
+    "Goblinoides": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/goblinoides-apertura-v01.png",
+      "sha256": "2a928d03f59b37cc3bb0b6c4484a7a093b3d9f356487e66d50fa120158f35159"
+    },
+    "Terios / Anihombres": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/terios-apertura-v01.png",
+      "sha256": "aca087bcf0f3a3bb9e6ef9f0a93461a12eec3656687805343391bbae2c5cdbfb"
+    },
+    "Feéricos": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/feericos-apertura-v01.png",
+      "sha256": "48f6fa2f95e2f6da3fa3e9915f2799c9c1fdb25e5488d47549a6fd7999ac4125"
+    },
+    "Ankar": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/ankar-apertura-v01.png",
+      "sha256": "293f68e9c3b392bb71dda409001e09ac0545c43ce9d03723175066bd305fdeaa"
+    },
+    "Cristálidos": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/cristalidos-apertura-v01.png",
+      "sha256": "1f5918d2257a7c1a9f49a5405c62188b1f6619ef9ad751e42e682be01c3305eb"
+    },
+    "Verdantes": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/verdantes-apertura-v01.png",
+      "sha256": "3aea5123a13a9287169ea62eb385946df7cd179adb58ab76dfbe681036aa9faf"
+    },
+    "Micelios": {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/micelios-apertura-v01.png",
+      "sha256": "b7e4209b8d3c4cbff9962e0d9f3ffcdebc57fc32134feab0f8cfef0897ce5ff8"
+    },
+    "Coralios": {
+      "path": "Coralios_Fuentes_v17/coralios-apertura-v01.png",
+      "sha256": "47c9f2c2948407710f58851fcb3f98a1f2097bb98e4777e203b904d561dd2999"
+    },
+    "Enanos:placa": {
+      "path": "Enanos_Fuentes_v19/plate.png",
+      "sha256": "860f59746e502bdcd24eabecd242aa051e58388673cdda4a2f5522db654e0b77"
+    },
+    "Coralios:placa": {
+      "path": "Coralios_Fuentes_v17/plate.png",
+      "sha256": "c0841ca027d6b5d895e89af173e3d7b678d435c97269bbf6de701d825ab006bf"
+    },
+    "Goblinoides:placa": {
+      "path": "Goblinoides_Fuentes_v10/goblinoides-anatomia-v01.png",
+      "sha256": "c2b99a043edd9d1337f4a797336e9ab1f11f3d01c7ee232ff668b5e738dc733d"
+    },
+    "Feéricos:placa": {
+      "path": "Feericos_Fuentes_v12/feericos-anatomia-v01.png",
+      "sha256": "25ee154298c49c1a9e745f8961ccac7f6b0a30ecf379b8d93db6b348c943152e"
+    }
+  },
+  "map": {
+    "sha256": "e1d27cae1979c44c8cd6d11ac77e37056f522658d8967816f543ed867d57a34a",
+    "git_blob": "0ace3abf"
+  }
+}
