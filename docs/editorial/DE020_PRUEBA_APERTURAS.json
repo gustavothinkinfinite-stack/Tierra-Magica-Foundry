@@ -1,0 +1,287 @@
+{
+  "prueba": {
+    "source_sha256": "e849fac05de7db9612902fc162d544414a1321c1e13d2134c307a2d9445a0816",
+    "pdf_sha256": "af73a1e14d56a043ab9f5a1e211b4f565f2955d8a822b83953ca421e22074fae",
+    "pages": 552,
+    "front_pages": 3,
+    "body_pages": 549,
+    "tables": 321,
+    "data_rows": 1966,
+    "cells": 6992,
+    "main_chapters": 52,
+    "illustrations": [
+      {
+        "asset": "Humanos",
+        "body_page": 12
+      },
+      {
+        "asset": "Enanos",
+        "body_page": 17
+      },
+      {
+        "asset": "Enanos:placa",
+        "body_page": 18
+      },
+      {
+        "asset": "Élficos",
+        "body_page": 23
+      },
+      {
+        "asset": "Orcos",
+        "body_page": 29
+      },
+      {
+        "asset": "Goblinoides",
+        "body_page": 35
+      },
+      {
+        "asset": "Goblinoides:placa",
+        "body_page": 36
+      },
+      {
+        "asset": "Terios / Anihombres",
+        "body_page": 42
+      },
+      {
+        "asset": "Feéricos",
+        "body_page": 48
+      },
+      {
+        "asset": "Feéricos:placa",
+        "body_page": 49
+      },
+      {
+        "asset": "Ankar",
+        "body_page": 56
+      },
+      {
+        "asset": "Cristálidos",
+        "body_page": 63
+      },
+      {
+        "asset": "Verdantes",
+        "body_page": 70
+      },
+      {
+        "asset": "Micelios",
+        "body_page": 78
+      },
+      {
+        "asset": "Coralios",
+        "body_page": 86
+      },
+      {
+        "asset": "Coralios:placa",
+        "body_page": 87
+      },
+      {
+        "asset": "Eïra",
+        "body_page": 426
+      },
+      {
+        "asset": "Khorun",
+        "body_page": 430
+      },
+      {
+        "asset": "Varkor",
+        "body_page": 434
+      },
+      {
+        "asset": "Aster",
+        "body_page": 439
+      },
+      {
+        "asset": "Ilyr",
+        "body_page": 443
+      },
+      {
+        "asset": "Nereth",
+        "body_page": 448
+      },
+      {
+        "asset": "Vaelun",
+        "body_page": 453
+      },
+      {
+        "asset": "Aurea",
+        "body_page": 458
+      },
+      {
+        "asset": "Nemor",
+        "body_page": 463
+      },
+      {
+        "asset": "Oria",
+        "body_page": 468
+      },
+      {
+        "asset": "Vael",
+        "body_page": 473
+      },
+      {
+        "asset": "Selene",
+        "body_page": 478
+      },
+      {
+        "asset": "map",
+        "body_page": 486
+      }
+    ],
+    "race_openings": [
+      {
+        "ascendencia": "Humanos",
+        "heading_body_page": 12,
+        "art_body_page": 12
+      },
+      {
+        "ascendencia": "Enanos",
+        "heading_body_page": 17,
+        "art_body_page": 17
+      },
+      {
+        "ascendencia": "Élficos",
+        "heading_body_page": 23,
+        "art_body_page": 23
+      },
+      {
+        "ascendencia": "Orcos",
+        "heading_body_page": 29,
+        "art_body_page": 29
+      },
+      {
+        "ascendencia": "Goblinoides",
+        "heading_body_page": 35,
+        "art_body_page": 35
+      },
+      {
+        "ascendencia": "Terios / Anihombres",
+        "heading_body_page": 42,
+        "art_body_page": 42
+      },
+      {
+        "ascendencia": "Feéricos",
+        "heading_body_page": 48,
+        "art_body_page": 48
+      },
+      {
+        "ascendencia": "Ankar",
+        "heading_body_page": 56,
+        "art_body_page": 56
+      },
+      {
+        "ascendencia": "Cristálidos",
+        "heading_body_page": 63,
+        "art_body_page": 63
+      },
+      {
+        "ascendencia": "Verdantes",
+        "heading_body_page": 70,
+        "art_body_page": 70
+      },
+      {
+        "ascendencia": "Micelios",
+        "heading_body_page": 78,
+        "art_body_page": 78
+      },
+      {
+        "ascendencia": "Coralios",
+        "heading_body_page": 86,
+        "art_body_page": 86
+      }
+    ],
+    "outline_entries": 61,
+    "expected_words": 226700,
+    "missing_word_occurrences": 0,
+    "missing_words": [],
+    "replacement_characters": 0,
+    "out_of_page_spans": [],
+    "out_of_page_span_count": 0,
+    "pdf_bytes": 159183420
+  },
+  "comparacion_pdf": [
+    {
+      "ascendencia": "Humanos",
+      "titulo_antes_pagina_pdf": 14,
+      "imagen_antes_pagina_pdf": 15,
+      "titulo_e_imagen_despues_pagina_pdf": 15,
+      "folio_despues": 12
+    },
+    {
+      "ascendencia": "Enanos",
+      "titulo_antes_pagina_pdf": 19,
+      "imagen_antes_pagina_pdf": 20,
+      "titulo_e_imagen_despues_pagina_pdf": 20,
+      "folio_despues": 17
+    },
+    {
+      "ascendencia": "Élficos",
+      "titulo_antes_pagina_pdf": 26,
+      "imagen_antes_pagina_pdf": 26,
+      "titulo_e_imagen_despues_pagina_pdf": 26,
+      "folio_despues": 23
+    },
+    {
+      "ascendencia": "Orcos",
+      "titulo_antes_pagina_pdf": 31,
+      "imagen_antes_pagina_pdf": 32,
+      "titulo_e_imagen_despues_pagina_pdf": 32,
+      "folio_despues": 29
+    },
+    {
+      "ascendencia": "Goblinoides",
+      "titulo_antes_pagina_pdf": 38,
+      "imagen_antes_pagina_pdf": 38,
+      "titulo_e_imagen_despues_pagina_pdf": 38,
+      "folio_despues": 35
+    },
+    {
+      "ascendencia": "Terios / Anihombres",
+      "titulo_antes_pagina_pdf": 45,
+      "imagen_antes_pagina_pdf": 45,
+      "titulo_e_imagen_despues_pagina_pdf": 45,
+      "folio_despues": 42
+    },
+    {
+      "ascendencia": "Feéricos",
+      "titulo_antes_pagina_pdf": 51,
+      "imagen_antes_pagina_pdf": 51,
+      "titulo_e_imagen_despues_pagina_pdf": 51,
+      "folio_despues": 48
+    },
+    {
+      "ascendencia": "Ankar",
+      "titulo_antes_pagina_pdf": 59,
+      "imagen_antes_pagina_pdf": 59,
+      "titulo_e_imagen_despues_pagina_pdf": 59,
+      "folio_despues": 56
+    },
+    {
+      "ascendencia": "Cristálidos",
+      "titulo_antes_pagina_pdf": 65,
+      "imagen_antes_pagina_pdf": 66,
+      "titulo_e_imagen_despues_pagina_pdf": 66,
+      "folio_despues": 63
+    },
+    {
+      "ascendencia": "Verdantes",
+      "titulo_antes_pagina_pdf": 72,
+      "imagen_antes_pagina_pdf": 73,
+      "titulo_e_imagen_despues_pagina_pdf": 73,
+      "folio_despues": 70
+    },
+    {
+      "ascendencia": "Micelios",
+      "titulo_antes_pagina_pdf": 80,
+      "imagen_antes_pagina_pdf": 81,
+      "titulo_e_imagen_despues_pagina_pdf": 81,
+      "folio_despues": 78
+    },
+    {
+      "ascendencia": "Coralios",
+      "titulo_antes_pagina_pdf": 88,
+      "imagen_antes_pagina_pdf": 89,
+      "titulo_e_imagen_despues_pagina_pdf": 89,
+      "folio_despues": 86
+    }
+  ]
+}

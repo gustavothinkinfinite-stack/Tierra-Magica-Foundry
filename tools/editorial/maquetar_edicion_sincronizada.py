@@ -103,7 +103,7 @@ work=Path(tmp.name); raw=work/'body.pdf'
 C=canvas.Canvas(str(raw),pagesize=(W,H),pageCompression=1)
 C.setTitle('Tierra Mágica — Manual básico'); C.setAuthor('Tierra Mágica')
 paper=ImageReader(str(assets['paper']))
-page=0; y=TOP; started=False; section='Manual básico'; toc=[]; pictures=[]; page_content=0
+page=0; y=TOP; started=False; section='Manual básico'; toc=[]; pictures=[]; race_openings=[]; page_content=0
 def background(num):
     C.drawImage(paper,0,0,W,H);refined_frame(num);running(section[:94])
 def finish():
@@ -126,15 +126,34 @@ def draw_wide(p,keep=0):
     _,h=p.wrap(WIDTH,10000)
     ensure(h+p.style.spaceAfter+keep)
     y=draw_par(p,LEFT,y,WIDTH);page_content+=1
-def art(key,maxheight=340):
-    global y,page_content
+def art_geometry(key,maxheight):
     path=a.map if key=='map' else assets[key]
     with Image.open(path) as im: iw,ih=im.size
-    scale=min(WIDTH/iw,maxheight/ih);ww,hh=iw*scale,ih*scale
+    scale=min(WIDTH/iw,maxheight/ih)
+    return path,iw*scale,ih*scale
+def art(key,maxheight=340,geometry=None):
+    global y,page_content
+    path,ww,hh=geometry if geometry is not None else art_geometry(key,maxheight)
     ensure(hh+14); x=LEFT+(WIDTH-ww)/2
     C.drawImage(str(path),x,y-hh,ww,hh,mask='auto')
     C.setStrokeColor(GOLD);C.setLineWidth(.65);C.rect(x,y-hh,ww,hh,stroke=1,fill=0)
     pictures.append({'asset':key,'body_page':page});y-=hh+12;page_content+=1
+def race_opening(label,inl,lvl):
+    heading=paragraph(inl,heads[min(lvl,6)])
+    _,heading_height=heading.wrap(WIDTH,10000)
+    geometry=art_geometry(label,390)
+    # Reserve the exact space needed by both blocks before either is drawn.
+    reserved=heading_height+heading.style.spaceAfter+geometry[2]+14
+    if reserved>TOP-BOTTOM:
+        raise RuntimeError('La apertura no cabe en una página: '+label)
+    ensure(reserved)
+    heading_page=page
+    draw_wide(heading)
+    art(label,390,geometry=geometry)
+    if page!=heading_page:
+        raise RuntimeError('La apertura se separó de su ilustración: '+label)
+    race_openings.append({'ascendencia':label,'heading_body_page':heading_page,'art_body_page':page})
+    if label+':placa' in assets:art(label+':placa',300)
 def column_flow(items):
     global y,page_content
     items=list(items)
@@ -259,14 +278,15 @@ for b in blocks:
                     for i,name in enumerate(deities,26):
                         if label.startswith(f'{i}. {name}'):art(name,515);break
             else:
-                ensure(160);draw_wide(paragraph(inl,heads[min(lvl,6)]),125);art(label,390)
-                if label+':placa' in assets:art(label+':placa',300)
+                race_opening(label,inl,lvl)
         else:pending+=list(flow([b]))
     elif t=='Table':flush();table_flow(c)
     elif t=='HorizontalRule':
         flush();ensure(20);divider(LEFT,y-8,WIDTH);y-=20
     else:pending+=list(flow([b]))
 flush();finish();C.save()
+if Counter(op['ascendencia'] for op in race_openings)!=Counter(racekeys):
+    raise RuntimeError('Faltan aperturas de ascendencias o hay duplicadas')
 assert tablecount==sum(1 for b in blocks if b['t']=='Table')
 # Generate cover and actual index separately. Body pages have their own printed folio,
 # front matter is unnumbered. PDF bookmarks include all chapter and part destinations.
@@ -315,6 +335,6 @@ for pi,pg in enumerate(result):
                 x0,y0,x1,y1=span['bbox']
                 if x0<0 or y0<0 or x1>W+.5 or y1>H+.5:outbounds.append([pi+1,span['text'][:80],[x0,y0,x1,y1]])
 missing=expected_tokens-actual_tokens
-report={'source_sha256':digest(a.master),'pdf_sha256':digest(a.output),'pages':len(result),'front_pages':front_pages,'body_pages':len(bodydoc),'tables':tablecount,'data_rows':datarows,'cells':cells,'main_chapters':sum(1 for lvl,lbl,d in toc if lvl==2 and re.match(r'^\d+\.',lbl)),'illustrations':pictures,'outline_entries':len(toc),'expected_words':sum(expected_tokens.values()),'missing_word_occurrences':sum(missing.values()),'missing_words':missing.most_common(60),'replacement_characters':replacement,'out_of_page_spans':outbounds[:100],'out_of_page_span_count':len(outbounds),'pdf_bytes':a.output.stat().st_size}
+report={'source_sha256':digest(a.master),'pdf_sha256':digest(a.output),'pages':len(result),'front_pages':front_pages,'body_pages':len(bodydoc),'tables':tablecount,'data_rows':datarows,'cells':cells,'main_chapters':sum(1 for lvl,lbl,d in toc if lvl==2 and re.match(r'^\d+\.',lbl)),'illustrations':pictures,'race_openings':race_openings,'outline_entries':len(toc),'expected_words':sum(expected_tokens.values()),'missing_word_occurrences':sum(missing.values()),'missing_words':missing.most_common(60),'replacement_characters':replacement,'out_of_page_spans':outbounds[:100],'out_of_page_span_count':len(outbounds),'pdf_bytes':a.output.stat().st_size}
 a.output.with_suffix('.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-print(json.dumps({k:v for k,v in report.items() if k not in ['illustrations','missing_words','out_of_page_spans']},ensure_ascii=False))
+print(json.dumps({k:v for k,v in report.items() if k not in ['illustrations','race_openings','missing_words','out_of_page_spans']},ensure_ascii=False))
