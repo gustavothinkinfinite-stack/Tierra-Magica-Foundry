@@ -15,7 +15,7 @@ Carpeta de producción del Manual Básico ilustrado. El texto canónico sigue en
 
 ## Punto de partida
 
-La [Hoja 001 · Bienvenida](Hoja%20001/) está aprobada y archivada: fuente editable y PDF de imprenta a 300 ppp. La autorización de tirada queda sujeta a la prueba física. La [Hoja 002 · Qué es Tierra Mágica](Hoja%20002/) está aprobada y archivada. La [Hoja 003 · Principios del juego](Hoja%20003/) está aprobada y archivada. La [Hoja 004 · Regla fundamental](Hoja%20004/) está aprobada y archivada. La [Hoja 005 · Hazañas y Pifias](Hoja%20005/) está aprobada y archivada. La [Hoja 006 · De la regla a la mesa](Hoja%20006/) está aprobada y archivada. Las siguientes para revisar son la 007 y la 008.
+La [Hoja 001 · Bienvenida](Hoja%20001/) está aprobada y archivada: fuente editable y PDF de imprenta a 300 ppp. La autorización de tirada queda sujeta a la prueba física. La [Hoja 002 · Qué es Tierra Mágica](Hoja%20002/) está aprobada y archivada. La [Hoja 003 · Principios del juego](Hoja%20003/) está aprobada y archivada. La [Hoja 004 · Regla fundamental](Hoja%20004/) está aprobada y archivada. La [Hoja 005 · Hazañas y Pifias](Hoja%20005/) está aprobada y archivada. La [Hoja 006 · De la regla a la mesa](Hoja%20006/) está aprobada y archivada. La [Hoja 007 · Ejemplos de juego](Hoja%20007/) y la [Hoja 008 · Creación de personaje](Hoja%20008/) están aprobadas y archivadas. Las siguientes son la 009 y la 010.
 
 ## Marco oficial
 
