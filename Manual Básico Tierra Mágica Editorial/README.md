@@ -20,3 +20,7 @@ La [Hoja 001 · Bienvenida](Hoja%20001/) está aprobada y archivada: fuente edit
 ## Marco oficial
 
 Las hojas generales reutilizan el marco vectorial de la Hoja 001 sin alterar sus trazados: solo cambia el número de folio. Las variantes para el panteón se evalúan por separado.
+
+## Ritmo visual del interior
+
+Incorporar con frecuencia viñetas o pequeños detalles ilustrados relacionados con el tema, sin exigirlos en todas las páginas ni recargar la lectura. Mantener el marco oficial y los elementos editables. Reservar las tablas para comparaciones que se lean mejor de esa forma.
