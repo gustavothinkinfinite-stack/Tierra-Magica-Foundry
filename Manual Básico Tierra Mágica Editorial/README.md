@@ -28,3 +28,5 @@ Incorporar con frecuencia viñetas o pequeños detalles ilustrados relacionados 
 ## Aperturas de Ascendencias
 
 La [Hoja 012 · Humanos](Hoja%20012/) está aprobada y archivada como apertura. Una figura dominante integrada al pergamino ocupa cerca de media hoja, con texto editable al lado. Cada Ascendencia continúa en tantas hojas como necesite. Mantener el marco oficial y evitar rótulos repetidos de continuación. La revisión y el archivo de las demás hojas se hacen por separado.
+
+La sección **Humanos** queda completa y aprobada (hojas 012 a 016). Continuación: [Hoja 013 · La memoria de los caminos](Hoja%20013/), [Hoja 014 · Una vida entre culturas](Hoja%20014/), [Hoja 015 · Elección y legado](Hoja%20015/), [Hoja 016 · Crear un Humano](Hoja%20016/). Guardas laterales y placas de título propias, en capas editables y sin sustituir el marco oficial. Cada Ascendencia puede revisar su sección completa y archivarse hoja por hoja.
