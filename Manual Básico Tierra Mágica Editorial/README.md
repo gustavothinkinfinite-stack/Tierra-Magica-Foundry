@@ -24,3 +24,7 @@ Las hojas generales reutilizan el marco vectorial de la Hoja 001 sin alterar sus
 ## Ritmo visual del interior
 
 Incorporar con frecuencia viñetas o pequeños detalles ilustrados relacionados con el tema, sin exigirlos en todas las páginas ni recargar la lectura. Mantener el marco oficial y los elementos editables. Reservar las tablas para comparaciones que se lean mejor de esa forma.
+
+## Aperturas de Ascendencias
+
+La [Hoja 012 · Humanos](Hoja%20012/) está aprobada y archivada como apertura. Una figura dominante integrada al pergamino ocupa cerca de media hoja, con texto editable al lado. Cada Ascendencia continúa en tantas hojas como necesite. Mantener el marco oficial y evitar rótulos repetidos de continuación. La revisión y el archivo de las demás hojas se hacen por separado.
