@@ -1,0 +1,1208 @@
+{
+  "source_pdf_sha256": "87e0c45d57bf49918d0b5277f41fcef8dd72e033da3077e304ae09d5cfd4a489",
+  "screening_standard": "300 ppp is an internal prioritization reference, not a printer requirement or a print certification. No resampling or invented image detail.",
+  "illustrations": [
+    {
+      "asset": "portada VIS-01",
+      "folio": null,
+      "sha256": "defb77be1180e55d4194a9046a38506ab8b35d9ee4b326c7f0e1c9c0916cfe27",
+      "pixel_dimensions": [
+        1103,
+        1426
+      ],
+      "effective_ppi": 129.6,
+      "display_pt": [
+        612,
+        792
+      ],
+      "target_pixels_at_300ppi": [
+        2550,
+        3300
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "DIRECCION_VISUAL_APROBADA_V02.md, VIS-01; no greater-resolution original identified"
+    },
+    {
+      "asset": "Humanos",
+      "folio": 12,
+      "sha256": "8eeeab75b27b02437db727cf3b8f0dde816c05efa95127750591e73e499d8d1e",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 310.7,
+      "display_pt": [
+        237.33,
+        356.0
+      ],
+      "target_pixels_at_300ppi": [
+        989,
+        1484
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Enanos",
+      "folio": 17,
+      "sha256": "b81733030627d356fb08f9b7b79819e8d1672bab1cc694b89641f310376444dc",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Enanos:retrato",
+      "folio": 17,
+      "sha256": "353bcb367f9ec65ac1f3a78de4ee0759b66755c9c61fded1ed40c8ad122a89ea",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Enanos:placa",
+      "folio": 22,
+      "sha256": "860f59746e502bdcd24eabecd242aa051e58388673cdda4a2f5522db654e0b77",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 402.2,
+      "display_pt": [
+        183.33,
+        275.0
+      ],
+      "target_pixels_at_300ppi": [
+        764,
+        1146
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Élficos",
+      "folio": 23,
+      "sha256": "c51f68a712f63e8990c48659c22af85b67e6570e9e983b2bb1ae145eb1372fd4",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 310.7,
+      "display_pt": [
+        237.33,
+        356.0
+      ],
+      "target_pixels_at_300ppi": [
+        989,
+        1484
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Orcos",
+      "folio": 29,
+      "sha256": "da9f7c7523b89913d07e44b411e03d3d5c5812f8067dad815fadb69715f73452",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 310.7,
+      "display_pt": [
+        237.33,
+        356.0
+      ],
+      "target_pixels_at_300ppi": [
+        989,
+        1484
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Goblinoides",
+      "folio": 35,
+      "sha256": "2a928d03f59b37cc3bb0b6c4484a7a093b3d9f356487e66d50fa120158f35159",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Goblinoides:retrato",
+      "folio": 35,
+      "sha256": "8a531b91e9727f7f8472dd6d1c99ad621da567e8b3b9385cfd3cf1e764886b01",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Goblinoides:placa",
+      "folio": 41,
+      "sha256": "c2b99a043edd9d1337f4a797336e9ab1f11f3d01c7ee232ff668b5e738dc733d",
+      "pixel_dimensions": [
+        1536,
+        1024
+      ],
+      "effective_ppi": 268.1,
+      "display_pt": [
+        412.5,
+        275.0
+      ],
+      "target_pixels_at_300ppi": [
+        1719,
+        1146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Terios / Anihombres",
+      "folio": 42,
+      "sha256": "aca087bcf0f3a3bb9e6ef9f0a93461a12eec3656687805343391bbae2c5cdbfb",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Terios / Anihombres:retrato",
+      "folio": 42,
+      "sha256": "6c45c670c7ea0de576b0b3fa25d37381d209f8607230716af64d3de5d1676d23",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Feéricos",
+      "folio": 48,
+      "sha256": "48f6fa2f95e2f6da3fa3e9915f2799c9c1fdb25e5488d47549a6fd7999ac4125",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Feéricos:retrato",
+      "folio": 48,
+      "sha256": "100f990cf3e87ff7edadd7913ad09858a23bc7b9d40e0afa85f7c0f8794d6dfc",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Feéricos:placa",
+      "folio": 55,
+      "sha256": "25ee154298c49c1a9e745f8961ccac7f6b0a30ecf379b8d93db6b348c943152e",
+      "pixel_dimensions": [
+        1536,
+        1024
+      ],
+      "effective_ppi": 268.1,
+      "display_pt": [
+        412.5,
+        275.0
+      ],
+      "target_pixels_at_300ppi": [
+        1719,
+        1146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Ankar",
+      "folio": 56,
+      "sha256": "293f68e9c3b392bb71dda409001e09ac0545c43ce9d03723175066bd305fdeaa",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Ankar:retrato",
+      "folio": 56,
+      "sha256": "07dfacfc5d5cd67dd7b5fa914e2f73003d041334ba94b8395b3b98895b13b465",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Cristálidos",
+      "folio": 63,
+      "sha256": "1f5918d2257a7c1a9f49a5405c62188b1f6619ef9ad751e42e682be01c3305eb",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Cristálidos:retrato",
+      "folio": 63,
+      "sha256": "cd1741a7ef6622fe2e244cfe8c59dcb212dff064ab6cb7baf6404cd94ccc05d3",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Verdantes",
+      "folio": 70,
+      "sha256": "3aea5123a13a9287169ea62eb385946df7cd179adb58ab76dfbe681036aa9faf",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Verdantes:retrato",
+      "folio": 70,
+      "sha256": "e9e342f675bdf7d0cc1719775eceed8f727afb48822642f0211f01b3f3cb3f09",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Micelios",
+      "folio": 78,
+      "sha256": "b7e4209b8d3c4cbff9962e0d9f3ffcdebc57fc32134feab0f8cfef0897ce5ff8",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Micelios:retrato",
+      "folio": 78,
+      "sha256": "812d70bac5e721d276c08ffa6ce164fa05d5f9fce9a5a303112c6ac4ac649cdd",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Coralios",
+      "folio": 86,
+      "sha256": "47c9f2c2948407710f58851fcb3f98a1f2097bb98e4777e203b904d561dd2999",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Coralios:retrato",
+      "folio": 86,
+      "sha256": "6540d6dba22fb3e6f5f48638a5a49fcef96f8d8b07a222476d578f544e33ace7",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 347.8,
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "target_pixels_at_300ppi": [
+        884,
+        1325
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Coralios:placa",
+      "folio": 91,
+      "sha256": "c0841ca027d6b5d895e89af173e3d7b678d435c97269bbf6de701d825ab006bf",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 402.2,
+      "display_pt": [
+        183.33,
+        275.0
+      ],
+      "target_pixels_at_300ppi": [
+        764,
+        1146
+      ],
+      "below_internal_300ppi_reference": false,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Eïra",
+      "folio": 426,
+      "sha256": "5a270d2f89bc76500d3285eb12a2d26119b0af6b4e31e9dd1f1c435da5fab5a3",
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "effective_ppi": 214.7,
+      "display_pt": [
+        343.33,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1431,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Khorun",
+      "folio": 430,
+      "sha256": "6e55071c3182633c83a746513c88a68142a2ff2856ec7dbead3e425b514cbcd5",
+      "pixel_dimensions": [
+        1024,
+        1325
+      ],
+      "effective_ppi": 185.2,
+      "display_pt": [
+        398.01,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1659,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Varkor",
+      "folio": 434,
+      "sha256": "118d3bed933f904e4e944844193b4158f43995768cee5714768b6794f349f254",
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "effective_ppi": 196.0,
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1718,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Aster",
+      "folio": 439,
+      "sha256": "36f3681900b0a006a838ab093c35711be6199ad9cac4f10eb9b72fc61ce46a79",
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "effective_ppi": 196.0,
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1718,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Ilyr",
+      "folio": 443,
+      "sha256": "9dfb877f6370bb4083ad101906f80a0e35a8e32df4295a618b44d9d94d3cae53",
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "effective_ppi": 196.0,
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1718,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Nereth",
+      "folio": 448,
+      "sha256": "9888e3c6e47dd79e4dedaeeaf7105d15e95e76a43bf5a183b5e9ef95c07e84be",
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "effective_ppi": 196.0,
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1718,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Vaelun",
+      "folio": 453,
+      "sha256": "18e9560cd142e6caad87ad4b7fd04f4e893b04f220df405947cd48018a619c17",
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "effective_ppi": 196.0,
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1718,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Aurea",
+      "folio": 458,
+      "sha256": "67dd0ad0fbcf9bbf7d3830e7b07854d0d9ad24225ffeff945ac9b95954da6fb8",
+      "pixel_dimensions": [
+        1055,
+        1491
+      ],
+      "effective_ppi": 208.5,
+      "display_pt": [
+        364.4,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1519,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Nemor",
+      "folio": 463,
+      "sha256": "a2065bbf7a1a46af227900abad5eee04e679a964c3f78f9ae397a7da18283360",
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "effective_ppi": 196.0,
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1718,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Oria",
+      "folio": 468,
+      "sha256": "2d3913ec469a7abbc9bea12d391e75934275fd45c64d72cfec52f7be51e5e85a",
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "effective_ppi": 196.0,
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1718,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Vael",
+      "folio": 473,
+      "sha256": "a8b570b31704b9db3e671c11cef20ec4d3f83521de5aa7cd9572405b4e3b30fa",
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "effective_ppi": 196.0,
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1718,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "Selene",
+      "folio": 478,
+      "sha256": "b5c9ec3d47fd98250c8efe0172e7cde5e1f3cd4d1f40193b42e709d8dafa6693",
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "effective_ppi": 196.0,
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "target_pixels_at_300ppi": [
+        1718,
+        2146
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    },
+    {
+      "asset": "map",
+      "folio": 486,
+      "sha256": "e1d27cae1979c44c8cd6d11ac77e37056f522658d8967816f543ed867d57a34a",
+      "pixel_dimensions": [
+        1448,
+        1086
+      ],
+      "effective_ppi": 203.6,
+      "display_pt": [
+        512.0,
+        384.0
+      ],
+      "target_pixels_at_300ppi": [
+        2134,
+        1600
+      ],
+      "below_internal_300ppi_reference": true,
+      "approval_provenance": "existing approved/historical project art; not a commercial-rights attestation"
+    }
+  ],
+  "illustrations_total": 39,
+  "under_reference": 16,
+  "paper_texture": {
+    "path": "Enanos_Fuentes_v19/paper.jpg",
+    "sha256": "241ced894bffe2280ea7f1451e9d987e42f0bd294d9a7cf04c1a1ed94751a212",
+    "effective_ppi": 144,
+    "role": "background texture, not information-bearing illustration"
+  },
+  "fonts": [
+    {
+      "file": "NotoSerif-Regular.ttf",
+      "sha256": "9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f",
+      "family": "Noto Serif",
+      "version": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+      "license_embedded_name_url": "http://scripts.sil.org/OFL",
+      "copyright_embedded": "Copyright 2015 Google LLC. All Rights Reserved.",
+      "license_observed": "SIL Open Font License 1.1",
+      "local_package_copyright_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "file": "NotoSerif-Bold.ttf",
+      "sha256": "0af0ff2be8f84910fb21ec5fe1b6b7395e3073250502a334baf6ca2f860c88fe",
+      "family": "Noto Serif",
+      "version": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+      "license_embedded_name_url": "http://scripts.sil.org/OFL",
+      "copyright_embedded": "Copyright 2015 Google LLC. All Rights Reserved.",
+      "license_observed": "SIL Open Font License 1.1",
+      "local_package_copyright_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "file": "NotoSerif-Italic.ttf",
+      "sha256": "bc25600aa27cd409e1e5b3d86340df3a329bb860fcfbe57a03a95070b229e1b0",
+      "family": "Noto Serif",
+      "version": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+      "license_embedded_name_url": "http://scripts.sil.org/OFL",
+      "copyright_embedded": "Copyright 2015 Google LLC. All Rights Reserved.",
+      "license_observed": "SIL Open Font License 1.1",
+      "local_package_copyright_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "file": "NotoSerif-BoldItalic.ttf",
+      "sha256": "78a6d685e5690b7dcda0f336b689193afc03b6bab5cf18fc1a9ecc3aa0600059",
+      "family": "Noto Serif",
+      "version": "Version 2.004; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+      "license_embedded_name_url": "http://scripts.sil.org/OFL",
+      "copyright_embedded": "Copyright 2015 Google LLC. All Rights Reserved.",
+      "license_observed": "SIL Open Font License 1.1",
+      "local_package_copyright_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "file": "NotoSerifDisplay-Bold.ttf",
+      "sha256": "8666c2488e681a31670f9fc0b5d59fa4f21f2a0664a76876fe49ebd832f673c7",
+      "family": "Noto Serif Display",
+      "version": "Version 2.003; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+      "license_embedded_name_url": "http://scripts.sil.org/OFL",
+      "copyright_embedded": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "license_observed": "SIL Open Font License 1.1",
+      "local_package_copyright_sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "file": "DejaVuSans.ttf",
+      "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+      "family": "DejaVu Sans",
+      "version": "Version 2.37",
+      "license_embedded_name_url": "http://dejavu.sourceforge.net/wiki/index.php/License",
+      "copyright_embedded": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\nDejaVu changes are in public domain\n",
+      "license_observed": "Bitstream Vera/DejaVu (including license notices)",
+      "local_package_copyright_sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    }
+  ],
+  "historical_documents_reviewed": [
+    {
+      "file": "Libro Basico Tierra Magica - Viajes y Movimiento.docx",
+      "sha256": "569388778f097e0e8c92fca24b62bcc73e6ddbb4c25d6618e15a2111ae6fdb8f",
+      "images": [
+        {
+          "media": "word/media/image4.png",
+          "pixels": [
+            286,
+            218
+          ],
+          "sha256": "898a2a9539dd0eeaafbe69c00edb28b892d308d14665bc288bb89663a62190bf"
+        },
+        {
+          "media": "word/media/image3.png",
+          "pixels": [
+            330,
+            436
+          ],
+          "sha256": "62220d49ca2ff31ca801d1c91ea91b0bf83f53eee38feb26c90a8a40e14a4183"
+        },
+        {
+          "media": "word/media/image5.png",
+          "pixels": [
+            819,
+            1071
+          ],
+          "sha256": "01ef0bf59bee247719d958bb20ce789badffdd7701bea97b6c7d0f8e8fbde984"
+        },
+        {
+          "media": "word/media/image2.png",
+          "pixels": [
+            616,
+            291
+          ],
+          "sha256": "f290239ba957b18a1cdb5b72ed3c0bce407a6b5a76657b3b4aeeb32ae1bb047d"
+        },
+        {
+          "media": "word/media/image1.jpeg",
+          "pixels": [
+            342,
+            377
+          ],
+          "sha256": "17c653da42ea901af074628e9f8196ffce697b8032e8865931823be947c601c3"
+        }
+      ]
+    },
+    {
+      "file": "Libro Basico Tierra Magica(1).docx",
+      "sha256": "2bdf5e0453c2cbffa2d771e6a609266c46ff827cb2ab220b6020c06916181bc6",
+      "images": [
+        {
+          "media": "word/media/image5.png",
+          "pixels": [
+            819,
+            1071
+          ],
+          "sha256": "01ef0bf59bee247719d958bb20ce789badffdd7701bea97b6c7d0f8e8fbde984"
+        },
+        {
+          "media": "word/media/image1.jpeg",
+          "pixels": [
+            342,
+            377
+          ],
+          "sha256": "17c653da42ea901af074628e9f8196ffce697b8032e8865931823be947c601c3"
+        },
+        {
+          "media": "word/media/image4.png",
+          "pixels": [
+            286,
+            218
+          ],
+          "sha256": "898a2a9539dd0eeaafbe69c00edb28b892d308d14665bc288bb89663a62190bf"
+        },
+        {
+          "media": "word/media/image2.png",
+          "pixels": [
+            616,
+            291
+          ],
+          "sha256": "f290239ba957b18a1cdb5b72ed3c0bce407a6b5a76657b3b4aeeb32ae1bb047d"
+        },
+        {
+          "media": "word/media/image3.png",
+          "pixels": [
+            330,
+            436
+          ],
+          "sha256": "62220d49ca2ff31ca801d1c91ea91b0bf83f53eee38feb26c90a8a40e14a4183"
+        }
+      ]
+    },
+    {
+      "file": "Libro Basico Tierra Magica.docx",
+      "sha256": "2710a910697627bd9bf7922638e0b8825f9779d3463d0f8c937a6c720052965f",
+      "images": [
+        {
+          "media": "word/media/image1.jpeg",
+          "pixels": [
+            8192,
+            11488
+          ],
+          "sha256": "850cc0be8247d75aff1e250682305f49fca1805741f82fc96ea32a3bb8470c9b"
+        },
+        {
+          "media": "word/media/image2.png",
+          "pixels": [
+            819,
+            1071
+          ],
+          "sha256": "01ef0bf59bee247719d958bb20ce789badffdd7701bea97b6c7d0f8e8fbde984"
+        }
+      ]
+    },
+    {
+      "file": "Tierra Magica.docx",
+      "sha256": "46234e9b42af598ed04bc5ed7dfd9b40810bf51111e3693e0373941bd6a28919",
+      "images": [
+        {
+          "media": "word/media/image10.png",
+          "pixels": [
+            188,
+            371
+          ],
+          "sha256": "8d875f3c00f531f412ada168b8ebfd3c6a56af00a7ff72469b316a2d5a22fe65"
+        },
+        {
+          "media": "word/media/image11.png",
+          "pixels": [
+            230,
+            307
+          ],
+          "sha256": "0b4c86a35a2022428fee957ea9114f4cc35f51efd01fc44dd3c9ed16f569df58"
+        },
+        {
+          "media": "word/media/image5.png",
+          "pixels": [
+            286,
+            218
+          ],
+          "sha256": "898a2a9539dd0eeaafbe69c00edb28b892d308d14665bc288bb89663a62190bf"
+        },
+        {
+          "media": "word/media/image8.jpg",
+          "pixels": [
+            801,
+            354
+          ],
+          "sha256": "325521d8804e6c722ed499663b1230c02a5bd6b6e582c959a3dde65bfda81885"
+        },
+        {
+          "media": "word/media/image1.png",
+          "pixels": [
+            819,
+            1071
+          ],
+          "sha256": "01ef0bf59bee247719d958bb20ce789badffdd7701bea97b6c7d0f8e8fbde984"
+        },
+        {
+          "media": "word/media/image2.png",
+          "pixels": [
+            339,
+            409
+          ],
+          "sha256": "3bb1e3fbd351866f05035c2f1d05ca7b25c27b8e15db4126c8265ab966a4a976"
+        },
+        {
+          "media": "word/media/image9.jpg",
+          "pixels": [
+            801,
+            354
+          ],
+          "sha256": "c640ea18fbdf8d548b4d92e9a6442520d460e100c003d568a5179ff979a27b2d"
+        },
+        {
+          "media": "word/media/image3.png",
+          "pixels": [
+            616,
+            291
+          ],
+          "sha256": "f290239ba957b18a1cdb5b72ed3c0bce407a6b5a76657b3b4aeeb32ae1bb047d"
+        },
+        {
+          "media": "word/media/image4.png",
+          "pixels": [
+            330,
+            436
+          ],
+          "sha256": "62220d49ca2ff31ca801d1c91ea91b0bf83f53eee38feb26c90a8a40e14a4183"
+        },
+        {
+          "media": "word/media/image7.png",
+          "pixels": [
+            256,
+            198
+          ],
+          "sha256": "6b9af0caefddfec313f31f99282401bb748275b79fa0ae06053292442fd76d7c"
+        },
+        {
+          "media": "word/media/image6.png",
+          "pixels": [
+            178,
+            230
+          ],
+          "sha256": "183f9b542f6e1a4e0988c4248f9a61bacda43bcb459af16326c09d409da4f424"
+        }
+      ]
+    },
+    {
+      "file": "Tierra Magica3.docx",
+      "sha256": "d3a777d3df2965821154c694044ff8ac13c564b790127159f99359a211dbd7f5",
+      "images": [
+        {
+          "media": "word/media/image1.png",
+          "pixels": [
+            616,
+            291
+          ],
+          "sha256": "f290239ba957b18a1cdb5b72ed3c0bce407a6b5a76657b3b4aeeb32ae1bb047d"
+        },
+        {
+          "media": "word/media/image2.png",
+          "pixels": [
+            330,
+            436
+          ],
+          "sha256": "62220d49ca2ff31ca801d1c91ea91b0bf83f53eee38feb26c90a8a40e14a4183"
+        },
+        {
+          "media": "word/media/image3.png",
+          "pixels": [
+            745,
+            1053
+          ],
+          "sha256": "a31866474b1e8a7992ed431d70d8e033db964a8c03ea40ddd4ef34132dcd6749"
+        }
+      ]
+    },
+    {
+      "file": "Tierra_Magica_RJ107.docx",
+      "sha256": "0616333ce08701b5c3ba86801437f5a1d79811b8a7b65842603ae4e0340dd48d",
+      "images": [
+        {
+          "media": "word/media/rId1307.jpg",
+          "pixels": [
+            1122,
+            1402
+          ],
+          "sha256": "1f8d74cd7dbf5a1945fe9b383856d2964c760aa7aecca8f1099236d6837cf7aa"
+        },
+        {
+          "media": "word/media/rId1327.jpg",
+          "pixels": [
+            1122,
+            1402
+          ],
+          "sha256": "d018290e53c7a6dbf6e8844af8ba165fa4f8abd485e83737c6b6bf0a2dcb1f4f"
+        },
+        {
+          "media": "word/media/rId1347.jpg",
+          "pixels": [
+            1122,
+            1402
+          ],
+          "sha256": "2f545558c8983ad40437934208e49cad0fcfbe1a0ced74d74c7e080228670aac"
+        },
+        {
+          "media": "word/media/rId1367.jpg",
+          "pixels": [
+            1122,
+            1402
+          ],
+          "sha256": "c5013791f562b705d4a135cb02c2a9639647a2db3bd6105bcec4b3c7d9b176cf"
+        },
+        {
+          "media": "word/media/rId1196.jpg",
+          "pixels": [
+            1000,
+            1500
+          ],
+          "sha256": "896b538a1b1038b030fa44391afed4b26e0e31446d6dd8a081837d64b9bce8f4"
+        },
+        {
+          "media": "word/media/rId1206.jpg",
+          "pixels": [
+            1000,
+            1500
+          ],
+          "sha256": "4894b51d1cd839059829f0cd4344e35efbdba24f4dfb3b6fdeb0a1f5744bbe3c"
+        },
+        {
+          "media": "word/media/rId1218.jpg",
+          "pixels": [
+            1122,
+            1402
+          ],
+          "sha256": "118ef15c6835c4b19e520405bc3de5f7a432b3f5f640c9c94dd9db830ba2ca60"
+        },
+        {
+          "media": "word/media/rId1232.jpg",
+          "pixels": [
+            1122,
+            1402
+          ],
+          "sha256": "e1e3125635a53e3a37e1d722a48e22f687c34f09f384870caaec789cbfa8d610"
+        },
+        {
+          "media": "word/media/rId1246.jpg",
+          "pixels": [
+            1122,
+            1402
+          ],
+          "sha256": "addf3a230346364a3b9dfcbcef3e9f37fdee2523e700a4a9354a3adb1e00b825"
+        },
+        {
+          "media": "word/media/rId1259.jpg",
+          "pixels": [
+            1122,
+            1402
+          ],
+          "sha256": "8793176718ae819230da70b69704789db139d0b65d83d22982762f138565a62d"
+        },
+        {
+          "media": "word/media/rId1273.jpg",
+          "pixels": [
+            1122,
+            1402
+          ],
+          "sha256": "5ed4c5af42fdd45b1adb6fb34687d6091278296882f1af390d692b867534b97a"
+        },
+        {
+          "media": "word/media/rId1291.jpg",
+          "pixels": [
+            1055,
+            1491
+          ],
+          "sha256": "e1347c5b6689d1862a2fec45a1d713750d7c2546c9048edf021986af8584e8ab"
+        },
+        {
+          "media": "word/media/image1.jpg",
+          "pixels": [
+            1000,
+            1500
+          ],
+          "sha256": "80f243adfed1aec01c84dfc6c415e45bb40b44e91f6a9436a336405866594005"
+        }
+      ]
+    }
+  ],
+  "historical_visual_findings": "27 unique images encountered: a high-resolution 8192×11488 JPEG was an older page border, not the approved cover; the RJ107 front art is 1000×1500, not a larger VIS-01; no back cover identified in the inspected files. Keep originals unchanged.",
+  "commercial_rights": "Existing visual approval and repository registrations establish project provenance, not proof of commercial rights. Creator/publisher legal display names, art credits and permission evidence remain to be supplied; no fabricated ISBN or rights statement."
+}

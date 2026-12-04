@@ -1,0 +1,90 @@
+{
+  "source_pdf_sha256": "87e0c45d57bf49918d0b5277f41fcef8dd72e033da3077e304ae09d5cfd4a489",
+  "source_pages": 553,
+  "paper_sha256": "241ced894bffe2280ea7f1451e9d987e42f0bd294d9a7cf04c1a1ed94751a212",
+  "cover_sha256": "defb77be1180e55d4194a9046a38506ab8b35d9ee4b326c7f0e1c9c0916cfe27",
+  "profile": "Provisional RGB; no ICC de imprenta, ni certificación PDF/X. No imposición. Solo frente, no cubierta completa.",
+  "interior": {
+    "filename": "Tierra_Magica_Interior_Prueba_Imprenta_Carta.pdf",
+    "sha256": "e87c5f257da30e2e60a67497a678232d7d4bfaee8cfaade2d4b5c1bb788c499e",
+    "bytes": 62080763,
+    "pages": 552,
+    "trim_mm": [
+      215.89999999999998,
+      279.4
+    ],
+    "bleed_mm": 3,
+    "media_mm": [
+      221.89999999999998,
+      285.4
+    ],
+    "exact_text_pages": 552,
+    "rendered_trim_pages": 552,
+    "max_mean_channel_diff_0_255": 0.004133794370722475,
+    "max_fraction_pixels_diff_gt_2": 0.00045594837261503927,
+    "max_interior_mean_channel_diff_0_255": 0.004182112164930092,
+    "source_images_same_decoded_pixels_pages": 552,
+    "text_geometry_match_pages": 552,
+    "max_text_geometry_delta_pt": 0.00012183001660837078,
+    "render_dpi": 72,
+    "all_fonts_embedded_unicode": true,
+    "links": 61,
+    "bookmarks": 61,
+    "min_body_span_margin_from_trim_pt": [
+      38.0,
+      57.275001525878906,
+      37.999755859375,
+      55.87506103515625
+    ],
+    "issues": []
+  },
+  "front": {
+    "filename": "Tierra_Magica_Frente_Cubierta_Prueba_Imprenta_Carta.pdf",
+    "sha256": "3cbf537fec4b74fe5402c07ab405860996a13589752aab86443edd7838273ac8",
+    "bytes": 5942307,
+    "pages": 1,
+    "trim_mm": [
+      215.89999999999998,
+      279.4
+    ],
+    "bleed_mm": 3,
+    "media_mm": [
+      221.89999999999998,
+      285.4
+    ],
+    "exact_text_pages": 1,
+    "rendered_trim_pages": 1,
+    "max_mean_channel_diff_0_255": 0.0,
+    "max_fraction_pixels_diff_gt_2": 0.0,
+    "max_interior_mean_channel_diff_0_255": 0.0,
+    "source_images_same_decoded_pixels_pages": 1,
+    "text_geometry_match_pages": 1,
+    "max_text_geometry_delta_pt": 0.0,
+    "render_dpi": 72,
+    "all_fonts_embedded_unicode": true,
+    "links": 0,
+    "bookmarks": 0,
+    "min_body_span_margin_from_trim_pt": null,
+    "issues": []
+  },
+  "persistent_readback": {
+    "interior": {
+      "library_file_id": "libfile_8a12e36c1ea08191bb9620d47fa900d7",
+      "original_sha256": "e87c5f257da30e2e60a67497a678232d7d4bfaee8cfaade2d4b5c1bb788c499e",
+      "saved_sha256": "e87c5f257da30e2e60a67497a678232d7d4bfaee8cfaade2d4b5c1bb788c499e",
+      "saved_bytes": 62080763,
+      "exact_bytes": true
+    },
+    "front": {
+      "library_file_id": "libfile_5484b20989c88191ab217a012b27334d",
+      "original_sha256": "3cbf537fec4b74fe5402c07ab405860996a13589752aab86443edd7838273ac8",
+      "saved_sha256": "833afc77b1f253d6fbac7cda374bef28506875a8b9de1512ce98e27ad64fb76c",
+      "saved_bytes": 5967259,
+      "exact_bytes": false,
+      "page_boxes_exact": true,
+      "decoded_images_exact": true,
+      "render_exact_72_and_144_dpi": true,
+      "metadata_changed": true
+    }
+  }
+}
