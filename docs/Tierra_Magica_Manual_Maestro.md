@@ -19271,37 +19271,34 @@ La costumbre no elimina los conflictos. Un patrocinador puede intentar ocultar u
 En 612 C., las cartas de regreso ofrecen un vínculo entre la vida cotidiana y las grandes incógnitas del mundo. Los aventureros pueden recibir el encargo de entregar un mensaje cuyo destinatario nunca volvió, investigar dos testimonios incompatibles sobre una misma ruta o acompañar a una familia que busca recuperar noticias de una expedición. La verdad de cada caso pertenece a la aventura: la existencia de la tradición no determina el destino de los desaparecidos ni el origen de los fenómenos de frontera.
 
 ## 12. Ley, guerra y diplomacia
-Leyes sobre magia
-La magia personal ordinaria no es ilegal por sí misma. Los estados regulan efectos, no la mera
-capacidad. Influencia mental, conjuración de entidades, explosivos, alteraciones corporales invasivas y
-ciertos rituales ambientales requieren licencia o están restringidos. El uso de magia en defensa propia
-se juzga con criterios similares al uso de armas, considerando proporcionalidad y consecuencias.
-Licencias profesionales
-Las grandes ciudades exigen acreditación para cirugía, ingeniería de presión, fabricación de
-acumuladores de alta capacidad, manejo de explosivos y algunas prácticas arcanas. Los gremios
-pueden certificar competencia, pero la autoridad legal pertenece al estado o ciudad correspondiente.
-Guerra contemporánea
-Los ejércitos combinan infantería con armas tradicionales y de fuego, caballería o monturas especiales,
-ingenieros, sanadores, artillería y pequeños cuerpos de canalizadores. La magia de batalla es poderosa,
-pero sufre límites de Maná, entrenamiento, línea de visión, contramedidas y vulnerabilidad del
-lanzador.
-Las barreras no han vuelto obsoletas las fortificaciones: se integran en ellas. Los castillos modernos
-añaden casamatas, depósitos, líneas telegráficas arcanas locales, puestos de observación y defensas
-contra dirigibles. La guerra sigue siendo logística antes que espectáculo.
-Prohibiciones de Concordia
-• Rituales destinados a devastar deliberadamente población civil mediante alteración ambiental de
-gran escala.
-• Uso de entidades externas sin control en zonas urbanas o campos de prisioneros.
-• Destrucción deliberada de hospitales reconocidos por la Lámpara Blanca.
-• Sabotaje de acumuladores civiles diseñado para producir reacciones en cadena.
-• Experimentos médicos o arcanos forzados sobre prisioneros.
-Estas prohibiciones no son una garantía moral; son normas jurídicas que a veces se violan. Su
-existencia permite investigaciones, tribunales, encubrimientos y conflictos diplomáticos como parte de
-las campañas.
+
+### Leyes sobre magia
+
+En Edria, poseer una capacidad mágica no constituye por sí mismo un delito. Los estados regulan sus efectos y su ejercicio: la influencia mental, la conjuración de entidades, los explosivos, las alteraciones corporales invasivas y ciertos rituales ambientales requieren licencia o están sujetos a restricciones. El uso de magia en defensa propia se juzga con criterios semejantes a los aplicados a las armas, atendiendo a la proporcionalidad y las consecuencias.
+
+### Licencias profesionales
+
+Las grandes ciudades exigen acreditación para la cirugía, la ingeniería de presión, la fabricación de acumuladores de alta capacidad, el manejo de explosivos y algunas prácticas arcanas. Los gremios pueden certificar la competencia de un profesional, pero la autoridad legal corresponde al estado o la ciudad.
+
+Saber realizar una tarea, estar habilitado para ejercerla y tener autorización para intervenir sobre bienes ajenos son cuestiones distintas. Incluso una intervención autorizada puede producir consecuencias que deban investigarse.
+
+### Guerra contemporánea
+
+Los ejércitos combinan infantería equipada con armas tradicionales y de fuego, caballería o monturas especiales, ingenieros, sanadores, artillería y pequeños cuerpos de canalizadores. La magia de batalla es poderosa, pero está limitada por el Maná, el entrenamiento, la línea de visión, las contramedidas y la vulnerabilidad del lanzador.
+
+Las barreras mágicas se integran en las fortificaciones en lugar de sustituirlas. Los castillos modernos incorporan casamatas, depósitos, líneas telegráficas arcanas locales, puestos de observación y defensas contra dirigibles. Las campañas militares dependen del abastecimiento, la información, las rutas, la capacidad de reparación y la atención de los heridos.
+
+### Prohibiciones de Concordia
+
+- Rituales destinados a devastar deliberadamente a la población civil mediante alteraciones ambientales de gran escala.
+- Uso de entidades externas sin control en zonas urbanas o campos de prisioneros.
+- Destrucción deliberada de hospitales reconocidos por la Lámpara Blanca.
+- Sabotaje de acumuladores civiles diseñado para producir reacciones en cadena.
+- Experimentos médicos o arcanos forzados sobre prisioneros.
+
+Estas prohibiciones son normas jurídicas, no garantías de cumplimiento. Sus infracciones pueden dar lugar a investigaciones, tribunales, encubrimientos y disputas diplomáticas.
 
 ### Autoridad, competencia y responsabilidad
-
-Para comprender las relaciones jurídicas de Edria conviene distinguir capacidad, acreditación, autorización y responsabilidad. Una persona puede saber realizar una tarea sin estar habilitada para ejercerla en determinado lugar; puede disponer de una licencia sin tener derecho a utilizarla sobre bienes ajenos; y una intervención autorizada puede producir consecuencias que deban investigarse. Estos principios ayudan a interpretar el canon sin convertir todas las jurisdicciones en un único código legal.
 
 | Situación | Distinción relevante |
 |---|---|
@@ -19312,71 +19309,43 @@ Para comprender las relaciones jurídicas de Edria conviene distinguir capacidad
 | Disputa entre poderes | La Mesa de Concordia permite negociar; no actúa como gobierno soberano de Edria. |
 | Violación de una prohibición de Concordia | La existencia de una norma permite investigar responsabilidades, no garantiza cumplimiento ni una pena universal. |
 
-Los personajes pueden encontrarse con autoridades civiles, militares, profesionales o religiosas. Sus funciones no son intercambiables. Un título gremial no concede mando sobre un ejército, y un contrato privado no transforma a su titular en magistrado. La identificación de la institución competente constituye una parte legítima de una investigación o negociación.
+Los personajes pueden encontrarse con autoridades civiles, militares, profesionales o religiosas. Sus funciones no son intercambiables: un título gremial no concede mando sobre un ejército y un contrato privado no convierte a su titular en magistrado. Averiguar quién posee autoridad para intervenir puede ser tan importante como descubrir qué ha ocurrido.
 
-#### Guerra y consecuencias
+**Ejemplo de aventura.** Una instalación utilizada por la población civil queda inutilizada durante una disputa. Los personajes pueden examinar documentación, auxiliar a los afectados o prestar testimonio. La investigación deberá distinguir entre un accidente, una actuación negligente y un acto deliberado, y determinar si corresponde aplicar alguna prohibición de Concordia ante las autoridades competentes.
 
-La guerra contemporánea depende de rutas, abastecimiento, información, capacidad de reparación y atención de heridos. La presencia de armas de fuego y magia no significa que cada combatiente sea un canalizador ni que una fortificación quede obsoleta. Las operaciones militares involucran personas y bienes cuya protección puede condicionar decisiones estratégicas.
-
-En conflictos de campaña, la Parte I establece cómo se resuelven las acciones concretas de los personajes. Este capítulo no concede facultades militares, nuevas acciones, inmunidad jurídica ni excepciones al Maná, la Fatiga o la recuperación.
-
-**Situación ilustrativa:** una instalación empleada por población civil queda inutilizada durante una disputa. Los personajes pueden descubrir documentación, auxiliar a quienes necesitan atención o prestar testimonio sobre hechos observados. La investigación debe diferenciar un accidente, una actuación negligente y un acto deliberado sin presuponer cuál ocurrió. Si existen motivos para examinar una prohibición de Concordia, corresponde determinar su aplicación según los hechos y autoridades pertinentes.
-
-El derecho y la diplomacia son elementos de la ambientación capaces de generar aventuras; no son un procedimiento judicial exhaustivo. Cuando no exista una norma local fijada, el Director puede establecer cómo se desarrolla una situación en su campaña sin presentarla como legislación oficial de todo el continente.
+El derecho y la diplomacia ofrecen posibilidades para la aventura sin exigir un procedimiento judicial exhaustivo. El Director de Juego puede determinar las normas locales que el escenario necesite, sin atribuirlas por ello a todo Edria. Las acciones de los personajes se resuelven con las reglas de la Parte I, incluidos los límites de Maná, Fatiga y recuperación; un cargo militar o profesional no concede inmunidad jurídica ni capacidades adicionales por sí mismo.
 
 ## 13. Cómo se vive en Tierra Mágica
-La magia cotidiana
-Una persona corriente conoce la existencia de trucos, sanación menor, protección y lectura arcana,
-pero no necesariamente puede realizarlos. En una gran ciudad es normal encontrar servicios mágicos
-básicos del mismo modo que se encuentran herreros, médicos o escribanos. En una aldea, un único
-practicante competente puede servir a varias comunidades.
-Noticias y comunicaciones
-El correo viaja por tren, diligencia, barco y dirigible. Sistemas de comunicación arcana existen, pero
-son caros y dependen de estaciones o especialistas; no forman una red instantánea universal. Por eso
-las noticias viajan con retrasos y una campaña puede cambiar la situación local antes de que una
-capital reaccione.
-Educación
-La alfabetización es común en ciudades y centros gremiales, pero desigual en zonas rurales. Aprender
-magia avanzada requiere maestros, libros, laboratorios o instituciones. Las academias compiten por
-alumnos prometedores y a veces patrocinan expediciones a cambio de derechos sobre los
-descubrimientos.
-Infancia, resonancia y vínculo familiar
-En ciudades, academias y comunidades con tradición arcana es habitual observar a los niños que
-muestran signos de resonancia inestable: descargas involuntarias, sensibilidad extrema a zonas
-saturadas, alteraciones recurrentes del entorno u otros síntomas compatibles. La evaluación no implica
-que el niño vaya a convertirse en lanzador de hechizos ni que necesite obligatoriamente un Familiar.
-Cuando existe riesgo real de Saturación Mágica juvenil, un Vínculo Familiar compatible es una de las
-formas tradicionales más eficaces de estabilización a largo plazo. Los Cristales de Resonancia pueden
-emplearse para iniciar ese proceso bajo supervisión apropiada. El Familiar resultante sigue siendo una
-entidad real, con voluntad y personalidad propias; no es una batería, una mascota ni un objeto
-encantado.
-Los Familiares pueden manifestarse como bestias mágicas, espíritus, seres feéricos, elementales u otras
-criaturas animadas coherentes con su naturaleza. No adoptan de forma ordinaria formas de objetos o
-piezas de equipo. El vínculo está concebido para durar toda la vida y solo acontecimientos
-extraordinarios -como destrucción, corrupción o una Ruptura del Vínculo- pueden quebrarlo.
-Aventura como profesión
-Los aventureros no forman una clase social única. Son exploradores, escoltas, recuperadores,
-cazadores, investigadores, soldados licenciados, emisarios, técnicos de campo o agentes privados. La
-Compañía de Rutas Libres y organizaciones similares convierten parte de esa actividad en trabajo
-contractual reconocido.
-Motivos habituales para una campaña
-• Proteger una ruta nueva o investigar por qué ha dejado de ser segura.
-• Recuperar un artefacto antes que una potencia rival sin iniciar una guerra abierta.
-• Resolver una crisis urbana en la que magia, ley e infraestructura se interfieren.
-• Explorar ruinas de los Fundadores y decidir quién puede reclamar sus hallazgos.
-• Investigar un pacto externo, culto o fenómeno que las autoridades no comprenden.
-• Acompañar una expedición científica, diplomática o comercial más allá de las fronteras
-cartografiadas.
-• Enfrentarse a conflictos laborales, sucesorios o gremiales donde ninguna facción es automáticamente
-enemiga.
 
-### Un día en Edria
+Al amanecer, una estación comienza a recibir viajeros y mercancías mientras un taller prepara sus herramientas. Cerca del mercado, una boticaria atiende a sus clientes. En una localidad apartada, las necesidades que una gran ciudad reparte entre varios especialistas pueden depender de las habilidades de una sola persona.
 
-Al amanecer, una estación comienza a recibir viajeros y mercancías mientras un taller prepara sus herramientas. Cerca de un mercado, una boticaria ofrece sus conocimientos a personas que conocen la existencia de la magia, pero que también necesitan remedios, trabajo, comida y descanso. En una localidad apartada, la jornada depende de los caminos y de las personas capaces de atender problemas que en una gran ciudad podrían repartirse entre varios especialistas.
+Los cambios técnicos y arcanos conviven con las necesidades materiales ordinarias. La magia no elimina el valor de un oficio, la importancia del alimento, el descanso ni el tiempo que requiere recorrer una distancia.
 
-Esta escena posible resume una característica central de Tierra Mágica: los cambios técnicos y arcanos conviven con las necesidades materiales ordinarias. La magia no elimina el valor de un oficio, la importancia del alimento ni el tiempo necesario para llegar de un sitio a otro. Las posibilidades se amplían cuando existen recursos adecuados, y vuelven a limitarse cuando falta infraestructura o personal capacitado.
+### Magia cotidiana
 
-#### La diferencia entre vivir en una ciudad y vivir lejos de ella
+Una persona corriente conoce la existencia de trucos, sanación menor, protección y lectura arcana, aunque no necesariamente pueda realizarlos. En una gran ciudad es normal encontrar servicios mágicos básicos junto a herreros, médicos y escribanos; en una aldea, un único practicante competente puede servir a varias comunidades.
+
+### Noticias y comunicaciones
+
+El correo viaja por tren, diligencia, barco y dirigible. Los sistemas de comunicación arcana existen, pero son caros y dependen de estaciones o especialistas. No forman una red instantánea universal: las noticias llegan con retrasos y una situación local puede cambiar antes de que una capital tenga ocasión de reaccionar.
+
+### Educación
+
+La alfabetización es común en ciudades y centros gremiales, pero desigual en zonas rurales. Aprender magia avanzada requiere maestros, libros, laboratorios o instituciones. Las academias compiten por alumnos prometedores y a veces patrocinan expediciones a cambio de derechos sobre los descubrimientos.
+
+### Infancia, resonancia y vínculo familiar
+
+En ciudades, academias y comunidades con tradición arcana es habitual prestar atención a quienes muestran, desde la infancia, signos de resonancia inestable: descargas involuntarias, sensibilidad extrema a zonas saturadas, alteraciones recurrentes del entorno u otros síntomas compatibles.
+
+La Saturación Mágica juvenil afecta solo a una minoría de niños y jóvenes con resonancia inestable. No consiste en acumular Maná por encima de la reserva personal. Los indicios requieren evaluación; no significan que el niño vaya a convertirse en lanzador de hechizos ni que necesite obligatoriamente un Familiar.
+
+Cuando existe un riesgo real, un Vínculo Familiar compatible es una de las formas tradicionales más eficaces de estabilización a largo plazo. Esta práctica es anterior a la Fractura del Cielo. En condiciones apropiadas y bajo supervisión, pueden emplearse Cristales de Resonancia: anclas arcanas raras que facilitan el establecimiento de vínculos compatibles. No son huevos biológicos ni crean al Familiar.
+
+Un Familiar es una entidad real, animada, consciente o semiconsciente, con voluntad y personalidad propias. Puede manifestarse como bestia mágica, espíritu, ser feérico, elemental u otra criatura coherente con su naturaleza. No es una batería, una mascota ni equipo ordinario; su manifestación habitual tampoco adopta la forma de un objeto.
+
+El vínculo está concebido para durar toda la vida. Solo acontecimientos extraordinarios, como la destrucción, la corrupción o una Ruptura del Vínculo, pueden quebrarlo. Las capacidades, costes y procedimientos de los Familiares se describen en la Parte I. Su existencia no concede un compañero adicional por defecto.
+
+### La vida en la ciudad y lejos de ella
 
 | Necesidad | En un centro urbano especializado | En una comunidad apartada |
 |---|---|---|
@@ -19386,99 +19355,54 @@ Esta escena posible resume una característica central de Tierra Mágica: los ca
 | Reparar un dispositivo | Puede ser más fácil localizar profesionales y componentes. | A veces habrá que adaptar la solución o esperar suministros compatibles. |
 | Preparar un viaje | Los centros de intercambio pueden facilitar contratos, equipo y contactos. | La experiencia de quienes conocen el entorno puede resultar especialmente valiosa. |
 
-Estas diferencias son tendencias de escenarios posibles, no garantías de servicio ni categorías rígidas. Una ciudad también puede sufrir escasez y una comunidad apartada puede poseer conocimientos singulares.
+Estas diferencias no garantizan la disponibilidad de servicios. Una ciudad también puede sufrir escasez y una comunidad apartada puede poseer conocimientos singulares.
 
-#### Familiares, convivencia y responsabilidad
+### La aventura como profesión
 
-Un Familiar puede acompañar a una persona durante su vida cotidiana sin convertirse en instrumento de uso indiscriminado. Su naturaleza propia y el vínculo que mantiene con ella son parte de la relación. Una familia que busca ayuda ante una posible resonancia juvenil necesita distinguir los indicios de riesgo de una conclusión definitiva. No debe presumirse que todos los niños requieran un Vínculo Familiar, que un Cristal de Resonancia cree una criatura o que el vínculo pueda sustituirse fácilmente.
+Los aventureros no forman una clase social única. Son exploradores, escoltas, recuperadores, cazadores, investigadores, soldados licenciados, emisarios, técnicos de campo o agentes privados. La Compañía de Rutas Libres y organizaciones semejantes convierten parte de esa actividad en trabajo contractual reconocido.
 
-Las capacidades, costes y procedimientos de los Familiares se encuentran en la Parte I. Su presencia en el mundo no altera los requisitos de creación y desarrollo de personajes ni proporciona un compañero adicional por defecto.
+Una historia puede comenzar con encargos y preocupaciones cotidianas. Sus protagonistas no necesitan un destino grandioso para verse envueltos en circunstancias extraordinarias.
 
-#### De la vida ordinaria a la aventura
+Algunos motivos habituales para iniciar una campaña son:
 
-Un aventurero puede comenzar su historia intentando cobrar un trabajo, encontrar a alguien, proteger una ruta, estudiar un fenómeno o auxiliar a una comunidad. No es imprescindible que posea un destino grandioso desde su aparición. La decisión inicial adquiere importancia por las consecuencias que tiene para las personas, los compromisos asumidos y las circunstancias que se descubren.
+- Proteger una ruta nueva o investigar por qué ha dejado de ser segura.
+- Recuperar un artefacto antes que una potencia rival sin iniciar una guerra abierta.
+- Resolver una crisis urbana en la que se interfieren la magia, la ley y la infraestructura.
+- Explorar ruinas de los Fundadores y decidir quién puede reclamar sus hallazgos.
+- Investigar un pacto externo, un culto o un fenómeno que las autoridades no comprenden.
+- Acompañar una expedición científica, diplomática o comercial más allá de las fronteras cartografiadas.
+- Enfrentarse a conflictos laborales, sucesorios o gremiales donde ninguna facción es necesariamente enemiga.
 
-**Ejemplo de inicio:** una persona que vuelve de una jornada de trabajo recibe noticias de que un transporte esperado no ha llegado. Alguien necesita sus suministros; otra persona dispone de información incompleta sobre el recorrido. El grupo tiene motivos para intervenir incluso antes de saber si existe una amenaza extraordinaria. Las acciones pueden resolverse mediante conversación, investigación, viaje o las reglas de resolución de la Parte I, según las decisiones de los personajes.
+**Ejemplo de inicio.** Al regresar del trabajo, una persona descubre que un transporte esperado no ha llegado. Alguien necesita sus suministros; otra persona posee información incompleta sobre el recorrido. El grupo tiene motivos para intervenir incluso antes de saber si se enfrenta a una amenaza extraordinaria. La conversación, la investigación y el viaje abrirán diferentes caminos según las decisiones de los personajes.
 
-## 14. Registro de canon y límites de expansión
-Canon fijado por esta versión
-• El continente principal de juego se llama Edria y el presente es 612 C.
-• La Fractura del Cielo es el gran acontecimiento histórico que reconfiguró la distribución mágica y
-produjo parte de las islas flotantes actuales.
-• Existen seis potencias mayores: Valdoria, Liga de Bronce, Lysendra, Erelia, Solenar y Kharum.
-• La Concordia de Auraval limita la guerra abierta y sostiene la Mesa de Concordia.
-• Auraval, Cobravia, Lys, Verdelinde, Heliara, Kar-Dur, Nacariel y Vigilia Alta son ciudades canónicas.
-• La tecnología arcano-industrial es real pero desigual; ferrocarriles, dirigibles, autómatas
-especializados, armas de fuego y acumuladores existen sin sustituir la infraestructura mundana.
-• La Trama es un modelo cultural y académico, no una explicación metafísica definitivamente
-probada.
-• El Panteón Central canónico está formado por siete Dioses Primordiales y cinco Dioses
-Menores/Luminarias. Las Cinco Luminarias son la tradición religiosa más extendida en Edria, pero
-no las únicas entidades divinas posibles.
-• Compartir un dominio no implica identidad entre deidades; el rango primordial es cosmológico y no
-equivale a poder político, popularidad o exclusividad religiosa.
-• Los conflictos del Cobre, Espinazo, Fronteras Verdes, Umbrales, Nacre y autómatas están activos en el
-presente.
-• La Saturación Mágica juvenil afecta solo a una minoría de niños y jóvenes con resonancia inestable;
-no es acumulación de Maná por encima de la reserva personal ni convierte el vínculo familiar en una
-obligación universal.
-• Los Cristales de Resonancia son anclas arcanas raras usadas para facilitar vínculos compatibles. No
-son huevos biológicos y no crean al Familiar; los Vínculos Familiares existen desde antes de la Fractura
-del Cielo.
-• Un Familiar es una entidad animada y consciente o semiconsciente, nunca equipo ordinario. Puede
-presentar formas animales, espirituales, feéricas, elementales u otras formas de criatura, pero no
-adopta como manifestación estándar la forma de un objeto.
-Espacios deliberadamente abiertos
-Para preservar capacidad de diseño y exploración, esta versión no fija todavía: la forma completa del
-planeta, todos los continentes, el origen último de los Fundadores, la causa definitiva de la Fractura, la
-naturaleza final de los dioses, la existencia o no de alma en autómatas avanzados, ni la lista completa
-de especies jugables. Estas áreas pueden desarrollarse después sin contradecir el canon mientras
-respeten los hechos establecidos.
-Regla de continuidad
-Una ampliación futura puede añadir ciudades, naciones menores, cultos, gremios, especies, tecnologías,
-ruinas o acontecimientos históricos. Si modifica uno de los hechos anteriores, el cambio debe
-registrarse expresamente como revisión de canon y no como una simple adición.
-Uso en mesa
-El canon define una base compartida, no obliga a que todas las campañas recorran los mismos
-conflictos. Un director puede concentrarse en intriga urbana, exploración, guerra, investigación,
-comercio, religión o frontera. Lo importante es que cada historia se sienta parte del mismo mundo:
-antiguo, habitable, tecnológicamente cambiante, mágicamente real y todavía lleno de territorios que
-nadie comprende por completo.
+## 14. Dirigir campañas en Edria
 
-### Qué puede establecer una campaña
+El año es 612 C. Desde la Fractura del Cielo, que reconfiguró la distribución de la magia y produjo parte de las islas flotantes actuales, Edria ha aprendido a convivir con un mundo cambiante. Valdoria, la Liga de Bronce, Lysendra, Erelia, Solenar y Kharum son las seis grandes potencias; la Concordia de Auraval limita la guerra abierta y sostiene la Mesa de Concordia.
 
-El mundo de Tierra Mágica combina una base común con espacios que permiten historias originales. El canon no exige conocer de antemano cada localidad, habitante o acontecimiento futuro. Es posible crear un taller, una familia, una expedición o un problema local compatible con el mundo sin modificar sus fundamentos.
+De Auraval a Cobravia, de Lys y Verdelinde a Heliara, Kar-Dur, Nacariel y Vigilia Alta, la vida adopta ritmos distintos. Ferrocarriles, dirigibles, autómatas especializados, armas de fuego y acumuladores transforman las posibilidades de las sociedades sin sustituir la infraestructura mundana. Los conflictos del Cobre, el Espinazo, las Fronteras Verdes, los Umbrales, Nacre y los autómatas ofrecen escenarios para historias muy diferentes entre sí.
 
-| Tipo de afirmación | Tratamiento |
-|---|---|
-| Hecho ratificado | Se conserva lo establecido en el Manual Maestro. Una ampliación debe ser compatible con ese hecho. |
-| Tradición o testimonio interno | Se puede presentar como una creencia, recuerdo o explicación de alguien sin elevarlo automáticamente a verdad universal. |
-| Interpretación ilustrativa | Puede utilizarse como ejemplo para responder una situación, sin convertirse por sí sola en un hecho histórico oficial. |
-| Espacio deliberadamente abierto | Puede explorarse en una campaña; no queda resuelto para todo el mundo por una hipótesis local. |
-| Revisión expresa de canon | Si una propuesta contradice o sustituye un hecho vigente, debe tratarse como revisión documentada y no como mera ampliación. |
+La Trama permite interpretar los fenómenos mágicos, pero sigue siendo un modelo cultural y académico, no una explicación metafísica definitivamente probada. Los siete Dioses Primordiales y los cinco Dioses Menores o Luminarias constituyen el Panteón Central. Las Cinco Luminarias forman la tradición religiosa más extendida en Edria sin ser las únicas entidades divinas posibles. Compartir un dominio no convierte a dos deidades en una sola, y el rango primordial es cosmológico: no determina necesariamente el poder político, la popularidad ni la exclusividad religiosa.
 
-Esta distinción es especialmente importante en relación con los Fundadores, la causa de la Fractura, la naturaleza última de las deidades y la posible existencia de Alma en máquinas. También protege la diferencia entre los siete Primordiales y las Cinco Luminarias, entre el origen de una ascendencia y las convicciones de sus integrantes, y entre el mapa ratificado y aquellas fronteras o detalles todavía no definidos.
+### Misterios del mundo
 
-#### Comprobación de continuidad
+La forma completa del planeta, la totalidad de sus continentes, el origen último de los Fundadores, la causa definitiva de la Fractura y la naturaleza final de los dioses permanecen abiertos. Tampoco existe una respuesta definitiva sobre la presencia de Alma en los autómatas avanzados. Las ascendencias disponibles en el Manual Básico no agotan la diversidad de posibles pueblos del mundo.
 
-Antes de incorporar un elemento a una historia o ampliación editorial, conviene comprobar:
+Los personajes pueden encontrar testimonios, teorías y creencias sobre estas cuestiones. Una comunidad podría atribuir una ruina a los Fundadores sin que esa tradición determine necesariamente quién la construyó. Distinguir lo que saben los habitantes de lo que suponen permite conservar la incertidumbre y convertirla en parte de la aventura.
 
-- **Tiempo:** ¿es compatible con 612 C., las fechas establecidas y los períodos históricos aproximados?
-- **Lugar:** ¿respeta la geografía ratificada sin convertir una localización abierta en coordenadas definitivas?
-- **Sociedad:** ¿mantiene separadas ascendencia, cultura, ciudadanía, religión y profesión?
-- **Instituciones:** ¿distingue las competencias reales de las organizaciones y las autoridades?
-- **Magia y tecnología:** ¿respeta las fuentes, límites, requisitos y condiciones de uso de la Parte I?
-- **Naturaleza de la afirmación:** ¿queda claro si se trata de un hecho del canon, un relato interno, un ejemplo o una pregunta abierta?
+### La libertad de una campaña
 
-**Ejemplo:** un Director de Juego puede presentar a una comunidad que atribuye una ruina a los Fundadores. La comunidad y su creencia pueden formar parte de esa campaña, mientras que la identidad definitiva de los constructores permanece abierta. Si una ampliación pretende explicar universalmente el origen de los Fundadores, esa decisión requiere un tratamiento distinto en el registro de canon.
+El Director de Juego puede crear talleres, familias, localidades, expediciones y problemas propios, de acuerdo con la historia compartida de Edria. No es necesario que todas las campañas recorran los grandes conflictos del continente ni que sus protagonistas resuelvan los misterios del mundo.
 
-### Cierre de la Parte II
+Al preparar una historia, conviene atender a:
 
-La Parte I describe cómo se crean y desarrollan los personajes, cómo actúan y cómo se resuelven sus decisiones. La Parte II proporciona el mundo en el que esas decisiones adquieren significado: relaciones históricas, rutas, ciudades, credos, poderes, instituciones y problemas todavía abiertos.
+- **Tiempo:** el presente de 612 C., la cronología establecida y los períodos históricos aproximados.
+- **Lugar:** la geografía conocida y los territorios cuyos límites aún no están determinados.
+- **Sociedad:** las diferencias entre ascendencia, cultura, ciudadanía, religión y profesión.
+- **Instituciones:** la autoridad y las competencias de cada organización.
+- **Magia y tecnología:** las fuentes, límites, requisitos y condiciones de uso descritos en la Parte I.
+- **Conocimiento:** la diferencia entre un hecho conocido, una tradición, una hipótesis y un misterio sin resolver.
 
-Ambas partes se complementan. El detalle de una región o de una tradición no constituye por sí solo una regla adicional, y el resultado de una acción en una campaña no reescribe automáticamente la historia compartida de Edria. Este marco permite comenzar una historia sin esperar a que todas las incógnitas del mundo estén resueltas.
-
-Fin del Canon del Mundo v1.2
+Una campaña puede explorar intriga urbana, comercio, religión, guerra, investigación o territorios de frontera. Las reglas de la Parte I permiten crear personajes, desarrollar sus capacidades y resolver sus acciones; la Parte II sitúa esas decisiones en un mundo antiguo, habitable y tecnológicamente cambiante, donde la magia es real y todavía queda mucho por comprender.
 
 # ANEXO CANÓNICO — DOCE ASCENDENCIAS DEL MANUAL BÁSICO (18-11-2026)
 
