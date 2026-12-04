@@ -30,6 +30,7 @@ for k,v in manifest['assets'].items():
     assets[k]=path
 assert digest(a.map)==manifest['map']['sha256'], 'Mapa distinto del canónico'
 src=a.master.read_text(encoding='utf-8')
+WELCOME='Bienvenido a Tierra Mágica'
 # Only change Markdown block boundaries in memory, never the canonical document.
 lines=src.splitlines(); normalized=[]
 for i,line in enumerate(lines):
@@ -154,7 +155,11 @@ def add_region(kind,txt,rect,**more):
     regions.append({'kind':kind,'page':page,'text':txt,'rect':list(rect),**more})
 
 def background(num):
-    C.drawImage(paper,0,0,W,H);refined_frame(num);running(section[:94])
+    C.drawImage(paper,0,0,W,H);refined_frame(num)
+    if num==1 and section==WELCOME:
+        divider(LEFT,H-44,WIDTH)
+    else:
+        running(section[:94])
 def finish():
     global started
     if started:C.showPage();started=False
@@ -177,6 +182,19 @@ def draw_wide(p,keep=0):
     _,h=p.wrap(WIDTH,10000)
     ensure(h+p.style.spaceAfter+keep)
     y=draw_par(p,LEFT,y,WIDTH);page_content+=1
+def welcome_paragraph(inl):
+    # One reading column on the welcome page; the regular book grid is unchanged.
+    global y,page_content
+    lead=inl and inl[0]['t']=='Strong'
+    st=style('BienvenidaRuta' if lead else 'Bienvenida',12.7,20,spaceAfter=16)
+    p=paragraph(inl,st)
+    inset=33
+    width=WIDTH-2*inset
+    _,h=p.wrap(width,10000)
+    if y-h-st.spaceAfter<BOTTOM or page!=1:
+        raise RuntimeError('La bienvenida debe caber en el folio 1')
+    y=draw_par(p,LEFT+inset,y,width)
+    page_content+=1
 def art_size(key,maxwidth,maxheight):
     path=a.map if key=='map' else assets[key]
     with Image.open(path) as im:iw,ih=im.size
@@ -384,6 +402,7 @@ for b in blocks:
                     chapter_folios[(part,int(label.split('.')[0]))]=page
                 toc.append((lvl,label,page))
                 draw_wide(pp,25)
+                if lvl==1 and label==WELCOME:y-=14
                 if lvl==1 and label.startswith('PARTE II'):art('map',390)
                 if lvl==2:
                     for i,name in enumerate(deities,26):
@@ -395,6 +414,8 @@ for b in blocks:
     elif t=='Table':flush();table_flow(c)
     elif t=='HorizontalRule':
         flush();ensure(20);divider(LEFT,y-8,WIDTH);y-=20
+    elif t=='Para' and section==WELCOME:
+        welcome_paragraph(c)
     else:pending+=list(flow([b]))
 flush()
 if active_race and active_race+':placa' in assets:art(active_race+':placa',275)

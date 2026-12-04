@@ -1,30 +1,14 @@
-# Tierra Mágica — Manual básico
+# Bienvenido a Tierra Mágica
 
-## Cómo utilizar este libro
+Imaginá que un puente está por ceder y, del otro lado, alguien pide ayuda. No hay una única forma de cruzar. ¿Qué haría tu personaje? ¿Y qué se le ocurriría a la persona sentada al lado tuyo? Así empieza una partida de rol: alguien describe lo que está pasando, los demás deciden qué hacen sus personajes y, entre todos, descubren cómo sigue la historia.
 
-Tierra Mágica reúne las reglas necesarias para crear personajes, emprender aventuras y explorar un mundo en el que conviven la magia y la ingeniería arcano-industrial.
+Si nunca jugaste, no necesitás saber actuar ni aprenderte todas las reglas antes de sentarte a la mesa. Este libro te va a acompañar desde la primera decisión: cómo se juega, cómo crear un personaje que te den ganas de interpretar y qué hacer cuando no está claro si una acción va a salir bien. También te va a servir después, cuando quieras buscar una regla, preparar una aventura o descubrir un lugar nuevo del mundo.
 
-La **Parte I** presenta el sistema de juego: desde las pruebas y la creación de personajes hasta el combate, la magia, los oficios, la dirección de aventuras y las divinidades. La **Parte II** recorre el mundo, su historia, sus sociedades y los conflictos que dan forma al presente. Al final del libro encontrarás herramientas de consulta para tus partidas.
+**Si es tu primera partida**, empezá por «Qué es Tierra Mágica» y seguí con «Regla fundamental».
 
-Si es tu primera partida de rol, comenzá por los capítulos 1 y 2. A continuación, el capítulo 3 te guiará en la creación de tu personaje. Si vas a dirigir una aventura, consultá también el capítulo 24 y los capítulos de la Parte II relacionados con el escenario que elijas.
+**Si querés crear tu personaje**, andá a «Creación de personaje paso a paso». Ahí vas a tomar las decisiones en orden, sin tener que adivinar qué viene después.
 
-### Guía de consulta
-
-Las referencias sin prefijo de la Parte I remiten a capítulos de esa misma parte. El prefijo II identifica los capítulos dedicados al mundo.
-
-| Tema | Capítulos |
-|---|---|
-| Fundamentos y creación de personajes | I.1–I.5 |
-| Movimiento, maniobras, combate, equipo y recuperación | I.6–I.10 |
-| Magia, Grimorio, Técnicas, Familiares y Ritualismo | I.11–I.15 |
-| Alquimia, ingeniería, proyectos y economía | I.16–I.19 |
-| Pueblos, identidad, vehículos, PNJ y dirección de juego | I.20–I.24 |
-| Cosmología, Primordiales y Luminarias | I.25–I.38 |
-| Mundo, historia, sociedades y vida material | II.1–II.9 |
-| Conflictos, exploración, ley y vida cotidiana | II.10–II.14 |
-| Ayudas de consulta | Referencia rápida, glosario e índice temático |
-
----
+**Si vas a dirigir**, «Dirección de juego» te ayuda a preparar y llevar tu aventura a la mesa. En «El mundo de Tierra Mágica» podés buscar un lugar, una comunidad o un conflicto para darle un punto de partida.
 
 # PARTE I — REGLAS Y GUÍA DE JUEGO
 
@@ -19409,6 +19393,22 @@ Una campaña puede explorar intriga urbana, comercio, religión, guerra, investi
 # APÉNDICE — REFERENCIA RÁPIDA, GLOSARIO E ÍNDICE TEMÁTICO
 
 Encontrá aquí los recordatorios de las reglas más utilizadas durante la partida, las definiciones de términos y una guía de consulta por capítulos. Para resolver situaciones con condiciones o excepciones particulares, consultá el procedimiento completo del capítulo correspondiente. Las referencias I y II corresponden a las dos partes del libro.
+
+## Guía de consulta
+
+Las referencias sin prefijo de la Parte I remiten a capítulos de esa misma parte. El prefijo II identifica los capítulos dedicados al mundo.
+
+| Tema | Capítulos |
+|---|---|
+| Fundamentos y creación de personajes | I.1–I.5 |
+| Movimiento, maniobras, combate, equipo y recuperación | I.6–I.10 |
+| Magia, Grimorio, Técnicas, Familiares y Ritualismo | I.11–I.15 |
+| Alquimia, ingeniería, proyectos y economía | I.16–I.19 |
+| Pueblos, identidad, vehículos, PNJ y dirección de juego | I.20–I.24 |
+| Cosmología, Primordiales y Luminarias | I.25–I.38 |
+| Mundo, historia, sociedades y vida material | II.1–II.9 |
+| Conflictos, exploración, ley y vida cotidiana | II.10–II.14 |
+| Ayudas de consulta | Referencia rápida, glosario e índice temático |
 
 ## Hoja rápida de resolución
 
