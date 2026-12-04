@@ -15,4 +15,4 @@ Carpeta de producción del Manual Básico ilustrado. El texto canónico sigue en
 
 ## Punto de partida
 
-La composición y el marco de la Hoja 001 (Bienvenida) están aprobados visualmente. Queda pendiente la versión de alta resolución, su revisión y el control de imprenta. No se deposita ninguna hoja de prueba en esta carpeta.
+La [Hoja 001 · Bienvenida](Hoja%20001/) está aprobada y archivada: fuente editable y PDF de imprenta a 300 ppp. La autorización de tirada queda sujeta a la prueba física. La siguiente hoja para revisar es la 002.
