@@ -351,7 +351,7 @@ Una trayectoria militar, académica, religiosa, gremial, criminal, rural o privi
 
 Estas reglas se aplican a todos los paquetes raciales jugables y ayudan a entender los límites de las capacidades que conceden.
 
-- La raza o pueblo del personaje no determina su cultura, profesión, religión, personalidad ni moral.
+- La Ascendencia del personaje no determina su cultura, profesión, religión, personalidad ni moral.
 - Ningún paquete racial concede rangos gratuitos de Habilidad ni aumentos generales de Atributo.
 - Si una capacidad racial modifica la Escala efectiva, sólo se aplica a las interacciones que esa capacidad enumera. No aumenta por inferencia el alcance, daño, Defensa, espacio ocupado, tamaño de armas utilizables ni otras magnitudes.
 - Varias mejoras equivalentes de Escala efectiva no se acumulan, salvo que una regla lo permita expresamente.
@@ -654,7 +654,7 @@ Para muchos seguidores de Khorun, transformar la materia mediante voluntad, trab
 
 Khorun no es únicamente el dios de los Enanos. Su principio abarca la estructura de la materia y su transformación. Venerarlo es una elección religiosa, no una obligación heredada; un Enano puede seguir a otra divinidad o a ninguna.
 
-Como ejemplo de una posible costumbre local, algunas Juntas del Paso podrían celebrar un Recuento de Deshielo, durante el cual se revisan los refugios y se recuerdan errores de infraestructura. No se trata de una festividad universal ni de una institución canónica obligatoria, y no concede beneficios mecánicos.
+Como ejemplo de una posible costumbre local, algunas Juntas del Paso podrían celebrar un Recuento de Deshielo, durante el cual se revisan los refugios y se recuerdan errores de infraestructura. No se trata de una festividad universal ni de una institución obligatoria, y no concede beneficios mecánicos.
 
 ###### Las Holdas de Kharum
 
@@ -2765,7 +2765,7 @@ Las Fuentes son **Alma, Divina, Ambiental y Externa**. Las Disciplinas son **Evo
 
 Una Disciplina cuesta normalmente **2 PD**. Los Hechizos cuestan por grado **1 PD Menor, 2 PD Básico, 3 PD Avanzado, 5 PD Maestro y 8+ PD Legendario**. Aprender un hechizo y pagar su Maná al lanzarlo son economías distintas.
 
-El Grimorio canónico contiene **60 hechizos** y se encuentra en el capítulo correspondiente. No se obtienen versiones gratuitas mediante nombres históricos o variantes narrativas.
+El Grimorio contiene **60 hechizos** y se encuentra en el capítulo correspondiente. No se obtienen versiones gratuitas mediante nombres históricos o variantes narrativas.
 
 #### Ejemplo de presupuesto completo: exploradora de rutas
 
@@ -2853,7 +2853,7 @@ Si una capacidad racial concede una elección gratuita, aplicá sus condiciones 
 
 ### Paso 5 — Familiar, si corresponde
 
-**Familiar Mágico cuesta 3 PR durante creación.** Si se adquiere posteriormente mediante progresión, su coste canónico es **6 PD**. El Familiar es una criatura independiente con voluntad, personalidad y naturaleza propias, no un segundo PJ gratuito.
+**Familiar Mágico cuesta 3 PR durante creación.** Si se adquiere posteriormente mediante progresión, su coste es **6 PD**. El Familiar es una criatura independiente con voluntad, personalidad y naturaleza propias, no un segundo PJ gratuito.
 
 En nivel 1 el vínculo comienza en **Vínculo I — Compañero** y el jugador elige uno de cuatro **Perfiles Iniciales**. El perfil fija los números necesarios para que la ficha quede terminada; la apariencia, especie o naturaleza no cambia esos valores salvo que el perfil lo diga.
 
@@ -4294,7 +4294,7 @@ Artesanía no sustituye Ingeniería cuando el problema principal es diseñar un 
 
 **Aplicación en juego.** Una artesana quiere fabricar una espada corta. El apartado «Armas, armaduras y herramientas» (capítulo 18) exige Artesanía Entrenada con Forja y metal, instalación Adecuada, plano de Oficio y tiempo base de una Jornada. Requiere también Kit de Artesano apropiado o equivalente y los materiales correspondientes. La Especialización satisface ese requisito; no elimina el coste ni convierte una jornada de fabricación en una Acción de combate.
 
-**Frontera con otras competencias.** Artesanía transforma materiales y ejecuta trabajo de oficio; Ingeniería diseña o diagnostica un sistema complejo. Reparar una pieza de un mecanismo y determinar por qué todo el mecanismo falla pueden ser tareas diferentes. Si la tarea constituye un Proyecto, seguí los requisitos de CRAFT y no sustituyas el procedimiento por una prueba ordinaria que ignore tiempo, recursos o calidad.
+**Frontera con otras competencias.** Artesanía transforma materiales y ejecuta trabajo de oficio; Ingeniería diseña o diagnostica un sistema complejo. Reparar una pieza de un mecanismo y determinar por qué todo el mecanismo falla pueden ser tareas diferentes. Si la tarea constituye un Proyecto, seguí el procedimiento de «Proyectos, fabricación e investigación» (capítulo I.18) y no sustituyas el procedimiento por una prueba ordinaria que ignore tiempo, recursos o calidad.
 
 **Especializaciones:** Forja y metal; Carpintería; Cuero y textiles; Vidrio y cristal.
 
@@ -4743,7 +4743,7 @@ Los **3 PR no se renuevan al subir de nivel** y no existe una conversión univer
 
 Un Rasgo adquirido después de creación necesita un coste o regla de progresión explícita. No se puede asumir que “1 PR = cierta cantidad de PD”.
 
-La excepción canónica ya cuantificada es:
+La excepción con coste de progresión definido es:
 
 **Familiar Mágico: 3 PR en creación o 6 PD mediante progresión posterior.**
 
@@ -6442,7 +6442,7 @@ El paso 8 calcula únicamente el daño tras Protección. Antes de descontar Vida
 
 Todo efecto que cause daño posee un **Tipo de Daño** y un **Modo de Daño**. El tipo describe qué clase de agresión recibe el objetivo; el modo determina si esa pérdida de Vida puede producir las consecuencias ordinarias de una lesión letal.
 
-La taxonomía canónica inicial es:
+Los Tipos de Daño se distinguen de la siguiente manera:
 
 | Tipo | Familia / referencia |
 |---|---|
@@ -7580,7 +7580,7 @@ La elección del arma depende del objetivo, el alcance, el equipo preparado y su
 
 Algunas propiedades poseen una función mecánica expresa; otras describen construcción o compatibilidad y sólo producen un efecto cuando otra regla las menciona.
 
-| Propiedad | Uso canónico |
+| Propiedad | Uso en juego |
 |---|---|
 | **Ligera** | Arma compatible con Armas Ligeras y con Técnicas que exigen armas Ligeras o compatibles, como Combate Dual. No concede por sí sola un ataque adicional. |
 | **Ocultable** | Puede ocultarse físicamente en situaciones donde un arma mayor no podría. No concede un bono numérico universal a Sigilo o Engaño. |
@@ -7628,7 +7628,7 @@ Las propiedades pueden establecer requisitos de uso, modificar una resolución m
 
 **Potencia y Recarga.** Un arco de Daño base 5 con Potencia 3 causa daño bruto 7 con FUE 2 y 8 con FUE 4, sin otros bonos. Una ballesta pesada con Recarga 2 requiere dos Acciones de Recarga tras disparar; Recarga Experta puede reducirlas a una. Las reducciones de la sección «Calidad y modificaciones» (capítulo 18) y de la Técnica no pueden llevar la Recarga por debajo de una Acción mediante esas fuentes. Esto no modifica el daño del disparo ni concede otra Acción.
 
-Si un equipo combina varias propiedades, se comprueba cada una según sus condiciones. Por ejemplo, una alabarda reúne Alcance, Pesada y 2 manos: las tres etiquetas no crean tres bonificaciones independientes. Las capacidades adquiridas, requisitos, costes y disparadores se siguen verificando por separado. Consultá los perfiles canónicos de la sección siguiente antes de asignar cifras a un arma.
+Si un equipo combina varias propiedades, se comprueba cada una según sus condiciones. Por ejemplo, una alabarda reúne Alcance, Pesada y 2 manos: las tres etiquetas no crean tres bonificaciones independientes. Las capacidades adquiridas, requisitos, costes y disparadores se siguen verificando por separado. Consultá los perfiles de armas de la sección siguiente antes de asignar cifras a un arma.
 
 ### Perfiles de armas
 
@@ -7876,7 +7876,7 @@ Una variante puede tener un aspecto, historia o procedencia propios sin recibir 
 
 Un ataque con un arma que utiliza munición consume normalmente **1 unidad de munición** cuando el disparo se realiza, acierte o falle.
 
-Unidades comerciales canónicas:
+Unidades comerciales:
 
 - 20 flechas = **2 p**;
 - 20 virotes = **3 p**;
@@ -7964,7 +7964,7 @@ Con FUE un punto por debajo del mínimo, Movimiento -1, Carga Pesada y Desventaj
 
 #### Elegir armadura antes de una expedición
 
-Los cinco perfiles canónicos permiten elegir entre coste, Protección y exigencia física. Una armadura debe ser compatible con la Escala y anatomía del personaje; comprarla o fabricarla a medida no reduce automáticamente su FUE mínima. La Protección tampoco constituye un aumento de Defensa: el ataque debe resolverse primero y sólo después, si impacta, se aplica la mitigación correspondiente.
+Los cinco perfiles de armadura permiten elegir entre coste, Protección y exigencia física. Una armadura debe ser compatible con la Escala y anatomía del personaje; comprarla o fabricarla a medida no reduce automáticamente su FUE mínima. La Protección tampoco constituye un aumento de Defensa: el ataque debe resolverse primero y sólo después, si impacta, se aplica la mitigación correspondiente.
 
 Consideremos un ataque válido de Daño bruto 7 y Penetración 1 contra un personaje que lleva una sola armadura ordinaria, compatible, en buen estado y cuya Protección es pertinente. Supongamos ausencia de otras mitigaciones.
 
@@ -8172,7 +8172,7 @@ Una mejora como Bloqueo afinado o Bastidor móvil sólo se aplica cuando el ejem
 
 El equipo ordinario permite realizar tareas que de otro modo serían difíciles o imposibles. Poseer la herramienta apropiada **no concede un bono universal**: habilita el método, satisface un requisito o evita una penalización cuando corresponda.
 
-Precios canónicos de referencia:
+Precios de referencia:
 
 | Equipo | Precio | Uso habitual |
 |---|---:|---|
@@ -8214,7 +8214,7 @@ Si no hay un anclaje válido, sumar una bonificación no soluciona el problema f
 
 #### Presupuesto e inventario
 
-Supongamos que un personaje quiere preparar una expedición de reconocimiento y encuentra disponibles los artículos siguientes, a sus precios canónicos:
+Supongamos que un personaje quiere preparar una expedición de reconocimiento y encuentra disponibles los artículos siguientes, a los precios de catálogo:
 
 | Artículos | Coste |
 |---|---:|
@@ -8332,7 +8332,7 @@ Calculá primero cuántas criaturas consumen las provisiones ordinarias y cuánt
 | 3 viajeros | 5 | 15 | 3 | 6 p |
 | 5 viajeros | 7 | 35 | 5 | 1 o |
 
-Los ejemplos suponen integrantes con consumo ordinario, sin pérdidas ni reposición, compras a precio canónico y lotes completos. Los sobrantes siguen siendo raciones físicas si se conservan en condiciones apropiadas. No se convierten automáticamente en reservas de agua o alimento para monturas.
+Los ejemplos suponen integrantes con consumo ordinario, sin pérdidas ni reposición, compras a precio de catálogo y lotes completos. Los sobrantes siguen siendo raciones físicas si se conservan en condiciones apropiadas. No se convierten automáticamente en reservas de agua o alimento para monturas.
 
 #### Ejemplo de una travesía
 
@@ -8589,7 +8589,7 @@ Durante creación, PEI es presupuesto y **no dinero**. Después de comenzar el j
 
 Convertí los importes a cobres para calcular el total y después expresá el resultado en oro, plata y cobre. Las tres denominaciones representan un único saldo, no fondos independientes. Las divisas regionales o las monedas de registros antiguos sin equivalencia establecida se gestionan según el capítulo 19; no se convierten por analogía.
 
-Un viajero dispone de 3 o 4 p 5 c (345 c). En una localidad donde existe acceso válido al equipo, compra un Sable y las siguientes cantidades de suministros a precio canónico:
+Un viajero dispone de 3 o 4 p 5 c (345 c). En una localidad donde existe acceso válido al equipo, compra un Sable y las siguientes cantidades de suministros a precio de catálogo:
 
 | Equipo | Cantidad comercial | Coste |
 |---|---|---:|
@@ -9605,7 +9605,7 @@ Los costes de PD por Grado son los definidos en el capítulo 4 (Desarrollo y sub
 
 ### Evocación
 
-| Hechizo | Grado | Maná | Resolución canónica |
+| Hechizo | Grado | Maná | Resolución |
 |---|---:|---:|---|
 | Luz Arcana | Menor | 2 | Crea luz arcana real en un punto u objeto a hasta 3 espacios; ilumina aproximadamente 4 espacios durante una Escena. No revela invisibilidad, no ciega y no detecta magia. |
 | Proyectil Ígneo | Básico | 3 | INT + Canalización contra Defensa; alcance Medio; Daño 6, Pen 2. |
@@ -9620,7 +9620,7 @@ Los costes de PD por Grado son los definidos en el capítulo 4 (Desarrollo y sub
 
 ### Alteración
 
-| Hechizo | Grado | Maná | Resolución canónica |
+| Hechizo | Grado | Maná | Resolución |
 |---|---:|---:|---|
 | Respiración Adaptada | Menor | 2 | Sostenido. Adapta la respiración a aire o agua compatible. No protege de toxinas, presión, temperatura u otros peligros ambientales. |
 | Potencia Sobrenatural | Básico | 4 | Sostenido. Permite interactuar físicamente como una categoría de Escala mayor; no aumenta FUE, daño, Defensa, tamaño ni alcance. |
@@ -9635,7 +9635,7 @@ Los costes de PD por Grado son los definidos en el capítulo 4 (Desarrollo y sub
 
 ### Restauración
 
-| Hechizo | Grado | Maná | Resolución canónica |
+| Hechizo | Grado | Maná | Resolución |
 |---|---:|---:|---|
 | Conservación Orgánica | Menor | 2 | Preserva tejido, órganos o un cuerpo frente a degradación natural durante 24 horas. No cura, resucita ni mantiene indefinidamente con vida. |
 | Cierre Restaurador | Básico | 3 | Objetivo único. Recupera 4 Vida y detiene Sangrado ordinario compatible; no reduce Trauma ni repara automáticamente Herida Grave. |
@@ -9655,7 +9655,7 @@ Una ilusión engaña la percepción; no modifica físicamente aquello que repres
 
 No se almacena una tirada alta como potencia permanente. Sólo se examina una ilusión cuando existe motivo para sospechar, contradicción relevante o una capacidad que habilite el examen. Revelación Sensorial concede Ventaja a ese examen.
 
-| Hechizo | Grado | Maná | Resolución canónica |
+| Hechizo | Grado | Maná | Resolución |
 |---|---:|---:|---|
 | Imagen Menor | Menor | 2 | Sostenida, máximo una Escena. Crea una imagen simple o un sonido simple. Sin sustancia, conversación autónoma, imitación perfecta de persona ni información desconocida. |
 | Visión Arcana | Menor | 2 | PER; DF 10 cuando exista incertidumbre; duración Escena. Percibe manifestaciones arcanas compatibles sin conceder conocimiento automático de su naturaleza. |
@@ -9675,7 +9675,7 @@ Influencia modifica estados emocionales, atención, disposición y decisiones de
 
 **Valor Inspirado** y **Mente Anclada** pertenecen al mismo grupo de protección mental mágica: se usa el mejor beneficio; no se suman para obtener +4.
 
-| Hechizo | Grado | Maná | Resolución canónica |
+| Hechizo | Grado | Maná | Resolución |
 |---|---:|---:|---|
 | Calma | Básico | 3 | PRE + Canalización contra Defensa Mental cuando resiste. Reduce agitación compatible sin borrar voluntad, memoria o razones racionales. |
 | Valor Inspirado | Básico | 3 | Objetivo único; Sostenido, máximo una Escena. +2 Defensa Mental sólo contra miedo sobrenatural o intimidación compatible; no se acumula con protección mental mágica equivalente. |
@@ -9690,7 +9690,7 @@ Influencia modifica estados emocionales, atención, disposición y decisiones de
 
 ### Conjuración
 
-| Hechizo | Grado | Maná | Resolución canónica |
+| Hechizo | Grado | Maná | Resolución |
 |---|---:|---:|---|
 | Objeto Efímero | Menor | 2 | Sostenido, máximo una Escena. Conjura un objeto simple, pequeño, inerte y de una mano. No crea dinero, munición, consumibles útiles, explosivos, cristales de resonancia, mecanismos complejos ni herramientas que satisfagan por sí solas requisitos especializados. Relanzar reemplaza la instancia. |
 | Llamada Menor | Básico | 4 | INT; DF 14; Sostenida. Convoca entidad menor compatible; invocar no equivale a controlar ni garantiza obediencia. |
@@ -15191,7 +15191,7 @@ Las 41 fichas del catálogo constituyen procedimientos de referencia. Registrá 
 
 Las reglas de **uso práctico** de armas, armaduras, escudos, munición, Kits, raciones, consumibles y dispositivos están en el capítulo **9. Armas, armaduras, equipo y suministros**. Este capítulo define principalmente precio, Disponibilidad, mercado y adquisición.
 
-### Moneda canónica
+### Moneda y equivalencias
 
 La moneda mecánica de referencia usa **cobre (c), plata (p) y oro (o)**:
 
@@ -15205,7 +15205,7 @@ Las monedas regionales continúan existiendo dentro de Edria. c/p/o es una norma
 
 ### PEI y Reserva inicial
 
-La creación estándar usa **PEI 20 o = 2.000 c** como presupuesto material. No es dinero y no puede convertirse en saldo. Durante la preparación material se utiliza **Compra libre** con objetos de precio exacto. Las listas recomendadas de equipo son sólo atajos editoriales y cada objeto conserva su precio normal. Todo PEI no utilizado se pierde al cerrar la preparación.
+La creación estándar usa **PEI 20 o = 2.000 c** como presupuesto material. No es dinero y no puede convertirse en saldo. Durante la preparación material se utiliza **Compra libre** con objetos de precio exacto. Las listas recomendadas de equipo sirven como orientación para la compra y cada objeto conserva su precio normal. Todo PEI no utilizado se pierde al cerrar la preparación.
 
 Tras cerrar la preparación material, un personaje jugador creado mediante el procedimiento estándar recibe una sola vez una **Reserva líquida de 2 o = 200 c**. Los PNJ, Familiares, plantillas y personajes ya existentes no reciben esa Reserva automáticamente.
 
@@ -15309,7 +15309,7 @@ Antes de gastar dinero, distinguí **precio**, **cantidad**, **disponibilidad** 
 
 #### Disponibilidad en la mesa
 
-Registrá por separado la categoría canónica cuando exista, las condiciones de acceso y la existencia concreta en el lugar. Si el catálogo no fija categoría, conservá esa ausencia: el Director puede resolver la disponibilidad circunstancial en su mercado sin atribuir nueva rareza universal al objeto. La moneda regional se valora sólo conforme a un cambio o trato establecido.
+Registrá por separado la categoría de Disponibilidad cuando esté indicada, las condiciones de acceso y la existencia concreta en el lugar. Si el catálogo no fija categoría, conservá esa ausencia: el Director puede resolver la disponibilidad circunstancial en su mercado sin atribuir nueva rareza universal al objeto. La moneda regional se valora sólo conforme a un cambio o trato establecido.
 
 El precio, el acceso y la fabricación constituyen un sistema conectado, pero no intercambiable: el capítulo 9 fija el uso del equipo, el 18 su producción y reparación, y el 19 su circulación comercial. Consultá los tres únicamente cuando la operación lo requiera.
 
@@ -15323,9 +15323,9 @@ Los paquetes raciales se equilibran aparte de los **25 PD** y los **3 PR general
 
 Los pueblos jugables son: **Humanos, Enanos, Élficos, Orcos, Goblinoides, Terios/Anihombres, Feéricos, Ankar, Cristálidos, Verdantes, Micelios y Coralios**.
 
-### Raza, cultura y origen son capas distintas
+### Ascendencia, cultura y Origen son capas distintas
 
-Pueblo o raza no equivale a cultura, nación, profesión, religión, personalidad ni moral. Un Enano no tiene que ser herrero; un Orco no tiene que ser soldado; un Elfo no tiene que ser mago; un Ankar no tiene que ser sacerdote funerario; un Verdante no tiene que vivir en un bosque.
+La Ascendencia no equivale a cultura, nación, profesión, religión, personalidad ni moral. Un Enano no tiene que ser herrero; un Orco no tiene que ser soldado; un Elfo no tiene que ser mago; un Ankar no tiene que ser sacerdote funerario; un Verdante no tiene que vivir en un bosque.
 
 La cultura explica educación, costumbres, instituciones, idioma, valores, tradiciones y conocimientos adquiridos. El Origen explica de dónde viene el personaje y qué experiencias formaron su historia. Profesión, Habilidades, Especializaciones, Técnicas, magia y equipo representan lo que aprendió a hacer.
 
@@ -15337,7 +15337,7 @@ Las variantes internas —como Altos Elfos, Silvanos y Oscuros; Enanos de Monta�
 
 ### Trasfondo ampliado
 
-Los resúmenes incluidos en creación permiten elegir una raza sin tener que abandonar el procedimiento de creación. El trasfondo cosmológico e histórico más amplio se desarrolla en las secciones de la **Primera Semilla, Primera Forja, Primera Guerra, Primera Elección y Primer Tránsito**, además de las Partes II y III.
+Las fichas de Ascendencia del Paso 1 permiten elegir tu pueblo sin interrumpir la creación de personaje. El trasfondo cosmológico e histórico más amplio se desarrolla en las secciones de la **Primera Semilla, Primera Forja, Primera Guerra, Primera Elección y Primer Tránsito**, en los capítulos I.25–I.32, y en «Historia de Tierra Mágica» (II.2).
 
 Ese material narrativo amplía contexto, mitos, linajes y relaciones entre pueblos, pero no crea bonificadores ocultos ni sustituye las reglas del paquete racial de creación.
 
@@ -15353,7 +15353,7 @@ Consultá la tabla de idiomas y las reglas de Origen en el Paso 1 del capítulo 
 
 ### Profesiones
 
-La profesión u oficio describe la trayectoria del personaje. No constituye una clase. Un soldado, ingeniera, sanador, exploradora, alquimista o canalizador se define principalmente por cómo gasta sus PD, PR y recursos, no por una profesión obligatoria asociada a su raza.
+La profesión u oficio describe la trayectoria del personaje. No constituye una clase. Un soldado, ingeniera, sanador, exploradora, alquimista o canalizador se define principalmente por cómo gasta sus PD, PR y recursos, no por una profesión obligatoria asociada a su Ascendencia.
 
 ### Herencias mixtas
 
@@ -15362,7 +15362,7 @@ Una herencia mixta debe ser coherente con la anatomía, biología, magia y ficci
 
 ### Cómo consultar la historia de tu pueblo
 
-Empezá por la ficha de Ascendencia del Paso 1: allí se distinguen el origen del pueblo, sus relatos de origen, su trayectoria histórica y sus variantes. Después consultá la cronología complementaria de las Ascendencias y las secciones históricas pertinentes de las Partes II y III para situar la comunidad concreta de tu personaje. No todas las tradiciones conservan la misma interpretación de un acontecimiento; una creencia familiar no equivale a un hecho histórico demostrado.
+Empezá por la ficha de Ascendencia del Paso 1: allí se distinguen el origen del pueblo, sus relatos de origen, su trayectoria histórica y sus variantes. Después consultá «Cronología complementaria de las Ascendencias» (II.3) y las secciones correspondientes de «Historia de Tierra Mágica» (II.2) y «Pueblos, culturas y pertenencia» (II.9) para situar la comunidad concreta de tu personaje. No todas las tradiciones conservan la misma interpretación de un acontecimiento; una creencia familiar no equivale a un hecho histórico demostrado.
 
 Una familia puede conservar una ceremonia de sus antepasados, adoptar la lengua de su lugar de residencia y ejercer un oficio aprendido de otro pueblo. Esas tres experiencias pueden coexistir sin modificar la Ascendencia registrada. Si una rama posee reglas propias, utilizá exclusivamente las indicadas en su ficha; una denominación cultural no constituye por sí sola una variante mecánica.
 
@@ -15548,7 +15548,7 @@ El soldado y el troll eligen un ataque ordinario por Acción, sin ataques adicio
 
 ### Once encuentros de referencia
 
-Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de PNJ y criaturas. Los encuentros 10 y 11 concretan algunas elecciones propias de esas escenas, sin convertirlas en características universales. Las situaciones narrativas son ejemplos, no acontecimientos canónicos de Edria. **Cuando existe un ataque declarado**, se resuelve mediante la regla universal **2d10 + bono de Ataque contra Defensa**; el daño sólo se aplica después de acertar, con la Protección y Penetración correspondientes. El encuentro civil no tiene ataque numérico fijado. No se asignan capacidades especiales no escritas.
+Los once ejemplos siguientes parten de estadísticas de la tabla de PNJ y criaturas. Los encuentros 10 y 11 concretan algunas elecciones propias de esas escenas, sin convertirlas en características universales. Las situaciones narrativas son ejemplos, no acontecimientos de la historia de Edria. **Cuando existe un ataque declarado**, se resuelve mediante la regla universal **2d10 + bono de Ataque contra Defensa**; el daño sólo se aplica después de acertar, con la Protección y Penetración correspondientes. El encuentro civil no tiene ataque numérico fijado. No se asignan capacidades especiales no escritas.
 
 **Encuentro 1 — Bandido en una ruta comercial.** Un salteador intenta detener a los viajeros y exigirles que abandonen parte de la carga. Puede comenzar a distancia con arco corto o acercarse y usar espada corta; no obtiene ataques adicionales ni usa ambas armas simultáneamente por figurar las dos en su perfil.
 
@@ -15669,11 +15669,11 @@ Los once ejemplos siguientes parten de estadísticas publicadas en la tabla de P
 | Protección | 3 |
 | Movimiento / Iniciativa | 6 / +3 |
 | Ataque marcial de este ejemplo | Ataque +5; Daño 7; Pen 1 |
-| Perfil canónico de referencia | Marcial +5; Daño 7–8; Pen 1 |
+| Perfil de referencia | Marcial +5; Daño 7–8; Pen 1 |
 
 **Resolución de ejemplo:** si la posición y el equipo de la escena permiten ese ataque marcial, tira 2d10 + 5 contra Defensa; en caso de impacto, aplica Daño 7, Pen 1. No se adjudican alcance, recarga, propiedades, Técnicas ni ataques adicionales por inferencia.
 
-**Encuentro 11 — Canalizador hostil en una cámara de vigilancia.** La tabla canónica indica Maná 15, Canalización +6 y Protección 0–1, pero no fija Disciplina, hechizos conocidos ni valor de Protección concreto. Como **elección exclusiva de este ejemplo** se utiliza Protección 0 y se propone que el PNJ **conozca Evocación** y los hechizos existentes **Luz Arcana** y **Barrera Cinética**. Estas elecciones no constituyen un repertorio universal de canalizadores hostiles ni modifican las reglas de adquisición de hechizos.
+**Encuentro 11 — Canalizador hostil en una cámara de vigilancia.** La tabla de PNJ y criaturas indica Maná 15, Canalización +6 y Protección 0–1, pero no fija Disciplina, hechizos conocidos ni valor de Protección concreto. Como **elección exclusiva de este ejemplo** se utiliza Protección 0 y se propone que el PNJ **conozca Evocación** y los hechizos existentes **Luz Arcana** y **Barrera Cinética**. Estas elecciones no constituyen un repertorio universal de canalizadores hostiles ni modifican las reglas de adquisición de hechizos.
 
 | Campo | Valor |
 |---|---|
@@ -15793,7 +15793,7 @@ Si la oposición parece excesiva, prepará rutas de retirada, objetivos alternat
 
 Registrá las consecuencias que importan después de cada escena: estado de los personajes y sus recursos, cambios en los objetivos, tiempo transcurrido, relaciones afectadas e información efectivamente obtenida. No conviertas ese registro en un nuevo sistema de puntos.
 
-Cuando surja una interacción no contemplada, distinguí entre una adjudicación local basada en las reglas generales y una modificación permanente del sistema. La primera resuelve la situación concreta; la segunda necesita un Perfil o una regla explícita, con requisitos y límites verificables. Si una decisión anterior se demuestra incompatible con el canon, corregila y explicá su alcance, en lugar de modificar silenciosamente las reglas para defenderla.
+Cuando surja una interacción no contemplada, distinguí entre una adjudicación local basada en las reglas generales y una modificación permanente del sistema. La primera resuelve la situación concreta; la segunda necesita un Perfil o una regla explícita, con requisitos y límites verificables. Si una decisión anterior se demuestra incompatible con las reglas del libro, corregila y explicá su alcance, en lugar de modificar silenciosamente las reglas para defenderla.
 
 El Director puede consultar los capítulos anteriores para compatibilidad de acciones, recuperación, viaje, subsistemas y perfiles. Los capítulos siguientes presentan la cosmología y la historia del mundo: ese contenido explica el contexto de las decisiones del personaje, pero sus relatos no conceden automáticamente capacidades mecánicas.
 
@@ -18956,7 +18956,7 @@ En 612 C., las casas de la última lámpara son una tradición reconocible, pero
 
 Una campaña puede comenzar cuando dos familias reclaman los efectos de un viajero que utilizaba nombres diferentes. Otra posibilidad es que un custodio solicite ayuda para devolver una caja de herramientas a una comunidad aislada. En una tercera historia, un registro de desaparición contradice un testimonio reciente y obliga a distinguir la memoria de los hechos comprobados.
 
-Estas situaciones admiten personajes de cualquier ascendencia y convicción religiosa. La custodia, la despedida y el testimonio son prácticas sociales: no conceden Vínculos Divinos, hechizos ni ventajas automáticas, ni modifican las condiciones canónicas de la muerte y la recuperación.
+Estas situaciones admiten personajes de cualquier ascendencia y convicción religiosa. La custodia, la despedida y el testimonio son prácticas sociales: no conceden Vínculos Divinos, hechizos ni ventajas automáticas, ni modifican las reglas de muerte y recuperación.
 
 ## 8. Tecnología, comercio y vida material
 ### Nivel tecnológico
