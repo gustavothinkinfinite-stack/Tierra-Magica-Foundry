@@ -1,0 +1,1000 @@
+{
+  "source_sha256": "e849fac05de7db9612902fc162d544414a1321c1e13d2134c307a2d9445a0816",
+  "pdf_sha256": "87e0c45d57bf49918d0b5277f41fcef8dd72e033da3077e304ae09d5cfd4a489",
+  "pages": 553,
+  "front_pages": 3,
+  "body_pages": 550,
+  "tables": 321,
+  "data_rows": 1966,
+  "cells": 6992,
+  "main_chapters": 52,
+  "illustrations": [
+    {
+      "asset": "Humanos",
+      "body_page": 12,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        237.33,
+        356.0
+      ],
+      "effective_ppi": 310.7,
+      "rect": [
+        175.33,
+        78.3,
+        412.67,
+        434.3
+      ]
+    },
+    {
+      "asset": "Enanos",
+      "body_page": 17,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        80.0,
+        78.3,
+        292.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Enanos:retrato",
+      "body_page": 17,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        344.0,
+        78.3,
+        556.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Enanos:placa",
+      "body_page": 22,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        183.33,
+        275.0
+      ],
+      "effective_ppi": 402.2,
+      "rect": [
+        202.33,
+        80,
+        385.67,
+        355.0
+      ]
+    },
+    {
+      "asset": "Élficos",
+      "body_page": 23,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        237.33,
+        356.0
+      ],
+      "effective_ppi": 310.7,
+      "rect": [
+        199.33,
+        78.3,
+        436.67,
+        434.3
+      ]
+    },
+    {
+      "asset": "Orcos",
+      "body_page": 29,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        237.33,
+        356.0
+      ],
+      "effective_ppi": 310.7,
+      "rect": [
+        199.33,
+        78.3,
+        436.67,
+        434.3
+      ]
+    },
+    {
+      "asset": "Goblinoides",
+      "body_page": 35,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        80.0,
+        78.3,
+        292.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Goblinoides:retrato",
+      "body_page": 35,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        344.0,
+        78.3,
+        556.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Goblinoides:placa",
+      "body_page": 41,
+      "pixel_dimensions": [
+        1536,
+        1024
+      ],
+      "display_pt": [
+        412.5,
+        275.0
+      ],
+      "effective_ppi": 268.1,
+      "rect": [
+        111.75,
+        80,
+        524.25,
+        355.0
+      ]
+    },
+    {
+      "asset": "Terios / Anihombres",
+      "body_page": 42,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        56.0,
+        78.3,
+        268.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Terios / Anihombres:retrato",
+      "body_page": 42,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        320.0,
+        78.3,
+        532.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Feéricos",
+      "body_page": 48,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        56.0,
+        182.9,
+        268.0,
+        500.9
+      ]
+    },
+    {
+      "asset": "Feéricos:retrato",
+      "body_page": 48,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        320.0,
+        182.9,
+        532.0,
+        500.9
+      ]
+    },
+    {
+      "asset": "Feéricos:placa",
+      "body_page": 55,
+      "pixel_dimensions": [
+        1536,
+        1024
+      ],
+      "display_pt": [
+        412.5,
+        275.0
+      ],
+      "effective_ppi": 268.1,
+      "rect": [
+        111.75,
+        236.2,
+        524.25,
+        511.2
+      ]
+    },
+    {
+      "asset": "Ankar",
+      "body_page": 56,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        56.0,
+        78.3,
+        268.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Ankar:retrato",
+      "body_page": 56,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        320.0,
+        78.3,
+        532.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Cristálidos",
+      "body_page": 63,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        80.0,
+        78.3,
+        292.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Cristálidos:retrato",
+      "body_page": 63,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        344.0,
+        78.3,
+        556.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Verdantes",
+      "body_page": 70,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        56.0,
+        78.3,
+        268.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Verdantes:retrato",
+      "body_page": 70,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        320.0,
+        78.3,
+        532.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Micelios",
+      "body_page": 78,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        56.0,
+        78.3,
+        268.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Micelios:retrato",
+      "body_page": 78,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        320.0,
+        78.3,
+        532.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Coralios",
+      "body_page": 86,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        56.0,
+        78.3,
+        268.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Coralios:retrato",
+      "body_page": 86,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        212.0,
+        318.0
+      ],
+      "effective_ppi": 347.8,
+      "rect": [
+        320.0,
+        78.3,
+        532.0,
+        396.3
+      ]
+    },
+    {
+      "asset": "Coralios:placa",
+      "body_page": 91,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        183.33,
+        275.0
+      ],
+      "effective_ppi": 402.2,
+      "rect": [
+        226.33,
+        80,
+        409.67,
+        355.0
+      ]
+    },
+    {
+      "asset": "Eïra",
+      "body_page": 426,
+      "pixel_dimensions": [
+        1024,
+        1536
+      ],
+      "display_pt": [
+        343.33,
+        515.0
+      ],
+      "effective_ppi": 214.7,
+      "rect": [
+        122.33,
+        96,
+        465.67,
+        611.0
+      ]
+    },
+    {
+      "asset": "Khorun",
+      "body_page": 430,
+      "pixel_dimensions": [
+        1024,
+        1325
+      ],
+      "display_pt": [
+        398.01,
+        515.0
+      ],
+      "effective_ppi": 185.2,
+      "rect": [
+        95.0,
+        96,
+        493.0,
+        611.0
+      ]
+    },
+    {
+      "asset": "Varkor",
+      "body_page": 434,
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "effective_ppi": 196.0,
+      "rect": [
+        87.93,
+        96,
+        500.07,
+        611.0
+      ]
+    },
+    {
+      "asset": "Aster",
+      "body_page": 439,
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "effective_ppi": 196.0,
+      "rect": [
+        111.93,
+        96,
+        524.07,
+        611.0
+      ]
+    },
+    {
+      "asset": "Ilyr",
+      "body_page": 443,
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "effective_ppi": 196.0,
+      "rect": [
+        111.93,
+        96,
+        524.07,
+        611.0
+      ]
+    },
+    {
+      "asset": "Nereth",
+      "body_page": 448,
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "effective_ppi": 196.0,
+      "rect": [
+        87.93,
+        96,
+        500.07,
+        611.0
+      ]
+    },
+    {
+      "asset": "Vaelun",
+      "body_page": 453,
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "effective_ppi": 196.0,
+      "rect": [
+        111.93,
+        96,
+        524.07,
+        611.0
+      ]
+    },
+    {
+      "asset": "Aurea",
+      "body_page": 458,
+      "pixel_dimensions": [
+        1055,
+        1491
+      ],
+      "display_pt": [
+        364.4,
+        515.0
+      ],
+      "effective_ppi": 208.5,
+      "rect": [
+        111.8,
+        96,
+        476.2,
+        611.0
+      ]
+    },
+    {
+      "asset": "Nemor",
+      "body_page": 463,
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "effective_ppi": 196.0,
+      "rect": [
+        111.93,
+        96,
+        524.07,
+        611.0
+      ]
+    },
+    {
+      "asset": "Oria",
+      "body_page": 468,
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "effective_ppi": 196.0,
+      "rect": [
+        87.93,
+        96,
+        500.07,
+        611.0
+      ]
+    },
+    {
+      "asset": "Vael",
+      "body_page": 473,
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "effective_ppi": 196.0,
+      "rect": [
+        111.93,
+        96,
+        524.07,
+        611.0
+      ]
+    },
+    {
+      "asset": "Selene",
+      "body_page": 478,
+      "pixel_dimensions": [
+        1122,
+        1402
+      ],
+      "display_pt": [
+        412.15,
+        515.0
+      ],
+      "effective_ppi": 196.0,
+      "rect": [
+        87.93,
+        96,
+        500.07,
+        611.0
+      ]
+    },
+    {
+      "asset": "map",
+      "body_page": 486,
+      "pixel_dimensions": [
+        1448,
+        1086
+      ],
+      "display_pt": [
+        512.0,
+        384.0
+      ],
+      "effective_ppi": 203.6,
+      "rect": [
+        38.0,
+        135,
+        550.0,
+        519.0
+      ]
+    }
+  ],
+  "outline_entries": 61,
+  "expected_words": 226700,
+  "missing_word_occurrences": 0,
+  "missing_words": [],
+  "replacement_characters": 0,
+  "out_of_page_spans": [],
+  "out_of_page_span_count": 0,
+  "pdf_bytes": 62398448,
+  "table_groups": [
+    {
+      "table": 27,
+      "columns": 12,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "headers": [
+        "Perfil",
+        "Escala",
+        "Movimiento",
+        "Vida",
+        "Defensa",
+        "Prot",
+        "Ataque",
+        "Daño",
+        "PER",
+        "RES",
+        "VOL",
+        "Rasgo del perfil"
+      ]
+    },
+    {
+      "table": 250,
+      "columns": 8,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "headers": [
+        "Armazón",
+        "Comp.",
+        "Requisito principal",
+        "Instalación",
+        "VR del armazón",
+        "Tiempo",
+        "Precisión",
+        "DF de Mecanismo"
+      ]
+    }
+  ],
+  "table_row_group_audit_count": 323,
+  "table_row_group_audit_passed": 323,
+  "table_row_group_audit_failures": [],
+  "region_counts": {
+    "paragraph": 10077,
+    "cell": 7210
+  },
+  "region_passed": {
+    "paragraph": 10077,
+    "cell": 7210
+  },
+  "region_error_count": 0,
+  "region_errors": [],
+  "heading_art_checks": [
+    {
+      "heading": "Humanos",
+      "heading_page": 12,
+      "art_page": 12,
+      "same_page": true
+    },
+    {
+      "heading": "Enanos",
+      "heading_page": 17,
+      "art_page": 17,
+      "same_page": true
+    },
+    {
+      "heading": "Élficos",
+      "heading_page": 23,
+      "art_page": 23,
+      "same_page": true
+    },
+    {
+      "heading": "Orcos",
+      "heading_page": 29,
+      "art_page": 29,
+      "same_page": true
+    },
+    {
+      "heading": "Goblinoides",
+      "heading_page": 35,
+      "art_page": 35,
+      "same_page": true
+    },
+    {
+      "heading": "Terios / Anihombres",
+      "heading_page": 42,
+      "art_page": 42,
+      "same_page": true
+    },
+    {
+      "heading": "Feéricos",
+      "heading_page": 48,
+      "art_page": 48,
+      "same_page": true
+    },
+    {
+      "heading": "Ankar",
+      "heading_page": 56,
+      "art_page": 56,
+      "same_page": true
+    },
+    {
+      "heading": "Cristálidos",
+      "heading_page": 63,
+      "art_page": 63,
+      "same_page": true
+    },
+    {
+      "heading": "Verdantes",
+      "heading_page": 70,
+      "art_page": 70,
+      "same_page": true
+    },
+    {
+      "heading": "Micelios",
+      "heading_page": 78,
+      "art_page": 78,
+      "same_page": true
+    },
+    {
+      "heading": "Coralios",
+      "heading_page": 86,
+      "art_page": 86,
+      "same_page": true
+    }
+  ],
+  "theme_index_entries": [
+    {
+      "source": "Creación y desarrollo: Ascendencias, Orígenes, Trasfondos, PD, PR, Facetas, valores derivados, 26 Habilidades, Especializaciones, Técnicas y equipo inicial — I.3–I.5.",
+      "folios": [
+        "8–152"
+      ]
+    },
+    {
+      "source": "Resolución: DF, Ventaja/Desventaja, Ayuda, repetición, pruebas enfrentadas, Hazañas/Pifias y márgenes — I.2.",
+      "folios": [
+        "4"
+      ]
+    },
+    {
+      "source": "Movimiento y maniobras: posición, Retirada, Escala efectiva, Derribar, Empujar, Agarrar y Desarmar — I.3, I.6–I.7.",
+      "folios": [
+        "8",
+        "162–179"
+      ]
+    },
+    {
+      "source": "Combate: Iniciativa, Acción, Movimiento, Reacción, Defensa, Protección, Penetración y estados — I.8.",
+      "folios": [
+        "188"
+      ]
+    },
+    {
+      "source": "Equipo y supervivencia: armas, armaduras, suministros, dinero, Fatiga, Vida, Trauma, Descanso y Medicina — I.9–I.10.",
+      "folios": [
+        "227–266"
+      ]
+    },
+    {
+      "source": "Magia y Grimorio: Maná, Fuentes, Disciplinas, Canalización, Método Directo/Ritual, Sostenimiento y 60 hechizos — I.11–I.12, I.15.",
+      "folios": [
+        "276–286",
+        "300"
+      ]
+    },
+    {
+      "source": "Técnicas y Familiares: capacidades, Vínculos, invocaciones, perfiles y control — I.13–I.14.",
+      "folios": [
+        "294–297"
+      ]
+    },
+    {
+      "source": "Fabricación e ingeniería: Alquimia, proyectos, materiales, energía, Caudal, dispositivos, precios y acceso — I.16–I.19.",
+      "folios": [
+        "302–399"
+      ]
+    },
+    {
+      "source": "Doce familias de Ascendencias: lore, opciones de creación y paquetes mecánicos — I.3, I.20–I.21; acontecimientos y cronología complementaria — II.2–II.3.",
+      "folios": [
+        "8",
+        "403–405",
+        "489–505"
+      ]
+    },
+    {
+      "source": "Vehículos y PNJ: monturas, autómatas, criaturas, amenazas y dirección de juego — I.22–I.24.",
+      "folios": [
+        "407–418"
+      ]
+    },
+    {
+      "source": "Cosmología y religión: Panteón Central, Primordiales y Luminarias — I.25–I.38, II.7.",
+      "folios": [
+        "424–484",
+        "524"
+      ]
+    },
+    {
+      "source": "Mundo e historia: pilares, cronología, Concordia, potencias y ciudades — II.1–II.5.",
+      "folios": [
+        "487–519"
+      ]
+    },
+    {
+      "source": "Sociedades y vida material: instituciones, tecnología, culturas y pertenencia — II.6–II.9.",
+      "folios": [
+        "522–531"
+      ]
+    },
+    {
+      "source": "Conflictos, exploración y vida cotidiana: amenazas contemporáneas, fronteras, ley y convivencia — II.10–II.13.",
+      "folios": [
+        "534–541"
+      ]
+    },
+    {
+      "source": "Campañas en Edria: historia compartida, misterios abiertos y preparación de aventuras — II.14.",
+      "folios": [
+        "543"
+      ]
+    }
+  ],
+  "source_paragraph_count": 9619,
+  "source_paragraph_passed": 9619,
+  "source_paragraph_error_count": 0,
+  "source_paragraph_errors": [],
+  "cover_effective_ppi": 129.6
+}

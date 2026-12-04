@@ -128,10 +128,707 @@
     "Feéricos:placa": {
       "path": "Feericos_Fuentes_v12/feericos-anatomia-v01.png",
       "sha256": "25ee154298c49c1a9e745f8961ccac7f6b0a30ecf379b8d93db6b348c943152e"
+    },
+    "Enanos:retrato": {
+      "path": "v08/enanos-personaje-femenino-v01.png",
+      "sha256": "353bcb367f9ec65ac1f3a78de4ee0759b66755c9c61fded1ed40c8ad122a89ea",
+      "prior_use": "v08",
+      "registry_category": "retrato"
+    },
+    "Coralios:retrato": {
+      "path": "v08/coralios-personaje-femenino-v01.png",
+      "sha256": "6540d6dba22fb3e6f5f48638a5a49fcef96f8d8b07a222476d578f544e33ace7",
+      "prior_use": "v08",
+      "registry_category": "retrato"
+    },
+    "Ankar:retrato": {
+      "path": "v09/ankar-personaje-femenino-v01.png",
+      "sha256": "07dfacfc5d5cd67dd7b5fa914e2f73003d041334ba94b8395b3b98895b13b465",
+      "prior_use": "v09",
+      "registry_category": "retrato"
+    },
+    "Cristálidos:retrato": {
+      "path": "v09/cristalidos-personaje-masculino-v01.png",
+      "sha256": "cd1741a7ef6622fe2e244cfe8c59dcb212dff064ab6cb7baf6404cd94ccc05d3",
+      "prior_use": "v09",
+      "registry_category": "retrato"
+    },
+    "Feéricos:retrato": {
+      "path": "v09/feericos-personaje-femenino-v01.png",
+      "sha256": "100f990cf3e87ff7edadd7913ad09858a23bc7b9d40e0afa85f7c0f8794d6dfc",
+      "prior_use": "v09",
+      "registry_category": "retrato"
+    },
+    "Goblinoides:retrato": {
+      "path": "v09/goblinoides-personaje-femenino-v01.png",
+      "sha256": "8a531b91e9727f7f8472dd6d1c99ad621da567e8b3b9385cfd3cf1e764886b01",
+      "prior_use": "v09",
+      "registry_category": "retrato"
+    },
+    "Micelios:retrato": {
+      "path": "v09/micelios-personaje-masculino-v01.png",
+      "sha256": "812d70bac5e721d276c08ffa6ce164fa05d5f9fce9a5a303112c6ac4ac649cdd",
+      "prior_use": "v09",
+      "registry_category": "retrato"
+    },
+    "Terios / Anihombres:retrato": {
+      "path": "v09/terios-personaje-femenino-v01.png",
+      "sha256": "6c45c670c7ea0de576b0b3fa25d37381d209f8607230716af64d3de5d1676d23",
+      "prior_use": "v09",
+      "registry_category": "retrato"
+    },
+    "Verdantes:retrato": {
+      "path": "v09/verdantes-personaje-femenino-v01.png",
+      "sha256": "e9e342f675bdf7d0cc1719775eceed8f727afb48822642f0211f01b3f3cb3f09",
+      "prior_use": "v09",
+      "registry_category": "retrato"
     }
   },
   "map": {
     "sha256": "e1d27cae1979c44c8cd6d11ac77e37056f522658d8967816f543ed867d57a34a",
     "git_blob": "0ace3abf"
-  }
+  },
+  "inventory": [
+    {
+      "path": "Coralios_Fuentes_v17/coralios-apertura-v01.png",
+      "sha256": "47c9f2c2948407710f58851fcb3f98a1f2097bb98e4777e203b904d561dd2999",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Coralios"
+    },
+    {
+      "path": "Coralios_Fuentes_v17/coralios-personaje-masculino-v01.png",
+      "sha256": "4b26585ae7b6fa92b3109c45570020e71797854710572b01282654bbe9de6342",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "fuente del derivado incorporado",
+      "motivo": "arte visible mediante apertura original o placa con máscara"
+    },
+    {
+      "path": "Coralios_Fuentes_v17/hero.png",
+      "sha256": "35693d17f7206cbe9b7191f3dd6f7b398db9c882f1bb79ffc8c7d76e0fc32fc1",
+      "pixels": [
+        1224,
+        1110
+      ],
+      "estado": "fuente del derivado incorporado",
+      "motivo": "arte visible mediante apertura original o placa con máscara"
+    },
+    {
+      "path": "Coralios_Fuentes_v17/paper.jpg",
+      "sha256": "241ced894bffe2280ea7f1451e9d987e42f0bd294d9a7cf04c1a1ed94751a212",
+      "pixels": [
+        1224,
+        1584
+      ],
+      "estado": "duplicado exacto",
+      "motivo": "paper"
+    },
+    {
+      "path": "Coralios_Fuentes_v17/plate.png",
+      "sha256": "c0841ca027d6b5d895e89af173e3d7b678d435c97269bbf6de701d825ab006bf",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Coralios:placa"
+    },
+    {
+      "path": "Enanos_Fuentes_v19/enanos-apertura-v01.png",
+      "sha256": "b81733030627d356fb08f9b7b79819e8d1672bab1cc694b89641f310376444dc",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Enanos"
+    },
+    {
+      "path": "Enanos_Fuentes_v19/enanos-personaje-masculino-v01.png",
+      "sha256": "c76118e1247573e38ff90d94294e560076ab01dcf9ea5de1dc774bc487cf0018",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "fuente del derivado incorporado",
+      "motivo": "arte visible mediante apertura original o placa con máscara"
+    },
+    {
+      "path": "Enanos_Fuentes_v19/hero.png",
+      "sha256": "a19ef014ae77cb45685e41092643abbd263349d9853717c2cfa419ea09170e7b",
+      "pixels": [
+        1224,
+        1110
+      ],
+      "estado": "fuente del derivado incorporado",
+      "motivo": "arte visible mediante apertura original o placa con máscara"
+    },
+    {
+      "path": "Enanos_Fuentes_v19/paper.jpg",
+      "sha256": "241ced894bffe2280ea7f1451e9d987e42f0bd294d9a7cf04c1a1ed94751a212",
+      "pixels": [
+        1224,
+        1584
+      ],
+      "estado": "incorporado",
+      "motivo": "paper"
+    },
+    {
+      "path": "Enanos_Fuentes_v19/plate.png",
+      "sha256": "860f59746e502bdcd24eabecd242aa051e58388673cdda4a2f5522db654e0b77",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Enanos:placa"
+    },
+    {
+      "path": "Feericos_Fuentes_v12/feericos-anatomia-v01.png",
+      "sha256": "25ee154298c49c1a9e745f8961ccac7f6b0a30ecf379b8d93db6b348c943152e",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "estado": "incorporado",
+      "motivo": "Feéricos:placa"
+    },
+    {
+      "path": "Feericos_Fuentes_v12/tm_v05/race_art/feericos-apertura-v01.png",
+      "sha256": "48f6fa2f95e2f6da3fa3e9915f2799c9c1fdb25e5488d47549a6fd7999ac4125",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "duplicado exacto",
+      "motivo": "Feéricos"
+    },
+    {
+      "path": "Goblinoides_Fuentes_v10/goblinoides-anatomia-v01.png",
+      "sha256": "c2b99a043edd9d1337f4a797336e9ab1f11f3d01c7ee232ff668b5e738dc733d",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "estado": "incorporado",
+      "motivo": "Goblinoides:placa"
+    },
+    {
+      "path": "Goblinoides_Fuentes_v10/tm_v05/race_art/goblinoides-apertura-v01.png",
+      "sha256": "2a928d03f59b37cc3bb0b6c4484a7a093b3d9f356487e66d50fa120158f35159",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "duplicado exacto",
+      "motivo": "Goblinoides"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v036/ornamento_inferior.png",
+      "sha256": "88210ef0fade08ffe94b0133533e833d2726800de3231f88b5e142476524f512",
+      "pixels": [
+        524,
+        476
+      ],
+      "estado": "ornamento de maquetación histórico",
+      "motivo": "No es ilustración narrativa; se reutiliza marco y geometría del compositor aprobado"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v036/ornamento_superior.png",
+      "sha256": "42a29a52dcfefef184acef998b766ae93f456c493d1d3ce1736d4ee977805a70",
+      "pixels": [
+        1000,
+        200
+      ],
+      "estado": "ornamento de maquetación histórico",
+      "motivo": "No es ilustración narrativa; se reutiliza marco y geometría del compositor aprobado"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/Eïra, la Madre de la Primera Semilla.png",
+      "sha256": "5a270d2f89bc76500d3285eb12a2d26119b0af6b4e31e9dd1f1c435da5fab5a3",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Eïra"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/a_highly_detailed_realistic_fantasy_rpg_rulebook.png",
+      "sha256": "a74e217e66e133a4e07e7a7fef5f265ca7e54cec6a48088f4944762181bfed4f",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "estado": "referencia visual",
+      "motivo": "muestra con texto rasterizado; no se incorpora literalmente al libro"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/capítulo_1_qué_es_tierra_mágica.png",
+      "sha256": "65c430f7cefc38c98c24e0473ff6e333268bd551d3cb28ad78d2b97a99b92f3c",
+      "pixels": [
+        1103,
+        1426
+      ],
+      "estado": "referencia visual",
+      "motivo": "muestra con texto rasterizado; no se incorpora literalmente al libro"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/manual_básico_regla_fundamental.png",
+      "sha256": "fc2aac457c7a470bd1c3fb9d5b2f926dfab50a23d73278acf6eaa0014d907f98",
+      "pixels": [
+        1103,
+        1426
+      ],
+      "estado": "referencia visual",
+      "motivo": "muestra con texto rasterizado; no se incorpora literalmente al libro"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tierra_mágica_ciudad_de_los_cielos.png",
+      "sha256": "defb77be1180e55d4194a9046a38506ab8b35d9ee4b326c7f0e1c9c0916cfe27",
+      "pixels": [
+        1103,
+        1426
+      ],
+      "estado": "incorporado",
+      "motivo": "cover"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/ankar-apertura-v01.png",
+      "sha256": "293f68e9c3b392bb71dda409001e09ac0545c43ce9d03723175066bd305fdeaa",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Ankar"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/cristalidos-apertura-v01.png",
+      "sha256": "1f5918d2257a7c1a9f49a5405c62188b1f6619ef9ad751e42e682be01c3305eb",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Cristálidos"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/elficos-apertura-v01.png",
+      "sha256": "c51f68a712f63e8990c48659c22af85b67e6570e9e983b2bb1ae145eb1372fd4",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Élficos"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/enanos-apertura-v01.png",
+      "sha256": "b81733030627d356fb08f9b7b79819e8d1672bab1cc694b89641f310376444dc",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "duplicado exacto",
+      "motivo": "Enanos"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/feericos-apertura-v01.png",
+      "sha256": "48f6fa2f95e2f6da3fa3e9915f2799c9c1fdb25e5488d47549a6fd7999ac4125",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Feéricos"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/goblinoides-apertura-v01.png",
+      "sha256": "2a928d03f59b37cc3bb0b6c4484a7a093b3d9f356487e66d50fa120158f35159",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Goblinoides"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/humanos-apertura-v01.png",
+      "sha256": "8eeeab75b27b02437db727cf3b8f0dde816c05efa95127750591e73e499d8d1e",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Humanos"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/micelios-apertura-v01.png",
+      "sha256": "b7e4209b8d3c4cbff9962e0d9f3ffcdebc57fc32134feab0f8cfef0897ce5ff8",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Micelios"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/orcos-apertura-v01.png",
+      "sha256": "da9f7c7523b89913d07e44b411e03d3d5c5812f8067dad815fadb69715f73452",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Orcos"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/terios-apertura-v01.png",
+      "sha256": "aca087bcf0f3a3bb9e6ef9f0a93461a12eec3656687805343391bbae2c5cdbfb",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Terios / Anihombres"
+    },
+    {
+      "path": "Tierra_Magica_Fuentes_Editorial_v06/tm_v05/race_art/verdantes-apertura-v01.png",
+      "sha256": "3aea5123a13a9287169ea62eb385946df7cd179adb58ab76dfbe681036aa9faf",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Verdantes"
+    },
+    {
+      "path": "v08/coralios-personaje-femenino-v01.png",
+      "sha256": "6540d6dba22fb3e6f5f48638a5a49fcef96f8d8b07a222476d578f544e33ace7",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Coralios:retrato"
+    },
+    {
+      "path": "v08/enanos-personaje-femenino-v01.png",
+      "sha256": "353bcb367f9ec65ac1f3a78de4ee0759b66755c9c61fded1ed40c8ad122a89ea",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Enanos:retrato"
+    },
+    {
+      "path": "v09/ankar-personaje-femenino-v01.png",
+      "sha256": "07dfacfc5d5cd67dd7b5fa914e2f73003d041334ba94b8395b3b98895b13b465",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Ankar:retrato"
+    },
+    {
+      "path": "v09/cristalidos-personaje-masculino-v01.png",
+      "sha256": "cd1741a7ef6622fe2e244cfe8c59dcb212dff064ab6cb7baf6404cd94ccc05d3",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Cristálidos:retrato"
+    },
+    {
+      "path": "v09/feericos-personaje-femenino-v01.png",
+      "sha256": "100f990cf3e87ff7edadd7913ad09858a23bc7b9d40e0afa85f7c0f8794d6dfc",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Feéricos:retrato"
+    },
+    {
+      "path": "v09/goblinoides-personaje-femenino-v01.png",
+      "sha256": "8a531b91e9727f7f8472dd6d1c99ad621da567e8b3b9385cfd3cf1e764886b01",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Goblinoides:retrato"
+    },
+    {
+      "path": "v09/micelios-personaje-masculino-v01.png",
+      "sha256": "812d70bac5e721d276c08ffa6ce164fa05d5f9fce9a5a303112c6ac4ac649cdd",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Micelios:retrato"
+    },
+    {
+      "path": "v09/terios-personaje-femenino-v01.png",
+      "sha256": "6c45c670c7ea0de576b0b3fa25d37381d209f8607230716af64d3de5d1676d23",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Terios / Anihombres:retrato"
+    },
+    {
+      "path": "v09/verdantes-personaje-femenino-v01.png",
+      "sha256": "e9e342f675bdf7d0cc1719775eceed8f727afb48822642f0211f01b3f3cb3f09",
+      "pixels": [
+        1024,
+        1536
+      ],
+      "estado": "incorporado",
+      "motivo": "Verdantes:retrato"
+    },
+    {
+      "path": "v35/Aster.jpg",
+      "sha256": "ce04f5a583d4ae6b75d430ea341af7f2c82c03cdc6a762967769c094e8080fbd",
+      "pixels": [
+        800,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Aurea.jpg",
+      "sha256": "ef94ab5015a0d4007f33b7b1235398fdb36a3cae7b48b71d275db10fb13744c6",
+      "pixels": [
+        708,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Eïra.jpg",
+      "sha256": "bbe105ed12e4a718c8eb17bc2ad421670f5078d2cfebf10b76ba698c89e81aae",
+      "pixels": [
+        667,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Ilyr.jpg",
+      "sha256": "51aee64951c02bcaa75e86977bc50105c2da595beab4d655935fffe9c3a6866d",
+      "pixels": [
+        800,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Khorun.jpg",
+      "sha256": "a48b8fabbf2d91d8eaff4c27e328fefb938cb93c56dcde3095554b8bfda71276",
+      "pixels": [
+        667,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Nemor.jpg",
+      "sha256": "3e8b73728a449bddadf25398cb2c3bc6ba1f201dba7b75b6e540b21c6ad88377",
+      "pixels": [
+        800,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Nereth.jpg",
+      "sha256": "3ac268f5e5d9af40f25f5ec9dcd6634c8e9306604fa0a10bad1d46da780a9536",
+      "pixels": [
+        800,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Oria.jpg",
+      "sha256": "a91c69baaee7c098aee3dfdba27432ba5ad18301cfc9165cac9e38a112bd7f84",
+      "pixels": [
+        800,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Selene.jpg",
+      "sha256": "3f811c436f815a5ded76b607a92f4411eb8cf241604d1b5a9a68aa39afc6781a",
+      "pixels": [
+        800,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Vael.jpg",
+      "sha256": "b87fa4ddc8031b8d02e9800349e317dbdac4092ee7de470c165dab64170acb5f",
+      "pixels": [
+        800,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Vaelun.jpg",
+      "sha256": "4204956962409f0c0858dcb71d1ab10d4516aea31fe91788359adbb7dd16ceb7",
+      "pixels": [
+        800,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v35/Varkor.jpg",
+      "sha256": "8c56164d957aa182c54a3cab5b43bc450a24e754418cebf9d411441d55f951d8",
+      "pixels": [
+        800,
+        1000
+      ],
+      "estado": "derivado anterior",
+      "motivo": "Retrato de la divinidad sustituido por original/retrato de apertura verificado del mismo personaje"
+    },
+    {
+      "path": "v37/khorun_apertura.jpg",
+      "sha256": "6e55071c3182633c83a746513c88a68142a2ff2856ec7dbead3e425b514cbcd5",
+      "pixels": [
+        1024,
+        1325
+      ],
+      "estado": "incorporado",
+      "motivo": "Khorun"
+    },
+    {
+      "path": "v38/varkor_original.png",
+      "sha256": "118d3bed933f904e4e944844193b4158f43995768cee5714768b6794f349f254",
+      "pixels": [
+        1122,
+        1402
+      ],
+      "estado": "incorporado",
+      "motivo": "Varkor"
+    },
+    {
+      "path": "v39/aster_original.png",
+      "sha256": "36f3681900b0a006a838ab093c35711be6199ad9cac4f10eb9b72fc61ce46a79",
+      "pixels": [
+        1122,
+        1402
+      ],
+      "estado": "incorporado",
+      "motivo": "Aster"
+    },
+    {
+      "path": "v40/ilyr_original.png",
+      "sha256": "9dfb877f6370bb4083ad101906f80a0e35a8e32df4295a618b44d9d94d3cae53",
+      "pixels": [
+        1122,
+        1402
+      ],
+      "estado": "incorporado",
+      "motivo": "Ilyr"
+    },
+    {
+      "path": "v41/nereth_original.png",
+      "sha256": "9888e3c6e47dd79e4dedaeeaf7105d15e95e76a43bf5a183b5e9ef95c07e84be",
+      "pixels": [
+        1122,
+        1402
+      ],
+      "estado": "incorporado",
+      "motivo": "Nereth"
+    },
+    {
+      "path": "v42/vaelun_original.png",
+      "sha256": "18e9560cd142e6caad87ad4b7fd04f4e893b04f220df405947cd48018a619c17",
+      "pixels": [
+        1122,
+        1402
+      ],
+      "estado": "incorporado",
+      "motivo": "Vaelun"
+    },
+    {
+      "path": "v43/aurea_original.png",
+      "sha256": "67dd0ad0fbcf9bbf7d3830e7b07854d0d9ad24225ffeff945ac9b95954da6fb8",
+      "pixels": [
+        1055,
+        1491
+      ],
+      "estado": "incorporado",
+      "motivo": "Aurea"
+    },
+    {
+      "path": "v44/nemor_original.png",
+      "sha256": "a2065bbf7a1a46af227900abad5eee04e679a964c3f78f9ae397a7da18283360",
+      "pixels": [
+        1122,
+        1402
+      ],
+      "estado": "incorporado",
+      "motivo": "Nemor"
+    },
+    {
+      "path": "v45/oria_original.png",
+      "sha256": "2d3913ec469a7abbc9bea12d391e75934275fd45c64d72cfec52f7be51e5e85a",
+      "pixels": [
+        1122,
+        1402
+      ],
+      "estado": "incorporado",
+      "motivo": "Oria"
+    },
+    {
+      "path": "v46/vael_original.png",
+      "sha256": "a8b570b31704b9db3e671c11cef20ec4d3f83521de5aa7cd9572405b4e3b30fa",
+      "pixels": [
+        1122,
+        1402
+      ],
+      "estado": "incorporado",
+      "motivo": "Vael"
+    },
+    {
+      "path": "v47/selene_original.png",
+      "sha256": "b5c9ec3d47fd98250c8efe0172e7cde5e1f3cd4d1f40193b42e709d8dafa6693",
+      "pixels": [
+        1122,
+        1402
+      ],
+      "estado": "incorporado",
+      "motivo": "Selene"
+    }
+  ],
+  "source_revision": "DE-021"
 }

@@ -1,0 +1,44 @@
+{
+  "pdf_sha256": "87e0c45d57bf49918d0b5277f41fcef8dd72e033da3077e304ae09d5cfd4a489",
+  "pages": 553,
+  "rendered_pages": 553,
+  "page_box_pt": [
+    612,
+    792
+  ],
+  "blank_interior_pages": 0,
+  "embedded_unicode_fonts": true,
+  "font_report": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nAAAAAA+NotoSerif-Regular             TrueType          WinAnsi          yes yes yes      9  0\nAAAAAA+NotoSerifDisplay-Bold         TrueType          WinAnsi          yes yes yes     13  0\nAAAAAA+NotoSerif-Bold                TrueType          WinAnsi          yes yes yes     17  0\nAAAAAA+NotoSerifDisplay-Bold         TrueType          WinAnsi          yes yes yes     21  0\nAAAAAA+NotoSerif-Regular             TrueType          WinAnsi          yes yes yes     25  0\nAAAAAA+NotoSerif-Bold                TrueType          WinAnsi          yes yes yes     29  0\nAAAAAA+NotoSerif-Italic              TrueType          WinAnsi          yes yes yes     33  0\nAAAAAA+DejaVuSans                    TrueType          WinAnsi          yes yes yes     37  0\nAAAAAA+NotoSerif-BoldItalic          TrueType          WinAnsi          yes yes yes     41  0\n",
+  "unique_image_objects": 40,
+  "index_links": 61,
+  "bookmarks": 61,
+  "detail_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    15,
+    20,
+    44,
+    45,
+    51,
+    89,
+    108,
+    345,
+    346,
+    348,
+    353,
+    429,
+    433,
+    489,
+    553
+  ],
+  "preflight_issues": [],
+  "digital_profile": "RGB, page size Letter, no printer-specified ICC or bleed. The cover is separate digital artwork; no certification PDF/X. No resampling of original images.",
+  "print_resolution_selected": {
+    "cover": 129.6,
+    "map": 203.6,
+    "min_deity": 185.2
+  }
+}
