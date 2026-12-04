@@ -4292,7 +4292,7 @@ Fabricar exige materiales, herramientas y tiempo. Una tirada no crea materia ni 
 
 Artesanía no sustituye Ingeniería cuando el problema principal es diseñar un sistema complejo.
 
-**Aplicación en juego.** Una artesana quiere fabricar una espada corta. La receta CRAFT-03 exige Artesanía Entrenada con Forja y metal, instalación Adecuada, plano de Oficio y tiempo base de una Jornada. Requiere también Kit de Artesano apropiado o equivalente y los materiales correspondientes. La Especialización satisface ese requisito; no elimina el coste ni convierte una jornada de fabricación en una Acción de combate.
+**Aplicación en juego.** Una artesana quiere fabricar una espada corta. El apartado «Armas, armaduras y herramientas» (capítulo 18) exige Artesanía Entrenada con Forja y metal, instalación Adecuada, plano de Oficio y tiempo base de una Jornada. Requiere también Kit de Artesano apropiado o equivalente y los materiales correspondientes. La Especialización satisface ese requisito; no elimina el coste ni convierte una jornada de fabricación en una Acción de combate.
 
 **Frontera con otras competencias.** Artesanía transforma materiales y ejecuta trabajo de oficio; Ingeniería diseña o diagnostica un sistema complejo. Reparar una pieza de un mecanismo y determinar por qué todo el mecanismo falla pueden ser tareas diferentes. Si la tarea constituye un Proyecto, seguí los requisitos de CRAFT y no sustituyas el procedimiento por una prueba ordinaria que ignore tiempo, recursos o calidad.
 
@@ -4348,7 +4348,7 @@ Alquimia no sustituye Medicina para diagnosticar un paciente ni Ingeniería para
 
 **Aplicación en juego.** Una alquimista conoce la Fórmula Poción Restauradora. Prepararla exige los componentes, tiempo, competencia y herramientas que fija la receta; en condiciones adecuadas la preparación conocida es rutinaria. Una vez que posee una dosis, su aplicación sigue el catálogo: la Poción Restauradora consume una Acción y recupera 4 Vida hasta el máximo y los límites de lesión. Conocer la Fórmula no concede dosis gratuitas ni transforma esa recuperación en tratamiento automático de Trauma.
 
-**Frontera con otras competencias.** Alquimia analiza y prepara sustancias; Medicina examina a un paciente y Naturaleza reconoce organismos y materiales naturales cuando corresponde. Activar una preparación no es lo mismo que fabricarla. Los límites de dosis, Saturación y compatibilidad del capítulo 16 y las recetas CRAFT-11 prevalecen sobre una interpretación libre de la Habilidad.
+**Frontera con otras competencias.** Alquimia analiza y prepara sustancias; Medicina examina a un paciente y Naturaleza reconoce organismos y materiales naturales cuando corresponde. Activar una preparación no es lo mismo que fabricarla. Los límites de dosis, Saturación y compatibilidad del capítulo 16 y el «Catálogo de proyectos y recetas de referencia» (capítulo 18) prevalecen sobre una interpretación libre de la Habilidad.
 
 **Especializaciones:** Medicinales; Potenciadores; Toxinas; Reactivos; Explosivos.
 
@@ -4372,11 +4372,11 @@ Atributos alternativos:
 - **PER + Latrocinio** para inspeccionar una cerradura o trampa ya localizada;
 - **INT + Latrocinio** para comprender un mecanismo complejo conocido.
 
-Encontrar una trampa oculta suele usar Investigación; desactivarla suele usar Latrocinio. **CRAFT-06 — Trampas y construcciones** fija las DF de Ocultación, Detección y Mecanismo para trampas fabricadas.
+Encontrar una trampa oculta suele usar Investigación; desactivarla suele usar Latrocinio. **Trampas y construcciones** (capítulo 18) fija las DF de Ocultación, Detección y Mecanismo para trampas fabricadas.
 
 La ausencia de herramientas esenciales puede volver imposible una apertura o desactivación.
 
-**Aplicación en juego.** Una aventurera descubre mediante Investigación que un cofre contiene una trampa fabricada. Si desea desactivarla, consulta el método y la DF de Mecanismo previstos por su ficha CRAFT-06 y realiza la prueba pertinente de Latrocinio cuando dispone de herramientas y competencia suficientes. Encontrarla no significa desactivarla; superarla por una ruta alternativa puede ser una tarea diferente si la ficción y sus reglas lo permiten.
+**Aplicación en juego.** Una aventurera descubre mediante Investigación que un cofre contiene una trampa fabricada. Si desea desactivarla, consulta el método y la DF de Mecanismo previstos por su ficha de trampa en el apartado «Trampas y construcciones» y realiza la prueba pertinente de Latrocinio cuando dispone de herramientas y competencia suficientes. Encontrarla no significa desactivarla; superarla por una ruta alternativa puede ser una tarea diferente si la ficción y sus reglas lo permiten.
 
 **Frontera con otras competencias.** Investigación detecta y correlaciona indicios; Latrocinio interviene sobre mecanismos de seguridad; Sigilo evita ser detectado; Ingeniería estudia su diseño técnico. Una prueba favorable no concede herramientas, acceso o conocimiento especializado inexistentes ni autoriza repetir una manipulación fallida sin cambio significativo.
 
@@ -15265,7 +15265,7 @@ Kits: Artesano 1 o; Ingeniería de campo 2 o; Minería 1 o; Médico 2 o; Alquimi
 
 Otros: Gancho de escalada 3 p; Palanca 2 p; Pico o pala 2 p; Caja pequeña asegurada 5 p; Catalejo 1 o; Estuche impermeable de documentos/mapas 5 p; Provisiones personales 7 días (7 raciones) 2 p; Combustible de iluminación personal 5 noches 2 p; Repuesto médico 5 usos 5 p; materiales de escritura 2 p.
 
-Las ocho Fórmulas alquímicas vigentes poseen precio monetario ratificado en «Catálogo de proyectos y recetas de referencia» (capítulo 18). Los bienes sin precio establecido requieren una valoración explícita antes de comerciar.
+Las ocho Fórmulas alquímicas vigentes poseen precio monetario establecido en «Catálogo de proyectos y recetas de referencia» (capítulo 18). Los bienes sin precio establecido requieren una valoración explícita antes de comerciar.
 
 ### Compra, venta y fabricación
 
@@ -19485,7 +19485,7 @@ Consultá el apartado «Interacciones de las capacidades de Ascendencia» del ca
 | **Fuente** | Origen operativo de la magia: Alma, Divina, Ambiental o Externa; no concede hechizos por sí sola. | I.11 |
 | **Grimorio** | Catálogo de 60 hechizos distribuidos en seis Disciplinas; conocer un efecto narrativo no concede un hechizo adicional ni una versión gratuita. | I.12 |
 | **Habilidad** | Competencia con rangos y costes acumulados de PD; hay 26 Habilidades en el núcleo. | I.3–I.4 |
-| **Hazaña** | Resultado de 10 y 10 naturales en los dos dados conservados; no convierte automáticamente un fallo en éxito. | I.2 |
+| **Hazaña** | Resultado de 10 y 10 naturales en los dos dados conservados; nunca convierte un fallo en éxito. | I.2 |
 | **Herida Grave** | Lesión concreta diferenciada de Trauma; puede requerir control, tratamiento y recuperación. | I.10 |
 | **Incapacitado** | Estado que se aplica al llegar a 0 Vida; no permite declarar nuevas Acciones/Reacciones voluntarias. | I.3, I.10 |
 | **Iniciativa** | Orden del combate determinado por 2d10 + PER + modificadores pertinentes. | I.8 |
@@ -19496,7 +19496,7 @@ Consultá el apartado «Interacciones de las capacidades de Ascendencia» del ca
 | **PD** | Puntos de Desarrollo: 25 en creación para Habilidades, Especializaciones, Técnicas, Disciplinas y Hechizos. | I.3–I.4 |
 | **PEI** | Presupuesto de Equipo Inicial; no equivale a moneda líquida del personaje tras comenzar la partida. | I.3, I.9 |
 | **Penetración** | Propiedad del ataque o munición que interactúa con Protección conforme al procedimiento de combate. | I.8–I.9 |
-| **Pifia** | Resultado de 1 y 1 naturales en los dos dados conservados; no convierte automáticamente un éxito en fallo. | I.2 |
+| **Pifia** | Resultado de 1 y 1 naturales en los dos dados conservados; nunca convierte un éxito en fallo. | I.2 |
 | **PR** | Puntos de Rasgo: 3 en creación, separados de PD y del paquete racial. | I.3, I.5 |
 | **Protección** | Mitigación de daño de una fuente apropiada; armadura y Protección Natural no se suman por defecto. | I.8–I.10 |
 | **Prueba** | Resolución con 2d10 + Atributo + Habilidad + modificadores contra DF, cuando existe incertidumbre real. | I.2 |
