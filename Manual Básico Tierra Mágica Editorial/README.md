@@ -56,3 +56,5 @@ La sección **Coralios** queda aprobada (hojas 119–126): [Hoja 119 · Coralios
 La [Hoja 119 · Coralios](Hoja%20119/) se sustituyó por la versión aprobada con la ilustración de apertura ampliada. Las hojas 120–126 no cambian.
 
 **Cierre de Ascendencias** aprobado (hojas 127–132): [Hoja 127 · Apertura ilustrada: Capacidades y movimiento](Hoja%20127/), [Hoja 128 · Capacidades y movimiento](Hoja%20128/), [Hoja 129 · Cuerpo, entorno y sentidos](Hoja%20129/), [Hoja 130 · Redes, acciones y simultaneidad](Hoja%20130/), [Hoja 131 · Pruebas, rasgos y costes](Hoja%20131/), [Hoja 132 · Registrar el personaje](Hoja%20132/). La 127 es un separador dentro de Parte I, no un capítulo nuevo.
+
+**Origen e idiomas iniciales** aprobado (hojas 133–135): [Hoja 133 · Origen y Familiaridad Cultural](Hoja%20133/), [Hoja 134 · Vivir en un Origen](Hoja%20134/), [Hoja 135 · Otros orígenes e idiomas](Hoja%20135/). Incluye Familiaridad Cultural, los diez perfiles de crianza, Facetas e idiomas de nivel 1.
