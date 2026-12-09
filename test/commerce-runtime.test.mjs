@@ -983,3 +983,23 @@ test("compra de un lote entrega quantity real y cobra el importe del lote", asyn
   assert.equal(env.items[0].system.quantity, 20);
   assert.equal(env.items[0].system.acquisition.paid.amount, 20);
 });
+
+
+test("C10: precio desconocido no altera dinero, stock ni inventario", async () => {
+  const env = environment({ price: null });
+  const result = await executeCommerceExchange(env.request("c10-unknown"));
+  assert.equal(result.ok, false);
+  assert.equal(env.buyer.system.currency.totalCopper, 500);
+  assert.equal(env.getStock(), 2);
+  assert.equal(env.items.length, 0);
+});
+
+test("C10: oferta explícita de cero conserva la entrega legítima", async () => {
+  const env = environment({ price: 0 });
+  const result = await executeCommerceExchange(env.request("c10-zero"));
+  assert.equal(result.ok, true);
+  assert.equal(result.cost, 0);
+  assert.equal(env.buyer.system.currency.totalCopper, 500);
+  assert.equal(env.getStock(), 1);
+  assert.equal(env.items.length, 1);
+});

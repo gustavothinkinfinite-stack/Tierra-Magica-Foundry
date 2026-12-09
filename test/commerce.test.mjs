@@ -127,3 +127,28 @@ test("normaliza configuración inválida hacia la opción restrictiva", () => {
   assert.equal(normalized.offers[0].minTier, 4);
   assert.equal(normalized.offers[0].priceCopper, null);
 });
+
+
+test("C10: precios ausentes o mal tipados no se convierten en gratuitos", () => {
+  for (const value of [null, undefined, "", " ", false, true, "0", [], {}, NaN, Infinity, -1, 0.5]) {
+    const source = item({ system: { physical: { priceStatus: "exact", priceCopper: value, priceQuantity: 1 } } });
+    const raw = { ...createCommerceOffer(source, "smith"), priceCopper: value };
+    assert.equal(createCommerceOffer(source, "smith").priceCopper, null);
+    const config = normalizeCommerce({ mode: "merchant", specialty: "smith", offers: [raw] });
+    assert.equal(config.offers[0].priceCopper, null);
+    assert.equal(quoteCommerce(config, config.offers[0], source).ok, false);
+    assert.equal(quoteCommerce(config, raw, source).ok, false);
+  }
+});
+
+test("C10: precio cero explícito, respaldo exacto y entrega de cofre siguen disponibles", () => {
+  const { config, offer, source } = fixture();
+  offer.priceCopper = 0;
+  assert.equal(quoteCommerce(config, normalizeCommerce(config).offers[0], source).cost, 0);
+  offer.priceCopper = null;
+  assert.equal(quoteCommerce(config, normalizeCommerce(config).offers[0], source).cost, 100);
+  const unknown = item({ system: { physical: { priceStatus: "unset", priceCopper: 0, priceQuantity: 1 } } });
+  assert.equal(quoteCommerce(config, normalizeCommerce(config).offers[0], unknown).ok, false);
+  config.mode = "chest";
+  assert.equal(quoteCommerce(config, normalizeCommerce(config).offers[0], unknown).cost, 0);
+});
