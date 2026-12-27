@@ -1,5 +1,6 @@
 import { budgetSpentByResource } from "./acquisition.mjs";
 import { skillsPdCost } from "./skills.mjs";
+import { CREATION_PEI_COPPER } from "./currency.mjs";
 
 export const ATTRIBUTE_UPGRADE_COSTS = Object.freeze({ 0: 4, 1: 6, 2: 9, 3: 13, 4: 18 });
 export const INITIAL_ATTRIBUTE_BASE = 1;
@@ -83,9 +84,9 @@ export function deriveDevelopmentBudget(actor, { skillKeys = null } = {}) {
     prTotal: 3,
     prSpent: itemSpend.pr,
     prAvailable: 3 - itemSpend.pr,
-    peiTotal: 2000,
+    peiTotal: CREATION_PEI_COPPER,
     peiSpent: itemSpend.pei,
-    peiAvailable: peiOpen ? 2000 - itemSpend.pei : 0,
+    peiAvailable: peiOpen ? CREATION_PEI_COPPER - itemSpend.pei : 0,
     skillsPdCost: skills,
     attributePdCost: attributes
   };
@@ -211,13 +212,22 @@ export function validateCreationState(actor, { skillKeys = null } = {}) {
   return { valid: !issues.length, issues, budget };
 }
 
-export function completionUpdates(actor, { reserveCopper = 200 } = {}) {
-  const alreadyGranted = Boolean(actor?.system?.creation?.initialReserveGranted);
-  const currentCopper = Math.max(0, Math.floor(number(actor?.system?.currency?.totalCopper)));
+// The historical marker remains the persisted one-time settlement marker.
+export function completionUpdates(actor) {
+  const status = actor?.system?.creation?.status ?? "complete";
+  if (!["building", "rebuilding"].includes(status)) return null;
+  const { peiSpent } = deriveDevelopmentBudget(actor);
+  const currentCopper = Number(actor?.system?.currency?.totalCopper ?? 0);
+  if (!Number.isSafeInteger(peiSpent) || peiSpent < 0 || peiSpent > CREATION_PEI_COPPER ||
+      !Number.isSafeInteger(currentCopper) || currentCopper < 0) return null;
+  // A rebuild is not a new character and must never grant/refund initial money.
+  const settle = status === "building" && actor?.system?.creation?.initialReserveGranted !== true;
+  const total = currentCopper + (settle ? CREATION_PEI_COPPER - peiSpent : 0);
+  if (!Number.isSafeInteger(total)) return null;
   return {
     "system.creation.status": "complete",
     "system.creation.equipmentBudgetCopper": 0,
     "system.creation.initialReserveGranted": true,
-    "system.currency.totalCopper": currentCopper + (alreadyGranted ? 0 : reserveCopper)
+    "system.currency.totalCopper": total
   };
 }

@@ -25,13 +25,17 @@ test("creation budgets combine skill and acquired Item spend without charging gr
   assert.equal(validateCreationState(actor,{skillKeys:["a","b"]}).valid,true);
 });
 
-test("initial reserve is idempotent",()=>{
-  const actor={system:{creation:{initialReserveGranted:false},currency:{totalCopper:50}}};
-  const first=completionUpdates(actor);
-  assert.equal(first["system.currency.totalCopper"],250);
+test("el saldo inicial de veinte oros conserva el remanente una sola vez",()=>{
+  const actor={system:{creation:{status:"building",initialReserveGranted:false},currency:{totalCopper:50}},items:[]};
+  assert.equal(completionUpdates(actor)["system.currency.totalCopper"],2050);
+  actor.items.push({type:"armor",system:{acquisition:{mode:"purchased",stage:"creation",paid:{resource:"pei",amount:1600,known:true}}}});
+  assert.equal(completionUpdates(actor)["system.currency.totalCopper"],450);
+  actor.system.creation.status="complete";
   actor.system.creation.initialReserveGranted=true;
-  actor.system.currency.totalCopper=250;
-  assert.equal(completionUpdates(actor)["system.currency.totalCopper"],250);
+  actor.system.currency.totalCopper=450;
+  assert.equal(completionUpdates(actor),null);
+  actor.system.creation.status="rebuilding";
+  assert.equal(completionUpdates(actor)["system.currency.totalCopper"],450);
 });
 
 

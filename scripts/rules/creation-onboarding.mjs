@@ -68,8 +68,8 @@ export const CREATION_STEP_GUIDES = Object.freeze([
   {
     "number": 7,
     "title": "¿Qué llevás al comenzar?",
-    "description": "Podés comprar equipo inicial con 20 oros de presupuesto de equipo (PEI): armas, protecciones, herramientas y dispositivos permitidos.",
-    "tip": "El saldo PEI que no gastes no se convierte en monedas. Al cerrar creación recibís aparte una reserva líquida de 2 oros."
+    "description": "Disponés de 20 oros iniciales para adquirir armas, protecciones, herramientas y dispositivos permitidos.",
+    "tip": "Al cerrar la creación, el dinero que no gastaste queda como saldo líquido. No hay una reserva adicional."
   },
   {
     "number": 8,

@@ -674,9 +674,9 @@
 
         {{#if creationWizard.isStep7}}
           <section class="tm-panel tm-v03-page-panel tm-v10-wizard-card">
-            <div class="tm-section-heading"><h2>7 · Prepará tu equipo</h2><span>Tenés 20 oros sólo para equiparte antes de jugar.</span></div>
-            <p class="tm-v10-step-instruction">Elegí cómo va a viajar y defenderse tu personaje: un arma si la necesita, protección y herramientas de su oficio. Cada compra consume PEI. Lo que sobre no se transforma en dinero, y al finalizar se añade por separado una reserva de 2 oros.</p>
-            <div class="tm-v10-budget-bar"><span>PEI total <b>{{development.peiTotal}} c</b></span><span>Gastado <b>{{development.peiSpent}} c</b></span><span>Restante <b>{{creationPei.display}}</b></span></div>
+            <div class="tm-section-heading"><h2>7 · Prepará tu equipo</h2><span>Tenés 20 oros iniciales para equipo y dinero disponible.</span></div>
+            <p class="tm-v10-step-instruction">Elegí cómo va a viajar y defenderse tu personaje: un arma si la necesita, protección y herramientas de su oficio. Cada compra se descuenta de tus 20 oros iniciales. Al finalizar, conservás lo que sobra como dinero líquido. No hay una reserva adicional.</p>
+            <div class="tm-v10-budget-bar"><span>Presupuesto inicial <b>{{development.peiTotal}} c</b></span><span>Gastado <b>{{development.peiSpent}} c</b></span><span>Restante <b>{{creationPei.display}}</b></span></div>
             <div class="tm-v10-catalog-actions">
               <button type="button" data-action="content-browser" data-type="weapon">+ Arma</button>
               <button type="button" data-action="content-browser" data-type="armor">+ Armadura</button>
@@ -815,12 +815,12 @@
         <div class="tm-section-buttons tm-currency-actions">
           <button type="button" data-action="currency-add"><i class="fa-solid fa-plus"></i> Añadir</button>
           <button type="button" data-action="currency-spend"><i class="fa-solid fa-minus"></i> Gastar</button>
-          {{#unless currency.initialReserveGranted}}<span>Reserva inicial: 2 o — se concede una sola vez al completar globalmente la creación.</span>{{/unless}}
+          {{#if creation.isBuilding}}{{#unless currency.initialReserveGranted}}<span>Dinero inicial: 20 o menos tus compras; el saldo se liquida una sola vez al cerrar la creación.</span>{{/unless}}{{/if}}
         </div>
         {{#if creationPei.active}}
           <div class="tm-currency-creation">
             <strong>PEI restante: {{creationPei.display}}</strong>
-            <span>Presupuesto de creación; no es dinero y el remanente se pierde.</span>
+            <span>Presupuesto de creación; el remanente queda como dinero al cerrar una creación nueva.</span>
             <span>El PEI se cierra junto con la creación completa.</span>
           </div>
         {{/if}}

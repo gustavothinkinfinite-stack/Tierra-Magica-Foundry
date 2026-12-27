@@ -391,7 +391,19 @@ export class TierraMagicaActor extends Actor {
     return this.update({ ["system.attributes." + key + ".baseValue"]: current + 1 });
   }
 
-  async acquireItem(itemData, { stage = null, priceContext = null, mode = "purchased", sources = [], transaction = null, grantPath = [] } = {}) {
+  async acquireItem(itemData, options = {}) {
+    // Nested GrantItem acquisition belongs to the same root transaction.
+    if (options.transaction != null || this.type !== "character") return this._acquireItem(itemData, options);
+    if (this._tmCreationTransaction) return ui.notifications.warn("Hay una operación de personaje en curso.");
+    this._tmCreationTransaction = true;
+    try {
+      return await this._acquireItem(itemData, options);
+    } finally {
+      this._tmCreationTransaction = false;
+    }
+  }
+
+  async _acquireItem(itemData, { stage = null, priceContext = null, mode = "purchased", sources = [], transaction = null, grantPath = [] } = {}) {
     if (this.type !== "character") return this.createEmbeddedDocuments("Item", [itemData]);
     const tx = transaction ?? [];
     const rootAcquisition = transaction === null;
@@ -516,24 +528,35 @@ export class TierraMagicaActor extends Actor {
 
   async completeCreation() {
     if (this.type !== "character") return null;
-    const validation = validateCreationState(this, { skillKeys: Object.keys(TM_CONFIG.skills) });
-    const blocking = [
-      ...validation.issues,
-      ...(this.system.derived?.ruleIssues ?? [])
-    ];
-    if (blocking.length) return ui.notifications.warn("No puede completarse la creación: " + blocking.map((issue) => issue.message ?? issue.code).join(" "));
-    const updates = completionUpdates(this);
-    updates["system.creation.revision"] = toNumber(this.system.creation?.revision) + 1;
-    return this.update(updates);
+    if (!["building", "rebuilding"].includes(this.system.creation?.status)) return null;
+    if (this._tmCreationTransaction) return ui.notifications.warn("Hay una operación de personaje en curso.");
+    this._tmCreationTransaction = true;
+    try {
+      const validation = validateCreationState(this, { skillKeys: Object.keys(TM_CONFIG.skills) });
+      const blocking = [...validation.issues, ...(this.system.derived?.ruleIssues ?? [])];
+      if (blocking.length) return ui.notifications.warn("No puede completarse la creación: " + blocking.map((issue) => issue.message ?? issue.code).join(" "));
+      const updates = completionUpdates(this);
+      if (!updates) return ui.notifications.warn("El saldo inicial no es válido; revisá el equipo y la moneda.");
+      updates["system.creation.revision"] = toNumber(this.system.creation?.revision) + 1;
+      return await this.update(updates);
+    } finally {
+      this._tmCreationTransaction = false;
+    }
   }
 
   async beginRebuild() {
     if (this.type !== "character") return null;
     if (!game.user?.isGM) return ui.notifications.warn("Solo el DJ puede abrir una reconstrucción autorizada.");
-    return this.update({
-      "system.creation.status": "rebuilding",
-      "system.creation.revision": toNumber(this.system.creation?.revision) + 1
-    });
+    if (this.system.creation?.status !== "complete" || this._tmCreationTransaction) return null;
+    this._tmCreationTransaction = true;
+    try {
+      return await this.update({
+        "system.creation.status": "rebuilding",
+        "system.creation.revision": toNumber(this.system.creation?.revision) + 1
+      });
+    } finally {
+      this._tmCreationTransaction = false;
+    }
   }
 
 
