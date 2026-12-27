@@ -391,7 +391,19 @@ export class TierraMagicaActor extends Actor {
     return this.update({ ["system.attributes." + key + ".baseValue"]: current + 1 });
   }
 
-  async acquireItem(itemData, { stage = null, priceContext = null, mode = "purchased", sources = [], transaction = null, grantPath = [] } = {}) {
+  async acquireItem(itemData, options = {}) {
+    // Nested GrantItem acquisition belongs to the same root transaction.
+    if (options.transaction != null || this.type !== "character") return this._acquireItem(itemData, options);
+    if (this._tmCreationTransaction) return ui.notifications.warn("Hay una operación de personaje en curso.");
+    this._tmCreationTransaction = true;
+    try {
+      return await this._acquireItem(itemData, options);
+    } finally {
+      this._tmCreationTransaction = false;
+    }
+  }
+
+  async _acquireItem(itemData, { stage = null, priceContext = null, mode = "purchased", sources = [], transaction = null, grantPath = [] } = {}) {
     if (this.type !== "character") return this.createEmbeddedDocuments("Item", [itemData]);
     const tx = transaction ?? [];
     const rootAcquisition = transaction === null;
@@ -516,24 +528,35 @@ export class TierraMagicaActor extends Actor {
 
   async completeCreation() {
     if (this.type !== "character") return null;
-    const validation = validateCreationState(this, { skillKeys: Object.keys(TM_CONFIG.skills) });
-    const blocking = [
-      ...validation.issues,
-      ...(this.system.derived?.ruleIssues ?? [])
-    ];
-    if (blocking.length) return ui.notifications.warn("No puede completarse la creación: " + blocking.map((issue) => issue.message ?? issue.code).join(" "));
-    const updates = completionUpdates(this);
-    updates["system.creation.revision"] = toNumber(this.system.creation?.revision) + 1;
-    return this.update(updates);
+    if (!["building", "rebuilding"].includes(this.system.creation?.status)) return null;
+    if (this._tmCreationTransaction) return ui.notifications.warn("Hay una operación de personaje en curso.");
+    this._tmCreationTransaction = true;
+    try {
+      const validation = validateCreationState(this, { skillKeys: Object.keys(TM_CONFIG.skills) });
+      const blocking = [...validation.issues, ...(this.system.derived?.ruleIssues ?? [])];
+      if (blocking.length) return ui.notifications.warn("No puede completarse la creación: " + blocking.map((issue) => issue.message ?? issue.code).join(" "));
+      const updates = completionUpdates(this);
+      if (!updates) return ui.notifications.warn("El saldo inicial no es válido; revisá el equipo y la moneda.");
+      updates["system.creation.revision"] = toNumber(this.system.creation?.revision) + 1;
+      return await this.update(updates);
+    } finally {
+      this._tmCreationTransaction = false;
+    }
   }
 
   async beginRebuild() {
     if (this.type !== "character") return null;
     if (!game.user?.isGM) return ui.notifications.warn("Solo el DJ puede abrir una reconstrucción autorizada.");
-    return this.update({
-      "system.creation.status": "rebuilding",
-      "system.creation.revision": toNumber(this.system.creation?.revision) + 1
-    });
+    if (this.system.creation?.status !== "complete" || this._tmCreationTransaction) return null;
+    this._tmCreationTransaction = true;
+    try {
+      return await this.update({
+        "system.creation.status": "rebuilding",
+        "system.creation.revision": toNumber(this.system.creation?.revision) + 1
+      });
+    } finally {
+      this._tmCreationTransaction = false;
+    }
   }
 
 
@@ -748,7 +771,7 @@ export class TierraMagicaActor extends Actor {
     return ui.notifications.warn("El daño físico se resuelve únicamente como parte del ataque que lo autorizó.");
   }
 
-  async useSpell(item) {
+  async useSpell(item, { tmAutomaticResolution = false } = {}) {
     if (!item || item.type !== "spell") return null;
     const method = String(item.system.method ?? "direct").toLowerCase() === "ritual" ? "ritual" : "direct";
     const operationalSkill = spellOperationalSkill(method);
@@ -820,12 +843,16 @@ export class TierraMagicaActor extends Actor {
     if (item.system.defense === "body" && target) df = resolveActorDefense(target, { kind: "body" }).total;
     if (item.system.defense === "normal" && target) df = resolveActorDefense(target, { kind: "normal", kineticBarrier: true }).total;
 
-    const result = await this.rollCheck({
-      label: "Hechizo: " + item.name + " · " + (TM_CONFIG.disciplines[item.system.discipline] ?? item.system.discipline),
-      attributeKey: item.system.attribute || "int",
-      skillKey: operationalSkill,
-      df
-    });
+    // La decisión se limita a esta invocación. No se reemplaza rollCheck del Actor:
+    // otra tirada, incluso un hechizo concurrente, debe conservar su propia prueba.
+    const result = tmAutomaticResolution
+      ? { total: Number.POSITIVE_INFINITY, rolls: [{ total: Number.POSITIVE_INFINITY }], tmAutomaticSpell: true }
+      : await this.rollCheck({
+        label: "Hechizo: " + item.name + " · " + (TM_CONFIG.disciplines[item.system.discipline] ?? item.system.discipline),
+        attributeKey: item.system.attribute || "int",
+        skillKey: operationalSkill,
+        df
+      });
 
     if (item.system.sustained) await this.#beginSustainedSpell(item);
     return result;

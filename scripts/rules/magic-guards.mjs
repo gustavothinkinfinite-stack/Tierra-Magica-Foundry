@@ -124,24 +124,9 @@ export function installMagicGuards(ActorClass) {
     }
     const needsCheck = spellNeedsCheck(item, { contextualCheck });
 
-    let intercepted = false;
-    const actorRollCheck = this.rollCheck;
-    if (!needsCheck) {
-      this.rollCheck = async (rollOptions = {}) => {
-        if (String(rollOptions?.label ?? "").startsWith("Hechizo:")) {
-          intercepted = true;
-          return { total: Number.POSITIVE_INFINITY, rolls: [{ total: Number.POSITIVE_INFINITY }], tmAutomaticSpell: true };
-        }
-        return actorRollCheck.call(this, rollOptions);
-      };
-    }
-
-    let result;
-    try {
-      result = await originalUseSpell.call(this, item);
-    } finally {
-      if (!needsCheck) this.rollCheck = actorRollCheck;
-    }
+    // La validación anterior decide la prueba para esta llamada, sin permitir
+    // que opciones externas ni otro hechizo modifiquen el método del Actor.
+    const result = await originalUseSpell.call(this, item, { tmAutomaticResolution: !needsCheck });
     if (!result) return result;
     if (result.tmSpellAborted === true) return result;
 
@@ -158,7 +143,7 @@ export function installMagicGuards(ActorClass) {
     }
 
     const outcomes = [];
-    const automatic = !needsCheck && intercepted;
+    const automatic = !needsCheck && result.tmAutomaticSpell === true;
     if (targets.length) {
       const singleTotal = automatic ? Number.POSITIVE_INFINITY : rollTotal(result);
       outcomes.push(...spellTargetOutcomes(item, targets, singleTotal, { automatic, kineticBarrierTargets }));

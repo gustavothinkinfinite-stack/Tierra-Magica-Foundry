@@ -38,14 +38,17 @@ test("Foundry: reconstrucción usa precios de creación al adquirir contenido de
   assert.match(source,/priceContext: resolvedPriceContext/);
 });
 
-test("Foundry: Reserva inicial tiene una sola autoridad persistida en creation",async()=>{
+test("Foundry: el saldo inicial tiene una sola autoridad persistida en creation",async()=>{
   const currency=await read("scripts/rules/currency.mjs");
+  const creation=await read("scripts/rules/creation.mjs");
   const model=JSON.parse(await read("template.json"));
   assert.equal(model.Actor.character.creation.initialReserveGranted,false);
-  assert.match(currency,/this\.system\.creation\?\.initialReserveGranted/);
-  assert.match(currency,/"system\.creation\.initialReserveGranted": true/);
+  assert.match(creation,/actor\?\.system\?\.creation\?\.initialReserveGranted/);
+  assert.match(creation,/"system\.creation\.initialReserveGranted": true/);
   assert.equal(currency.includes('"system.currency.initialReserveGranted": true'),false);
+  assert.equal(currency.includes("INITIAL_RESERVE_COPPER"),false);
 });
+
 
 test("Foundry: migraciones runtime no usan claves de borrado legacy -=...",async()=>{
   for(const path of [

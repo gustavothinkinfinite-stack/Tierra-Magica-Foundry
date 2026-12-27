@@ -1,5 +1,4 @@
 export const CURRENCY_MIGRATION_VERSION = 1;
-export const INITIAL_RESERVE_COPPER = 200;
 export const CREATION_PEI_COPPER = 2000;
 
 const hasOwn = (object, key) => Object.prototype.hasOwnProperty.call(object ?? {}, key);
@@ -220,44 +219,17 @@ export function installCurrencyRules(ActorClass) {
     return { previous, delta: amount, next };
   };
 
+  // Legacy entry points cannot mint a separate reserve or bypass the Item ledger.
   ActorClass.prototype.grantInitialReserve = async function () {
-    if (this.type !== "character") return ui.notifications.warn("La Reserva inicial sólo corresponde a personajes.");
-    if (this._tmGrantingInitialReserve) return null;
-    this._tmGrantingInitialReserve = true;
-    try {
-      if (this.system.creation?.initialReserveGranted) return ui.notifications.info("La Reserva inicial ya fue concedida.");
-      const previous = this.getCurrencyTotal();
-      const next = previous + INITIAL_RESERVE_COPPER;
-      await this.update({
-        "system.currency.totalCopper": next,
-        "system.creation.initialReserveGranted": true
-      });
-      return { previous, delta: INITIAL_RESERVE_COPPER, next };
-    } finally {
-      this._tmGrantingInitialReserve = false;
-    }
+    return ui.notifications.warn("El dinero inicial se liquida únicamente al completar la creación.");
   };
 
-  ActorClass.prototype.spendCreationPei = async function (amount) {
-    if (this.type !== "character" || this.system.creation?.equipmentBudgetActive !== true) {
-      return ui.notifications.warn("El PEI no está activo para este personaje.");
-    }
-    const cost = Number(amount);
-    if (!Number.isSafeInteger(cost) || cost < 0) return ui.notifications.warn("El coste de PEI debe expresarse en cobres enteros.");
-    const current = normalizeCopper(this.system.creation?.equipmentBudgetCopper, CREATION_PEI_COPPER);
-    if (cost > current) return ui.notifications.warn("PEI insuficiente.");
-    await this.update({ "system.creation.equipmentBudgetCopper": current - cost });
-    return current - cost;
+  ActorClass.prototype.spendCreationPei = async function () {
+    return ui.notifications.warn("Adquirí el equipo inicial mediante la compra de Items de creación.");
   };
 
   ActorClass.prototype.closeCreationEquipment = async function () {
-    if (this.type !== "character") return ui.notifications.warn("Sólo los personajes usan el cierre estándar de creación.");
-    if (this.system.creation?.equipmentBudgetActive !== true) return ui.notifications.info("El PEI ya está cerrado.");
-    await this.update({
-      "system.creation.equipmentBudgetCopper": 0,
-      "system.creation.equipmentBudgetActive": false
-    });
-    return this.grantInitialReserve();
+    return ui.notifications.warn("Cerrá la creación completa para liquidar el saldo inicial.");
   };
 
   ActorClass.prototype.resolveLegacyCrowns = async function ({ copperPerCrown } = {}) {

@@ -27,9 +27,11 @@ test("magia contextual no inventa tirada sin incertidumbre y oposición sí la e
 
 test("omitir la tirada final no omite la Sobrecarga", async () => {
   const guards = await readFile(resolve(root, "scripts/rules/magic-guards.mjs"), "utf8");
-  assert.equal(guards.includes('startsWith("Hechizo:")'), true);
-  assert.equal(guards.includes("actorRollCheck.call(this, rollOptions)"), true);
-  assert.equal(guards.includes("tmAutomaticSpell"), true);
+  const actor = await readFile(resolve(root, "scripts/documents/actor.mjs"), "utf8");
+  assert.equal(guards.includes("tmAutomaticResolution: !needsCheck"), true);
+  assert.equal(guards.includes("this.rollCheck ="), false);
+  assert.equal(actor.indexOf('label: "Sobrecarga: "') < actor.indexOf("const result = tmAutomaticResolution"), true);
+  assert.equal(actor.includes("tmAutomaticSpell: true"), true);
 });
 
 test("un hechizo sostenido fallido no permanece activo", async () => {
@@ -56,7 +58,7 @@ test("relanzar el mismo Sostenido reemplaza la instancia anterior en vez de dupl
 test("ruta real valida objetivos antes de gastar recursos y resuelve áreas por Defensa", async () => {
   const guards = await readFile(resolve(root, "scripts/rules/magic-guards.mjs"), "utf8");
   assert.equal(guards.includes("validateSpellTargets(item, selectedTokens"), true);
-  assert.equal(guards.indexOf("validateSpellTargets(item, selectedTokens") < guards.indexOf("originalUseSpell.call(this, item)"), true);
+  assert.equal(guards.indexOf("validateSpellTargets(item, selectedTokens") < guards.indexOf("originalUseSpell.call(this, item, "), true);
   assert.equal(guards.includes("spellTargetOutcomes(item, targets, singleTotal, { automatic, kineticBarrierTargets })"), true);
   assert.equal(guards.includes("spellDfFor(item, actor, { kineticBarrier })"), true);
   assert.equal(guards.includes("resolveSpellImpacts(item, hitTargets, { protectionContext:"), true);
