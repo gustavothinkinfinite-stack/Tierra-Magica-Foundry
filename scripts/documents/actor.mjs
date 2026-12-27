@@ -748,7 +748,7 @@ export class TierraMagicaActor extends Actor {
     return ui.notifications.warn("El daño físico se resuelve únicamente como parte del ataque que lo autorizó.");
   }
 
-  async useSpell(item) {
+  async useSpell(item, { tmAutomaticResolution = false } = {}) {
     if (!item || item.type !== "spell") return null;
     const method = String(item.system.method ?? "direct").toLowerCase() === "ritual" ? "ritual" : "direct";
     const operationalSkill = spellOperationalSkill(method);
@@ -820,12 +820,16 @@ export class TierraMagicaActor extends Actor {
     if (item.system.defense === "body" && target) df = resolveActorDefense(target, { kind: "body" }).total;
     if (item.system.defense === "normal" && target) df = resolveActorDefense(target, { kind: "normal", kineticBarrier: true }).total;
 
-    const result = await this.rollCheck({
-      label: "Hechizo: " + item.name + " · " + (TM_CONFIG.disciplines[item.system.discipline] ?? item.system.discipline),
-      attributeKey: item.system.attribute || "int",
-      skillKey: operationalSkill,
-      df
-    });
+    // La decisión se limita a esta invocación. No se reemplaza rollCheck del Actor:
+    // otra tirada, incluso un hechizo concurrente, debe conservar su propia prueba.
+    const result = tmAutomaticResolution
+      ? { total: Number.POSITIVE_INFINITY, rolls: [{ total: Number.POSITIVE_INFINITY }], tmAutomaticSpell: true }
+      : await this.rollCheck({
+        label: "Hechizo: " + item.name + " · " + (TM_CONFIG.disciplines[item.system.discipline] ?? item.system.discipline),
+        attributeKey: item.system.attribute || "int",
+        skillKey: operationalSkill,
+        df
+      });
 
     if (item.system.sustained) await this.#beginSustainedSpell(item);
     return result;
